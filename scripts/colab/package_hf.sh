@@ -5,8 +5,13 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
 DEPLOY_NAME="${AURION_HF_DEPLOY_DIR:-hf_space_publish}"
 TARGET_DIR="$ROOT_DIR/deploy/$DEPLOY_NAME"
+PYTHON_BIN="${PYTHON_BIN:-python3}"
 
 cd "$ROOT_DIR"
+
+if ! command -v "$PYTHON_BIN" >/dev/null 2>&1; then
+  PYTHON_BIN="python"
+fi
 
 bash scripts/ci/package_hf.sh
 
@@ -19,9 +24,12 @@ if find "$TARGET_DIR" \( -name ".env" -o -name ".env.*" -o -name "*.pem" -o -nam
   exit 1
 fi
 
-if [ -z "${HF_TOKEN:-}" ] || [ -z "${AURION_HF_REPO_ID:-}" ]; then
-  echo "HF package ready at ${TARGET_DIR#$ROOT_DIR/}; HF_TOKEN or AURION_HF_REPO_ID is missing, so publish was skipped."
-  exit 0
-fi
+"$PYTHON_BIN" scripts/colab/write_pipeline_report.py \
+  --report docs/reports/hf_colab_publish_report.md \
+  --environment "colab_light" \
+  --command "bash scripts/colab/package_hf.sh" \
+  --result "HF package ready at ${TARGET_DIR#$ROOT_DIR/}" \
+  --classification "PACKAGE_READY" \
+  --next-step "Run bash scripts/colab/publish_hf_from_colab.sh when HF_TOKEN and AURION_HF_REPO_ID are available."
 
-bash scripts/deploy/publish_hf.sh
+echo "HF package ready at ${TARGET_DIR#$ROOT_DIR/}."

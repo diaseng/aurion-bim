@@ -35,7 +35,7 @@ def render_thumbnail(output: Path, width: int, height: int) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Render a thumbnail for the current Blender scene.")
-    parser.add_argument("--output", default="artifacts/colab/blender_headless/thumbnail.png")
+    parser.add_argument("--output", default="artifacts/blender/thumbnail.png")
     parser.add_argument("--width", type=int, default=960)
     parser.add_argument("--height", type=int, default=540)
     args = parser.parse_args(_argv())

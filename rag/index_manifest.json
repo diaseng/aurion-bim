@@ -1,0 +1,22 @@
+{
+  "name": "aurion_bim_rag_memory_pack",
+  "source_of_truth": "github",
+  "runtime": "colab",
+  "entries": [
+    {
+      "id": "core_rules",
+      "path": "rag/product_rules/aurion_core_rules.md",
+      "purpose": "Non-negotiable product and pipeline rules"
+    },
+    {
+      "id": "sprint_095_120_summary",
+      "path": "rag/sprint_summaries/sprint_095_120_summary.md",
+      "purpose": "Compact memory for prior sprint direction"
+    },
+    {
+      "id": "rag_prompt_usage",
+      "path": "rag/prompts/how_to_use_rag.md",
+      "purpose": "Prompt guidance for using this memory pack"
+    }
+  ]
+}

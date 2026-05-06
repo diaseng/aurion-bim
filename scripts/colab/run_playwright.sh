@@ -6,5 +6,5 @@ ROOT_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
 
 cd "$ROOT_DIR"
 
-npx playwright install chromium
-npx playwright test
+npx playwright install --with-deps chromium
+npx playwright test --project=chromium

@@ -52,7 +52,7 @@ def create_chair() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate a simple Aurion furniture GLB.")
-    parser.add_argument("--output", default="artifacts/colab/blender_headless/furniture.glb")
+    parser.add_argument("--output", default="artifacts/blender/furniture.glb")
     args = parser.parse_args(_argv())
 
     output = Path(args.output).resolve()

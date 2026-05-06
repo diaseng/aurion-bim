@@ -6,5 +6,6 @@ ROOT_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
 
 cd "$ROOT_DIR"
 
+npm install
 npm run build
 npx tsc --noEmit

@@ -35,7 +35,7 @@ def export_glb(output: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Export the current Blender scene as GLB.")
-    parser.add_argument("--output", default="artifacts/colab/blender_headless/scene.glb")
+    parser.add_argument("--output", default="artifacts/blender/scene.glb")
     parser.add_argument("--clear-sample", action="store_true", help="Clear the scene before adding the sample mass.")
     args = parser.parse_args(_argv())
 

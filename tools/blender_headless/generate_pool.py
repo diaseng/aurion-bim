@@ -50,7 +50,7 @@ def create_pool() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate a simple Aurion pool GLB.")
-    parser.add_argument("--output", default="artifacts/colab/blender_headless/pool.glb")
+    parser.add_argument("--output", default="artifacts/blender/pool.glb")
     args = parser.parse_args(_argv())
 
     output = Path(args.output).resolve()

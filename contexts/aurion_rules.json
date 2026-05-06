@@ -1,0 +1,10 @@
+{
+  "source_of_truth": "github",
+  "runtime": "colab",
+  "demo": "huggingface_build_from_real_product",
+  "no_parallel_demo": true,
+  "edit_mode": "2d",
+  "view_mode_3d": "visualization_only",
+  "primary_module": "Vesta",
+  "next_sprint": "121_view_sheet_system"
+}
