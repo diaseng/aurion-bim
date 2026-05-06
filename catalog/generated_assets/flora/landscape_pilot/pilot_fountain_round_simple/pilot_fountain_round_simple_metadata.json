@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_fountain_round_simple",
+  "label": "Fonte circular simples",
+  "category": "aquatic_element",
+  "asset_type": "fountain",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_preview.png",
+  "metadata_comercial": {
+    "categoria": "fonte",
+    "maintenance_hint": "limpeza_e_bomba_mensal",
+    "outdoor_tags": [
+      "fonte",
+      "ornamental",
+      "praca"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:47.533604+00:00"
+}

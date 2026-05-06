@@ -1,0 +1,84 @@
+{
+  "seed_id": "tpl_escola_seed",
+  "template_id": "escola",
+  "label": "Escola",
+  "source_type": "template_payload",
+  "source_path": "examples/templates/escola.json",
+  "created_at": "2026-03-23T18:45:00Z",
+  "project": { "id": "tpl_escola", "name": "Escola", "use_type": "education", "domain": "institutional" },
+  "levels": [
+    { "id": "L1", "name": "Terreo", "elevation_m": 0.0 },
+    { "id": "L2", "name": "Cobertura", "elevation_m": 3.4 }
+  ],
+  "grids": [
+    { "id": "A", "axis": "X", "x1": 0.0, "y1": -2.0, "x2": 0.0, "y2": 20.0, "label": "A" },
+    { "id": "B", "axis": "X", "x1": 18.0, "y1": -2.0, "x2": 18.0, "y2": 20.0, "label": "B" },
+    { "id": "1", "axis": "Y", "x1": -2.0, "y1": 0.0, "x2": 20.0, "y2": 0.0, "label": "1" },
+    { "id": "2", "axis": "Y", "x1": -2.0, "y1": 18.0, "x2": 20.0, "y2": 18.0, "label": "2" }
+  ],
+  "walls": [
+    { "id": "W1", "level_id": "L1", "x1": 0.0, "y1": 0.0, "x2": 18.0, "y2": 0.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Concrete Block" },
+    { "id": "W2", "level_id": "L1", "x1": 18.0, "y1": 0.0, "x2": 18.0, "y2": 18.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Concrete Block" },
+    { "id": "W3", "level_id": "L1", "x1": 18.0, "y1": 18.0, "x2": 0.0, "y2": 18.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Concrete Block" },
+    { "id": "W4", "level_id": "L1", "x1": 0.0, "y1": 18.0, "x2": 0.0, "y2": 0.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Concrete Block" }
+  ],
+  "doors": [
+    { "id": "D1", "level_id": "L1", "wall_id": "W1", "offset_m": 7.8, "width_m": 1.6, "height_m": 2.4, "material": "Aluminum" }
+  ],
+  "windows": [
+    { "id": "WIN1", "level_id": "L1", "wall_id": "W2", "offset_m": 5.0, "sill_m": 1.0, "width_m": 2.0, "height_m": 1.3, "material": "Aluminum" },
+    { "id": "WIN2", "level_id": "L1", "wall_id": "W4", "offset_m": 5.0, "sill_m": 1.0, "width_m": 2.0, "height_m": 1.3, "material": "Aluminum" }
+  ],
+  "slabs": [
+    { "id": "SLAB1", "level_id": "L1", "polygon": [[0.0, 0.0], [18.0, 0.0], [18.0, 18.0], [0.0, 18.0]], "thickness_m": 0.16, "material": "Concrete" }
+  ],
+  "roofs": [
+    { "id": "ROOF1", "level_id": "L2", "footprint": [[-0.6, -0.6], [18.6, -0.6], [18.6, 18.6], [-0.6, 18.6]], "height_m": 1.3, "thickness_m": 0.1, "material": "Metal Roof" }
+  ],
+  "rooms": [
+    { "id": "ROOM_CLASS_01", "level_id": "L1", "name": "Sala 01", "polygon": [[0.8, 0.8], [8.8, 0.8], [8.8, 8.8], [0.8, 8.8]], "height_m": 2.9 },
+    { "id": "ROOM_CLASS_02", "level_id": "L1", "name": "Sala 02", "polygon": [[9.2, 0.8], [17.2, 0.8], [17.2, 8.8], [9.2, 8.8]], "height_m": 2.9 }
+  ],
+  "zones": [
+    { "id": "YARD_01", "name": "Patio escolar", "module": "flora", "role": "hardscape_zone" },
+    { "id": "SPORT_01", "name": "Quadra leve", "module": "stadium", "role": "sports_surface" }
+  ],
+  "catalog_placements": [
+    { "asset_id": "pilot_bench_urban_modern", "discipline": "flora", "category": "street_furniture", "quantity": 6 },
+    { "asset_id": "pilot_bollard_light_exterior", "discipline": "stadium", "category": "lighting", "quantity": 4 },
+    { "asset_id": "pilot_sidewalk_intertravado", "discipline": "flora", "category": "sidewalk", "quantity": 2 },
+    { "asset_id": "pilot_sign_wayfinding_park", "discipline": "stadium", "category": "signage", "quantity": 2 }
+  ],
+  "outdoor_seed": {
+    "planting_zones": [
+      { "id": "YARD_GREEN", "points": [[1.0, 18.5], [7.0, 18.5], [7.0, 24.0], [1.0, 24.0]], "species_grouping": "arborizacao_escolar" }
+    ],
+    "hardscape_zones": [
+      { "id": "YARD_01", "points": [[7.5, 18.5], [18.0, 18.5], [18.0, 24.0], [7.5, 24.0]], "permeability_hint": "semi_permeavel" }
+    ],
+    "support_zones": [
+      { "id": "SPORT_01", "points": [[20.0, 2.0], [32.0, 2.0], [32.0, 12.0], [20.0, 12.0]], "spectator_support": "school_support" }
+    ],
+    "lighting_hooks": [
+      { "id": "LIGHT_SCHOOL", "type": "patio_and_court", "coverage_area_m2": 280.0 }
+    ],
+    "drainage_hints": [
+      { "id": "DRN_SCHOOL", "type": "yard_runoff", "target_zone": "YARD_01" }
+    ],
+    "outdoor_catalog_placements": [
+      { "asset_id": "pilot_bench_urban_modern", "module": "flora", "zone_id": "YARD_01" },
+      { "asset_id": "pilot_sidewalk_intertravado", "module": "flora", "zone_id": "YARD_01" },
+      { "asset_id": "pilot_sign_wayfinding_park", "module": "stadium", "zone_id": "SPORT_01" },
+      { "asset_id": "pilot_bollard_light_exterior", "module": "stadium", "zone_id": "SPORT_01" }
+    ]
+  },
+  "cost_seed": { "uf": "PE", "month": "2026-03", "target_budget_brl": 1420000 },
+  "orientation_seed": { "north_deg": 350, "facade_axis": "school_entry", "site_type": "institutional_lot" },
+  "module_handoffs": [
+    { "module": "vesta", "status": "ready" },
+    { "module": "saturno", "status": "ready" },
+    { "module": "flora", "status": "suggested" },
+    { "module": "stadium", "status": "suggested" }
+  ],
+  "preview_metrics": { "gross_area_m2": 324.0, "outdoor_area_m2": 210.0, "levels": 2 }
+}

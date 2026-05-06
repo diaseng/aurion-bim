@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "vesta_slabs_slab_composite_light_032",
+  "asset_id": "vesta_slabs_slab_composite_light_032",
+  "display_name": "Vesta Slabs Slab Composite Light 032",
+  "technical_name": "Laje mista leve base Aurion",
+  "discipline": "vesta",
+  "category": "slab",
+  "family_id": "slab_composite_light",
+  "ifc_class": "IfcSlab",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 4.36,
+    "depth": 4.36,
+    "thickness": 0.131
+  },
+  "dimensions_m": {
+    "width": 4.36,
+    "depth": 4.36,
+    "height": 0.131
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_032/vesta_slabs_slab_composite_light_032_proxy.glb",
+    "full": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_032/vesta_slabs_slab_composite_light_032_full.glb",
+    "hero": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_032/vesta_slabs_slab_composite_light_032_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_032/vesta_slabs_slab_composite_light_032_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:05.464837+00:00"
+}

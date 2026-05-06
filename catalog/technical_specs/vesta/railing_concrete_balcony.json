@@ -1,0 +1,16 @@
+{
+  "family_type": "railing_concrete_balcony",
+  "human_label": "Parapeito em concreto",
+  "discipline": "vesta",
+  "category": "railing",
+  "sinapi_code": "CUSTOM_ARCH_RAILING",
+  "composition_code": "VEST-RAIL-003",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 14718",
+    "NBR 9050"
+  ],
+  "rules_applicable": []
+}

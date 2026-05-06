@@ -1,0 +1,5 @@
+gradio
+requests
+
+# fix compat gradio
+huggingface_hub==0.23.5

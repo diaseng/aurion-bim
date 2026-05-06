@@ -1,0 +1,646 @@
+{
+  "generated_at": "2026-03-20T11:09:40.717789Z",
+  "count": 20,
+  "items": [
+    {
+      "catalog_item_id": "flora_grass_tree_native_medium_001",
+      "family_id": "tree_native_medium",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_shrub_ornamental_round_002",
+      "family_id": "shrub_ornamental_round",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_grass_bermuda_roll_003",
+      "family_id": "grass_bermuda_roll",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_tropical_tall_004",
+      "family_id": "tree_tropical_tall",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_native_medium_005",
+      "family_id": "tree_native_medium",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_shrub_ornamental_round_006",
+      "family_id": "shrub_ornamental_round",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_grass_bermuda_roll_007",
+      "family_id": "grass_bermuda_roll",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_tropical_tall_008",
+      "family_id": "tree_tropical_tall",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_native_medium_009",
+      "family_id": "tree_native_medium",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_shrub_ornamental_round_010",
+      "family_id": "shrub_ornamental_round",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_grass_bermuda_roll_011",
+      "family_id": "grass_bermuda_roll",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_tropical_tall_012",
+      "family_id": "tree_tropical_tall",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_native_medium_013",
+      "family_id": "tree_native_medium",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_shrub_ornamental_round_014",
+      "family_id": "shrub_ornamental_round",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_grass_bermuda_roll_015",
+      "family_id": "grass_bermuda_roll",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_tropical_tall_016",
+      "family_id": "tree_tropical_tall",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_native_medium_017",
+      "family_id": "tree_native_medium",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_shrub_ornamental_round_018",
+      "family_id": "shrub_ornamental_round",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_grass_bermuda_roll_019",
+      "family_id": "grass_bermuda_roll",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "flora_grass_tree_tropical_tall_020",
+      "family_id": "tree_tropical_tall",
+      "discipline": "flora",
+      "category": "vegetation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

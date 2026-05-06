@@ -1,0 +1,922 @@
+{
+  "generated_at": "2026-03-20T12:18:10.874982Z",
+  "items": [
+    {
+      "family_type": "wall_brick_14cm",
+      "discipline": "vesta",
+      "category": "wall",
+      "technical_name": "Alvenaria ceramica 14 cm base Aurion",
+      "dimensions": {
+        "width": 3.708,
+        "height": 2.884,
+        "thickness": 0.144
+      },
+      "rules_applicable": [
+        "quantity-check",
+        "wall-hosting"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 15961"
+      ]
+    },
+    {
+      "family_type": "wall_block_19cm",
+      "discipline": "vesta",
+      "category": "wall",
+      "technical_name": "Bloco de concreto 19 cm base Aurion",
+      "dimensions": {
+        "width": 3.816,
+        "height": 2.968,
+        "thickness": 0.148
+      },
+      "rules_applicable": [
+        "quantity-check",
+        "wall-hosting"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 15961"
+      ]
+    },
+    {
+      "family_type": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "technical_name": "Porta de abrir standard base Aurion",
+      "dimensions": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "rules_applicable": [
+        "clear-opening",
+        "hosted-openings"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15930",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "technical_name": "Porta de correr standard base Aurion",
+      "dimensions": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "rules_applicable": [
+        "clear-opening",
+        "hosted-openings"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15930",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "technical_name": "Porta pivotante standard base Aurion",
+      "dimensions": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "rules_applicable": [
+        "clear-opening",
+        "hosted-openings"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15930",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "technical_name": "Porta corta-fogo standard base Aurion",
+      "dimensions": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "rules_applicable": [
+        "clear-opening",
+        "hosted-openings"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15930",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "window_sliding_standard",
+      "discipline": "vesta",
+      "category": "window",
+      "technical_name": "Janela de correr standard base Aurion",
+      "dimensions": {
+        "width": 1.344,
+        "height": 1.344,
+        "depth": 0.134
+      },
+      "rules_applicable": [
+        "hosted-openings",
+        "room-daylight"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 10821",
+        "NBR 15575"
+      ]
+    },
+    {
+      "family_type": "window_casement_standard",
+      "discipline": "vesta",
+      "category": "window",
+      "technical_name": "Janela de abrir standard base Aurion",
+      "dimensions": {
+        "width": 1.38,
+        "height": 1.38,
+        "depth": 0.138
+      },
+      "rules_applicable": [
+        "hosted-openings",
+        "room-daylight"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 10821",
+        "NBR 15575"
+      ]
+    },
+    {
+      "family_type": "window_fixed_standard",
+      "discipline": "vesta",
+      "category": "window",
+      "technical_name": "Janela fixa standard base Aurion",
+      "dimensions": {
+        "width": 1.416,
+        "height": 1.416,
+        "depth": 0.142
+      },
+      "rules_applicable": [
+        "hosted-openings",
+        "room-daylight"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 10821",
+        "NBR 15575"
+      ]
+    },
+    {
+      "family_type": "window_maxim_air_standard",
+      "discipline": "vesta",
+      "category": "window",
+      "technical_name": "Janela maxim-ar standard base Aurion",
+      "dimensions": {
+        "width": 1.2,
+        "height": 1.2,
+        "depth": 0.12
+      },
+      "rules_applicable": [
+        "hosted-openings",
+        "room-daylight"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 10821",
+        "NBR 15575"
+      ]
+    },
+    {
+      "family_type": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "technical_name": "Laje macica 12 cm base Aurion",
+      "dimensions": {
+        "width": 4.12,
+        "depth": 4.12,
+        "thickness": 0.124
+      },
+      "rules_applicable": [
+        "level-anchor",
+        "quantity-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 6120"
+      ]
+    },
+    {
+      "family_type": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "technical_name": "Laje mista leve base Aurion",
+      "dimensions": {
+        "width": 4.24,
+        "depth": 4.24,
+        "thickness": 0.127
+      },
+      "rules_applicable": [
+        "level-anchor",
+        "quantity-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 6120"
+      ]
+    },
+    {
+      "family_type": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "technical_name": "Cobertura fibrocimento leve base Aurion",
+      "dimensions": {
+        "width": 4.326,
+        "depth": 5.562,
+        "thickness": 0.185
+      },
+      "rules_applicable": [
+        "drainage-hint",
+        "slope-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9575"
+      ]
+    },
+    {
+      "family_type": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "technical_name": "Cobertura ceramica duas aguas base Aurion",
+      "dimensions": {
+        "width": 4.452,
+        "depth": 5.724,
+        "thickness": 0.191
+      },
+      "rules_applicable": [
+        "drainage-hint",
+        "slope-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9575"
+      ]
+    },
+    {
+      "family_type": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "technical_name": "Cobertura metalica zipada base Aurion",
+      "dimensions": {
+        "width": 4.578,
+        "depth": 5.886,
+        "thickness": 0.196
+      },
+      "rules_applicable": [
+        "drainage-hint",
+        "slope-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9575"
+      ]
+    },
+    {
+      "family_type": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "technical_name": "Escada de concreto base Aurion",
+      "dimensions": {
+        "width": 1.308,
+        "height": 3.379,
+        "depth": 4.142
+      },
+      "rules_applicable": [
+        "access-route",
+        "rise-run-balance"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050",
+        "NBR 9077"
+      ]
+    },
+    {
+      "family_type": "stair_steel_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "technical_name": "Escada metalica em U base Aurion",
+      "dimensions": {
+        "width": 1.344,
+        "height": 3.472,
+        "depth": 4.256
+      },
+      "rules_applicable": [
+        "access-route",
+        "rise-run-balance"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050",
+        "NBR 9077"
+      ]
+    },
+    {
+      "family_type": "stair_compact_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "technical_name": "Escada compacta em U base Aurion",
+      "dimensions": {
+        "width": 1.38,
+        "height": 3.565,
+        "depth": 4.37
+      },
+      "rules_applicable": [
+        "access-route",
+        "rise-run-balance"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050",
+        "NBR 9077"
+      ]
+    },
+    {
+      "family_type": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "technical_name": "Viga retangular concreto armado base Aurion",
+      "dimensions": {
+        "width": 0.227,
+        "height": 0.464,
+        "depth": 6.18
+      },
+      "rules_applicable": [
+        "load-path",
+        "pre-dimensioning"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 7480"
+      ]
+    },
+    {
+      "family_type": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "technical_name": "Viga I metalica base Aurion",
+      "dimensions": {
+        "width": 0.233,
+        "height": 0.477,
+        "depth": 6.36
+      },
+      "rules_applicable": [
+        "load-path",
+        "pre-dimensioning"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 7480"
+      ]
+    },
+    {
+      "family_type": "column_rc_rect",
+      "discipline": "structural",
+      "category": "column",
+      "technical_name": "Pilar retangular concreto armado base Aurion",
+      "dimensions": {
+        "width": 0.258,
+        "height": 3.193,
+        "depth": 0.258
+      },
+      "rules_applicable": [
+        "continuity-check",
+        "pre-dimensioning"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 7480"
+      ]
+    },
+    {
+      "family_type": "column_steel_h",
+      "discipline": "structural",
+      "category": "column",
+      "technical_name": "Pilar H metalico base Aurion",
+      "dimensions": {
+        "width": 0.265,
+        "height": 3.286,
+        "depth": 0.265
+      },
+      "rules_applicable": [
+        "continuity-check",
+        "pre-dimensioning"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 7480"
+      ]
+    },
+    {
+      "family_type": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "technical_name": "Sapata isolada base Aurion",
+      "dimensions": {
+        "width": 1.236,
+        "height": 0.412,
+        "depth": 1.236
+      },
+      "rules_applicable": [
+        "soil-support-hint",
+        "volume-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 6122"
+      ]
+    },
+    {
+      "family_type": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "technical_name": "Sapata corrida base Aurion",
+      "dimensions": {
+        "width": 1.272,
+        "height": 0.424,
+        "depth": 1.272
+      },
+      "rules_applicable": [
+        "soil-support-hint",
+        "volume-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 6118",
+        "NBR 6122"
+      ]
+    },
+    {
+      "family_type": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "technical_name": "Tomada 10A standard base Aurion",
+      "dimensions": {
+        "width": 0.117,
+        "height": 0.117,
+        "depth": 0.053
+      },
+      "rules_applicable": [
+        "circuit-balance",
+        "room-demand"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "technical_name": "Tomada de piso base Aurion",
+      "dimensions": {
+        "width": 0.12,
+        "height": 0.12,
+        "depth": 0.055
+      },
+      "rules_applicable": [
+        "circuit-balance",
+        "room-demand"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "electrical_panel_board_small",
+      "discipline": "electrical",
+      "category": "panel",
+      "technical_name": "Quadro de distribuicao pequeno base Aurion",
+      "dimensions": {
+        "width": 0.392,
+        "height": 0.616,
+        "depth": 0.179
+      },
+      "rules_applicable": [
+        "breaker-suggestion",
+        "panel-sizing"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410",
+        "NBR IEC 61439"
+      ]
+    },
+    {
+      "family_type": "electrical_panel_main",
+      "discipline": "electrical",
+      "category": "panel",
+      "technical_name": "Quadro geral base Aurion",
+      "dimensions": {
+        "width": 0.402,
+        "height": 0.632,
+        "depth": 0.184
+      },
+      "rules_applicable": [
+        "breaker-suggestion",
+        "panel-sizing"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410",
+        "NBR IEC 61439"
+      ]
+    },
+    {
+      "family_type": "electrical_conduit_pvc_25mm",
+      "discipline": "electrical",
+      "category": "conduit",
+      "technical_name": "Eletroduto PVC 25 mm base Aurion",
+      "dimensions": {
+        "diameter": 0.027,
+        "depth": 3.27
+      },
+      "rules_applicable": [
+        "material-summary",
+        "routing-hint"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410"
+      ]
+    },
+    {
+      "family_type": "electrical_conduit_pvc_32mm",
+      "discipline": "electrical",
+      "category": "conduit",
+      "technical_name": "Eletroduto PVC 32 mm base Aurion",
+      "dimensions": {
+        "diameter": 0.028,
+        "depth": 3.36
+      },
+      "rules_applicable": [
+        "material-summary",
+        "routing-hint"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410"
+      ]
+    },
+    {
+      "family_type": "electrical_light_led_panel",
+      "discipline": "electrical",
+      "category": "light",
+      "technical_name": "Painel LED base Aurion",
+      "dimensions": {
+        "width": 0.636,
+        "height": 0.095,
+        "depth": 0.636
+      },
+      "rules_applicable": [
+        "emergency-check",
+        "lighting-density"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410",
+        "NBR 5413"
+      ]
+    },
+    {
+      "family_type": "electrical_light_linear",
+      "discipline": "electrical",
+      "category": "light",
+      "technical_name": "Luminaria linear base Aurion",
+      "dimensions": {
+        "width": 0.654,
+        "height": 0.098,
+        "depth": 0.654
+      },
+      "rules_applicable": [
+        "emergency-check",
+        "lighting-density"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5410",
+        "NBR 5413"
+      ]
+    },
+    {
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "technical_name": "Tubo PVC agua fria 25 mm base Aurion",
+      "dimensions": {
+        "diameter": 0.027,
+        "depth": 3.27
+      },
+      "rules_applicable": [
+        "continuity-check",
+        "pressure-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5626"
+      ]
+    },
+    {
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "technical_name": "Tubo PPR agua fria 32 mm base Aurion",
+      "dimensions": {
+        "diameter": 0.028,
+        "depth": 3.36
+      },
+      "rules_applicable": [
+        "continuity-check",
+        "pressure-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5626"
+      ]
+    },
+    {
+      "family_type": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "technical_name": "Joelho 90 graus base Aurion",
+      "dimensions": {
+        "width": 0.087,
+        "height": 0.087,
+        "depth": 0.087
+      },
+      "rules_applicable": [
+        "network-junction",
+        "pressure-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5626",
+        "NBR 8160"
+      ]
+    },
+    {
+      "family_type": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "technical_name": "Te hidraulico base Aurion",
+      "dimensions": {
+        "width": 0.09,
+        "height": 0.09,
+        "depth": 0.09
+      },
+      "rules_applicable": [
+        "network-junction",
+        "pressure-check"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5626",
+        "NBR 8160"
+      ]
+    },
+    {
+      "family_type": "hydraulic_fixture_basin",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "technical_name": "Lavatario base Aurion",
+      "dimensions": {
+        "width": 0.567,
+        "height": 0.875,
+        "depth": 0.67
+      },
+      "rules_applicable": [
+        "fixture-connection",
+        "room-preset"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 8160",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "hydraulic_fixture_toilet",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "technical_name": "Bacia sanitaria base Aurion",
+      "dimensions": {
+        "width": 0.583,
+        "height": 0.901,
+        "depth": 0.689
+      },
+      "rules_applicable": [
+        "fixture-connection",
+        "room-preset"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 8160",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "hydraulic_fixture_sink",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "technical_name": "Cuba base Aurion",
+      "dimensions": {
+        "width": 0.6,
+        "height": 0.926,
+        "depth": 0.709
+      },
+      "rules_applicable": [
+        "fixture-connection",
+        "room-preset"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 8160",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "hydraulic_pump_booster",
+      "discipline": "hydraulic",
+      "category": "pump",
+      "technical_name": "Bomba pressurizadora base Aurion",
+      "dimensions": {
+        "width": 0.47,
+        "height": 0.627,
+        "depth": 0.381
+      },
+      "rules_applicable": [
+        "equipment-sizing",
+        "hydraulic-summary"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5626"
+      ]
+    },
+    {
+      "family_type": "hydraulic_pump_recirculation",
+      "discipline": "hydraulic",
+      "category": "pump",
+      "technical_name": "Bomba de recirculacao base Aurion",
+      "dimensions": {
+        "width": 0.483,
+        "height": 0.644,
+        "depth": 0.391
+      },
+      "rules_applicable": [
+        "equipment-sizing",
+        "hydraulic-summary"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 5626"
+      ]
+    },
+    {
+      "family_type": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "technical_name": "Estacao de trabalho base Aurion",
+      "dimensions": {
+        "width": 1.2,
+        "height": 0.78,
+        "depth": 0.6
+      },
+      "rules_applicable": [
+        "ergonomic-clearance",
+        "room-template"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "technical_name": "Sofa compacto base Aurion",
+      "dimensions": {
+        "width": 1.236,
+        "height": 0.803,
+        "depth": 0.618
+      },
+      "rules_applicable": [
+        "ergonomic-clearance",
+        "room-template"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "technical_name": "Estante modular base Aurion",
+      "dimensions": {
+        "width": 1.38,
+        "height": 0.897,
+        "depth": 0.69
+      },
+      "rules_applicable": [
+        "ergonomic-clearance",
+        "room-template"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "technical_name": "Mesa de reuniao base Aurion",
+      "dimensions": {
+        "width": 1.416,
+        "height": 0.92,
+        "depth": 0.708
+      },
+      "rules_applicable": [
+        "ergonomic-clearance",
+        "room-template"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 15575",
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "tree_native_medium",
+      "discipline": "flora",
+      "category": "vegetation",
+      "technical_name": "Arvore nativa medio porte base Aurion",
+      "dimensions": {
+        "width": 0.954,
+        "height": 2.968,
+        "depth": 0.954
+      },
+      "rules_applicable": [
+        "landscape-grouping",
+        "terrain-anchor"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "shrub_ornamental_round",
+      "discipline": "flora",
+      "category": "vegetation",
+      "technical_name": "Arbusto ornamental base Aurion",
+      "dimensions": {
+        "width": 0.981,
+        "height": 3.052,
+        "depth": 0.981
+      },
+      "rules_applicable": [
+        "landscape-grouping",
+        "terrain-anchor"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "grass_bermuda_roll",
+      "discipline": "flora",
+      "category": "vegetation",
+      "technical_name": "Grama bermuda em tapete base Aurion",
+      "dimensions": {
+        "width": 1.008,
+        "height": 3.136,
+        "depth": 1.008
+      },
+      "rules_applicable": [
+        "landscape-grouping",
+        "terrain-anchor"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050"
+      ]
+    },
+    {
+      "family_type": "tree_tropical_tall",
+      "discipline": "flora",
+      "category": "vegetation",
+      "technical_name": "Arvore tropical grande porte base Aurion",
+      "dimensions": {
+        "width": 1.035,
+        "height": 3.22,
+        "depth": 1.035
+      },
+      "rules_applicable": [
+        "landscape-grouping",
+        "terrain-anchor"
+      ],
+      "abnt_norms_applicable": [
+        "NBR 9050"
+      ]
+    }
+  ]
+}

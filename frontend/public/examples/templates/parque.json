@@ -1,0 +1,69 @@
+{
+  "seed_id": "tpl_parque_seed",
+  "template_id": "parque",
+  "label": "Parque",
+  "source_type": "template_payload",
+  "source_path": "examples/templates/parque.json",
+  "created_at": "2026-03-23T18:45:00Z",
+  "project": { "id": "tpl_parque", "name": "Parque", "use_type": "public_park", "domain": "outdoor" },
+  "levels": [
+    { "id": "L1", "name": "Terreno", "elevation_m": 0.0 }
+  ],
+  "grids": [
+    { "id": "A", "axis": "X", "x1": 0.0, "y1": -5.0, "x2": 0.0, "y2": 45.0, "label": "A" },
+    { "id": "B", "axis": "X", "x1": 32.0, "y1": -5.0, "x2": 32.0, "y2": 45.0, "label": "B" },
+    { "id": "1", "axis": "Y", "x1": -5.0, "y1": 0.0, "x2": 37.0, "y2": 0.0, "label": "1" },
+    { "id": "2", "axis": "Y", "x1": -5.0, "y1": 40.0, "x2": 37.0, "y2": 40.0, "label": "2" }
+  ],
+  "walls": [],
+  "doors": [],
+  "windows": [],
+  "slabs": [
+    { "id": "PARK_LOOP", "level_id": "L1", "polygon": [[0.0, 0.0], [32.0, 0.0], [32.0, 40.0], [0.0, 40.0]], "thickness_m": 0.08, "material": "Compacted Soil" }
+  ],
+  "roofs": [],
+  "rooms": [],
+  "zones": [
+    { "id": "PARK_BOSQUE", "name": "Bosque e arborizacao", "module": "flora", "role": "planting_zone" },
+    { "id": "PARK_TRAIL", "name": "Trilha principal", "module": "flora", "role": "hardscape_zone" },
+    { "id": "PARK_LAKE", "name": "Lago ornamental", "module": "naiade", "role": "ornamental_lake" },
+    { "id": "PARK_DRAINAGE", "name": "Drenagem leve", "module": "topos", "role": "drainage_hook" }
+  ],
+  "catalog_placements": [
+    { "asset_id": "pilot_pergola_wood_garden", "discipline": "flora", "category": "pergola", "quantity": 2 },
+    { "asset_id": "pilot_fountain_round_simple", "discipline": "naiade", "category": "water_feature", "quantity": 1 },
+    { "asset_id": "pilot_footbridge_park_light", "discipline": "flora", "category": "footbridge", "quantity": 1 },
+    { "asset_id": "pilot_sign_wayfinding_park", "discipline": "flora", "category": "signage", "quantity": 3 },
+    { "asset_id": "pilot_drainage_channel_linear", "discipline": "flora", "category": "drainage", "quantity": 2 }
+  ],
+  "outdoor_seed": {
+    "planting_zones": [
+      { "id": "PARK_BOSQUE", "points": [[2.0, 8.0], [14.0, 8.0], [14.0, 34.0], [2.0, 34.0]], "species_grouping": "bosque_tropical", "maintenance_hint": "poda_trimestral" }
+    ],
+    "hardscape_zones": [
+      { "id": "PARK_TRAIL", "points": [[15.0, 18.0], [31.0, 18.0], [31.0, 23.0], [15.0, 23.0]], "permeability_hint": "semi_permeavel" }
+    ],
+    "water_leisure_zones": [
+      { "id": "PARK_LAKE", "points": [[20.0, 6.0], [29.0, 6.0], [29.0, 15.0], [20.0, 15.0]], "naiade_hint": "ornamental_lake" }
+    ],
+    "irrigation_hints": [
+      { "zone_id": "PARK_BOSQUE", "coverage_area_m2": 340.0, "network_type": "setorizada" }
+    ],
+    "drainage_hints": [
+      { "id": "PARK_DRAINAGE", "type": "surface_runoff", "target_zone": "PARK_TRAIL" }
+    ],
+    "outdoor_catalog_placements": [
+      { "asset_id": "pilot_footbridge_park_light", "module": "flora", "zone_id": "PARK_TRAIL" },
+      { "asset_id": "pilot_fountain_round_simple", "module": "naiade", "zone_id": "PARK_LAKE" }
+    ]
+  },
+  "cost_seed": { "uf": "PR", "month": "2026-03", "target_budget_brl": 1540000 },
+  "orientation_seed": { "north_deg": 10, "facade_axis": "trail_entry", "site_type": "linear_park" },
+  "module_handoffs": [
+    { "module": "flora", "status": "ready" },
+    { "module": "naiade", "status": "ready" },
+    { "module": "topos", "status": "ready" },
+    { "module": "saturno", "status": "ready" }
+  ],
+  "preview_metrics": { "gross_area_m2": 1280.0, "outdoor_area_m2": 1280.0, "levels": 1 }
+}

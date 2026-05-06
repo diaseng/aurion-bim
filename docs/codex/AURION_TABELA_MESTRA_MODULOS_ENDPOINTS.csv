@@ -1,0 +1,1390 @@
+﻿mÃ³dulo,prioridade,endpoint,responsabilidades (resumo)
+__NOTICE__,,,"Documento derivado automaticamente. Nao usar como fonte de verdade."
+Backend Orquestrador,P0,GET /capabilities,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,GET /health,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,GET /legal/commercial,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,GET /legal/privacy,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,GET /legal/product-spec,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,GET /legal/terms,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,POST /legal/accept,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,POST /minerva/rag/query,"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Backend Orquestrador,P0,POST /run (ou POST /jobs/submit),"Registrar aceites de usuÃ¡rios; Este relatÃ³rio pode ser utilizado como **documento base de alinhamento tÃ©cnico do pipeline Aurion BIM**.; â”‚ (Arquitetura) â”‚ (HidrÃ¡ulica)  â”‚ (OrÃ§amento)   â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+  â†“
+Modelo IFC Central + Banco SINAPI
+
+Nesse ecossistema, a IA Minerva Ã© o cÃ©rebro cognitivo.; Ela Ã©:
+
+ðŸ”¹ Copiloto BIM (linguagem natural â†’ aÃ§Ãµes tÃ©cnicas),
+
+ðŸ”¹ Orquestradora de conhecimento (docs, normas, cÃ³digo, SINAPI),
+
+ðŸ”¹ IntÃ©rprete de intenÃ§Ã£o do usuÃ¡rio,
+
+ðŸ”¹ Interface cognitiva entre usuÃ¡rio humano e backend tÃ©cnico.; Esse notebook nÃ£o Ã© experimental, ele Ã© parte do pipeline oficial.; RELATÃ“RIO TÃ‰CNICO CONSOLIDADO
+PIPELINE â€œNOTEBOOK COLAB IFC â†’ GLBâ€
+
+Projeto: Aurion BIM
+Chat de referÃªncia: Notebook Colab IFC GLB
+Status: âœ… Pipeline funcional validado em ambiente real (Colab)
+
+1.; O treinamento Ã© por RAG tÃ©cnico (bases separadas por domÃ­nio), nÃ£o â€œtreinar tudo no modelo baseâ€.; Fase inicial recomendada: Minerva Leitura (RAG com PDFs e SINAPI, respondendo perguntas tÃ©cnicas sem alterar modelo ainda)."
+Frontend,P1,GET /capabilities,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,GET /health,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,GET /mercurio/exportDWG.,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,GET /projects/,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,GET /sinapi/meta,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,GET /sinapi/search,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,GET /vesta/walls,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,POST /mercurio/importIFC,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,POST /minerva/rag/query,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,POST /projects,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,POST /vesta/elements,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,POST /vesta/wall,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Frontend,P1,POST /vesta/walls,"gerar toda a geometria em **Colab + Blender**;; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Minerva,P1,GET /capabilities,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /health,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /legal/commercial,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /legal/privacy,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /legal/product-spec,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /legal/terms,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /mercurio/exportDWG.,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /projects/,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /sinapi/meta,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,GET /sinapi/search,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /legal/accept,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /mercurio/importIFC,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /minerva/rag/query,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /projects,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /run (ou POST /jobs/submit),"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /vesta/autocreate-floorplan,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /vesta/copy-level,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,POST /vulcano/pilares,"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Minerva,P1,PUT /vesta/walls/{id},"gerar toda a geometria em **Colab + Blender**;; Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**."
+Saturno,P0,GET /capabilities,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /health,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /legal/commercial,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /legal/privacy,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /legal/product-spec,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /legal/terms,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /sinapi/meta,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,GET /sinapi/search,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,POST /legal/accept,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,POST /minerva/rag/query,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Saturno,P0,POST /run (ou POST /jobs/submit),"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; - ExtraÃ§Ã£o de **cÃ³digos SINAPI**, **descriÃ§Ãµes**, **unidades** e **custos**.; - DefiniÃ§Ã£o de como o Aurion BIM deve:
+  - medir quantitativos (mÂ², mÂ³, m, un, kg),
+  - mapear elementos BIM â†” itens SINAPI,
+  - aplicar coeficientes (famÃ­lias, mÃ£o de obra, manutenÃ§Ã£o).; Mapeamento SINAPI â†’ Aurion BIM
+
+Esta seÃ§Ã£o orienta como o Codex deve usar as planilhas SINAPI para cada famÃ­lia de elementos.; Arquivo SINAPI_familias_e_coeficientes_2025_09.xlsx â€“ Coeficientes
+
+Uso:
+
+Para qualquer item de custo, o Codex deve:
+
+Identificar a famÃ­lia da composiÃ§Ã£o.; Minerva deve ser capaz de responder:
+
+â€œQual o custo de manutenÃ§Ã£o em 10 anos para este sistema de fachada / cobertura / piscina / instalaÃ§Ã£o elÃ©trica?â€
+
+5.; O Codex deve cruzar estas instruÃ§Ãµes com o conteÃºdo detalhado do DOCUMENTO_CODEX_FULL_v8.rtf."
+Vesta,P2,GET /capabilities,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,GET /health,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,GET /legal/commercial,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,GET /legal/privacy,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,GET /legal/product-spec,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,GET /legal/terms,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,GET /vesta/walls,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /legal/accept,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /minerva/rag/query,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /run (ou POST /jobs/submit),"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /vesta/autocreate-floorplan,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /vesta/copy-level,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /vesta/elements,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /vesta/wall,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /vesta/walls,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,POST /vulcano/pilares,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vesta,P2,PUT /vesta/walls/{id},"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,GET /capabilities,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,GET /health,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,GET /legal/commercial,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,GET /legal/privacy,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,GET /legal/product-spec,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,GET /legal/terms,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,POST /legal/accept,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,POST /run (ou POST /jobs/submit),"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,POST /vesta/elements,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Vulcano,P2,POST /vulcano/pilares,"Registrar aceites de usuÃ¡rios; Converter falhas de fetch em erro 502 controlado; # DOCUMENTO CODEX AURION BIM â€“ V9  
+**Guia-mestre de populaÃ§Ã£o automÃ¡tica dos mÃ³dulos + SINAPI**
+
+## 1.; Um **mapa estruturado das fontes de dados**, especialmente as planilhas **SINAPI 2025_09**.; **Dicas de schema e formato de saÃ­da** para o Codex ao gerar:
+   - modelos de dados (backend),
+   - rotas de API (FastAPI),
+   - elementos IFC/3D,
+   - presets de UI (frontend),
+   - vÃ­nculos com SINAPI (custos, composiÃ§Ãµes, coeficientes).; Um **guia por mÃ³dulo** (Vesta, Vulcano, Netuno, etc) com:
+   - escopo,
+   - tipos de entidades,
+   - como usar SINAPI para cada mÃ³dulo,
+   - estrutura JSON esperada do Codex.; Qualquer modelo (Codex / Minerva / Engine) **deve usar o v8 como fonte principal de conteÃºdo funcional**, e o v9 como **especificaÃ§Ã£o de formato e amarraÃ§Ã£o com SINAPI**.; SINAPI â€“ Planilhas oficiais 09/2025
+
+As planilhas SINAPI usadas neste projeto sÃ£o:
+
+1."
+Juno,P3,POST /run (ou POST /jobs/submit),(NÃ£o identificado explicitamente no Codex consolidado â€” revisar e completar)
+Mercurio,P3,GET /mercurio/exportDWG.,"MÃ³dulo Minerva â€“ Assistente tÃ©cnico / RAG + SINAPI
+
+Responder perguntas:
+
+dimensionamento,
+
+comparaÃ§Ãµes de soluÃ§Ãµes,
+
+custo por mÂ² / por tipologia,
+
+manutenÃ§Ã£o, ciclo de vida.; IntegraÃ§Ã£o com:
+
+docs de normas tÃ©cnicas,
+
+SINAPI normalizado,
+
+outputs dos demais mÃ³dulos.; Demais mÃ³dulos (resumo)
+
+Para os demais mÃ³dulos, o Codex deve seguir a mesma lÃ³gica geral:
+
+Mercurio / Hermes â€“ integraÃ§Ãµes, automaÃ§Ãµes externas, marketplace:
+
+Modelos de IntegrationConfig, Webhook, ExternalService.; Uso de SINAPI em serviÃ§os de terraplenagem, contenÃ§Ã£o.; Flora â€“ paisagismo:
+
+IFC genÃ©rico para elementos vegetais (proxies),
+
+SINAPI para pisos externos, mobiliÃ¡rio urbano, etc.; SINAPI: sistemas de piscina, impermeabilizaÃ§Ã£o.; Stadium â€“ quadras, arenas:
+
+Elementos esportivos, marcaÃ§Ãµes, alambrados,
+
+SINAPI: pisos esportivos, mobiliÃ¡rio, iluminaÃ§Ã£o especial.; SINAPI: sistemas de fachada, esquadrias especiais."
+Mercurio,P3,POST /mercurio/importIFC,"MÃ³dulo Minerva â€“ Assistente tÃ©cnico / RAG + SINAPI
+
+Responder perguntas:
+
+dimensionamento,
+
+comparaÃ§Ãµes de soluÃ§Ãµes,
+
+custo por mÂ² / por tipologia,
+
+manutenÃ§Ã£o, ciclo de vida.; IntegraÃ§Ã£o com:
+
+docs de normas tÃ©cnicas,
+
+SINAPI normalizado,
+
+outputs dos demais mÃ³dulos.; Demais mÃ³dulos (resumo)
+
+Para os demais mÃ³dulos, o Codex deve seguir a mesma lÃ³gica geral:
+
+Mercurio / Hermes â€“ integraÃ§Ãµes, automaÃ§Ãµes externas, marketplace:
+
+Modelos de IntegrationConfig, Webhook, ExternalService.; Uso de SINAPI em serviÃ§os de terraplenagem, contenÃ§Ã£o.; Flora â€“ paisagismo:
+
+IFC genÃ©rico para elementos vegetais (proxies),
+
+SINAPI para pisos externos, mobiliÃ¡rio urbano, etc.; SINAPI: sistemas de piscina, impermeabilizaÃ§Ã£o.; Stadium â€“ quadras, arenas:
+
+Elementos esportivos, marcaÃ§Ãµes, alambrados,
+
+SINAPI: pisos esportivos, mobiliÃ¡rio, iluminaÃ§Ã£o especial.; SINAPI: sistemas de fachada, esquadrias especiais."
+Mercurio,P3,POST /run (ou POST /jobs/submit),"MÃ³dulo Minerva â€“ Assistente tÃ©cnico / RAG + SINAPI
+
+Responder perguntas:
+
+dimensionamento,
+
+comparaÃ§Ãµes de soluÃ§Ãµes,
+
+custo por mÂ² / por tipologia,
+
+manutenÃ§Ã£o, ciclo de vida.; IntegraÃ§Ã£o com:
+
+docs de normas tÃ©cnicas,
+
+SINAPI normalizado,
+
+outputs dos demais mÃ³dulos.; Demais mÃ³dulos (resumo)
+
+Para os demais mÃ³dulos, o Codex deve seguir a mesma lÃ³gica geral:
+
+Mercurio / Hermes â€“ integraÃ§Ãµes, automaÃ§Ãµes externas, marketplace:
+
+Modelos de IntegrationConfig, Webhook, ExternalService.; Uso de SINAPI em serviÃ§os de terraplenagem, contenÃ§Ã£o.; Flora â€“ paisagismo:
+
+IFC genÃ©rico para elementos vegetais (proxies),
+
+SINAPI para pisos externos, mobiliÃ¡rio urbano, etc.; SINAPI: sistemas de piscina, impermeabilizaÃ§Ã£o.; Stadium â€“ quadras, arenas:
+
+Elementos esportivos, marcaÃ§Ãµes, alambrados,
+
+SINAPI: pisos esportivos, mobiliÃ¡rio, iluminaÃ§Ã£o especial.; SINAPI: sistemas de fachada, esquadrias especiais."
+Atena,P3,POST /run (ou POST /jobs/submit),(NÃ£o identificado explicitamente no Codex consolidado â€” revisar e completar)
+Hefesto,P3,POST /run (ou POST /jobs/submit),(NÃ£o identificado explicitamente no Codex consolidado â€” revisar e completar)

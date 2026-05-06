@@ -1,0 +1,1830 @@
+{
+  "generated_at": "2026-03-20T11:09:40.607938Z",
+  "count": 24,
+  "items": [
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_001",
+      "asset_id": "structural_slabs_slab_concrete_12cm_001",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 001",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.0,
+          "depth": 4.0,
+          "height": 0.12
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_002",
+      "asset_id": "structural_slabs_slab_concrete_12cm_002",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 002",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.12,
+          "depth": 4.12,
+          "height": 0.124
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_003",
+      "asset_id": "structural_slabs_slab_concrete_12cm_003",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 003",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.24,
+          "depth": 4.24,
+          "height": 0.127
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_004",
+      "asset_id": "structural_slabs_slab_composite_light_004",
+      "display_name": "Structural Slabs Slab Composite Light 004",
+      "description": "Structure | slabs | family slab_composite_light | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_composite_light",
+      "family_type": "slab_composite_light",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_composite_light",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_mista_steel_deck",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.36,
+          "depth": 4.36,
+          "height": 0.131
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_005",
+      "asset_id": "structural_slabs_slab_concrete_12cm_005",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 005",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.48,
+          "depth": 4.48,
+          "height": 0.134
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_006",
+      "asset_id": "structural_slabs_slab_concrete_12cm_006",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 006",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.6,
+          "depth": 4.6,
+          "height": 0.138
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_007",
+      "asset_id": "structural_slabs_slab_concrete_12cm_007",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 007",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.72,
+          "depth": 4.72,
+          "height": 0.142
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_008",
+      "asset_id": "structural_slabs_slab_composite_light_008",
+      "display_name": "Structural Slabs Slab Composite Light 008",
+      "description": "Structure | slabs | family slab_composite_light | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_composite_light",
+      "family_type": "slab_composite_light",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_composite_light",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_mista_steel_deck",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.0,
+          "depth": 4.0,
+          "height": 0.12
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_009",
+      "asset_id": "structural_slabs_slab_concrete_12cm_009",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 009",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.12,
+          "depth": 4.12,
+          "height": 0.124
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_010",
+      "asset_id": "structural_slabs_slab_concrete_12cm_010",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 010",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.24,
+          "depth": 4.24,
+          "height": 0.127
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_011",
+      "asset_id": "structural_slabs_slab_concrete_12cm_011",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 011",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.36,
+          "depth": 4.36,
+          "height": 0.131
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_012",
+      "asset_id": "structural_slabs_slab_composite_light_012",
+      "display_name": "Structural Slabs Slab Composite Light 012",
+      "description": "Structure | slabs | family slab_composite_light | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_composite_light",
+      "family_type": "slab_composite_light",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_composite_light",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_mista_steel_deck",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.48,
+          "depth": 4.48,
+          "height": 0.134
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_013",
+      "asset_id": "structural_slabs_slab_concrete_12cm_013",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 013",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.6,
+          "depth": 4.6,
+          "height": 0.138
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_014",
+      "asset_id": "structural_slabs_slab_concrete_12cm_014",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 014",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.72,
+          "depth": 4.72,
+          "height": 0.142
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_015",
+      "asset_id": "structural_slabs_slab_concrete_12cm_015",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 015",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.0,
+          "depth": 4.0,
+          "height": 0.12
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_016",
+      "asset_id": "structural_slabs_slab_composite_light_016",
+      "display_name": "Structural Slabs Slab Composite Light 016",
+      "description": "Structure | slabs | family slab_composite_light | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_composite_light",
+      "family_type": "slab_composite_light",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_composite_light",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_mista_steel_deck",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.12,
+          "depth": 4.12,
+          "height": 0.124
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_017",
+      "asset_id": "structural_slabs_slab_concrete_12cm_017",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 017",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.24,
+          "depth": 4.24,
+          "height": 0.127
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_018",
+      "asset_id": "structural_slabs_slab_concrete_12cm_018",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 018",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.36,
+          "depth": 4.36,
+          "height": 0.131
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_019",
+      "asset_id": "structural_slabs_slab_concrete_12cm_019",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 019",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.48,
+          "depth": 4.48,
+          "height": 0.134
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_020",
+      "asset_id": "structural_slabs_slab_composite_light_020",
+      "display_name": "Structural Slabs Slab Composite Light 020",
+      "description": "Structure | slabs | family slab_composite_light | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_composite_light",
+      "family_type": "slab_composite_light",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_composite_light",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_mista_steel_deck",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.6,
+          "depth": 4.6,
+          "height": 0.138
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_021",
+      "asset_id": "structural_slabs_slab_concrete_12cm_021",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 021",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.72,
+          "depth": 4.72,
+          "height": 0.142
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_022",
+      "asset_id": "structural_slabs_slab_concrete_12cm_022",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 022",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.0,
+          "depth": 4.0,
+          "height": 0.12
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_023",
+      "asset_id": "structural_slabs_slab_concrete_12cm_023",
+      "display_name": "Structural Slabs Slab Concrete 12Cm 023",
+      "description": "Structure | slabs | family slab_concrete_12cm | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_concrete_12cm",
+      "family_type": "slab_concrete_12cm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_concrete_12cm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_macica_12cm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.12,
+          "depth": 4.12,
+          "height": 0.124
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_024",
+      "asset_id": "structural_slabs_slab_composite_light_024",
+      "display_name": "Structural Slabs Slab Composite Light 024",
+      "description": "Structure | slabs | family slab_composite_light | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "slab",
+      "family_id": "slab_composite_light",
+      "family_type": "slab_composite_light",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "slabs",
+        "structural",
+        "slab",
+        "slab_composite_light",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSlab",
+      "sinapi_code": "SINAPI_002",
+      "cost_composition": {
+        "code": "SINAPI_002",
+        "unit": "m2",
+        "quantity_method": "area",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "laje_mista_steel_deck",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "slab",
+        "proxy_type": "slab",
+        "dimensions_m": {
+          "width": 4.24,
+          "depth": 4.24,
+          "height": 0.127
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

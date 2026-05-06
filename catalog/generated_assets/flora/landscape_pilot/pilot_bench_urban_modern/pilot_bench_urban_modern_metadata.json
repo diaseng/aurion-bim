@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_bench_urban_modern",
+  "label": "Banco urbano moderno",
+  "category": "urban_furniture",
+  "asset_type": "bench",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_preview.png",
+  "metadata_comercial": {
+    "categoria": "banco",
+    "maintenance_hint": "inspecao_semestral",
+    "outdoor_tags": [
+      "banco",
+      "mobiliario_urbano",
+      "praca"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:30.683606+00:00"
+}

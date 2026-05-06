@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_windows_window_fixed_standard_067",
+  "discipline": "vesta",
+  "category": "window",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_067/vesta_windows_window_fixed_standard_067_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_067/vesta_windows_window_fixed_standard_067_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_067/vesta_windows_window_fixed_standard_067_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_067/vesta_windows_window_fixed_standard_067_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_067/vesta_windows_window_fixed_standard_067_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "window_sliding_120",
+  "generated_at": "2026-03-20T13:06:00.924421+00:00"
+}

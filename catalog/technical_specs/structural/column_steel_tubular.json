@@ -1,0 +1,19 @@
+{
+  "family_type": "column_steel_tubular",
+  "human_label": "Pilar tubular metalico",
+  "discipline": "structural",
+  "category": "column",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-COLU-009",
+  "unit": "m",
+  "quantity_method": "height",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "continuity-check"
+  ]
+}

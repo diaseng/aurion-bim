@@ -1,0 +1,16 @@
+{
+  "family_type": "formwork_beam_standard",
+  "human_label": "Forma para vigas",
+  "discipline": "structural",
+  "category": "formwork",
+  "sinapi_code": "CUSTOM_STRUCT_FORMWORK",
+  "composition_code": "STRU-FORM-001",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15696",
+    "NBR 6118"
+  ],
+  "rules_applicable": []
+}

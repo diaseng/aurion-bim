@@ -1,0 +1,15 @@
+{
+  "family_type": "ceiling_gypsum_board",
+  "human_label": "Forro em gesso acartonado",
+  "discipline": "vesta",
+  "category": "ceiling",
+  "sinapi_code": "CUSTOM_ARCH_CEILING",
+  "composition_code": "VEST-CEIL-001",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575"
+  ],
+  "rules_applicable": []
+}

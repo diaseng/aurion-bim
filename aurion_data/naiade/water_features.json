@@ -1,0 +1,325 @@
+{
+  "items": [
+    {
+      "id": "WF_AUTO_WAY_330594508",
+      "level_id": "L1",
+      "position": [
+        -36.103,
+        4.011,
+        0.0
+      ],
+      "length_m": 23.314,
+      "width_m": 63.711,
+      "depth_m": 1.2,
+      "kind": "lake",
+      "hydraulic_hook_id": "",
+      "electrical_hook_id": "",
+      "saturno_category": "water_feature"
+    },
+    {
+      "id": "WF_SMOKE",
+      "level_id": "L1",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "length_m": 4.0,
+      "width_m": 3.0,
+      "depth_m": 0.5,
+      "kind": "water_mirror",
+      "deck_integration": null,
+      "waterproofing_hint": null,
+      "landscape_role": null,
+      "hydraulic_hook_id": null,
+      "electrical_hook_id": null,
+      "hydraulic_hooks": [],
+      "electrical_hooks": [],
+      "saturno_category": "water_feature",
+      "water_leisure_zone": null,
+      "maintenance_hint": null,
+      "rotation_deg": 0.0,
+      "catalog": null
+    },
+    {
+      "id": "WF_MOIIIQQ4",
+      "level_id": "L1",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "length_m": 3.2,
+      "width_m": 1.5,
+      "depth_m": 0.08,
+      "kind": "pool_edge",
+      "deck_integration": "integrated_outdoor",
+      "waterproofing_hint": "manta_flexivel",
+      "landscape_role": "ornamental_focus",
+      "hydraulic_hook_id": null,
+      "electrical_hook_id": null,
+      "hydraulic_hooks": [],
+      "electrical_hooks": [],
+      "saturno_category": "water_feature",
+      "water_leisure_zone": "WATER_01",
+      "maintenance_hint": "rejunte_e_limpeza",
+      "rotation_deg": 0.0,
+      "catalog": {
+        "item_id": "pilot_pool_edge_modular",
+        "catalog_item_id": "pilot_pool_edge_modular",
+        "family_id": "pool_edge",
+        "name": "Borda modular de piscina",
+        "category": "pool_edge",
+        "discipline": "naiade",
+        "family_type": "pool_edge",
+        "version": "v1",
+        "source_type": "landscape_catalog_pilot",
+        "source_ref": "catalog/assets/landscape_pilot_registry.json",
+        "preview_asset": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_preview.png",
+        "thumbnail": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_preview.png",
+        "description": "naiade | pool_edge | piloto paisagistico integrado ao catalogo principal.",
+        "placeholder": false,
+        "marketplace_ready": false,
+        "lod": null,
+        "ifc_class": null,
+        "ifc_properties": {},
+        "ifc_compatible": false,
+        "sinapi_code": null,
+        "cost_composition": {
+          "code": null,
+          "unit": "un",
+          "quantity_method": "count",
+          "family_binding": "pool_edge",
+          "source": "minerva_safe_suggestion"
+        },
+        "material_profile": {
+          "material_id": "pilot_pool_edge_modular_material",
+          "label": "Borda modular de piscina",
+          "category": "naiade",
+          "finish": "outdoor",
+          "abnt_hints": []
+        },
+        "manufacturer": "Aurion Outdoor Lab",
+        "product_line": "pool_edge",
+        "performance_class": null,
+        "technical_name": "Borda modular de piscina",
+        "technical_spec_path": null,
+        "dimensions": {
+          "width": 3.2,
+          "height": 0.08,
+          "depth": 1.5,
+          "thickness": 0.08,
+          "diameter": null
+        },
+        "performance_fields": {
+          "maintenance_hint": "rejunte_e_limpeza",
+          "biome": null,
+          "porte": null
+        },
+        "maintenance_data": {},
+        "abnt_norms_applicable": [],
+        "rules_applicable": [
+          "viewer-ready",
+          "outdoor-authoring-ready"
+        ],
+        "tags": [
+          "pool_edge",
+          "naiade",
+          "landscape-pilot",
+          "piscina",
+          "borda",
+          "deck_molhado"
+        ],
+        "geometry_ref": {
+          "type": "pool_edge",
+          "proxy_type": "pool_edge",
+          "dimensions_m": {
+            "width": 3.2,
+            "depth": 1.5,
+            "height": 0.08,
+            "thickness": 0.08
+          },
+          "asset_representations": {
+            "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_proxy.glb",
+            "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_full.glb",
+            "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_hero.glb"
+          },
+          "orientation": "aurion_outdoor_catalog",
+          "pivot": "center_bottom",
+          "units": "meters"
+        },
+        "asset_representations": {
+          "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_proxy.glb",
+          "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_full.glb",
+          "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_hero.glb",
+          "metadata_json": null
+        },
+        "generation_metadata": {
+          "generation_mode": "blender_generated",
+          "catalog_id": "landscape_catalog_pilot",
+          "manifest_path": "catalog/assets/landscape_pilot_registry.json",
+          "asset_type": "pool_edge",
+          "module_hint": "naiade",
+          "commercial_metadata": {
+            "categoria": "borda_piscina",
+            "maintenance_hint": "rejunte_e_limpeza",
+            "outdoor_tags": [
+              "piscina",
+              "borda",
+              "deck_molhado"
+            ],
+            "biome": null,
+            "porte": null
+          },
+          "generated_with": "blender_generated",
+          "dimensions_m": {
+            "width": 3.2,
+            "depth": 1.5,
+            "height": 0.08,
+            "thickness": 0.08
+          }
+        }
+      }
+    },
+    {
+      "id": "WF_MOR5IDFP",
+      "level_id": "level_0",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "length_m": 3.2,
+      "width_m": 1.5,
+      "depth_m": 0.08,
+      "kind": "pool_edge",
+      "deck_integration": "integrated_outdoor",
+      "waterproofing_hint": "manta_flexivel",
+      "landscape_role": "ornamental_focus",
+      "hydraulic_hook_id": null,
+      "electrical_hook_id": null,
+      "hydraulic_hooks": [],
+      "electrical_hooks": [],
+      "saturno_category": "water_feature",
+      "water_leisure_zone": "WATER_01",
+      "maintenance_hint": "rejunte_e_limpeza",
+      "rotation_deg": 0.0,
+      "catalog": {
+        "item_id": "pilot_pool_edge_modular",
+        "catalog_item_id": "pilot_pool_edge_modular",
+        "family_id": "pool_edge",
+        "name": "Borda modular de piscina",
+        "category": "pool_edge",
+        "discipline": "naiade",
+        "family_type": "pool_edge",
+        "version": "v1",
+        "source_type": "landscape_catalog_pilot",
+        "source_ref": "catalog/assets/landscape_pilot_registry.json",
+        "preview_asset": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_preview.png",
+        "thumbnail": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_preview.png",
+        "description": "naiade | pool_edge | piloto paisagistico integrado ao catalogo principal.",
+        "placeholder": false,
+        "marketplace_ready": false,
+        "lod": null,
+        "ifc_class": null,
+        "ifc_properties": {},
+        "ifc_compatible": false,
+        "sinapi_code": null,
+        "cost_composition": {
+          "code": null,
+          "unit": "un",
+          "quantity_method": "count",
+          "family_binding": "pool_edge",
+          "source": "minerva_safe_suggestion"
+        },
+        "material_profile": {
+          "material_id": "pilot_pool_edge_modular_material",
+          "label": "Borda modular de piscina",
+          "category": "naiade",
+          "finish": "outdoor",
+          "abnt_hints": []
+        },
+        "manufacturer": "Aurion Outdoor Lab",
+        "product_line": "pool_edge",
+        "performance_class": null,
+        "technical_name": "Borda modular de piscina",
+        "technical_spec_path": null,
+        "dimensions": {
+          "width": 3.2,
+          "height": 0.08,
+          "depth": 1.5,
+          "thickness": 0.08,
+          "diameter": null
+        },
+        "performance_fields": {
+          "maintenance_hint": "rejunte_e_limpeza",
+          "biome": null,
+          "porte": null
+        },
+        "maintenance_data": {},
+        "abnt_norms_applicable": [],
+        "rules_applicable": [
+          "viewer-ready",
+          "outdoor-authoring-ready"
+        ],
+        "tags": [
+          "pool_edge",
+          "naiade",
+          "landscape-pilot",
+          "piscina",
+          "borda",
+          "deck_molhado"
+        ],
+        "geometry_ref": {
+          "type": "pool_edge",
+          "proxy_type": "pool_edge",
+          "dimensions_m": {
+            "width": 3.2,
+            "depth": 1.5,
+            "height": 0.08,
+            "thickness": 0.08
+          },
+          "asset_representations": {
+            "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_proxy.glb",
+            "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_full.glb",
+            "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_hero.glb"
+          },
+          "orientation": "aurion_outdoor_catalog",
+          "pivot": "center_bottom",
+          "units": "meters"
+        },
+        "asset_representations": {
+          "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_proxy.glb",
+          "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_full.glb",
+          "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_hero.glb",
+          "metadata_json": null
+        },
+        "generation_metadata": {
+          "generation_mode": "blender_generated",
+          "catalog_id": "landscape_catalog_pilot",
+          "manifest_path": "catalog/assets/landscape_pilot_registry.json",
+          "asset_type": "pool_edge",
+          "module_hint": "naiade",
+          "commercial_metadata": {
+            "categoria": "borda_piscina",
+            "maintenance_hint": "rejunte_e_limpeza",
+            "outdoor_tags": [
+              "piscina",
+              "borda",
+              "deck_molhado"
+            ],
+            "biome": null,
+            "porte": null
+          },
+          "generated_with": "blender_generated",
+          "dimensions_m": {
+            "width": 3.2,
+            "depth": 1.5,
+            "height": 0.08,
+            "thickness": 0.08
+          }
+        }
+      }
+    }
+  ]
+}

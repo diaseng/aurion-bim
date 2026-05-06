@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "vesta_windows_window_fixed_standard_027",
+  "asset_id": "vesta_windows_window_fixed_standard_027",
+  "display_name": "Vesta Windows Window Fixed Standard 027",
+  "technical_name": "Janela fixa standard base Aurion",
+  "discipline": "vesta",
+  "category": "window",
+  "family_id": "window_fixed_standard",
+  "ifc_class": "IfcWindow",
+  "sinapi_code": "SINAPI_004",
+  "dimensions": {
+    "width": 1.38,
+    "height": 1.38,
+    "depth": 0.138
+  },
+  "dimensions_m": {
+    "width": 1.38,
+    "height": 1.38,
+    "depth": 0.138
+  },
+  "performance_fields": {
+    "acoustic_rating": "Rw 28 dB",
+    "thermal_hint": "esquadria 1.38x1.38m"
+  },
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_027/vesta_windows_window_fixed_standard_027_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_027/vesta_windows_window_fixed_standard_027_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_027/vesta_windows_window_fixed_standard_027_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_fixed_standard_027/vesta_windows_window_fixed_standard_027_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:05:59.104113+00:00"
+}

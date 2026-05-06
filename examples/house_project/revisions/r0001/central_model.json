@@ -1,0 +1,154 @@
+{
+  "project_id": "example_house_rc_v1",
+  "revision_id": "r0001",
+  "schema_version": "1",
+  "disciplines": [
+    "vesta",
+    "lares",
+    "saturno"
+  ],
+  "levels": [
+    {
+      "id": "L0",
+      "name": "Ground Floor",
+      "elevation": 0.0,
+      "height": 3.2
+    }
+  ],
+  "grids": [],
+  "phases": [],
+  "elements": [
+    {
+      "id": "H-WALL-001",
+      "discipline": "vesta",
+      "element_type": "wall",
+      "ifc_class": "IfcWall",
+      "params": {
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 6.0,
+        "y2": 0.0,
+        "height": 3.0,
+        "thickness": 0.18
+      },
+      "geometry_ref": null,
+      "sinapi_code": "SINAPI-87447",
+      "level_id": "L0",
+      "phase_id": null,
+      "created_at": "2026-03-17T12:00:00Z",
+      "updated_by": "vesta"
+    },
+    {
+      "id": "H-WALL-002",
+      "discipline": "vesta",
+      "element_type": "wall",
+      "ifc_class": "IfcWall",
+      "params": {
+        "x1": 6.0,
+        "y1": 0.0,
+        "x2": 6.0,
+        "y2": 4.0,
+        "height": 3.0,
+        "thickness": 0.18
+      },
+      "geometry_ref": null,
+      "sinapi_code": "SINAPI-87447",
+      "level_id": "L0",
+      "phase_id": null,
+      "created_at": "2026-03-17T12:00:00Z",
+      "updated_by": "vesta"
+    },
+    {
+      "id": "H-DOOR-001",
+      "discipline": "vesta",
+      "element_type": "door",
+      "ifc_class": "IfcDoor",
+      "params": {
+        "wall_id": "H-WALL-001",
+        "offset": 1.2,
+        "width": 0.9,
+        "height": 2.1
+      },
+      "geometry_ref": null,
+      "sinapi_code": null,
+      "level_id": "L0",
+      "phase_id": null,
+      "created_at": "2026-03-17T12:00:00Z",
+      "updated_by": "vesta"
+    },
+    {
+      "id": "H-WINDOW-001",
+      "discipline": "vesta",
+      "element_type": "window",
+      "ifc_class": "IfcWindow",
+      "params": {
+        "wall_id": "H-WALL-002",
+        "offset": 1.6,
+        "width": 1.2,
+        "height": 1.1,
+        "sill": 1.0
+      },
+      "geometry_ref": null,
+      "sinapi_code": null,
+      "level_id": "L0",
+      "phase_id": null,
+      "created_at": "2026-03-17T12:00:00Z",
+      "updated_by": "vesta"
+    },
+    {
+      "id": "H-FURN-001",
+      "discipline": "lares",
+      "element_type": "furniture",
+      "ifc_class": "IfcFurniture",
+      "params": {
+        "category": "sofa",
+        "room": "living"
+      },
+      "geometry_ref": null,
+      "sinapi_code": null,
+      "level_id": "L0",
+      "phase_id": null,
+      "created_at": "2026-03-17T12:00:00Z",
+      "updated_by": "lares"
+    },
+    {
+      "id": "H-FURN-002",
+      "discipline": "lares",
+      "element_type": "furniture",
+      "ifc_class": "IfcFurniture",
+      "params": {
+        "category": "table",
+        "room": "dining"
+      },
+      "geometry_ref": null,
+      "sinapi_code": null,
+      "level_id": "L0",
+      "phase_id": null,
+      "created_at": "2026-03-17T12:00:00Z",
+      "updated_by": "lares"
+    }
+  ],
+  "metadata": {
+    "example": true,
+    "discipline_payloads": {
+      "vesta": {
+        "element_count": 4
+      },
+      "lares": {
+        "furniture_count": 2,
+        "layout_summary": "living_dining_layout"
+      },
+      "saturno": {
+        "budget_snapshot": true,
+        "total_cost": 6258.0
+      }
+    },
+    "last_publish": {
+      "discipline": "saturno",
+      "timestamp": "2026-03-17T12:00:00Z",
+      "revision_id": "r0001"
+    }
+  },
+  "created_at": "2026-03-17T12:00:00Z",
+  "updated_at": "2026-03-17T12:00:00Z"
+}

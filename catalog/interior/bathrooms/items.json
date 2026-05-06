@@ -1,0 +1,1956 @@
+{
+  "generated_at": "2026-03-20T11:09:40.652843Z",
+  "count": 30,
+  "items": [
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_001",
+      "asset_id": "interior_bathrooms_furniture_workstation_001",
+      "display_name": "Interior Bathrooms Furniture Workstation 001",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 0.6,
+          "height": 0.78
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_002",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_002",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 002",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 0.618,
+          "height": 0.803
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_003",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_003",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 003",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 0.636,
+          "height": 0.827
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_004",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_004",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 004",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 0.654,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_005",
+      "asset_id": "interior_bathrooms_furniture_workstation_005",
+      "display_name": "Interior Bathrooms Furniture Workstation 005",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 0.672,
+          "height": 0.874
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_006",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_006",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 006",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 0.69,
+          "height": 0.897
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_007",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_007",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 007",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 0.708,
+          "height": 0.92
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_008",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_008",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 008",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 0.6,
+          "height": 0.78
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_009",
+      "asset_id": "interior_bathrooms_furniture_workstation_009",
+      "display_name": "Interior Bathrooms Furniture Workstation 009",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 0.618,
+          "height": 0.803
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_010",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_010",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 010",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 0.636,
+          "height": 0.827
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_011",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_011",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 011",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 0.654,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_012",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_012",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 012",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 0.672,
+          "height": 0.874
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_013",
+      "asset_id": "interior_bathrooms_furniture_workstation_013",
+      "display_name": "Interior Bathrooms Furniture Workstation 013",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 0.69,
+          "height": 0.897
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_014",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_014",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 014",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 0.708,
+          "height": 0.92
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_015",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_015",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 015",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 0.6,
+          "height": 0.78
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_016",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_016",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 016",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 0.618,
+          "height": 0.803
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_017",
+      "asset_id": "interior_bathrooms_furniture_workstation_017",
+      "display_name": "Interior Bathrooms Furniture Workstation 017",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 0.636,
+          "height": 0.827
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_018",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_018",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 018",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 0.654,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_019",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_019",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 019",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 0.672,
+          "height": 0.874
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_020",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_020",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 020",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 0.69,
+          "height": 0.897
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_021",
+      "asset_id": "interior_bathrooms_furniture_workstation_021",
+      "display_name": "Interior Bathrooms Furniture Workstation 021",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 0.708,
+          "height": 0.92
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_022",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_022",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 022",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 0.6,
+          "height": 0.78
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_023",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_023",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 023",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 0.618,
+          "height": 0.803
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_024",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_024",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 024",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 0.636,
+          "height": 0.827
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_025",
+      "asset_id": "interior_bathrooms_furniture_workstation_025",
+      "display_name": "Interior Bathrooms Furniture Workstation 025",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 025 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 0.654,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_026",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_026",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 026",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 026 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 0.672,
+          "height": 0.874
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_027",
+      "asset_id": "interior_bathrooms_furniture_modular_shelf_027",
+      "display_name": "Interior Bathrooms Furniture Modular Shelf 027",
+      "description": "Interior | bathrooms | family furniture_modular_shelf | variant 027 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_modular_shelf",
+      "family_type": "furniture_modular_shelf",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_modular_shelf",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 0.69,
+          "height": 0.897
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_028",
+      "asset_id": "interior_bathrooms_furniture_meeting_table_028",
+      "display_name": "Interior Bathrooms Furniture Meeting Table 028",
+      "description": "Interior | bathrooms | family furniture_meeting_table | variant 028 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_meeting_table",
+      "family_type": "furniture_meeting_table",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_meeting_table",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 0.708,
+          "height": 0.92
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_029",
+      "asset_id": "interior_bathrooms_furniture_workstation_029",
+      "display_name": "Interior Bathrooms Furniture Workstation 029",
+      "description": "Interior | bathrooms | family furniture_workstation | variant 029 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_workstation",
+      "family_type": "furniture_workstation",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_workstation",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 0.6,
+          "height": 0.78
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_030",
+      "asset_id": "interior_bathrooms_furniture_compact_sofa_030",
+      "display_name": "Interior Bathrooms Furniture Compact Sofa 030",
+      "description": "Interior | bathrooms | family furniture_compact_sofa | variant 030 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_id": "furniture_compact_sofa",
+      "family_type": "furniture_compact_sofa",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "interior",
+        "bathrooms",
+        "interior",
+        "furniture",
+        "furniture_compact_sofa",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFurniture",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "furniture",
+        "proxy_type": "furniture",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 0.618,
+          "height": 0.803
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

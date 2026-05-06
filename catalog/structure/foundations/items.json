@@ -1,0 +1,1830 @@
+{
+  "generated_at": "2026-03-20T11:09:40.604941Z",
+  "count": 24,
+  "items": [
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_001",
+      "asset_id": "structural_foundations_foundation_footing_rc_001",
+      "display_name": "Structural Foundations Foundation Footing Rc 001",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 1.2,
+          "height": 0.4
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_002",
+      "asset_id": "structural_foundations_foundation_footing_rc_002",
+      "display_name": "Structural Foundations Foundation Footing Rc 002",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 1.236,
+          "height": 0.412
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_003",
+      "asset_id": "structural_foundations_foundation_footing_rc_003",
+      "display_name": "Structural Foundations Foundation Footing Rc 003",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 1.272,
+          "height": 0.424
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_004",
+      "asset_id": "structural_foundations_foundation_strip_rc_004",
+      "display_name": "Structural Foundations Foundation Strip Rc 004",
+      "description": "Structure | foundations | family foundation_strip_rc | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_strip_rc",
+      "family_type": "foundation_strip_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 1.308,
+        "height": 0.436
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_strip_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "viga_baldrame_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 1.308,
+          "height": 0.436
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_005",
+      "asset_id": "structural_foundations_foundation_footing_rc_005",
+      "display_name": "Structural Foundations Foundation Footing Rc 005",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 1.344,
+        "height": 0.448
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 1.344,
+          "height": 0.448
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_006",
+      "asset_id": "structural_foundations_foundation_footing_rc_006",
+      "display_name": "Structural Foundations Foundation Footing Rc 006",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 1.38,
+        "height": 0.46
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 1.38,
+          "height": 0.46
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_007",
+      "asset_id": "structural_foundations_foundation_footing_rc_007",
+      "display_name": "Structural Foundations Foundation Footing Rc 007",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 1.416,
+        "height": 0.472
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 1.416,
+          "height": 0.472
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_008",
+      "asset_id": "structural_foundations_foundation_strip_rc_008",
+      "display_name": "Structural Foundations Foundation Strip Rc 008",
+      "description": "Structure | foundations | family foundation_strip_rc | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_strip_rc",
+      "family_type": "foundation_strip_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_strip_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "viga_baldrame_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 1.2,
+          "height": 0.4
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_009",
+      "asset_id": "structural_foundations_foundation_footing_rc_009",
+      "display_name": "Structural Foundations Foundation Footing Rc 009",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 1.236,
+          "height": 0.412
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_010",
+      "asset_id": "structural_foundations_foundation_footing_rc_010",
+      "display_name": "Structural Foundations Foundation Footing Rc 010",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 1.272,
+          "height": 0.424
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_011",
+      "asset_id": "structural_foundations_foundation_footing_rc_011",
+      "display_name": "Structural Foundations Foundation Footing Rc 011",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 1.308,
+        "height": 0.436
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 1.308,
+          "height": 0.436
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_012",
+      "asset_id": "structural_foundations_foundation_strip_rc_012",
+      "display_name": "Structural Foundations Foundation Strip Rc 012",
+      "description": "Structure | foundations | family foundation_strip_rc | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_strip_rc",
+      "family_type": "foundation_strip_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 1.344,
+        "height": 0.448
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_strip_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "viga_baldrame_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 1.344,
+          "height": 0.448
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_013",
+      "asset_id": "structural_foundations_foundation_footing_rc_013",
+      "display_name": "Structural Foundations Foundation Footing Rc 013",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 1.38,
+        "height": 0.46
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 1.38,
+          "height": 0.46
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_014",
+      "asset_id": "structural_foundations_foundation_footing_rc_014",
+      "display_name": "Structural Foundations Foundation Footing Rc 014",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 1.416,
+        "height": 0.472
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 1.416,
+          "height": 0.472
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_015",
+      "asset_id": "structural_foundations_foundation_footing_rc_015",
+      "display_name": "Structural Foundations Foundation Footing Rc 015",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 1.2,
+          "height": 0.4
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_016",
+      "asset_id": "structural_foundations_foundation_strip_rc_016",
+      "display_name": "Structural Foundations Foundation Strip Rc 016",
+      "description": "Structure | foundations | family foundation_strip_rc | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_strip_rc",
+      "family_type": "foundation_strip_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_strip_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "viga_baldrame_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 1.236,
+          "height": 0.412
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_017",
+      "asset_id": "structural_foundations_foundation_footing_rc_017",
+      "display_name": "Structural Foundations Foundation Footing Rc 017",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 1.272,
+          "height": 0.424
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_018",
+      "asset_id": "structural_foundations_foundation_footing_rc_018",
+      "display_name": "Structural Foundations Foundation Footing Rc 018",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 1.308,
+        "height": 0.436
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.308,
+          "depth": 1.308,
+          "height": 0.436
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_019",
+      "asset_id": "structural_foundations_foundation_footing_rc_019",
+      "display_name": "Structural Foundations Foundation Footing Rc 019",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 1.344,
+        "height": 0.448
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.344,
+          "depth": 1.344,
+          "height": 0.448
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_020",
+      "asset_id": "structural_foundations_foundation_strip_rc_020",
+      "display_name": "Structural Foundations Foundation Strip Rc 020",
+      "description": "Structure | foundations | family foundation_strip_rc | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_strip_rc",
+      "family_type": "foundation_strip_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 1.38,
+        "height": 0.46
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_strip_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "viga_baldrame_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.38,
+          "depth": 1.38,
+          "height": 0.46
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_021",
+      "asset_id": "structural_foundations_foundation_footing_rc_021",
+      "display_name": "Structural Foundations Foundation Footing Rc 021",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 1.416,
+        "height": 0.472
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.416,
+          "depth": 1.416,
+          "height": 0.472
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_022",
+      "asset_id": "structural_foundations_foundation_footing_rc_022",
+      "display_name": "Structural Foundations Foundation Footing Rc 022",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.2,
+          "depth": 1.2,
+          "height": 0.4
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_023",
+      "asset_id": "structural_foundations_foundation_footing_rc_023",
+      "display_name": "Structural Foundations Foundation Footing Rc 023",
+      "description": "Structure | foundations | family foundation_footing_rc | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_footing_rc",
+      "family_type": "foundation_footing_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_footing_rc",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "sapata_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.236,
+          "depth": 1.236,
+          "height": 0.412
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_024",
+      "asset_id": "structural_foundations_foundation_strip_rc_024",
+      "display_name": "Structural Foundations Foundation Strip Rc 024",
+      "description": "Structure | foundations | family foundation_strip_rc | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "structural",
+      "category": "foundation",
+      "family_id": "foundation_strip_rc",
+      "family_type": "foundation_strip_rc",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "structure",
+        "foundations",
+        "structural",
+        "foundation",
+        "foundation_strip_rc",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcFooting",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "cost_composition": {
+        "code": "CUSTOM_STRUCT_FOUNDATION",
+        "unit": "m3",
+        "quantity_method": "volume",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "viga_baldrame_concreto_armado",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "foundation",
+        "proxy_type": "foundation",
+        "dimensions_m": {
+          "width": 1.272,
+          "depth": 1.272,
+          "height": 0.424
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

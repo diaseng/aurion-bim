@@ -1,0 +1,16 @@
+{
+  "family_type": "rebar_foundation_bundle",
+  "human_label": "Grupo de armacao de fundacao",
+  "discipline": "structural",
+  "category": "rebar",
+  "sinapi_code": "CUSTOM_STRUCT_REBAR",
+  "composition_code": "STRU-REBA-004",
+  "unit": "kg",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 7480",
+    "NBR 6118"
+  ],
+  "rules_applicable": []
+}

@@ -1,0 +1,22 @@
+{
+  "material_id": "stone_granite_gray",
+  "label": "Granito Cinza",
+  "finish": "semi_gloss",
+  "base_color": "#8b8f93",
+  "accent_color": "#5c6166",
+  "discipline_applicability": [
+    "interior",
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 15845"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/stone_granite_gray/albedo.png",
+    "normal": "catalog/texture_sets/stone_granite_gray/normal.png",
+    "roughness": "catalog/texture_sets/stone_granite_gray/roughness.png",
+    "ao": "catalog/texture_sets/stone_granite_gray/ao.png",
+    "preview": "catalog/texture_sets/stone_granite_gray/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.430951+00:00"
+}

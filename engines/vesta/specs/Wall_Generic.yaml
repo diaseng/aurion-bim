@@ -1,0 +1,13 @@
+family: Wall_Generic
+id: Wall_Generic
+params:
+  length_mm: 4000
+  height_mm: 2800
+  thickness_mm: 150
+sinapi_code: 34567.89
+ifc:
+  entity: IfcWall
+  type_entity: IfcWallType
+  psets:
+    Pset_WallCommon:
+      IsExternal: false

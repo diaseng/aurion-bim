@@ -1,0 +1,15 @@
+{
+  "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_039",
+  "discipline": "hydraulic",
+  "category": "sanitary",
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_039/hydraulic_fixtures_hydraulic_fixture_toilet_039_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_039/hydraulic_fixtures_hydraulic_fixture_toilet_039_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_039/hydraulic_fixtures_hydraulic_fixture_toilet_039_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_039/hydraulic_fixtures_hydraulic_fixture_toilet_039_preview.png",
+  "technical_spec_path": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_039/hydraulic_fixtures_hydraulic_fixture_toilet_039_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "toilet_floor_basic",
+  "generated_at": "2026-03-20T13:06:43.779104+00:00"
+}

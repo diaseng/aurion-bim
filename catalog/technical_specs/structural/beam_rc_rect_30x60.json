@@ -1,0 +1,19 @@
+{
+  "family_type": "beam_rc_rect_30x60",
+  "human_label": "Viga concreto 30x60",
+  "discipline": "structural",
+  "category": "beam",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-BEAM-004",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "load-path"
+  ]
+}

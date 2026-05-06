@@ -1,0 +1,15 @@
+{
+  "family_type": "electrical_spda_bonding",
+  "human_label": "Equalizacao de potencial",
+  "discipline": "electrical",
+  "category": "spda",
+  "sinapi_code": "CUSTOM_ELEC_SPDA",
+  "composition_code": "ELEC-SPDA-003",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5419"
+  ],
+  "rules_applicable": []
+}

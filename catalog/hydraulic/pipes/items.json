@@ -1,0 +1,3046 @@
+{
+  "generated_at": "2026-03-20T11:09:40.628008Z",
+  "count": 40,
+  "items": [
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_001",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_001",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 001",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_002",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_002",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 002",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_003",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_003",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 003",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_004",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_004",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 004",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_005",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_005",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 005",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_006",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_006",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 006",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_007",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_007",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 007",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_008",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_008",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 008",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_009",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_009",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 009",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_010",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_010",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 010",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_011",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_011",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 011",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_012",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_012",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 012",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_013",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_013",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 013",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_014",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_014",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 014",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_015",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_015",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 015",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_016",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_016",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 016",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_017",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_017",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 017",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_018",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_018",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 018",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_019",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_019",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 019",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_020",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_020",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 020",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_021",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_021",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 021",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_022",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_022",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 022",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_023",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_023",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 023",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_024",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_024",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 024",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_025",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_025",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 025",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 025 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_026",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_026",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 026",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 026 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_027",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_027",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 027",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 027 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_028",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_028",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 028",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 028 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_029",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_029",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 029",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 029 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_030",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_030",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 030",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 030 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_031",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_031",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 031",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 031 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_032",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_032",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 032",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 032 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_033",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_033",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 033",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 033 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_034",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_034",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 034",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 034 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_035",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_035",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 035",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 035 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_036",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_036",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 036",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 036 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_037",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_037",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 037",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 037 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_038",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_038",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 038",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 038 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_039",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_039",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 039",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_pvc_25mm | variant 039 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_040",
+      "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_040",
+      "display_name": "Hydraulic Pipes Hydraulic Pipe Ppr 32Mm 040",
+      "description": "Hydraulic | pipes | family hydraulic_pipe_ppr_32mm | variant 040 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "",
+        "full": "",
+        "hero": ""
+      },
+      "tags": [
+        "hydraulic",
+        "pipes",
+        "hydraulic",
+        "pipe",
+        "hydraulic_pipe_ppr_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcPipeSegment",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_PIPE",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "tubo_ppr_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "pipe",
+        "proxy_type": "pipe",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

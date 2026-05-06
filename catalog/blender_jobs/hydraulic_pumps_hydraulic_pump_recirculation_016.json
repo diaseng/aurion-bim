@@ -1,0 +1,16 @@
+{
+  "asset_id": "hydraulic_pumps_hydraulic_pump_recirculation_016",
+  "discipline": "hydraulic",
+  "category": "pump",
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_016/hydraulic_pumps_hydraulic_pump_recirculation_016_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_016/hydraulic_pumps_hydraulic_pump_recirculation_016_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_016/hydraulic_pumps_hydraulic_pump_recirculation_016_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_016/hydraulic_pumps_hydraulic_pump_recirculation_016_preview.png",
+  "technical_spec_path": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_016/hydraulic_pumps_hydraulic_pump_recirculation_016_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "pump",
+  "generated_at": "2026-03-20T14:31:49.126703+00:00"
+}

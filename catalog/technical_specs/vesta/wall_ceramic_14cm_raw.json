@@ -1,0 +1,19 @@
+{
+  "family_type": "wall_ceramic_14cm_raw",
+  "human_label": "Alvenaria ceramica 14 cm sem revestimento",
+  "discipline": "vesta",
+  "category": "wall",
+  "sinapi_code": "SINAPI_001",
+  "composition_code": "VEST-WALL-007",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 15961"
+  ],
+  "rules_applicable": [
+    "wall-hosting",
+    "quantity-check"
+  ]
+}

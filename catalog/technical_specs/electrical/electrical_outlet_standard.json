@@ -1,0 +1,23 @@
+{
+  "family_type": "electrical_outlet_standard",
+  "human_label": "Tomada 10A standard base Aurion",
+  "discipline": "electrical",
+  "category": "outlet",
+  "sinapi_code": "CUSTOM_ELEC_OUTLET",
+  "composition_code": "ELEC-OUTL-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.11,
+    "height": 0.11,
+    "depth": 0.05
+  },
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "circuit-balance",
+    "room-demand"
+  ]
+}

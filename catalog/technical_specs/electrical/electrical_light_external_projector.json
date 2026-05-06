@@ -1,0 +1,19 @@
+{
+  "family_type": "electrical_light_external_projector",
+  "human_label": "Projetor externo",
+  "discipline": "electrical",
+  "category": "light",
+  "sinapi_code": "CUSTOM_ELEC_LIGHT",
+  "composition_code": "ELEC-LIGH-007",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5413",
+    "NBR 5410"
+  ],
+  "rules_applicable": [
+    "lighting-density",
+    "emergency-check"
+  ]
+}

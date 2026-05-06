@@ -1,0 +1,104 @@
+{
+  "viewerQuality": "high",
+  "totalElements": 7,
+  "elements": [
+    {
+      "id": "H-WALL-001",
+      "type": "wall",
+      "name": "Living room wall",
+      "discipline": "vesta",
+      "geometry": {
+        "position": [3.0, 0.0, 1.5],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [6.0, 0.18, 3.0]
+      },
+      "properties": {
+        "ifc_class": "IfcWall"
+      }
+    },
+    {
+      "id": "H-WALL-002",
+      "type": "wall",
+      "name": "Facade wall",
+      "discipline": "vesta",
+      "geometry": {
+        "position": [6.0, 2.0, 1.5],
+        "rotation": [0.0, 0.0, 1.5708],
+        "scale": [4.0, 0.18, 3.0]
+      },
+      "properties": {
+        "ifc_class": "IfcWall"
+      }
+    },
+    {
+      "id": "H-DOOR-001",
+      "type": "door",
+      "name": "Entry door",
+      "discipline": "vesta",
+      "geometry": {
+        "position": [1.2, 0.0, 1.05],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [0.9, 0.1, 2.1]
+      },
+      "properties": {
+        "ifc_class": "IfcDoor"
+      }
+    },
+    {
+      "id": "H-WINDOW-001",
+      "type": "window",
+      "name": "Living room window",
+      "discipline": "vesta",
+      "geometry": {
+        "position": [6.0, 1.6, 1.55],
+        "rotation": [0.0, 0.0, 1.5708],
+        "scale": [1.2, 0.1, 1.1]
+      },
+      "properties": {
+        "ifc_class": "IfcWindow"
+      }
+    },
+    {
+      "id": "H-LAYOUT-001",
+      "type": "interior-layout",
+      "name": "Living and dining layout",
+      "discipline": "lares",
+      "geometry": {
+        "position": [2.8, 2.0, 0.03],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [5.2, 3.6, 0.06]
+      },
+      "properties": {
+        "analysis": "ergonomics_snapshot"
+      }
+    },
+    {
+      "id": "H-FURN-001",
+      "type": "furniture",
+      "name": "Sofa",
+      "discipline": "lares",
+      "geometry": {
+        "position": [2.0, 2.4, 0.45],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.9, 0.8, 0.9]
+      },
+      "properties": {
+        "category": "sofa"
+      }
+    },
+    {
+      "id": "H-FURN-002",
+      "type": "furniture",
+      "name": "Dining table",
+      "discipline": "lares",
+      "geometry": {
+        "position": [4.2, 2.4, 0.38],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.4, 0.9, 0.76]
+      },
+      "properties": {
+        "category": "table"
+      }
+    }
+  ]
+}

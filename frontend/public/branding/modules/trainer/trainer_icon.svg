@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="TRAINER RAG icon">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Book -->
+  <g fill="none" stroke="#16A085" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 176
+             L224 216
+             L224 360
+             L96 320
+             Z"/>
+    <path d="M224 216
+             L352 176
+             L352 320
+             L224 360
+             Z"/>
+    <path d="M224 216
+             C212 200 196 192 176 192
+             C156 192 140 200 128 212"/>
+    <path d="M224 216
+             C236 200 252 192 272 192
+             C292 192 308 200 320 212"/>
+  </g>
+
+  <!-- Microchip -->
+  <g transform="translate(312,224)">
+    <rect x="-48" y="-48" width="96" height="96" rx="18" fill="#16A085"/>
+    <rect x="-28" y="-28" width="56" height="56" rx="10" fill="#FFFFFF"/>
+
+    <!-- Pins -->
+    <g stroke="#16A085" stroke-width="10" stroke-linecap="round">
+      <line x1="-72" y1="-24" x2="-48" y2="-24"/>
+      <line x1="-72" y1="0" x2="-48" y2="0"/>
+      <line x1="-72" y1="24" x2="-48" y2="24"/>
+
+      <line x1="48" y1="-24" x2="72" y2="-24"/>
+      <line x1="48" y1="0" x2="72" y2="0"/>
+      <line x1="48" y1="24" x2="72" y2="24"/>
+
+      <line x1="-24" y1="-72" x2="-24" y2="-48"/>
+      <line x1="0" y1="-72" x2="0" y2="-48"/>
+      <line x1="24" y1="-72" x2="24" y2="-48"/>
+
+      <line x1="-24" y1="48" x2="-24" y2="72"/>
+      <line x1="0" y1="48" x2="0" y2="72"/>
+      <line x1="24" y1="48" x2="24" y2="72"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "flora_shrubs_tree_tropical_tall_012",
+  "asset_id": "flora_shrubs_tree_tropical_tall_012",
+  "display_name": "Flora Shrubs Tree Tropical Tall 012",
+  "technical_name": "Arvore tropical grande porte base Aurion",
+  "discipline": "flora",
+  "category": "vegetation",
+  "family_id": "tree_tropical_tall",
+  "ifc_class": "IfcGeographicElement",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "dimensions": {
+    "width": 1.008,
+    "height": 3.136,
+    "depth": 1.008
+  },
+  "dimensions_m": {
+    "width": 1.008,
+    "depth": 1.008,
+    "height": 3.136
+  },
+  "performance_fields": {
+    "thermal_hint": "uso externo",
+    "structural_class": "implantacao"
+  },
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_012/flora_shrubs_tree_tropical_tall_012_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_012/flora_shrubs_tree_tropical_tall_012_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_012/flora_shrubs_tree_tropical_tall_012_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_012/flora_shrubs_tree_tropical_tall_012_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:55.808082+00:00"
+}

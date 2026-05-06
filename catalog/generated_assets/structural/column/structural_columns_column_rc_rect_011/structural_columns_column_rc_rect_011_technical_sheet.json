@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_columns_column_rc_rect_011",
+  "asset_id": "structural_columns_column_rc_rect_011",
+  "display_name": "Structural Columns Column Rc Rect 011",
+  "technical_name": "Pilar retangular concreto armado base Aurion",
+  "discipline": "structural",
+  "category": "column",
+  "family_id": "column_rc_rect",
+  "ifc_class": "IfcColumn",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 0.273,
+    "height": 3.379,
+    "depth": 0.273
+  },
+  "dimensions_m": {
+    "width": 0.273,
+    "depth": 0.273,
+    "height": 3.379
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "continuity-check",
+    "pre-dimensioning"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/column/structural_columns_column_rc_rect_011/structural_columns_column_rc_rect_011_proxy.glb",
+    "full": "catalog/generated_assets/structural/column/structural_columns_column_rc_rect_011/structural_columns_column_rc_rect_011_full.glb",
+    "hero": "catalog/generated_assets/structural/column/structural_columns_column_rc_rect_011/structural_columns_column_rc_rect_011_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/column/structural_columns_column_rc_rect_011/structural_columns_column_rc_rect_011_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:17.348241+00:00"
+}

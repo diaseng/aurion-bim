@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "electrical_lighting_electrical_light_linear_020",
+  "asset_id": "electrical_lighting_electrical_light_linear_020",
+  "display_name": "Electrical Lighting Electrical Light Linear 020",
+  "technical_name": "Luminaria linear base Aurion",
+  "discipline": "electrical",
+  "category": "light",
+  "family_id": "electrical_light_linear",
+  "ifc_class": "IfcLightFixture",
+  "sinapi_code": "CUSTOM_ELEC_LIGHT",
+  "dimensions": {
+    "width": 0.69,
+    "height": 0.103,
+    "depth": 0.69
+  },
+  "dimensions_m": {
+    "width": 0.69,
+    "depth": 0.69,
+    "height": 0.103
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "emergency-check",
+    "lighting-density"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 5413"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_020/electrical_lighting_electrical_light_linear_020_proxy.glb",
+    "full": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_020/electrical_lighting_electrical_light_linear_020_full.glb",
+    "hero": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_020/electrical_lighting_electrical_light_linear_020_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_020/electrical_lighting_electrical_light_linear_020_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:37.218607+00:00"
+}

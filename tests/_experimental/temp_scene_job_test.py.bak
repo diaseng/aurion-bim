@@ -1,0 +1,17 @@
+import asyncio
+import os
+from apps.vesta.engine_vesta_app import submit_job, _write_json, AURION_DATA_DIR
+from pathlib import Path
+import json
+
+async def test():
+    # ensure data directories exist
+    base = Path(os.getenv('AURION_DATA_DIR', Path.cwd()/ 'aurion_data'))/ 'vesta'
+    base.mkdir(parents=True, exist_ok=True)
+    for fname in ['levels.json','walls.json','doors.json','windows.json','slabs.json','roofs.json']:
+        p=base/fname
+        if not p.exists():
+            p.write_text(json.dumps({"items": []}))
+    res = await submit_job({})  # default family anyway not scene
+
+asyncio.run(test())

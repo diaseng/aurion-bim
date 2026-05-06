@@ -1,0 +1,41 @@
+[
+  {
+    "id": "palmeira_imperial",
+    "name": "Palmeira Imperial",
+    "species": "Roystonea oleracea",
+    "biome": "tropical",
+    "height_m": 15.0,
+    "growth_rate": "moderate",
+    "water_need": "medium",
+    "sun_need": "full_sun",
+    "commercial_use": "landscape",
+    "root_profile": "deep",
+    "source_type": "flora_real"
+  },
+  {
+    "id": "ipe_amarelo",
+    "name": "Ipê Amarelo",
+    "species": "Handroanthus albus",
+    "biome": "cerrado",
+    "height_m": 10.0,
+    "growth_rate": "slow",
+    "water_need": "low",
+    "sun_need": "full_sun",
+    "commercial_use": "ornamental",
+    "root_profile": "shallow",
+    "source_type": "flora_real"
+  },
+  {
+    "id": "pau_brasil",
+    "name": "Pau-Brasil",
+    "species": "Paubrasilia echinata",
+    "biome": "mata_atlantica",
+    "height_m": 12.0,
+    "growth_rate": "slow",
+    "water_need": "medium",
+    "sun_need": "partial_shade",
+    "commercial_use": "historic",
+    "root_profile": "taproot",
+    "source_type": "flora_real"
+  }
+]

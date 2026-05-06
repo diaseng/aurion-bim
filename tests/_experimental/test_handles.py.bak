@@ -1,0 +1,270 @@
+Tests for handle-based editing system.
+
+            element_id="wall_1",
+        assert handle.element_id == "wall_1"
+import pytest
+from apps.kernel.families import FamilyRegistry, FamilyDefinition
+from apps.kernel.handles import get_element_handles, move_handle
+
+        """Test creating a midpoint handle"""
+    registry = FamilyRegistry()
+    fam = FamilyDefinition(
+        family_id="basic_wall",
+        category="walls",
+        params_schema={"height": "float", "thickness": "float", "material": "string"},
+        default_values={"height": 3.0, "thickness": 0.15, "material": "concrete"}
+    )
+    registry.register_family(fam)
+    placement = {"start": {"x": 0, "y": 0}, "end": {"x": 5, "y": 0}, "mid": {"x": 2.5, "y": 0}}
+    instance = registry.create_instance("basic_wall", placement=placement)
+    return registry, instance
+
+        handle = MidpointHandle(
+    registry, instance = setup_wall()
+    handles = get_element_handles(instance)
+    assert len(handles) == 3
+    assert handles[0].handle_type == 'endpoint'
+
+            handle_id="test_midpoint",
+    registry, instance = setup_wall()
+    handles = get_element_handles(instance)
+    new_pos = {"x": 10, "y": 0}
+    move_handle(handles[0], new_pos, registry)
+    assert instance.placement["start"] == new_pos
+
+            position=[2.5, 1.5, 0.0],
+    registry, instance = setup_wall()
+    handles = get_element_handles(instance)
+    move_handle(handles[1], {"x": 15, "y": 0}, registry)
+    assert instance.placement["end"]["x"] == 15
+            element_id="wall_1"
+        )
+
+        assert handle.handle_id == "test_midpoint"
+        assert handle.handle_type == HandleType.MIDPOINT
+        assert handle.position == [2.5, 1.5, 0.0]
+        assert handle.element_id == "wall_1"
+        assert handle.color == [1.0, 0.0, 0.0]  # Red
+
+    def test_rotation_handle_creation(self):
+        """Test creating a rotation handle"""
+        handle = RotationHandle(
+            handle_id="test_rotation",
+            position=[0.0, 0.5, 0.0],
+            element_id="wall_1",
+            axis="z"
+        )
+
+        assert handle.handle_id == "test_rotation"
+        assert handle.handle_type == HandleType.ROTATION
+        assert handle.position == [0.0, 0.5, 0.0]
+        assert handle.element_id == "wall_1"
+        assert handle.axis == "z"
+        assert handle.color == [0.0, 0.0, 1.0]  # Blue
+
+    def test_parameter_handle_creation(self):
+        """Test creating a parameter handle"""
+        handle = ParameterHandle(
+            handle_id="test_param",
+            position=[2.5, 0.2, 0.0],
+            element_id="wall_1",
+            parameter_name="length"
+        )
+
+        assert handle.handle_id == "test_param"
+        assert handle.handle_type == HandleType.PARAMETER
+        assert handle.position == [2.5, 0.2, 0.0]
+        assert handle.element_id == "wall_1"
+        assert handle.parameter_name == "length"
+        assert handle.color == [1.0, 0.5, 0.0]  # Orange
+
+    def test_endpoint_handle_move(self):
+        """Test moving an endpoint handle"""
+        handle = EndpointHandle(
+            handle_id="test_endpoint",
+            position=[5.0, 3.0, 0.0],
+            element_id="wall_1",
+            axis="x"
+        )
+
+        # Move handle
+        updates = handle.move_to([10.0, 3.0, 0.0])
+
+        assert "length" in updates
+        assert updates["length"] == 10.0  # New length based on X movement
+
+    def test_midpoint_handle_move(self):
+        """Test moving a midpoint handle"""
+        handle = MidpointHandle(
+            handle_id="test_midpoint",
+            position=[2.5, 1.5, 0.0],
+            element_id="wall_1"
+        )
+
+        # Move handle
+        updates = handle.move_to([7.5, 4.5, 2.0])
+
+        assert "placement" in updates
+        assert updates["placement"]["position"] == [7.5, 4.5, 2.0]
+
+    def test_parameter_handle_move(self):
+        """Test moving a parameter handle"""
+        handle = ParameterHandle(
+            handle_id="test_param",
+            position=[2.5, 0.2, 0.0],
+            element_id="wall_1",
+            parameter_name="height"
+        )
+
+        # Move handle (Y coordinate becomes parameter value)
+        updates = handle.move_to([2.5, 6.0, 0.0])
+
+        assert "height" in updates
+        assert updates["height"] == 6.0
+
+    def test_get_handles_for_wall(self):
+        """Test getting handles for a wall element"""
+        from apps.kernel.families import family_registry
+
+        # Create a wall instance
+        instance = family_registry.create_instance("basic_wall", "Test Wall")
+
+        # Get handles
+        handles = get_element_handles(instance.instance_id)
+
+        # Should have multiple handles: 2 endpoints, 1 midpoint, 1 rotation, parameter handles
+        assert len(handles) >= 5
+
+        # Check handle types
+        handle_types = [h.handle_type for h in handles]
+        assert HandleType.ENDPOINT in handle_types
+        assert HandleType.MIDPOINT in handle_types
+        assert HandleType.ROTATION in handle_types
+        assert HandleType.PARAMETER in handle_types
+
+    def test_get_handles_for_column(self):
+        """Test getting handles for a column element"""
+        from apps.kernel.families import family_registry
+
+        # Create a column instance
+        instance = family_registry.create_instance("basic_column", "Test Column")
+
+        # Get handles
+        handles = get_element_handles(instance.instance_id)
+
+        # Should have top endpoint, midpoint, rotation, and parameter handles
+        assert len(handles) >= 4
+
+        # Check for top endpoint handle
+        top_handles = [h for h in handles if isinstance(h, EndpointHandle) and h.axis == "y"]
+        assert len(top_handles) == 1
+
+    def test_move_handle_integration(self):
+        """Test moving a handle with full integration"""
+        from apps.kernel.families import family_registry
+
+        # Create a wall instance
+        instance = family_registry.create_instance("basic_wall", "Move Handle Test")
+
+        # Get handles
+        handles = get_element_handles(instance.instance_id)
+        endpoint_handle = next(h for h in handles if isinstance(h, EndpointHandle))
+
+        # Move the handle
+        success = move_handle(endpoint_handle.handle_id, [12.0, 3.0, 0.0])
+
+        assert success
+
+        # Verify element parameter was updated
+        updated_instance = family_registry.get_instance(instance.instance_id)
+        assert updated_instance.parameters["length"] == 12.0
+
+    def test_move_invalid_handle(self):
+        """Test moving a non-existent handle"""
+        success = move_handle("nonexistent_handle", [1.0, 2.0, 3.0])
+
+        assert not success
+
+    def test_get_all_handles(self):
+        """Test getting all handles in the scene"""
+        from apps.kernel.families import family_registry
+
+        # Clear existing instances
+        family_registry.instances.clear()
+
+        # Create multiple elements
+        wall1 = family_registry.create_instance("basic_wall", "Wall 1")
+        wall2 = family_registry.create_instance("basic_wall", "Wall 2")
+        column1 = family_registry.create_instance("basic_column", "Column 1")
+
+        # Get all handles
+        all_handles = get_all_handles()
+
+        # Should have handles for all elements
+        assert len(all_handles) > 0
+
+        # Check that handles reference correct elements
+        element_ids = {h.element_id for h in all_handles}
+        assert wall1.instance_id in element_ids
+        assert wall2.instance_id in element_ids
+        assert column1.instance_id in element_ids
+
+    def test_handle_visibility(self):
+        """Test handle visibility property"""
+        handle = EndpointHandle(
+            handle_id="test_visible",
+            position=[0.0, 0.0, 0.0],
+            element_id="test_elem",
+            axis="x"
+        )
+
+        assert handle.visible  # Should be visible by default
+
+        # Make invisible
+        handle.visible = False
+        assert not handle.visible
+
+    def test_handle_size(self):
+        """Test handle size property"""
+        handle = MidpointHandle(
+            handle_id="test_size",
+            position=[0.0, 0.0, 0.0],
+            element_id="test_elem"
+        )
+
+        assert handle.size == 0.1  # Default size
+
+        # Change size
+        handle.size = 0.2
+        assert handle.size == 0.2
+
+    def test_rotation_handle_move(self):
+        """Test moving a rotation handle"""
+        handle = RotationHandle(
+            handle_id="test_rotation_move",
+            position=[1.0, 0.0, 0.0],
+            element_id="test_elem",
+            axis="z"
+        )
+
+        # Move handle to calculate rotation
+        updates = handle.move_to([0.0, 1.0, 0.0])  # 90 degrees
+
+        assert "placement" in updates
+        assert "rotation" in updates["placement"]
+        # Rotation should be updated (exact value depends on calculation)
+
+    def test_parameter_handle_bounds(self):
+        """Test parameter handle respects minimum values"""
+        handle = ParameterHandle(
+            handle_id="test_bounds",
+            position=[0.0, 0.0, 0.0],
+            element_id="test_elem",
+            parameter_name="width"
+        )
+
+        # Move to negative value (should be clamped to minimum)
+        updates = handle.move_to([0.0, -1.0, 0.0])
+
+        assert "width" in updates
+        assert updates["width"] >= 0.1  # Minimum value

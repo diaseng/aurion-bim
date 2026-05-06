@@ -1,0 +1,15 @@
+{
+  "asset_id": "electrical_lighting_electrical_light_linear_048",
+  "discipline": "electrical",
+  "category": "light",
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_048/electrical_lighting_electrical_light_linear_048_proxy.glb",
+    "full": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_048/electrical_lighting_electrical_light_linear_048_full.glb",
+    "hero": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_048/electrical_lighting_electrical_light_linear_048_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_048/electrical_lighting_electrical_light_linear_048_preview.png",
+  "technical_spec_path": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_linear_048/electrical_lighting_electrical_light_linear_048_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "light_linear_basic",
+  "generated_at": "2026-03-20T13:06:38.356718+00:00"
+}

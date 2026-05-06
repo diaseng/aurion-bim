@@ -1,0 +1,270 @@
+{
+  "generated_at": "2026-03-23T19:10:00Z",
+  "source_type": "landscape_catalog_pilot",
+  "items": [
+    {
+      "asset_id": "pilot_tree_ipe_amarelo",
+      "label": "Ipe amarelo urbano",
+      "asset_type": "tree",
+      "category": "vegetation",
+      "dimensions": { "width": 3.2, "depth": 3.2, "height": 7.5 },
+      "maintenance_hint": "poda_anual",
+      "outdoor_tags": ["arvore_urbana", "mata_atlantica", "floracao"],
+      "biome": "mata_atlantica",
+      "porte": "medio"
+    },
+    {
+      "asset_id": "pilot_palm_imperial_tall",
+      "label": "Palmeira imperial",
+      "asset_type": "tree",
+      "category": "vegetation",
+      "dimensions": { "width": 2.4, "depth": 2.4, "height": 10.0 },
+      "maintenance_hint": "limpeza_de_folhas",
+      "outdoor_tags": ["palmeira", "tropical", "vertical"],
+      "biome": "tropical",
+      "porte": "alto"
+    },
+    {
+      "asset_id": "pilot_shrub_ornamental_mass",
+      "label": "Macico ornamental",
+      "asset_type": "shrub",
+      "category": "vegetation",
+      "dimensions": { "width": 1.6, "depth": 1.6, "height": 1.1 },
+      "maintenance_hint": "poda_trimestral",
+      "outdoor_tags": ["arbusto", "canteiro", "ornamental"],
+      "biome": "cerrado",
+      "porte": "baixo"
+    },
+    {
+      "asset_id": "pilot_grass_esmeralda_patch",
+      "label": "Gramado esmeralda",
+      "asset_type": "grass",
+      "category": "vegetation",
+      "dimensions": { "width": 2.2, "depth": 2.2, "height": 0.18 },
+      "maintenance_hint": "corte_quinzenal",
+      "outdoor_tags": ["gramado", "forracao", "pisavel"],
+      "biome": "tropical",
+      "porte": "forracao"
+    },
+    {
+      "asset_id": "pilot_deck_modular_wood",
+      "label": "Deck modular de madeira",
+      "asset_type": "deck",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.0, "depth": 2.4, "thickness": 0.12, "height": 0.12 },
+      "maintenance_hint": "hidrofugante_anual",
+      "outdoor_tags": ["deck", "convivencia", "madeira"],
+      "categoria": "deck"
+    },
+    {
+      "asset_id": "pilot_pergola_wood_garden",
+      "label": "Pergolado de jardim",
+      "asset_type": "pergola",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.2, "depth": 2.6, "height": 2.9 },
+      "maintenance_hint": "verniz_anual",
+      "outdoor_tags": ["pergolado", "sombra", "convivencia"],
+      "categoria": "pergola"
+    },
+    {
+      "asset_id": "pilot_bench_urban_modern",
+      "label": "Banco urbano moderno",
+      "asset_type": "bench",
+      "category": "urban_furniture",
+      "dimensions": { "width": 1.8, "depth": 0.62, "height": 0.86 },
+      "maintenance_hint": "inspecao_semestral",
+      "outdoor_tags": ["banco", "mobiliario_urbano", "praca"],
+      "categoria": "banco"
+    },
+    {
+      "asset_id": "pilot_planter_round_concrete",
+      "label": "Floreira de concreto",
+      "asset_type": "planter",
+      "category": "urban_furniture",
+      "dimensions": { "width": 1.0, "depth": 1.0, "height": 0.78 },
+      "maintenance_hint": "limpeza_mensal",
+      "outdoor_tags": ["floreira", "praca", "paisagismo"],
+      "categoria": "floreira"
+    },
+    {
+      "asset_id": "pilot_bollard_light_exterior",
+      "label": "Balizador externo",
+      "asset_type": "bollard_light",
+      "category": "urban_furniture",
+      "dimensions": { "diameter": 0.18, "height": 1.0 },
+      "maintenance_hint": "troca_led_periodica",
+      "outdoor_tags": ["balizador", "iluminacao_externa", "calcada"],
+      "categoria": "iluminacao"
+    },
+    {
+      "asset_id": "pilot_playground_slide_compact",
+      "label": "Playground compacto",
+      "asset_type": "playground",
+      "category": "landscape_element",
+      "dimensions": { "width": 2.8, "depth": 2.1, "height": 2.3 },
+      "maintenance_hint": "inspecao_mensal",
+      "outdoor_tags": ["playground", "parque", "familia"],
+      "categoria": "playground"
+    },
+    {
+      "asset_id": "pilot_water_mirror_minimal",
+      "label": "Espelho d agua minimalista",
+      "asset_type": "water_mirror",
+      "category": "aquatic_element",
+      "dimensions": { "width": 3.4, "depth": 2.6, "height": 0.3 },
+      "maintenance_hint": "limpeza_quinzenal",
+      "outdoor_tags": ["espelho_dagua", "ornamental", "naiade"],
+      "categoria": "espelho_dagua"
+    },
+    {
+      "asset_id": "pilot_fountain_round_simple",
+      "label": "Fonte circular simples",
+      "asset_type": "fountain",
+      "category": "aquatic_element",
+      "dimensions": { "width": 2.6, "depth": 2.6, "height": 1.5 },
+      "maintenance_hint": "limpeza_e_bomba_mensal",
+      "outdoor_tags": ["fonte", "ornamental", "praca"],
+      "categoria": "fonte"
+    },
+    {
+      "asset_id": "pilot_pool_edge_modular",
+      "label": "Borda modular de piscina",
+      "asset_type": "pool_edge",
+      "category": "aquatic_element",
+      "dimensions": { "width": 3.2, "depth": 1.5, "height": 0.08, "thickness": 0.08 },
+      "maintenance_hint": "rejunte_e_limpeza",
+      "outdoor_tags": ["piscina", "borda", "deck_molhado"],
+      "categoria": "borda_piscina"
+    },
+    {
+      "asset_id": "pilot_sidewalk_intertravado",
+      "label": "Calcada intertravada",
+      "asset_type": "sidewalk",
+      "category": "landscape_element",
+      "dimensions": { "width": 4.4, "depth": 2.1, "thickness": 0.12, "height": 0.12 },
+      "maintenance_hint": "varricao_e_rejunte",
+      "outdoor_tags": ["calcada", "intertravado", "acesso"],
+      "categoria": "calcada"
+    },
+    {
+      "asset_id": "pilot_terrain_stair_slope",
+      "label": "Escada adaptada ao terreno",
+      "asset_type": "terrain_stair",
+      "category": "landscape_element",
+      "dimensions": { "width": 2.0, "depth": 3.8, "height": 1.4 },
+      "maintenance_hint": "inspecao_estrutural",
+      "outdoor_tags": ["escada_terreno", "patamar", "implantacao"],
+      "categoria": "escada_terreno"
+    },
+    {
+      "asset_id": "pilot_fence_metal_light",
+      "label": "Cercamento metalico leve",
+      "asset_type": "fence",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.2, "depth": 0.08, "height": 1.8 },
+      "maintenance_hint": "repintura_periodica",
+      "outdoor_tags": ["cercamento", "seguranca", "parque"],
+      "categoria": "cerca"
+    },
+    {
+      "asset_id": "pilot_kiosk_park_light",
+      "label": "Quiosque leve de parque",
+      "asset_type": "kiosk",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.2, "depth": 2.6, "height": 2.9 },
+      "maintenance_hint": "limpeza_semanal",
+      "outdoor_tags": ["quiosque", "apoio", "parque"],
+      "categoria": "quiosque"
+    },
+    {
+      "asset_id": "pilot_footbridge_park_light",
+      "label": "Passarela leve de parque",
+      "asset_type": "footbridge",
+      "category": "landscape_element",
+      "dimensions": { "width": 4.8, "depth": 1.8, "height": 0.28 },
+      "maintenance_hint": "inspecao_trimestral",
+      "outdoor_tags": ["passarela", "ponte_leve", "parque"],
+      "categoria": "passarela"
+    },
+    {
+      "asset_id": "pilot_bleacher_light_concrete",
+      "label": "Arquibancada leve",
+      "asset_type": "bleacher",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.8, "depth": 2.8, "height": 1.5 },
+      "maintenance_hint": "inspecao_estrutural",
+      "outdoor_tags": ["arquibancada", "apoio_esportivo", "stadium"],
+      "categoria": "arquibancada"
+    },
+    {
+      "asset_id": "pilot_drainage_channel_linear",
+      "label": "Canaleta de drenagem leve",
+      "asset_type": "drainage_channel",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.8, "depth": 0.4, "height": 0.22 },
+      "maintenance_hint": "limpeza_apos_chuva",
+      "outdoor_tags": ["drenagem", "canaleta", "superficial"],
+      "categoria": "drenagem"
+    },
+    {
+      "asset_id": "pilot_sign_wayfinding_park",
+      "label": "Sinalizacao de parque",
+      "asset_type": "sign",
+      "category": "urban_furniture",
+      "dimensions": { "width": 1.2, "depth": 0.08, "height": 2.2 },
+      "maintenance_hint": "limpeza_bimestral",
+      "outdoor_tags": ["sinalizacao", "wayfinding", "praca"],
+      "categoria": "sinalizacao"
+    },
+    {
+      "asset_id": "pilot_streetlight_pole_led",
+      "label": "Poste LED externo",
+      "asset_type": "streetlight",
+      "category": "urban_furniture",
+      "dimensions": { "diameter": 0.2, "height": 4.8 },
+      "maintenance_hint": "troca_led_periodica",
+      "outdoor_tags": ["poste", "iluminacao_externa", "parque"],
+      "categoria": "poste_led"
+    },
+    {
+      "asset_id": "pilot_deck_boardwalk_rustic",
+      "label": "Deck passarela rustico",
+      "asset_type": "deck",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.8, "depth": 2.2, "thickness": 0.14, "height": 0.14 },
+      "maintenance_hint": "hidrofugante_anual",
+      "outdoor_tags": ["deck", "passarela", "rustico"],
+      "categoria": "deck"
+    },
+    {
+      "asset_id": "pilot_pergola_metal_plaza",
+      "label": "Pergolado metalico de praca",
+      "asset_type": "pergola",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.6, "depth": 2.8, "height": 3.0 },
+      "maintenance_hint": "inspecao_anual",
+      "outdoor_tags": ["pergolado", "praca", "metal"],
+      "categoria": "pergola"
+    },
+    {
+      "asset_id": "pilot_bench_picnic_set",
+      "label": "Banco picnic conjunto",
+      "asset_type": "bench",
+      "category": "urban_furniture",
+      "dimensions": { "width": 2.2, "depth": 0.72, "height": 0.88 },
+      "maintenance_hint": "inspecao_semestral",
+      "outdoor_tags": ["banco", "convivencia", "picnic"],
+      "categoria": "banco"
+    },
+    {
+      "asset_id": "pilot_playground_rope_tower",
+      "label": "Playground torre de cordas",
+      "asset_type": "playground",
+      "category": "landscape_element",
+      "dimensions": { "width": 3.2, "depth": 2.8, "height": 2.8 },
+      "maintenance_hint": "inspecao_mensal",
+      "outdoor_tags": ["playground", "torre", "familia"],
+      "categoria": "playground"
+    }
+  ]
+}

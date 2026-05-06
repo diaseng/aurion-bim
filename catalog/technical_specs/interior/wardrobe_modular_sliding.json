@@ -1,0 +1,18 @@
+{
+  "family_type": "wardrobe_modular_sliding",
+  "human_label": "Guarda-roupa modular portas de correr",
+  "discipline": "interior",
+  "category": "wardrobe",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-WARD-002",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575"
+  ],
+  "rules_applicable": [
+    "storage-template",
+    "clearance-check"
+  ]
+}

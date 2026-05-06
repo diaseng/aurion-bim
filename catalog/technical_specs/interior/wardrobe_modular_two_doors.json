@@ -1,0 +1,18 @@
+{
+  "family_type": "wardrobe_modular_two_doors",
+  "human_label": "Guarda-roupa modular 2 portas",
+  "discipline": "interior",
+  "category": "wardrobe",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-WARD-001",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575"
+  ],
+  "rules_applicable": [
+    "storage-template",
+    "clearance-check"
+  ]
+}

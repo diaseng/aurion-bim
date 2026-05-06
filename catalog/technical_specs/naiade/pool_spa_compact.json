@@ -1,0 +1,19 @@
+{
+  "family_type": "pool_spa_compact",
+  "human_label": "Spa compacto",
+  "discipline": "naiade",
+  "category": "pool",
+  "sinapi_code": "CUSTOM_POOL_WATERPROOFING",
+  "composition_code": "NAIA-POOL-003",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10339",
+    "NBR 9575"
+  ],
+  "rules_applicable": [
+    "waterproofing-hook",
+    "hydraulic-integration"
+  ]
+}

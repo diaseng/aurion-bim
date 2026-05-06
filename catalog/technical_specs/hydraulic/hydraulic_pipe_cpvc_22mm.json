@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_pipe_cpvc_22mm",
+  "human_label": "Tubo CPVC agua quente 22 mm",
+  "discipline": "hydraulic",
+  "category": "hot_water_pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-HOT_-001",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "pressure-check",
+    "temperature-class"
+  ]
+}

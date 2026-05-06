@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_beams_beam_rc_rect_059",
+  "asset_id": "structural_beams_beam_rc_rect_059",
+  "display_name": "Structural Beams Beam Rc Rect 059",
+  "technical_name": "Viga retangular concreto armado base Aurion",
+  "discipline": "structural",
+  "category": "beam",
+  "family_id": "beam_rc_rect",
+  "ifc_class": "IfcBeam",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 0.233,
+    "height": 0.477,
+    "depth": 6.36
+  },
+  "dimensions_m": {
+    "length": 6.36,
+    "width": 0.233,
+    "height": 0.477
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "load-path",
+    "pre-dimensioning"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_059/structural_beams_beam_rc_rect_059_proxy.glb",
+    "full": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_059/structural_beams_beam_rc_rect_059_full.glb",
+    "hero": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_059/structural_beams_beam_rc_rect_059_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_059/structural_beams_beam_rc_rect_059_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:14.572106+00:00"
+}

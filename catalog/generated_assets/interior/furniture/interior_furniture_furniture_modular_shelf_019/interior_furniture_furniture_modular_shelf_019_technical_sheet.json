@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "interior_furniture_furniture_modular_shelf_019",
+  "asset_id": "interior_furniture_furniture_modular_shelf_019",
+  "display_name": "Interior Furniture Furniture Modular Shelf 019",
+  "technical_name": "Estante modular base Aurion",
+  "discipline": "interior",
+  "category": "furniture",
+  "family_id": "furniture_modular_shelf",
+  "ifc_class": "IfcFurniture",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "dimensions": {
+    "width": 1.344,
+    "height": 0.874,
+    "depth": 0.672
+  },
+  "dimensions_m": {
+    "width": 1.344,
+    "depth": 0.672,
+    "height": 0.874
+  },
+  "performance_fields": {
+    "acoustic_rating": "uso interno",
+    "thermal_hint": "ambiente interno"
+  },
+  "rules_applicable": [
+    "ergonomic-clearance",
+    "room-template"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_modular_shelf_019/interior_furniture_furniture_modular_shelf_019_proxy.glb",
+    "full": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_modular_shelf_019/interior_furniture_furniture_modular_shelf_019_full.glb",
+    "hero": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_modular_shelf_019/interior_furniture_furniture_modular_shelf_019_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_modular_shelf_019/interior_furniture_furniture_modular_shelf_019_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:46.752724+00:00"
+}

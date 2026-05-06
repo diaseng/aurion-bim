@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_windows_window_casement_standard_050",
+  "discipline": "vesta",
+  "category": "window",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_050/vesta_windows_window_casement_standard_050_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_050/vesta_windows_window_casement_standard_050_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_050/vesta_windows_window_casement_standard_050_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_050/vesta_windows_window_casement_standard_050_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_050/vesta_windows_window_casement_standard_050_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "window_sliding_120",
+  "generated_at": "2026-03-20T13:06:00.187849+00:00"
+}

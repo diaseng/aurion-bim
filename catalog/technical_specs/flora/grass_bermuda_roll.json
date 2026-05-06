@@ -1,0 +1,22 @@
+{
+  "family_type": "grass_bermuda_roll",
+  "human_label": "Grama bermuda em tapete base Aurion",
+  "discipline": "flora",
+  "category": "vegetation",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "composition_code": "FLOR-VEGE-007",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.954,
+    "height": 2.968,
+    "depth": 0.954
+  },
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ]
+}

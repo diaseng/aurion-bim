@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "electrical_panels_electrical_panel_board_small_001",
+  "asset_id": "electrical_panels_electrical_panel_board_small_001",
+  "display_name": "Electrical Panels Electrical Panel Board Small 001",
+  "technical_name": "Quadro de distribuicao pequeno base Aurion",
+  "discipline": "electrical",
+  "category": "panel",
+  "family_id": "electrical_panel_board_small",
+  "ifc_class": "IfcElectricDistributionBoard",
+  "sinapi_code": "CUSTOM_ELEC_PANEL",
+  "dimensions": {
+    "width": 0.35,
+    "height": 0.55,
+    "depth": 0.16
+  },
+  "dimensions_m": {
+    "width": 0.35,
+    "depth": 0.16,
+    "height": 0.55
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "breaker-suggestion",
+    "panel-sizing"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR IEC 61439"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_001/electrical_panels_electrical_panel_board_small_001_proxy.glb",
+    "full": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_001/electrical_panels_electrical_panel_board_small_001_full.glb",
+    "hero": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_001/electrical_panels_electrical_panel_board_small_001_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_001/electrical_panels_electrical_panel_board_small_001_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:28:55.722597+00:00"
+}

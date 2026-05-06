@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_pipe_ppr_25mm",
+  "human_label": "Tubo PPR agua fria 25 mm",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-PIPE-005",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "pressure-check",
+    "continuity-check"
+  ]
+}

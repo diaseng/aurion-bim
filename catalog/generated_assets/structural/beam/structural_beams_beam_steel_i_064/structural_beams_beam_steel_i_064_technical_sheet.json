@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_beams_beam_steel_i_064",
+  "asset_id": "structural_beams_beam_steel_i_064",
+  "display_name": "Structural Beams Beam Steel I 064",
+  "technical_name": "Viga I metalica base Aurion",
+  "discipline": "structural",
+  "category": "beam",
+  "family_id": "beam_steel_i",
+  "ifc_class": "IfcBeam",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 0.22,
+    "height": 0.45,
+    "depth": 6.0
+  },
+  "dimensions_m": {
+    "length": 6.0,
+    "width": 0.22,
+    "height": 0.45
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "load-path",
+    "pre-dimensioning"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/beam/structural_beams_beam_steel_i_064/structural_beams_beam_steel_i_064_proxy.glb",
+    "full": "catalog/generated_assets/structural/beam/structural_beams_beam_steel_i_064/structural_beams_beam_steel_i_064_full.glb",
+    "hero": "catalog/generated_assets/structural/beam/structural_beams_beam_steel_i_064/structural_beams_beam_steel_i_064_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/beam/structural_beams_beam_steel_i_064/structural_beams_beam_steel_i_064_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:14.934863+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "stair_steel_u",
+  "human_label": "Escada metalica em U base Aurion",
+  "discipline": "vesta",
+  "category": "stair",
+  "sinapi_code": "CUSTOM_ARCH_STAIR",
+  "composition_code": "VEST-STAI-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 1.272,
+    "height": 3.286,
+    "depth": 4.028
+  },
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 9077"
+  ],
+  "rules_applicable": [
+    "rise-run-balance",
+    "access-route"
+  ]
+}

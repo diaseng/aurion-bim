@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_shrub_ornamental_mass",
+  "label": "Macico ornamental",
+  "category": "vegetation",
+  "asset_type": "shrub",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_preview.png",
+  "metadata_comercial": {
+    "categoria": "vegetation",
+    "maintenance_hint": "poda_trimestral",
+    "outdoor_tags": [
+      "arbusto",
+      "canteiro",
+      "ornamental"
+    ],
+    "biome": "cerrado",
+    "porte": "baixo"
+  },
+  "generated_at": "2026-03-23T14:14:17.762463+00:00"
+}

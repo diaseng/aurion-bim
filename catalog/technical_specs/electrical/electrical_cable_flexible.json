@@ -1,0 +1,19 @@
+{
+  "family_type": "electrical_cable_flexible",
+  "human_label": "Cabo flexivel",
+  "discipline": "electrical",
+  "category": "cable",
+  "sinapi_code": "CUSTOM_ELEC_CABLE",
+  "composition_code": "ELEC-CABL-006",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 7288"
+  ],
+  "rules_applicable": [
+    "cable-sizing",
+    "load-summary"
+  ]
+}

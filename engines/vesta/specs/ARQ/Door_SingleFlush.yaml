@@ -1,0 +1,27 @@
+schema: aurion.vesta.family-spec@1
+discipline: ARQ
+family: Door_SingleFlush
+ifc:
+  entity: IfcDoor
+  type_entity: IfcDoorType
+  psets:
+    Pset_DoorCommon:
+      IsExternal: true
+      FireRating: "EI30"
+params:
+  width_mm: 800
+  height_mm: 2100
+  leaf_thickness_mm: 35
+  frame_thickness_mm: 90
+geometry:
+  generator: geometry_nodes
+  node_group: "GN_DoorParametric"
+lod:
+  target_faces_max: 5000
+export:
+  ifc_spf: false
+  ifcjson: false
+  glb: true
+qa:
+  ids:
+    - "ids/ARQ_doors_min.ids"

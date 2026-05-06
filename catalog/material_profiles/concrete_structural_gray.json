@@ -1,0 +1,23 @@
+{
+  "material_id": "concrete_structural_gray",
+  "label": "Concreto Estrutural",
+  "finish": "rough",
+  "base_color": "#9da3aa",
+  "accent_color": "#7a8086",
+  "discipline_applicability": [
+    "structural",
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 6118",
+    "NBR 15575"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/concrete_structural_gray/albedo.png",
+    "normal": "catalog/texture_sets/concrete_structural_gray/normal.png",
+    "roughness": "catalog/texture_sets/concrete_structural_gray/roughness.png",
+    "ao": "catalog/texture_sets/concrete_structural_gray/ao.png",
+    "preview": "catalog/texture_sets/concrete_structural_gray/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.166699+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "slab_concrete_12cm",
+  "human_label": "Laje macica 12 cm base Aurion",
+  "discipline": "vesta",
+  "category": "slab",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "VEST-SLAB-002",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {
+    "width": 4.0,
+    "depth": 4.0,
+    "thickness": 0.12
+  },
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ]
+}

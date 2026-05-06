@@ -1,0 +1,23 @@
+{
+  "family_type": "electrical_panel_main",
+  "human_label": "Quadro geral base Aurion",
+  "discipline": "electrical",
+  "category": "panel",
+  "sinapi_code": "CUSTOM_ELEC_PANEL",
+  "composition_code": "ELEC-PANE-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.382,
+    "height": 0.6,
+    "depth": 0.174
+  },
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR IEC 61439"
+  ],
+  "rules_applicable": [
+    "panel-sizing",
+    "breaker-suggestion"
+  ]
+}

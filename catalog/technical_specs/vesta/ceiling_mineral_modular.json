@@ -1,0 +1,15 @@
+{
+  "family_type": "ceiling_mineral_modular",
+  "human_label": "Forro modular mineral",
+  "discipline": "vesta",
+  "category": "ceiling",
+  "sinapi_code": "CUSTOM_ARCH_CEILING",
+  "composition_code": "VEST-CEIL-002",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575"
+  ],
+  "rules_applicable": []
+}

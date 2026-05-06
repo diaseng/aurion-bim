@@ -1,0 +1,42 @@
+{
+  "catalog_item_id": "vesta_doors_door_sliding_standard_042",
+  "asset_id": "vesta_doors_door_sliding_standard_042",
+  "display_name": "Vesta Doors Door Sliding Standard 042",
+  "technical_name": "Porta de correr standard base Aurion",
+  "discipline": "vesta",
+  "category": "door",
+  "family_id": "door_sliding_standard",
+  "ifc_class": "IfcDoor",
+  "sinapi_code": "SINAPI_003",
+  "dimensions": {
+    "width": 1.062,
+    "height": 2.478,
+    "depth": 0.059
+  },
+  "dimensions_m": {
+    "width": 1.062,
+    "height": 2.478,
+    "depth": 0.059
+  },
+  "performance_fields": {
+    "fire_rating": "30min",
+    "acoustic_rating": "Rw 32 dB",
+    "thermal_hint": "folha 1.06x2.48m"
+  },
+  "rules_applicable": [
+    "clear-opening",
+    "hosted-openings"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15930",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/door/vesta_doors_door_sliding_standard_042/vesta_doors_door_sliding_standard_042_proxy.glb",
+    "full": "catalog/generated_assets/vesta/door/vesta_doors_door_sliding_standard_042/vesta_doors_door_sliding_standard_042_full.glb",
+    "hero": "catalog/generated_assets/vesta/door/vesta_doors_door_sliding_standard_042/vesta_doors_door_sliding_standard_042_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/door/vesta_doors_door_sliding_standard_042/vesta_doors_door_sliding_standard_042_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:05:53.310264+00:00"
+}

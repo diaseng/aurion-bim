@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-03-20T12:18:10.318296Z",
+  "category_rules": {
+    "wall": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "floor_finish": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "ceiling": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "roof": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "slab": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "door": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "window": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "stair": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "railing": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "accessibility": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "beam": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "column": {
+      "unit": "m",
+      "quantity_method": "height"
+    },
+    "foundation": {
+      "unit": "m3",
+      "quantity_method": "volume"
+    },
+    "formwork": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "rebar": {
+      "unit": "kg",
+      "quantity_method": "count"
+    },
+    "excavation": {
+      "unit": "m3",
+      "quantity_method": "volume"
+    },
+    "outlet": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "switch": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "panel": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "conduit": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "cable": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "light": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "spda": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "grounding": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "pipe": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "hot_water_pipe": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "sewage_pipe": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "rainwater_pipe": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "fitting": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "sanitary": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "valve": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "pump": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "reservoir": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "drainage": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "cabinetry": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "bench": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "wardrobe": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "furniture": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "vegetation": {
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    "irrigation": {
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    "pool": {
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    "external_flooring": {
+      "unit": "m2",
+      "quantity_method": "area"
+    }
+  }
+}

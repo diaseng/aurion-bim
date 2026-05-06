@@ -1,0 +1,26 @@
+{
+  "example_id": "small_building",
+  "project_id": "example_small_building_rc_v1",
+  "name": "Aurion RC Example - Small Building",
+  "description": "Small mixed-use building sample for architecture, MEP and solar workflows.",
+  "created_at": "2026-03-17T12:15:00Z",
+  "modules": [
+    "Vesta",
+    "Netuno",
+    "Jupiter",
+    "Apolo"
+  ],
+  "disciplines": [
+    "vesta",
+    "netuno",
+    "jupiter",
+    "apolo"
+  ],
+  "active_revision": "r0001",
+  "copy_target": "aurion_data/projects/example_small_building_rc_v1",
+  "viewer_payload": "viewer_scene.json",
+  "notes": [
+    "Use this sample to validate combined building services and rooftop solar.",
+    "The central model remains SAFE MODE friendly and lightweight."
+  ]
+}

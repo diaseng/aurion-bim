@@ -1,0 +1,16 @@
+{
+  "asset_id": "flora_trees_grass_bermuda_roll_007",
+  "discipline": "flora",
+  "category": "vegetation",
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_trees_grass_bermuda_roll_007/flora_trees_grass_bermuda_roll_007_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_trees_grass_bermuda_roll_007/flora_trees_grass_bermuda_roll_007_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_trees_grass_bermuda_roll_007/flora_trees_grass_bermuda_roll_007_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_trees_grass_bermuda_roll_007/flora_trees_grass_bermuda_roll_007_preview.png",
+  "technical_spec_path": "catalog/generated_assets/flora/vegetation/flora_trees_grass_bermuda_roll_007/flora_trees_grass_bermuda_roll_007_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "grass",
+  "generated_at": "2026-03-20T16:52:39.006423+00:00"
+}

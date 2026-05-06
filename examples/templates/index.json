@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-03-23T22:20:00Z",
+  "count": 10,
+  "templates": [
+    { "template_id": "casa_moderna", "label": "Casa moderna", "source_path": "examples/templates/casa_moderna.json" },
+    { "template_id": "casa_rustica", "label": "Casa rustica", "source_path": "examples/templates/casa_rustica.json" },
+    { "template_id": "casa_fazenda", "label": "Casa de fazenda", "source_path": "examples/templates/casa_fazenda.json" },
+    { "template_id": "edificio_residencial", "label": "Edificio residencial", "source_path": "examples/templates/edificio_residencial.json" },
+    { "template_id": "edificio_comercial", "label": "Edificio comercial", "source_path": "examples/templates/edificio_comercial.json" },
+    { "template_id": "praca", "label": "Praca", "source_path": "examples/templates/praca.json" },
+    { "template_id": "parque", "label": "Parque", "source_path": "examples/templates/parque.json" },
+    { "template_id": "quadra_esportiva", "label": "Quadra esportiva", "source_path": "examples/templates/quadra_esportiva.json" },
+    { "template_id": "clube", "label": "Clube", "source_path": "examples/templates/clube.json" },
+    { "template_id": "escola", "label": "Escola", "source_path": "examples/templates/escola.json" }
+  ]
+}

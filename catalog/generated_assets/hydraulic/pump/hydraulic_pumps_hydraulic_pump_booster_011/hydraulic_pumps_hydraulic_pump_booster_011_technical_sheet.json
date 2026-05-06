@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "hydraulic_pumps_hydraulic_pump_booster_011",
+  "asset_id": "hydraulic_pumps_hydraulic_pump_booster_011",
+  "display_name": "Hydraulic Pumps Hydraulic Pump Booster 011",
+  "technical_name": "Bomba pressurizadora base Aurion",
+  "discipline": "hydraulic",
+  "category": "pump",
+  "family_id": "hydraulic_pump_booster",
+  "ifc_class": "IfcPump",
+  "sinapi_code": "CUSTOM_HYD_PUMP",
+  "dimensions": {
+    "width": 0.458,
+    "height": 0.61,
+    "depth": 0.371
+  },
+  "dimensions_m": {
+    "width": 0.458,
+    "depth": 0.371,
+    "height": 0.61
+  },
+  "performance_fields": {
+    "pressure_class": "PN 12.5",
+    "thermal_hint": "rede predial"
+  },
+  "rules_applicable": [
+    "equipment-sizing",
+    "hydraulic-summary"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_011/hydraulic_pumps_hydraulic_pump_booster_011_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_011/hydraulic_pumps_hydraulic_pump_booster_011_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_011/hydraulic_pumps_hydraulic_pump_booster_011_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_011/hydraulic_pumps_hydraulic_pump_booster_011_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:31:24.217231+00:00"
+}

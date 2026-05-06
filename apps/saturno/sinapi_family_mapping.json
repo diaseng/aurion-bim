@@ -1,0 +1,789 @@
+{
+  "wall_generic": {
+    "family_type": "wall_generic",
+    "human_label": "Alvenaria ceramica 14 cm base Aurion (alias)",
+    "sinapi_code": "SINAPI_001",
+    "composition_code": "VEST-WALL-013",
+    "unit": "m2",
+    "quantity_method": "area",
+    "coefficients": [
+      {
+        "item": "wall_brick_14cm",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "vesta",
+    "category": "wall",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_001",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 15575",
+      "NBR 15961"
+    ],
+    "canonical_family_type": "wall_brick_14cm"
+  },
+  "wall_internal_standard": {
+    "family_type": "wall_internal_standard",
+    "human_label": "Alvenaria ceramica 14 cm com chapisco e reboco (alias)",
+    "sinapi_code": "SINAPI_001",
+    "composition_code": "VEST-WALL-008",
+    "unit": "m2",
+    "quantity_method": "area",
+    "coefficients": [
+      {
+        "item": "wall_ceramic_14cm_plastered",
+        "coef": 1.04
+      }
+    ],
+    "discipline": "vesta",
+    "category": "wall",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_001",
+      "modifier": 1.04,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 15575",
+      "NBR 15961"
+    ],
+    "canonical_family_type": "wall_ceramic_14cm_plastered"
+  },
+  "door_generic": {
+    "family_type": "door_generic",
+    "human_label": "Porta de abrir standard base Aurion (alias)",
+    "sinapi_code": "SINAPI_003",
+    "composition_code": "VEST-DOOR-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "door_single_standard",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "vesta",
+    "category": "door",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_003",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 9050",
+      "NBR 15930"
+    ],
+    "canonical_family_type": "door_single_standard"
+  },
+  "door_fire": {
+    "family_type": "door_fire",
+    "human_label": "Porta corta-fogo standard base Aurion (alias)",
+    "sinapi_code": "SINAPI_003",
+    "composition_code": "VEST-DOOR-004",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "door_fire_standard",
+        "coef": 1.42
+      }
+    ],
+    "discipline": "vesta",
+    "category": "door",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_003",
+      "modifier": 1.42,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 9050",
+      "NBR 15930"
+    ],
+    "canonical_family_type": "door_fire_standard"
+  },
+  "window_generic": {
+    "family_type": "window_generic",
+    "human_label": "Janela de correr standard base Aurion (alias)",
+    "sinapi_code": "SINAPI_004",
+    "composition_code": "VEST-WIND-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "window_sliding_standard",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "vesta",
+    "category": "window",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_004",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 10821",
+      "NBR 15575"
+    ],
+    "canonical_family_type": "window_sliding_standard"
+  },
+  "slab_generic": {
+    "family_type": "slab_generic",
+    "human_label": "Laje macica 12 cm base Aurion (alias)",
+    "sinapi_code": "SINAPI_002",
+    "composition_code": "VEST-SLAB-002",
+    "unit": "m2",
+    "quantity_method": "area",
+    "coefficients": [
+      {
+        "item": "slab_concrete_12cm",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "vesta",
+    "category": "slab",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_002",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 6118",
+      "NBR 6120"
+    ],
+    "canonical_family_type": "slab_concrete_12cm"
+  },
+  "roof_generic": {
+    "family_type": "roof_generic",
+    "human_label": "Cobertura fibrocimento leve base Aurion (alias)",
+    "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+    "composition_code": "VEST-ROOF-001",
+    "unit": "m2",
+    "quantity_method": "area",
+    "coefficients": [
+      {
+        "item": "roof_fibercement_light",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "vesta",
+    "category": "roof",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_ARCH_ROOF_LIGHT",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 15575",
+      "NBR 9575"
+    ],
+    "canonical_family_type": "roof_fibercement_light"
+  },
+  "stair_generic": {
+    "family_type": "stair_generic",
+    "human_label": "Escada de concreto base Aurion (alias)",
+    "sinapi_code": "CUSTOM_ARCH_STAIR",
+    "composition_code": "VEST-STAI-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "stair_concrete_basic",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "vesta",
+    "category": "stair",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_ARCH_STAIR",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "architecture",
+    "abnt_norms_applicable": [
+      "NBR 9050",
+      "NBR 9077"
+    ],
+    "canonical_family_type": "stair_concrete_basic"
+  },
+  "beam_generic": {
+    "family_type": "beam_generic",
+    "human_label": "Viga retangular concreto armado base Aurion (alias)",
+    "sinapi_code": "SINAPI_002",
+    "composition_code": "STRU-BEAM-001",
+    "unit": "m",
+    "quantity_method": "length",
+    "coefficients": [
+      {
+        "item": "beam_rc_rect",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "structural",
+    "category": "beam",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_002",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "structural",
+    "abnt_norms_applicable": [
+      "NBR 6118",
+      "NBR 7480"
+    ],
+    "canonical_family_type": "beam_rc_rect"
+  },
+  "column_generic": {
+    "family_type": "column_generic",
+    "human_label": "Pilar retangular concreto armado base Aurion (alias)",
+    "sinapi_code": "SINAPI_002",
+    "composition_code": "STRU-COLU-001",
+    "unit": "m",
+    "quantity_method": "height",
+    "coefficients": [
+      {
+        "item": "column_rc_rect",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "structural",
+    "category": "column",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "SINAPI_002",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "structural",
+    "abnt_norms_applicable": [
+      "NBR 6118",
+      "NBR 7480"
+    ],
+    "canonical_family_type": "column_rc_rect"
+  },
+  "foundation_generic": {
+    "family_type": "foundation_generic",
+    "human_label": "Sapata isolada base Aurion (alias)",
+    "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+    "composition_code": "STRU-FOUN-001",
+    "unit": "m3",
+    "quantity_method": "volume",
+    "coefficients": [
+      {
+        "item": "foundation_footing_rc",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "structural",
+    "category": "foundation",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_STRUCT_FOUNDATION",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "structural",
+    "abnt_norms_applicable": [
+      "NBR 6122",
+      "NBR 6118"
+    ],
+    "canonical_family_type": "foundation_footing_rc"
+  },
+  "outlet_generic": {
+    "family_type": "outlet_generic",
+    "human_label": "Tomada 10A standard base Aurion (alias)",
+    "sinapi_code": "CUSTOM_ELEC_OUTLET",
+    "composition_code": "ELEC-OUTL-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "electrical_outlet_standard",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "electrical",
+    "category": "outlet",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_ELEC_OUTLET",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "electrical",
+    "abnt_norms_applicable": [
+      "NBR 5410",
+      "NBR 9050"
+    ],
+    "canonical_family_type": "electrical_outlet_standard"
+  },
+  "panel_generic": {
+    "family_type": "panel_generic",
+    "human_label": "Quadro de distribuicao pequeno base Aurion (alias)",
+    "sinapi_code": "CUSTOM_ELEC_PANEL",
+    "composition_code": "ELEC-PANE-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "electrical_panel_board_small",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "electrical",
+    "category": "panel",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_ELEC_PANEL",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "electrical",
+    "abnt_norms_applicable": [
+      "NBR 5410",
+      "NBR IEC 61439"
+    ],
+    "canonical_family_type": "electrical_panel_board_small"
+  },
+  "conduit_generic": {
+    "family_type": "conduit_generic",
+    "human_label": "Eletroduto PVC 25 mm base Aurion (alias)",
+    "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+    "composition_code": "ELEC-COND-001",
+    "unit": "m",
+    "quantity_method": "length",
+    "coefficients": [
+      {
+        "item": "electrical_conduit_pvc_25mm",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "electrical",
+    "category": "conduit",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_ELEC_CONDUIT",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "electrical",
+    "abnt_norms_applicable": [
+      "NBR 5410"
+    ],
+    "canonical_family_type": "electrical_conduit_pvc_25mm"
+  },
+  "light_generic": {
+    "family_type": "light_generic",
+    "human_label": "Painel LED base Aurion (alias)",
+    "sinapi_code": "CUSTOM_ELEC_LIGHT",
+    "composition_code": "ELEC-LIGH-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "electrical_light_led_panel",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "electrical",
+    "category": "light",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_ELEC_LIGHT",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "electrical",
+    "abnt_norms_applicable": [
+      "NBR 5413",
+      "NBR 5410"
+    ],
+    "canonical_family_type": "electrical_light_led_panel"
+  },
+  "pipe_generic": {
+    "family_type": "pipe_generic",
+    "human_label": "Tubo PVC agua fria 25 mm base Aurion (alias)",
+    "sinapi_code": "CUSTOM_HYD_PIPE",
+    "composition_code": "HYDR-PIPE-001",
+    "unit": "m",
+    "quantity_method": "length",
+    "coefficients": [
+      {
+        "item": "hydraulic_pipe_pvc_25mm",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "hydraulic",
+    "category": "pipe",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_HYD_PIPE",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "hydraulic",
+    "abnt_norms_applicable": [
+      "NBR 5626"
+    ],
+    "canonical_family_type": "hydraulic_pipe_pvc_25mm"
+  },
+  "fitting_generic": {
+    "family_type": "fitting_generic",
+    "human_label": "Joelho 90 graus base Aurion (alias)",
+    "sinapi_code": "CUSTOM_HYD_FITTING",
+    "composition_code": "HYDR-FITT-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "hydraulic_fitting_elbow_90",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "hydraulic",
+    "category": "fitting",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_HYD_FITTING",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "hydraulic",
+    "abnt_norms_applicable": [
+      "NBR 5626",
+      "NBR 8160"
+    ],
+    "canonical_family_type": "hydraulic_fitting_elbow_90"
+  },
+  "sanitary_generic": {
+    "family_type": "sanitary_generic",
+    "human_label": "Bacia sanitaria base Aurion (alias)",
+    "sinapi_code": "CUSTOM_HYD_FIXTURE",
+    "composition_code": "HYDR-SANI-003",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "hydraulic_fixture_toilet",
+        "coef": 1.12
+      }
+    ],
+    "discipline": "hydraulic",
+    "category": "sanitary",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_HYD_FIXTURE",
+      "modifier": 1.12,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "hydraulic",
+    "abnt_norms_applicable": [
+      "NBR 9050",
+      "NBR 8160"
+    ],
+    "canonical_family_type": "hydraulic_fixture_toilet"
+  },
+  "pump_generic": {
+    "family_type": "pump_generic",
+    "human_label": "Bomba pressurizadora base Aurion (alias)",
+    "sinapi_code": "CUSTOM_HYD_PUMP",
+    "composition_code": "HYDR-PUMP-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "hydraulic_pump_booster",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "hydraulic",
+    "category": "pump",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_HYD_PUMP",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "hydraulic",
+    "abnt_norms_applicable": [
+      "NBR 5626"
+    ],
+    "canonical_family_type": "hydraulic_pump_booster"
+  },
+  "reservoir_generic": {
+    "family_type": "reservoir_generic",
+    "human_label": "Reservatorio superior polietileno (alias)",
+    "sinapi_code": "CUSTOM_HYD_RESERVOIR",
+    "composition_code": "HYDR-RESE-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "hydraulic_reservoir_upper_polyethylene",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "hydraulic",
+    "category": "reservoir",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_HYD_RESERVOIR",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "hydraulic",
+    "abnt_norms_applicable": [
+      "NBR 5626"
+    ],
+    "canonical_family_type": "hydraulic_reservoir_upper_polyethylene"
+  },
+  "furniture_generic": {
+    "family_type": "furniture_generic",
+    "human_label": "Estacao de trabalho base Aurion (alias)",
+    "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+    "composition_code": "INTE-FURN-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "furniture_workstation",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "interior",
+    "category": "furniture",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_INTERIOR_JOINERY",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "interior",
+    "abnt_norms_applicable": [
+      "NBR 15575",
+      "NBR 9050"
+    ],
+    "canonical_family_type": "furniture_workstation"
+  },
+  "cabinetry_generic": {
+    "family_type": "cabinetry_generic",
+    "human_label": "Armario inferior de cozinha (alias)",
+    "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+    "composition_code": "INTE-CABI-001",
+    "unit": "m",
+    "quantity_method": "length",
+    "coefficients": [
+      {
+        "item": "cabinetry_kitchen_lower",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "interior",
+    "category": "cabinetry",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_INTERIOR_JOINERY",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "interior",
+    "abnt_norms_applicable": [
+      "NBR 15575",
+      "NBR 9050"
+    ],
+    "canonical_family_type": "cabinetry_kitchen_lower"
+  },
+  "vegetation_generic": {
+    "family_type": "vegetation_generic",
+    "human_label": "Arvore nativa medio porte base Aurion (alias)",
+    "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+    "composition_code": "FLOR-VEGE-001",
+    "unit": "un",
+    "quantity_method": "count",
+    "coefficients": [
+      {
+        "item": "tree_native_medium",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "flora",
+    "category": "vegetation",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_LANDSCAPE_ITEM",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "landscape",
+    "abnt_norms_applicable": [
+      "NBR 9050"
+    ],
+    "canonical_family_type": "tree_native_medium"
+  },
+  "pool_generic": {
+    "family_type": "pool_generic",
+    "human_label": "Piscina em concreto com skimmer (alias)",
+    "sinapi_code": "CUSTOM_POOL_WATERPROOFING",
+    "composition_code": "NAIA-POOL-001",
+    "unit": "m2",
+    "quantity_method": "area",
+    "coefficients": [
+      {
+        "item": "pool_skimmer_concrete",
+        "coef": 1.0
+      }
+    ],
+    "discipline": "naiade",
+    "category": "pool",
+    "fallback_price_logic": {
+      "strategy": "grouped_pricebook_modifier",
+      "base_code": "CUSTOM_POOL_WATERPROOFING",
+      "modifier": 1.0,
+      "reason": "market_grade_safe_mode_binding"
+    },
+    "region_month_applicability": {
+      "uf": "BR",
+      "reference_month": "sample",
+      "source": "aurion.safe_mode.market_grade"
+    },
+    "market_group": "water",
+    "abnt_norms_applicable": [
+      "NBR 10339",
+      "NBR 9575"
+    ],
+    "canonical_family_type": "pool_skimmer_concrete"
+  }
+}

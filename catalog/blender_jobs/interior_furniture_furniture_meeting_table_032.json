@@ -1,0 +1,15 @@
+{
+  "asset_id": "interior_furniture_furniture_meeting_table_032",
+  "discipline": "interior",
+  "category": "furniture",
+  "profiles": {
+    "proxy": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_032/interior_furniture_furniture_meeting_table_032_proxy.glb",
+    "full": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_032/interior_furniture_furniture_meeting_table_032_full.glb",
+    "hero": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_032/interior_furniture_furniture_meeting_table_032_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_032/interior_furniture_furniture_meeting_table_032_preview.png",
+  "technical_spec_path": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_032/interior_furniture_furniture_meeting_table_032_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "chair_office_basic",
+  "generated_at": "2026-03-20T13:06:47.354164+00:00"
+}

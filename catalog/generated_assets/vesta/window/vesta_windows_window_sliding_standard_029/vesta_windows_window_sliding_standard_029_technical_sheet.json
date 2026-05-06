@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "vesta_windows_window_sliding_standard_029",
+  "asset_id": "vesta_windows_window_sliding_standard_029",
+  "display_name": "Vesta Windows Window Sliding Standard 029",
+  "technical_name": "Janela de correr standard base Aurion",
+  "discipline": "vesta",
+  "category": "window",
+  "family_id": "window_sliding_standard",
+  "ifc_class": "IfcWindow",
+  "sinapi_code": "SINAPI_004",
+  "dimensions": {
+    "width": 1.2,
+    "height": 1.2,
+    "depth": 0.12
+  },
+  "dimensions_m": {
+    "width": 1.2,
+    "height": 1.2,
+    "depth": 0.12
+  },
+  "performance_fields": {
+    "acoustic_rating": "Rw 28 dB",
+    "thermal_hint": "esquadria 1.20x1.20m"
+  },
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_sliding_standard_029/vesta_windows_window_sliding_standard_029_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_sliding_standard_029/vesta_windows_window_sliding_standard_029_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_sliding_standard_029/vesta_windows_window_sliding_standard_029_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_sliding_standard_029/vesta_windows_window_sliding_standard_029_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:05:59.225504+00:00"
+}

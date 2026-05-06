@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_rainwater_collecting_line",
+  "human_label": "Coletor horizontal pluvial",
+  "discipline": "hydraulic",
+  "category": "rainwater_pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-RAIN-004",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10844"
+  ],
+  "rules_applicable": [
+    "rainfall-capacity",
+    "drainage-check"
+  ]
+}

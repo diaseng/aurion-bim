@@ -1,0 +1,15 @@
+{
+  "family_type": "electrical_spda_captor",
+  "human_label": "Captor SPDA",
+  "discipline": "electrical",
+  "category": "spda",
+  "sinapi_code": "CUSTOM_ELEC_SPDA",
+  "composition_code": "ELEC-SPDA-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5419"
+  ],
+  "rules_applicable": []
+}

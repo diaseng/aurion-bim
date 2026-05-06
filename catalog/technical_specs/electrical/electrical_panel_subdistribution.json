@@ -1,0 +1,19 @@
+{
+  "family_type": "electrical_panel_subdistribution",
+  "human_label": "Quadro de subdistribuicao",
+  "discipline": "electrical",
+  "category": "panel",
+  "sinapi_code": "CUSTOM_ELEC_PANEL",
+  "composition_code": "ELEC-PANE-006",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR IEC 61439"
+  ],
+  "rules_applicable": [
+    "panel-sizing",
+    "breaker-suggestion"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "vesta_slabs_slab_concrete_12cm_055",
+  "asset_id": "vesta_slabs_slab_concrete_12cm_055",
+  "display_name": "Vesta Slabs Slab Concrete 12Cm 055",
+  "technical_name": "Laje macica 12 cm base Aurion",
+  "discipline": "vesta",
+  "category": "slab",
+  "family_id": "slab_concrete_12cm",
+  "ifc_class": "IfcSlab",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 4.6,
+    "depth": 4.6,
+    "thickness": 0.138
+  },
+  "dimensions_m": {
+    "width": 4.6,
+    "depth": 4.6,
+    "height": 0.138
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_concrete_12cm_055/vesta_slabs_slab_concrete_12cm_055_proxy.glb",
+    "full": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_concrete_12cm_055/vesta_slabs_slab_concrete_12cm_055_full.glb",
+    "hero": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_concrete_12cm_055/vesta_slabs_slab_concrete_12cm_055_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_concrete_12cm_055/vesta_slabs_slab_concrete_12cm_055_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:06.370890+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_024",
+  "asset_id": "hydraulic_fittings_hydraulic_fitting_tee_024",
+  "display_name": "Hydraulic Fittings Hydraulic Fitting Tee 024",
+  "technical_name": "Te hidraulico base Aurion",
+  "discipline": "hydraulic",
+  "category": "fitting",
+  "family_id": "hydraulic_fitting_tee",
+  "ifc_class": "IfcPipeFitting",
+  "sinapi_code": "CUSTOM_HYD_FITTING",
+  "dimensions": {
+    "width": 0.085,
+    "height": 0.085,
+    "depth": 0.085
+  },
+  "dimensions_m": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.085
+  },
+  "performance_fields": {
+    "pressure_class": "PN 12.5",
+    "thermal_hint": "rede predial"
+  },
+  "rules_applicable": [
+    "network-junction",
+    "pressure-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5626",
+    "NBR 8160"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_tee_024/hydraulic_fittings_hydraulic_fitting_tee_024_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_tee_024/hydraulic_fittings_hydraulic_fitting_tee_024_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_tee_024/hydraulic_fittings_hydraulic_fitting_tee_024_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_tee_024/hydraulic_fittings_hydraulic_fitting_tee_024_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:41.391442+00:00"
+}

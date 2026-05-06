@@ -1,0 +1,15 @@
+{
+  "asset_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_002",
+  "discipline": "hydraulic",
+  "category": "fitting",
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_elbow_90_002/hydraulic_fittings_hydraulic_fitting_elbow_90_002_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_elbow_90_002/hydraulic_fittings_hydraulic_fitting_elbow_90_002_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_elbow_90_002/hydraulic_fittings_hydraulic_fitting_elbow_90_002_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_elbow_90_002/hydraulic_fittings_hydraulic_fitting_elbow_90_002_preview.png",
+  "technical_spec_path": "catalog/generated_assets/hydraulic/fitting/hydraulic_fittings_hydraulic_fitting_elbow_90_002/hydraulic_fittings_hydraulic_fitting_elbow_90_002_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:40.573157+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "family_type": "window_technical_vent",
+  "human_label": "Janela tecnica de ventilacao",
+  "discipline": "vesta",
+  "category": "window",
+  "sinapi_code": "SINAPI_004",
+  "composition_code": "VEST-WIND-009",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ]
+}

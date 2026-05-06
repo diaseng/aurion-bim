@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "W_SMOKE_001",
+      "level_id": "L1",
+      "x1": 0.0,
+      "y1": 0.0,
+      "x2": 4.0,
+      "y2": 0.0,
+      "height_m": 2.8,
+      "thickness_m": 0.15,
+      "material": "Concrete Block",
+      "sinapi_code": ""
+    }
+  ]
+}

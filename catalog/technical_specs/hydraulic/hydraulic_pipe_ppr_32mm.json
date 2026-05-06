@@ -1,0 +1,21 @@
+{
+  "family_type": "hydraulic_pipe_ppr_32mm",
+  "human_label": "Tubo PPR agua fria 32 mm base Aurion",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-PIPE-002",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {
+    "diameter": 0.027,
+    "depth": 3.27
+  },
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "pressure-check",
+    "continuity-check"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_valve_pressure_reducer",
+  "human_label": "Valvula redutora de pressao",
+  "discipline": "hydraulic",
+  "category": "valve",
+  "sinapi_code": "CUSTOM_HYD_VALVE",
+  "composition_code": "HYDR-VALV-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "maintenance-access",
+    "network-control"
+  ]
+}

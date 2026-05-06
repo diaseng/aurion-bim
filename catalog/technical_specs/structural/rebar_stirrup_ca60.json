@@ -1,0 +1,16 @@
+{
+  "family_type": "rebar_stirrup_ca60",
+  "human_label": "Estribo CA60",
+  "discipline": "structural",
+  "category": "rebar",
+  "sinapi_code": "CUSTOM_STRUCT_REBAR",
+  "composition_code": "STRU-REBA-002",
+  "unit": "kg",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 7480",
+    "NBR 6118"
+  ],
+  "rules_applicable": []
+}

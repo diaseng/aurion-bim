@@ -1,0 +1,15 @@
+{
+  "family_type": "excavation_shoring_support",
+  "human_label": "Escoramento para escavacao",
+  "discipline": "structural",
+  "category": "excavation",
+  "sinapi_code": "CUSTOM_TERRAIN_INFRA",
+  "composition_code": "STRU-EXCA-004",
+  "unit": "m3",
+  "quantity_method": "volume",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 12266"
+  ],
+  "rules_applicable": []
+}

@@ -1,0 +1,22 @@
+{
+  "material_id": "wood_joinery_oak",
+  "label": "Madeira Oak",
+  "finish": "satin",
+  "base_color": "#b8834f",
+  "accent_color": "#8d6438",
+  "discipline_applicability": [
+    "interior",
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 7190"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/wood_joinery_oak/albedo.png",
+    "normal": "catalog/texture_sets/wood_joinery_oak/normal.png",
+    "roughness": "catalog/texture_sets/wood_joinery_oak/roughness.png",
+    "ao": "catalog/texture_sets/wood_joinery_oak/ao.png",
+    "preview": "catalog/texture_sets/wood_joinery_oak/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.277562+00:00"
+}

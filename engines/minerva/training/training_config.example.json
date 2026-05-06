@@ -1,0 +1,16 @@
+{
+  "schema": "aurion.minerva.training@1",
+  "notes": "Exemplo. Use LoRA/QLoRA + RAG modular. Export para ONNX/OpenVINO quando aplicável.",
+  "stack": [
+    "pytorch",
+    "transformers",
+    "peft",
+    "openvino",
+    "ipex"
+  ],
+  "data": {
+    "datasets": [],
+    "sinapi_snapshots": [],
+    "bim_specs": []
+  }
+}

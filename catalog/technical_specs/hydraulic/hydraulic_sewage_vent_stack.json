@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_sewage_vent_stack",
+  "human_label": "Coluna de ventilacao sanitaria",
+  "discipline": "hydraulic",
+  "category": "sewage_pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-SEWA-005",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "slope-check",
+    "continuity-check"
+  ]
+}

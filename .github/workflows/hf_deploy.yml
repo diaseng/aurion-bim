@@ -1,0 +1,38 @@
+name: Hugging Face Deploy
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  package-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      AURION_HF_REPO_ID: ${{ vars.AURION_HF_REPO_ID }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Package HF demo
+        run: scripts/ci/package_hf.sh
+
+      - name: Publish HF demo
+        if: ${{ env.HF_TOKEN != '' && env.AURION_HF_REPO_ID != '' }}
+        run: scripts/deploy/publish_hf.sh
+
+      - name: Upload HF package artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hf-demo-dist
+          path: |
+            deploy/hf_space_publish/dist
+            deploy/hf_demo/dist
+          if-no-files-found: ignore

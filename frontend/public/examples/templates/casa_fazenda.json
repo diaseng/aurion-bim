@@ -1,0 +1,56 @@
+{
+  "seed_id": "tpl_casa_fazenda_seed",
+  "template_id": "casa_fazenda",
+  "label": "Casa de fazenda",
+  "source_type": "template_payload",
+  "source_path": "examples/templates/casa_fazenda.json",
+  "created_at": "2026-03-23T18:45:00Z",
+  "project": { "id": "tpl_casa_fazenda", "name": "Casa de fazenda", "use_type": "residential", "domain": "architecture" },
+  "levels": [
+    { "id": "L1", "name": "Terreo", "elevation_m": 0.0 },
+    { "id": "L2", "name": "Cobertura", "elevation_m": 3.6 }
+  ],
+  "grids": [
+    { "id": "A", "axis": "X", "x1": 0.0, "y1": -2.0, "x2": 0.0, "y2": 16.0, "label": "A" },
+    { "id": "B", "axis": "X", "x1": 14.0, "y1": -2.0, "x2": 14.0, "y2": 16.0, "label": "B" },
+    { "id": "1", "axis": "Y", "x1": -2.0, "y1": 0.0, "x2": 16.0, "y2": 0.0, "label": "1" },
+    { "id": "2", "axis": "Y", "x1": -2.0, "y1": 14.0, "x2": 16.0, "y2": 14.0, "label": "2" }
+  ],
+  "walls": [
+    { "id": "W1", "level_id": "L1", "x1": 0.0, "y1": 0.0, "x2": 14.0, "y2": 0.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Clay Brick" },
+    { "id": "W2", "level_id": "L1", "x1": 14.0, "y1": 0.0, "x2": 14.0, "y2": 14.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Clay Brick" },
+    { "id": "W3", "level_id": "L1", "x1": 14.0, "y1": 14.0, "x2": 0.0, "y2": 14.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Clay Brick" },
+    { "id": "W4", "level_id": "L1", "x1": 0.0, "y1": 14.0, "x2": 0.0, "y2": 0.0, "height_m": 3.1, "thickness_m": 0.18, "material": "Clay Brick" }
+  ],
+  "doors": [
+    { "id": "D1", "level_id": "L1", "wall_id": "W1", "offset_m": 5.8, "width_m": 1.6, "height_m": 2.4, "material": "Wood" }
+  ],
+  "windows": [
+    { "id": "WIN1", "level_id": "L1", "wall_id": "W2", "offset_m": 4.0, "sill_m": 1.0, "width_m": 1.6, "height_m": 1.2, "material": "Wood" },
+    { "id": "WIN2", "level_id": "L1", "wall_id": "W4", "offset_m": 4.0, "sill_m": 1.0, "width_m": 1.6, "height_m": 1.2, "material": "Wood" }
+  ],
+  "slabs": [
+    { "id": "SLAB1", "level_id": "L1", "polygon": [[0.0, 0.0], [14.0, 0.0], [14.0, 14.0], [0.0, 14.0]], "thickness_m": 0.14, "material": "Concrete" }
+  ],
+  "roofs": [
+    { "id": "ROOF1", "level_id": "L2", "footprint": [[-1.2, -0.8], [15.2, -0.8], [15.2, 14.8], [-1.2, 14.8]], "height_m": 2.1, "thickness_m": 0.12, "material": "Ceramic Tile" }
+  ],
+  "rooms": [
+    { "id": "ROOM1", "level_id": "L1", "name": "Salao principal", "polygon": [[0.8, 0.8], [13.2, 0.8], [13.2, 13.2], [0.8, 13.2]], "height_m": 2.9 }
+  ],
+  "zones": [
+    { "id": "ZONE_QUINTAL", "name": "Quintal produtivo", "module": "flora", "role": "park_preset" },
+    { "id": "ZONE_ACESSO", "name": "Acesso rural", "module": "topos", "role": "hardscape_zone" }
+  ],
+  "catalog_placements": [
+    { "asset_id": "template-kitchen-complete-br", "discipline": "lares", "category": "template", "quantity": 1 }
+  ],
+  "cost_seed": { "uf": "GO", "month": "2026-03", "target_budget_brl": 448000 },
+  "orientation_seed": { "north_deg": 18, "facade_axis": "southeast", "site_type": "farmstead" },
+  "module_handoffs": [
+    { "module": "vesta", "status": "ready" },
+    { "module": "flora", "status": "ready" },
+    { "module": "topos", "status": "ready" }
+  ],
+  "preview_metrics": { "gross_area_m2": 196.0, "outdoor_area_m2": 320.0, "levels": 2 }
+}

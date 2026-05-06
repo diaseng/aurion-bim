@@ -1,0 +1,966 @@
+{
+  "generated_at": "2026-03-20T11:09:40.712787Z",
+  "count": 30,
+  "items": [
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_001",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_002",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_003",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_004",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_005",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_006",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_007",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_008",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_009",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_010",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_011",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_012",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_013",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_014",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_015",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_016",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_017",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_018",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_019",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_020",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_021",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_022",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_023",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_024",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 0.636,
+        "height": 0.827
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_025",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 0.654,
+        "height": 0.85
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_026",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 0.672,
+        "height": 0.874
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_modular_shelf_027",
+      "family_id": "furniture_modular_shelf",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 0.69,
+        "height": 0.897
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_3",
+        "label": "Furniture Modular Shelf",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_meeting_table_028",
+      "family_id": "furniture_meeting_table",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 0.708,
+        "height": 0.92
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_4",
+        "label": "Furniture Meeting Table",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_workstation_029",
+      "family_id": "furniture_workstation",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 0.6,
+        "height": 0.78
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_1",
+        "label": "Furniture Workstation",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "interior_bathrooms_furniture_compact_sofa_030",
+      "family_id": "furniture_compact_sofa",
+      "discipline": "interior",
+      "category": "furniture",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 0.618,
+        "height": 0.803
+      },
+      "material_profile": {
+        "material_id": "interior_furniture_2",
+        "label": "Furniture Compact Sofa",
+        "category": "interior",
+        "palette": [
+          "#C8B6A6",
+          "#6D4C41",
+          "#F7F2EE"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

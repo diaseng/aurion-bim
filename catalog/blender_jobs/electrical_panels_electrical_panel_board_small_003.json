@@ -1,0 +1,16 @@
+{
+  "asset_id": "electrical_panels_electrical_panel_board_small_003",
+  "discipline": "electrical",
+  "category": "panel",
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_003/electrical_panels_electrical_panel_board_small_003_proxy.glb",
+    "full": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_003/electrical_panels_electrical_panel_board_small_003_full.glb",
+    "hero": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_003/electrical_panels_electrical_panel_board_small_003_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_003/electrical_panels_electrical_panel_board_small_003_preview.png",
+  "technical_spec_path": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_board_small_003/electrical_panels_electrical_panel_board_small_003_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "panel",
+  "generated_at": "2026-03-20T14:29:05.506776+00:00"
+}

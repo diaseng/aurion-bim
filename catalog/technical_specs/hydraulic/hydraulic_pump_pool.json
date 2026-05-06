@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_pump_pool",
+  "human_label": "Bomba de piscina",
+  "discipline": "hydraulic",
+  "category": "pump",
+  "sinapi_code": "CUSTOM_HYD_PUMP",
+  "composition_code": "HYDR-PUMP-004",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "hydraulic-summary",
+    "equipment-sizing"
+  ]
+}

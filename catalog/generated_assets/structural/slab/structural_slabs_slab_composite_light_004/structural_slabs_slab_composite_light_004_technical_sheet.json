@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_slabs_slab_composite_light_004",
+  "asset_id": "structural_slabs_slab_composite_light_004",
+  "display_name": "Structural Slabs Slab Composite Light 004",
+  "technical_name": "Laje mista leve base Aurion",
+  "discipline": "structural",
+  "category": "slab",
+  "family_id": "slab_composite_light",
+  "ifc_class": "IfcSlab",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 4.36,
+    "depth": 4.36,
+    "thickness": 0.131
+  },
+  "dimensions_m": {
+    "width": 4.36,
+    "depth": 4.36,
+    "height": 0.131
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/slab/structural_slabs_slab_composite_light_004/structural_slabs_slab_composite_light_004_proxy.glb",
+    "full": "catalog/generated_assets/structural/slab/structural_slabs_slab_composite_light_004/structural_slabs_slab_composite_light_004_full.glb",
+    "hero": "catalog/generated_assets/structural/slab/structural_slabs_slab_composite_light_004/structural_slabs_slab_composite_light_004_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/slab/structural_slabs_slab_composite_light_004/structural_slabs_slab_composite_light_004_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:26.035995+00:00"
+}

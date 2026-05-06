@@ -1,0 +1,39 @@
+{
+  "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_039",
+  "asset_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_039",
+  "display_name": "Hydraulic Pipes Hydraulic Pipe Pvc 25Mm 039",
+  "technical_name": "Tubo PVC agua fria 25 mm base Aurion",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "family_id": "hydraulic_pipe_pvc_25mm",
+  "ifc_class": "IfcPipeSegment",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "dimensions": {
+    "diameter": 0.027,
+    "depth": 3.27
+  },
+  "dimensions_m": {
+    "length": 3.27,
+    "width": 0.027,
+    "height": 0.027
+  },
+  "performance_fields": {
+    "pressure_class": "PN 12.5",
+    "thermal_hint": "rede predial"
+  },
+  "rules_applicable": [
+    "continuity-check",
+    "pressure-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039/hydraulic_pipes_hydraulic_pipe_pvc_25mm_039_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:40.474727+00:00"
+}

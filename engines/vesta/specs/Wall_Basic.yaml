@@ -1,0 +1,13 @@
+family_type: wall
+sinapi_code: null
+params:
+  length: 3.00
+  height: 2.70
+  thickness: 0.15
+ui:
+  group: "Paredes"
+  display_name: "Parede - Básica"
+  fields:
+    - {key: length, label: "Comprimento (m)", type: number, min: 0.50, max: 30.0, step: 0.10}
+    - {key: height, label: "Altura (m)", type: number, min: 2.00, max: 6.00, step: 0.05}
+    - {key: thickness, label: "Espessura (m)", type: number, min: 0.08, max: 0.40, step: 0.01}

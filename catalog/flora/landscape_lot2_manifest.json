@@ -1,0 +1,143 @@
+{
+  "batch_id": "landscape_lot2",
+  "generated_at": "2026-03-23T15:10:00Z",
+  "notes": "Lote 2 preparado para expansao segura do catalogo paisagistico brasileiro sem quebrar o piloto atual.",
+  "items": [
+    {
+      "asset_id": "lot2_tree_jacaranda_urban",
+      "label": "Jacaranda urbano",
+      "category": "vegetation",
+      "asset_type": "tree",
+      "dimensions": { "width": 4.5, "depth": 4.5, "height": 8.0 },
+      "categoria": "vegetation",
+      "maintenance_hint": "poda_anual",
+      "outdoor_tags": ["arvore_urbana", "floracao", "sombra"],
+      "biome": "mata_atlantica",
+      "porte": "medio"
+    },
+    {
+      "asset_id": "lot2_tree_pau_brasil_feature",
+      "label": "Pau-brasil ornamental",
+      "category": "vegetation",
+      "asset_type": "tree",
+      "dimensions": { "width": 3.8, "depth": 3.8, "height": 7.5 },
+      "categoria": "vegetation",
+      "maintenance_hint": "poda_formacao",
+      "outdoor_tags": ["arvore_ornamental", "bioma_brasileiro"],
+      "biome": "mata_atlantica",
+      "porte": "medio"
+    },
+    {
+      "asset_id": "lot2_shrub_clusia_mass",
+      "label": "Macico de clusia",
+      "category": "vegetation",
+      "asset_type": "shrub",
+      "dimensions": { "width": 1.6, "depth": 1.6, "height": 1.1 },
+      "categoria": "vegetation",
+      "maintenance_hint": "poda_bimestral",
+      "outdoor_tags": ["arbusto", "massivo", "cercamento_verde"],
+      "biome": "litoraneo",
+      "porte": "baixo"
+    },
+    {
+      "asset_id": "lot2_groundcover_grama_batatais",
+      "label": "Grama batatais",
+      "category": "vegetation",
+      "asset_type": "grass",
+      "dimensions": { "width": 2.4, "depth": 2.4, "height": 0.08 },
+      "categoria": "vegetation",
+      "maintenance_hint": "corte_mensal",
+      "outdoor_tags": ["gramado", "rustico", "pisavel"],
+      "biome": "cerrado",
+      "porte": "forracao"
+    },
+    {
+      "asset_id": "lot2_urban_bin_selective",
+      "label": "Lixeira seletiva outdoor",
+      "category": "street_furniture",
+      "asset_type": "street_furniture",
+      "dimensions": { "width": 1.2, "depth": 0.6, "height": 1.2 },
+      "categoria": "mobiliario_urbano",
+      "maintenance_hint": "limpeza_semanal",
+      "outdoor_tags": ["lixeira", "mobiliario_urbano", "praca"],
+      "porte": "medio"
+    },
+    {
+      "asset_id": "lot2_pergola_tensioned_plaza",
+      "label": "Pergolado tenso de praca",
+      "category": "landscape_element",
+      "asset_type": "pergola",
+      "dimensions": { "width": 5.8, "depth": 3.8, "height": 3.0 },
+      "categoria": "pergolado",
+      "maintenance_hint": "inspecao_semestral",
+      "outdoor_tags": ["pergolado", "sombra", "praca"],
+      "porte": "grande"
+    },
+    {
+      "asset_id": "lot2_kiosk_food_park",
+      "label": "Quiosque leve de parque",
+      "category": "landscape_element",
+      "asset_type": "kiosk",
+      "dimensions": { "width": 4.0, "depth": 3.2, "height": 3.4 },
+      "categoria": "quiosque",
+      "maintenance_hint": "revisao_mensal",
+      "outdoor_tags": ["quiosque", "apoio", "parque"],
+      "porte": "grande"
+    },
+    {
+      "asset_id": "lot2_playground_swingset_family",
+      "label": "Playground com balanco",
+      "category": "landscape_element",
+      "asset_type": "playground",
+      "dimensions": { "width": 4.2, "depth": 2.2, "height": 2.6 },
+      "categoria": "playground",
+      "maintenance_hint": "inspecao_semanal",
+      "outdoor_tags": ["playground", "infantil", "familia"],
+      "porte": "medio"
+    },
+    {
+      "asset_id": "lot2_signage_interpretive_park",
+      "label": "Sinalizacao interpretativa de parque",
+      "category": "street_furniture",
+      "asset_type": "sign",
+      "dimensions": { "width": 1.1, "depth": 0.25, "height": 1.7 },
+      "categoria": "sinalizacao",
+      "maintenance_hint": "limpeza_mensal",
+      "outdoor_tags": ["sinalizacao", "educacao", "parque"],
+      "porte": "medio"
+    },
+    {
+      "asset_id": "lot2_streetlight_quadra_dual",
+      "label": "Poste duplo para quadra",
+      "category": "street_furniture",
+      "asset_type": "streetlight",
+      "dimensions": { "width": 0.4, "depth": 0.4, "height": 8.0 },
+      "categoria": "iluminacao_externa",
+      "maintenance_hint": "revisao_trimestral",
+      "outdoor_tags": ["iluminacao", "quadra", "seguranca"],
+      "porte": "alto"
+    },
+    {
+      "asset_id": "lot2_pool_edge_natural_stone",
+      "label": "Borda de piscina em pedra natural",
+      "category": "water_feature",
+      "asset_type": "pool_edge",
+      "dimensions": { "width": 2.0, "depth": 0.6, "height": 0.12 },
+      "categoria": "borda_piscina",
+      "maintenance_hint": "limpeza_quinzenal",
+      "outdoor_tags": ["naiade", "borda_piscina", "pedra"],
+      "porte": "baixo"
+    },
+    {
+      "asset_id": "lot2_bleacher_field_modular",
+      "label": "Arquibancada modular de campo",
+      "category": "outdoor_asset",
+      "asset_type": "bleacher",
+      "dimensions": { "width": 6.0, "depth": 2.6, "height": 2.4 },
+      "categoria": "arquibancada",
+      "maintenance_hint": "inspecao_bimestral",
+      "outdoor_tags": ["stadium", "arquibancada", "campo"],
+      "porte": "grande"
+    }
+  ]
+}

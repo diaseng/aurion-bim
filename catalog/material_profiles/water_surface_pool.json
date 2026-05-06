@@ -1,0 +1,22 @@
+{
+  "material_id": "water_surface_pool",
+  "label": "Agua",
+  "finish": "gloss",
+  "base_color": "#4aa5d2",
+  "accent_color": "#1f6e91",
+  "discipline_applicability": [
+    "naiade",
+    "topos"
+  ],
+  "abnt_hints": [
+    "impermeabilizacao"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/water_surface_pool/albedo.png",
+    "normal": "catalog/texture_sets/water_surface_pool/normal.png",
+    "roughness": "catalog/texture_sets/water_surface_pool/roughness.png",
+    "ao": "catalog/texture_sets/water_surface_pool/ao.png",
+    "preview": "catalog/texture_sets/water_surface_pool/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.513165+00:00"
+}

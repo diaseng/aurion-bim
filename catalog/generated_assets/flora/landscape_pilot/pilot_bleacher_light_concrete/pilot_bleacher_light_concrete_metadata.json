@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_bleacher_light_concrete",
+  "label": "Arquibancada leve",
+  "category": "landscape_element",
+  "asset_type": "bleacher",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_preview.png",
+  "metadata_comercial": {
+    "categoria": "arquibancada",
+    "maintenance_hint": "inspecao_estrutural",
+    "outdoor_tags": [
+      "arquibancada",
+      "apoio_esportivo",
+      "stadium"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:15:12.689591+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "family_type": "excavation_trench_drainage",
+  "human_label": "Vala para drenagem",
+  "discipline": "structural",
+  "category": "excavation",
+  "sinapi_code": "CUSTOM_TERRAIN_INFRA",
+  "composition_code": "STRU-EXCA-003",
+  "unit": "m3",
+  "quantity_method": "volume",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 12266"
+  ],
+  "rules_applicable": []
+}

@@ -1,0 +1,3046 @@
+{
+  "generated_at": "2026-03-20T11:09:40.617478Z",
+  "count": 40,
+  "items": [
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_001",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_001",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 001",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_002",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_002",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 002",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_003",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_003",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 003",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_004",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_004",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 004",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_005",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_005",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 005",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_006",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_006",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 006",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_007",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_007",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 007",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_008",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_008",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 008",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_009",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_009",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 009",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_010",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_010",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 010",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_011",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_011",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 011",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_012",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_012",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 012",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_013",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_013",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 013",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_014",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_014",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 014",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_015",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_015",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 015",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_016",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_016",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 016",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_017",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_017",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 017",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_018",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_018",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 018",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_019",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_019",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 019",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_020",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_020",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 020",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_021",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_021",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 021",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_022",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_022",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 022",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_023",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_023",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 023",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_024",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_024",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 024",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_025",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_025",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 025",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 025 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_026",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_026",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 026",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 026 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_027",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_027",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 027",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 027 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_028",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_028",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 028",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 028 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_029",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_029",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 029",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 029 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_030",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_030",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 030",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 030 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_031",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_031",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 031",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 031 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_032",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_032",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 032",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 032 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_033",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_033",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 033",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 033 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_034",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_034",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 034",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 034 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.45,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_035",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_035",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 035",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 035 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.54,
+          "width": 0.029,
+          "height": 0.029
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_036",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_036",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 036",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 036 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.0,
+          "width": 0.025,
+          "height": 0.025
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_037",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_037",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 037",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 037 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_1",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.09,
+          "width": 0.026,
+          "height": 0.026
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_038",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_038",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 038",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 038 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_2",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.18,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_039",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_039",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 039",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_25mm | variant 039 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_25mm",
+      "family_type": "electrical_conduit_pvc_25mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_25mm",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_25mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_3",
+        "label": "Electrical Conduit Pvc 25Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.27,
+          "width": 0.027,
+          "height": 0.027
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_32mm_040",
+      "asset_id": "electrical_conduits_electrical_conduit_pvc_32mm_040",
+      "display_name": "Electrical Conduits Electrical Conduit Pvc 32Mm 040",
+      "description": "Electrical | conduits | family electrical_conduit_pvc_32mm | variant 040 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "conduit",
+      "family_id": "electrical_conduit_pvc_32mm",
+      "family_type": "electrical_conduit_pvc_32mm",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "conduits",
+        "electrical",
+        "conduit",
+        "electrical_conduit_pvc_32mm",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcCableCarrierSegment",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_CONDUIT",
+        "unit": "m",
+        "quantity_method": "length",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "eletroduto_pvc_32mm",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_conduit_4",
+        "label": "Electrical Conduit Pvc 32Mm",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "matte"
+      },
+      "geometry_ref": {
+        "type": "conduit",
+        "proxy_type": "conduit",
+        "dimensions_m": {
+          "length": 3.36,
+          "width": 0.028,
+          "height": 0.028
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

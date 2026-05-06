@@ -1,0 +1,22 @@
+{
+  "material_id": "drywall_panel_standard",
+  "label": "Drywall Standard",
+  "finish": "matte",
+  "base_color": "#e8e4dc",
+  "accent_color": "#d4cec4",
+  "discipline_applicability": [
+    "vesta",
+    "interior"
+  ],
+  "abnt_hints": [
+    "NBR 15758"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/drywall_panel_standard/albedo.png",
+    "normal": "catalog/texture_sets/drywall_panel_standard/normal.png",
+    "roughness": "catalog/texture_sets/drywall_panel_standard/roughness.png",
+    "ao": "catalog/texture_sets/drywall_panel_standard/ao.png",
+    "preview": "catalog/texture_sets/drywall_panel_standard/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.250988+00:00"
+}

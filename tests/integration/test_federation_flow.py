@@ -1,0 +1,106 @@
+import importlib.util
+import os
+import uuid
+from pathlib import Path
+
+from fastapi.testclient import TestClient
+
+from apps.core.project_model import create_project
+
+
+IFC_SAMPLE = """ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('IFC test'),2);
+FILE_NAME('federation.ifc','2026-03-16',('user'),(''),'Mercurio v1','');
+FILE_SCHEMA(('IFC2X3'));
+ENDSEC;
+DATA;
+#1 = IFCWALL('Wall-1',#0,#0,$,'W1');
+ENDSEC;
+END-ISO-10303-21;
+"""
+
+
+def _load_app(tmpdir: Path, rel_file: str, module_prefix: str):
+  project_root = Path(__file__).resolve().parents[2]
+  os.environ["AURION_DATA_DIR"] = str(tmpdir)
+
+  module_name = f"{module_prefix}_{uuid.uuid4().hex}"
+  spec = importlib.util.spec_from_file_location(module_name, str(project_root / rel_file))
+  if spec is None or spec.loader is None:
+    raise RuntimeError(f"Unable to load module from {rel_file}")
+  module = importlib.util.module_from_spec(spec)
+  spec.loader.exec_module(module)
+  return module.app
+
+
+def test_project_federation_surface(monkeypatch, tmp_path):
+  monkeypatch.setenv("AURION_DATA_DIR", str(tmp_path))
+  project = create_project("FEDERATION_FLOW", "Federation Flow")
+
+  vesta_app = _load_app(tmp_path, "apps/vesta/engine_vesta_app.py", "engine_vesta_app")
+  mercurio_app = _load_app(tmp_path, "apps/mercurio/engine_mercurio_app.py", "engine_mercurio_app")
+  orchestrator_app = _load_app(tmp_path, "apps/orchestrator/orchestrator_app.py", "orchestrator_app")
+
+  vesta_client = TestClient(vesta_app)
+  mercurio_client = TestClient(mercurio_app)
+  orchestrator_client = TestClient(orchestrator_app)
+
+  wall_response = vesta_client.post(
+    "/vesta/walls",
+    json={
+      "id": "W1",
+      "level_id": "L1",
+      "x1": 0,
+      "y1": 0,
+      "x2": 4,
+      "y2": 0,
+      "height_m": 2.8,
+      "thickness_m": 0.15,
+      "material": "Concrete Block",
+      "sinapi_code": "",
+    },
+  )
+  assert wall_response.status_code == 200
+
+  vesta_publish = vesta_client.post(f"/vesta/projects/{project.project_id}/publish")
+  assert vesta_publish.status_code == 200
+  assert vesta_publish.json()["revision_id"] == "r0001"
+
+  import_response = mercurio_client.post(
+    "/mercurio/importIFC",
+    params={"filename": "federation.ifc", "ifc_content": IFC_SAMPLE},
+  )
+  assert import_response.status_code == 200
+  import_payload = import_response.json()
+
+  convert_response = mercurio_client.post(
+    "/tools/mercurio/convert",
+    json={
+      "src_path": import_payload["manifest"]["ifc_path"],
+      "dst_path": import_payload["manifest"]["glb_path"],
+      "fmt": "glb",
+      "options": {"import_id": import_payload["import_id"]},
+    },
+  )
+  assert convert_response.status_code == 200
+
+  mercurio_publish = mercurio_client.post(f"/mercurio/projects/{project.project_id}/publish")
+  assert mercurio_publish.status_code == 200
+  assert mercurio_publish.json()["revision_id"] == "r0002"
+
+  federation_response = orchestrator_client.get(f"/projects/{project.project_id}/federation")
+  assert federation_response.status_code == 200
+  federation_payload = federation_response.json()
+  assert federation_payload["revision_id"] == "r0002"
+  assert federation_payload["merged_elements"] >= 1
+  assert set(federation_payload["disciplines"]) == {"mercurio", "vesta"}
+  assert any(state["discipline"] == "mercurio" for state in federation_payload["discipline_states"])
+  assert any(state["discipline"] == "vesta" and state["element_count"] >= 1 for state in federation_payload["discipline_states"])
+
+  revisions_response = orchestrator_client.get(f"/projects/{project.project_id}/revisions")
+  assert revisions_response.status_code == 200
+  revisions_payload = revisions_response.json()
+  assert [revision["revision_id"] for revision in revisions_payload] == ["r0001", "r0002"]
+  assert revisions_payload[0]["discipline"] == "vesta"
+  assert revisions_payload[1]["discipline"] == "mercurio"

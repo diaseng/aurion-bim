@@ -1,0 +1,15 @@
+family: Door_Single
+id: Door_Single
+params:
+  width_mm: 900
+  height_mm: 2100
+  leaf_thickness_mm: 35
+  frame_thickness_mm: 90
+sinapi_code: 12345.67
+ifc:
+  entity: IfcDoor
+  type_entity: IfcDoorType
+  psets:
+    Pset_DoorCommon:
+      IsExternal: true
+      FireRating: "EI30"

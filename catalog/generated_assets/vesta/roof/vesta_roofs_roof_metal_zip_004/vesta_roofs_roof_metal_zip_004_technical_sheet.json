@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "vesta_roofs_roof_metal_zip_004",
+  "asset_id": "vesta_roofs_roof_metal_zip_004",
+  "display_name": "Vesta Roofs Roof Metal Zip 004",
+  "technical_name": "Cobertura metalica zipada base Aurion",
+  "discipline": "vesta",
+  "category": "roof",
+  "family_id": "roof_metal_zip",
+  "ifc_class": "IfcRoof",
+  "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+  "dimensions": {
+    "width": 4.578,
+    "depth": 5.886,
+    "thickness": 0.196
+  },
+  "dimensions_m": {
+    "width": 4.578,
+    "depth": 5.886,
+    "height": 0.196
+  },
+  "performance_fields": {
+    "thermal_hint": "safe-mode technical profile"
+  },
+  "rules_applicable": [
+    "drainage-hint",
+    "slope-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9575"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_metal_zip_004/vesta_roofs_roof_metal_zip_004_proxy.glb",
+    "full": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_metal_zip_004/vesta_roofs_roof_metal_zip_004_full.glb",
+    "hero": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_metal_zip_004/vesta_roofs_roof_metal_zip_004_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_metal_zip_004/vesta_roofs_roof_metal_zip_004_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:06.737989+00:00"
+}

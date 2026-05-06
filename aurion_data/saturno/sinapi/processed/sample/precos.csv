@@ -1,0 +1,11 @@
+code,description,unit,value,state
+001,Concreto usinado,m3,350.0,BR
+002,Aço CA50,kg,8.5,BR
+003,Tijolo cerâmico,un,1.2,BR
+004,Cimento,kg,0.85,BR
+005,Areia fina,m3,85.0,BR
+C001,Parede de alvenaria m2,m2,,BR
+C002,Laje de concreto m2,m2,,BR
+M001,Pedreiro,d,150.0,BR
+M002,Carpinteiro,d,160.0,BR
+M003,Eletricista,d,170.0,BR

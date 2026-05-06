@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_water_mirror_minimal",
+  "label": "Espelho d agua minimalista",
+  "category": "aquatic_element",
+  "asset_type": "water_mirror",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_preview.png",
+  "metadata_comercial": {
+    "categoria": "espelho_dagua",
+    "maintenance_hint": "limpeza_quinzenal",
+    "outdoor_tags": [
+      "espelho_dagua",
+      "ornamental",
+      "naiade"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:44.315876+00:00"
+}

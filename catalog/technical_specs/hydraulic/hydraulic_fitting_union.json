@@ -1,0 +1,19 @@
+{
+  "family_type": "hydraulic_fitting_union",
+  "human_label": "Uniao hidraulica",
+  "discipline": "hydraulic",
+  "category": "fitting",
+  "sinapi_code": "CUSTOM_HYD_FITTING",
+  "composition_code": "HYDR-FITT-004",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "network-junction",
+    "pressure-check"
+  ]
+}

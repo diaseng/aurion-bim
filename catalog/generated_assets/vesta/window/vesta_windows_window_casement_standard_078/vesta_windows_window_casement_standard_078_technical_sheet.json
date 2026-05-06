@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "vesta_windows_window_casement_standard_078",
+  "asset_id": "vesta_windows_window_casement_standard_078",
+  "display_name": "Vesta Windows Window Casement Standard 078",
+  "technical_name": "Janela de abrir standard base Aurion",
+  "discipline": "vesta",
+  "category": "window",
+  "family_id": "window_casement_standard",
+  "ifc_class": "IfcWindow",
+  "sinapi_code": "SINAPI_004",
+  "dimensions": {
+    "width": 1.2,
+    "height": 1.2,
+    "depth": 0.12
+  },
+  "dimensions_m": {
+    "width": 1.2,
+    "height": 1.2,
+    "depth": 0.12
+  },
+  "performance_fields": {
+    "acoustic_rating": "Rw 28 dB",
+    "thermal_hint": "esquadria 1.20x1.20m"
+  },
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_078/vesta_windows_window_casement_standard_078_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_078/vesta_windows_window_casement_standard_078_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_078/vesta_windows_window_casement_standard_078_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_casement_standard_078/vesta_windows_window_casement_standard_078_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:01.417325+00:00"
+}

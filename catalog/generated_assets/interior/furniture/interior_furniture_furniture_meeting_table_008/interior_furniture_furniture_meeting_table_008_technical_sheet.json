@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "interior_furniture_furniture_meeting_table_008",
+  "asset_id": "interior_furniture_furniture_meeting_table_008",
+  "display_name": "Interior Furniture Furniture Meeting Table 008",
+  "technical_name": "Mesa de reuniao base Aurion",
+  "discipline": "interior",
+  "category": "furniture",
+  "family_id": "furniture_meeting_table",
+  "ifc_class": "IfcFurniture",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "dimensions": {
+    "width": 1.2,
+    "height": 0.78,
+    "depth": 0.6
+  },
+  "dimensions_m": {
+    "width": 1.2,
+    "depth": 0.6,
+    "height": 0.78
+  },
+  "performance_fields": {
+    "acoustic_rating": "uso interno",
+    "thermal_hint": "ambiente interno"
+  },
+  "rules_applicable": [
+    "ergonomic-clearance",
+    "room-template"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_008/interior_furniture_furniture_meeting_table_008_proxy.glb",
+    "full": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_008/interior_furniture_furniture_meeting_table_008_full.glb",
+    "hero": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_008/interior_furniture_furniture_meeting_table_008_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_meeting_table_008/interior_furniture_furniture_meeting_table_008_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T16:52:11.777014+00:00"
+}

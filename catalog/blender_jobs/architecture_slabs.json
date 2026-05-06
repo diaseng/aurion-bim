@@ -1,0 +1,1926 @@
+{
+  "generated_at": "2026-03-20T11:09:40.677883Z",
+  "count": 60,
+  "items": [
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_001",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_002",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_003",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_004",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_005",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_006",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_007",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_008",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_009",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_010",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_011",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_012",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_013",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_014",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_015",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_016",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_017",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_018",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_019",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_020",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_021",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_022",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_023",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_024",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_025",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_026",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_027",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_028",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_029",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_030",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_031",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_032",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_033",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_034",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_035",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_036",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_037",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_038",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_039",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_040",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_041",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_042",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_043",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_044",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_045",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_046",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_047",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_048",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_049",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_050",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_051",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_052",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_053",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_054",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_055",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_056",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_057",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_058",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_concrete_12cm_059",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_slabs_slab_composite_light_060",
+      "family_id": "slab_composite_light",
+      "discipline": "vesta",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "vesta_slab_4",
+        "label": "Slab Composite Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

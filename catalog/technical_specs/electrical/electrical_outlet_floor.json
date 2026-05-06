@@ -1,0 +1,23 @@
+{
+  "family_type": "electrical_outlet_floor",
+  "human_label": "Tomada de piso base Aurion",
+  "discipline": "electrical",
+  "category": "outlet",
+  "sinapi_code": "CUSTOM_ELEC_OUTLET",
+  "composition_code": "ELEC-OUTL-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.12,
+    "height": 0.12,
+    "depth": 0.055
+  },
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "circuit-balance",
+    "room-demand"
+  ]
+}

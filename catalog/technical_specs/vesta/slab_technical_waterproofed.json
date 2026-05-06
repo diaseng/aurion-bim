@@ -1,0 +1,19 @@
+{
+  "family_type": "slab_technical_waterproofed",
+  "human_label": "Laje tecnica impermeabilizada",
+  "discipline": "vesta",
+  "category": "slab",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "VEST-SLAB-008",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ]
+}

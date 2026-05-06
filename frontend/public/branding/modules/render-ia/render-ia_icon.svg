@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="RENDER IA icon">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Camera body -->
+  <g fill="#8E44AD">
+    <rect x="64" y="176" width="384" height="208" rx="40"/>
+    <!-- Top bump -->
+    <path d="M144 176 h96 l32 -32 h96 a32 32 0 0 1 32 32 v32 H144 z"/>
+    <!-- Shutter button -->
+    <rect x="96" y="152" width="64" height="32" rx="12"/>
+  </g>
+
+  <!-- Lens -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="20">
+    <circle cx="256" cy="280" r="64"/>
+    <path d="M256 216
+             a64 64 0 1 1 -0.1 0" />
+  </g>
+
+  <!-- AI Sparkles -->
+  <g fill="#8E44AD">
+    <!-- Main star -->
+    <path d="M360 176
+             C360 152 384 152 384 176
+             C408 176 408 200 384 200
+             C384 224 360 224 360 200
+             C336 200 336 176 360 176 Z"/>
+    <!-- Small stars -->
+    <path d="M416 216
+             C416 204 428 204 428 216
+             C440 216 440 228 428 228
+             C428 240 416 240 416 228
+             C404 228 404 216 416 216 Z"/>
+    <path d="M392 248
+             C392 238 402 238 402 248
+             C412 248 412 258 402 258
+             C402 268 392 268 392 258
+             C382 258 382 248 392 248 Z"/>
+  </g>
+</svg>

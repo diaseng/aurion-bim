@@ -1,0 +1,223 @@
+{
+  "presets": [
+    {
+      "item_id": "preset-door-standard-br",
+      "name": "Porta Padrao Brasileira 0.80 x 2.10",
+      "discipline": "interior",
+      "category": "door",
+      "family_type": "standard_br",
+      "proxy_type": "door",
+      "version": "v1",
+      "base_item_id": "door_single_090",
+      "source_ids": ["revit_pdf"],
+      "tags": ["preset", "door", "brasil"],
+      "default_parameters": {
+        "type": "door",
+        "dimensions": [0.8, 0.14, 2.1],
+        "material": "wood",
+        "material_preset": "wood_joinery_oak",
+        "host_preference": "wall"
+      },
+      "generation_metadata": {
+        "preset_group": "architecture_core"
+      }
+    },
+    {
+      "item_id": "preset-window-standard-br",
+      "name": "Janela Padrao 1.20 x 1.00",
+      "discipline": "interior",
+      "category": "window",
+      "family_type": "sliding_br",
+      "proxy_type": "window",
+      "version": "v1",
+      "base_item_id": "window_sliding_120",
+      "source_ids": ["revit_pdf"],
+      "tags": ["preset", "window", "brasil"],
+      "default_parameters": {
+        "type": "window",
+        "dimensions": [1.2, 0.14, 1.0],
+        "position": [0.0, 0.0, 1.2],
+        "material": "aluminum",
+        "material_preset": "aluminum_glass_clear",
+        "host_preference": "wall"
+      },
+      "generation_metadata": {
+        "preset_group": "architecture_core"
+      }
+    },
+    {
+      "item_id": "preset-wall-layered-br",
+      "name": "Parede Multicamada 14 cm",
+      "discipline": "interior",
+      "category": "wall",
+      "family_type": "layered_br",
+      "proxy_type": "wall",
+      "version": "v1",
+      "source_ids": ["revit_pdf"],
+      "tags": ["preset", "wall", "layers"],
+      "placeholder": true,
+      "default_parameters": {
+        "type": "wall",
+        "dimensions": [4.0, 0.14, 2.8],
+        "material": "masonry",
+        "material_preset": "wall_paint_offwhite",
+        "wall_layers": [
+          {"name": "reboco_interno", "material_preset": "plaster_smooth_white", "thickness_m": 0.02},
+          {"name": "bloco_ceramico", "material_preset": "masonry_ceramic_block", "thickness_m": 0.1},
+          {"name": "reboco_externo", "material_preset": "plaster_smooth_white", "thickness_m": 0.02}
+        ]
+      },
+      "generation_metadata": {
+        "preset_group": "architecture_core"
+      }
+    },
+    {
+      "item_id": "template-kitchen-complete-br",
+      "name": "Cozinha Completa",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_type": "kitchen_template",
+      "proxy_type": "furniture",
+      "version": "v1",
+      "source_ids": ["promob_pdf"],
+      "tags": ["template", "cozinha", "promob"],
+      "placeholder": true,
+      "default_parameters": {
+        "type": "furniture",
+        "material": "mdf",
+        "material_preset": "wood_mdf_natural"
+      },
+      "template_children": [
+        {
+          "catalog_item_id": "chair_office_basic",
+          "quantity": 2,
+          "relative_position": [0.0, 0.0, 0.0],
+          "parameter_overrides": {"type": "chair", "material_preset": "wood_mdf_natural"}
+        },
+        {
+          "catalog_item_id": "door_single_090",
+          "quantity": 1,
+          "relative_position": [2.2, 0.0, 0.0],
+          "parameter_overrides": {"type": "cabinet_tower", "material_preset": "wood_mdf_natural"}
+        }
+      ],
+      "generation_metadata": {
+        "preset_group": "interior_commercial",
+        "room_template": true
+      }
+    },
+    {
+      "item_id": "template-bathroom-complete-br",
+      "name": "Banheiro Completo",
+      "discipline": "interior",
+      "category": "sanitary",
+      "family_type": "bathroom_template",
+      "proxy_type": "sanitary",
+      "version": "v1",
+      "base_item_id": "toilet_floor_basic",
+      "source_ids": ["promob_pdf", "altoqi_hydros_pdf"],
+      "tags": ["template", "banheiro", "sanitary"],
+      "placeholder": true,
+      "default_parameters": {
+        "type": "sanitary",
+        "material": "ceramic",
+        "material_preset": "ceramic_white_gloss"
+      },
+      "template_children": [
+        {
+          "catalog_item_id": "toilet_floor_basic",
+          "quantity": 1,
+          "relative_position": [0.0, 0.0, 0.0],
+          "parameter_overrides": {"type": "toilet", "material_preset": "ceramic_white_gloss"}
+        }
+      ],
+      "generation_metadata": {
+        "preset_group": "interior_commercial",
+        "room_template": true
+      }
+    },
+    {
+      "item_id": "template-bedroom-standard-br",
+      "name": "Quarto Padrao",
+      "discipline": "interior",
+      "category": "furniture",
+      "family_type": "bedroom_template",
+      "proxy_type": "furniture",
+      "version": "v1",
+      "source_ids": ["promob_pdf"],
+      "tags": ["template", "quarto", "interior"],
+      "placeholder": true,
+      "default_parameters": {
+        "type": "furniture",
+        "material": "wood",
+        "material_preset": "wood_mdf_natural"
+      },
+      "template_children": [
+        {
+          "catalog_item_id": "chair_office_basic",
+          "quantity": 1,
+          "relative_position": [0.0, 0.0, 0.0],
+          "parameter_overrides": {"type": "bed_proxy", "dimensions": [1.88, 1.38, 0.55], "material_preset": "wood_mdf_natural"}
+        },
+        {
+          "catalog_item_id": "chair_office_basic",
+          "quantity": 1,
+          "relative_position": [1.8, -0.9, 0.0],
+          "parameter_overrides": {"type": "nightstand_proxy", "dimensions": [0.45, 0.4, 0.55], "material_preset": "wood_mdf_natural"}
+        }
+      ],
+      "generation_metadata": {
+        "preset_group": "interior_commercial",
+        "room_template": true
+      }
+    },
+    {
+      "item_id": "template-electrical-circuit-basic",
+      "name": "Circuito Eletrico Basico",
+      "discipline": "electrical",
+      "category": "outlet",
+      "family_type": "circuit_template",
+      "proxy_type": "electrical-fixture",
+      "version": "v1",
+      "base_item_id": "outlet_2p_t_basic",
+      "source_ids": ["lumine_pdf"],
+      "tags": ["template", "electrical", "circuit"],
+      "placeholder": true,
+      "default_parameters": {
+        "point_type": "outlet",
+        "power_w": 600.0,
+        "voltage_v": 127.0,
+        "circuit_id": "CIR_TEMPLATE",
+        "material_preset": "polymer_white_matte"
+      },
+      "generation_metadata": {
+        "preset_group": "mep_templates",
+        "circuit_template": true
+      }
+    },
+    {
+      "item_id": "template-hydraulic-network-basic",
+      "name": "Rede Hidraulica Simples",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_type": "network_template",
+      "proxy_type": "hydraulic-fixture",
+      "version": "v1",
+      "base_item_id": "pump_centrifugal_basic",
+      "source_ids": ["altoqi_hydros_pdf"],
+      "tags": ["template", "hydraulic", "network"],
+      "placeholder": true,
+      "default_parameters": {
+        "network_type": "cold_water",
+        "fixture_type": "tap",
+        "flow_lpm": 8.0,
+        "diameter_mm": 32.0,
+        "material_preset": "polymer_white_matte"
+      },
+      "generation_metadata": {
+        "preset_group": "mep_templates",
+        "network_template": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurion BIM - Demo leve</title>
+    <meta
+      name="description"
+      content="Demo leve do Aurion BIM para Hugging Face Spaces, com Vesta, Lares e Naiade em modo local."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <img src="./assets/branding/aurion_bim_icon.png" alt="Aurion BIM" />
+          <div>
+            <strong>AURION BIM</strong>
+            <span>workstation demo</span>
+          </div>
+        </div>
+        <nav class="module-tabs" id="module-tabs" aria-label="Modulos"></nav>
+        <div class="view-controls" aria-label="Vista">
+          <button class="view-button active" data-view="2d">2D</button>
+          <button class="view-button" data-view="3d">3D</button>
+          <span class="scale">1:100</span>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <aside class="catalog">
+          <div class="panel-title">
+            <span>Catalogo</span>
+            <button id="reset-button" class="icon-button" title="Reiniciar">R</button>
+          </div>
+          <div class="search-row">
+            <input id="catalog-search" type="search" placeholder="Buscar" autocomplete="off" />
+          </div>
+          <div id="catalog-grid" class="catalog-grid"></div>
+        </aside>
+
+        <section class="canvas-wrap">
+          <div class="canvas-toolbar">
+            <button class="tool-button active" data-tool="insert">Inserir</button>
+            <button class="tool-button" data-tool="select">Selecionar</button>
+            <button class="tool-button" data-tool="move">Mover</button>
+            <button class="tool-button" data-tool="measure">Medir</button>
+          </div>
+
+          <div id="plan-view" class="plan-view">
+            <svg id="plan-svg" viewBox="0 0 960 640" role="img" aria-label="Planta 2D"></svg>
+            <div id="hero-card" class="hero-card">
+              <div class="hero-icon" id="hero-icon">+</div>
+              <h1 id="hero-title">Inserir primeiro item</h1>
+              <button id="hero-action" class="primary-button">Inserir</button>
+            </div>
+          </div>
+
+          <div id="three-view" class="three-view hidden">
+            <img src="./assets/branding/site_hero_aurion_bim.png" alt="Previa 3D Aurion BIM" />
+            <div id="three-overlay" class="three-overlay"></div>
+          </div>
+        </section>
+
+        <aside class="inspector">
+          <section>
+            <div class="panel-title">Contexto</div>
+            <div id="context-block" class="context-block"></div>
+          </section>
+          <section>
+            <div class="panel-title">Propriedades</div>
+            <dl id="properties-list" class="properties-list"></dl>
+          </section>
+          <section>
+            <div class="panel-title">Validacao</div>
+            <ul id="validation-list" class="validation-list"></ul>
+          </section>
+        </aside>
+      </section>
+
+      <footer class="statusbar">
+        <span id="status-text">Pronto</span>
+        <span>SNAP ativo</span>
+        <span id="cursor-readout">X 0.00 m Y 0.00 m</span>
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

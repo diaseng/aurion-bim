@@ -1,0 +1,256 @@
+{
+  "schema": "saturno.pricebook.v1",
+  "created_at": "2026-03-04T12:00:00Z",
+  "currency": "BRL",
+  "items": [
+    {
+      "code": "CUSTOM_ARCH_CEILING",
+      "name": "Forro",
+      "category": "ceiling",
+      "unit": "m2",
+      "unit_cost": 68.0,
+      "description": "Grouped market-grade pricing for forro"
+    },
+    {
+      "code": "CUSTOM_ARCH_FINISH",
+      "name": "Acabamento arquitetonico",
+      "category": "floor_finish",
+      "unit": "m2",
+      "unit_cost": 72.0,
+      "description": "Grouped market-grade pricing for acabamento arquitetonico"
+    },
+    {
+      "code": "CUSTOM_ARCH_RAILING",
+      "name": "Guarda-corpo e corrimao",
+      "category": "railing",
+      "unit": "m",
+      "unit_cost": 210.0,
+      "description": "Grouped market-grade pricing for guarda-corpo e corrimao"
+    },
+    {
+      "code": "CUSTOM_ARCH_ROOF_LIGHT",
+      "name": "Cobertura leve",
+      "category": "roof",
+      "unit": "m2",
+      "unit_cost": 180.0,
+      "description": "Grouped market-grade pricing for cobertura leve"
+    },
+    {
+      "code": "CUSTOM_ARCH_STAIR",
+      "name": "Escada arquitetonica",
+      "category": "stair",
+      "unit": "un",
+      "unit_cost": 2200.0,
+      "description": "Grouped market-grade pricing for escada arquitetonica"
+    },
+    {
+      "code": "CUSTOM_ELEC_CABLE",
+      "name": "Cabo eletrico",
+      "category": "cable",
+      "unit": "m",
+      "unit_cost": 9.5,
+      "description": "Grouped market-grade pricing for cabo eletrico"
+    },
+    {
+      "code": "CUSTOM_ELEC_CONDUIT",
+      "name": "Eletroduto",
+      "category": "conduit",
+      "unit": "m",
+      "unit_cost": 12.0,
+      "description": "Grouped market-grade pricing for eletroduto"
+    },
+    {
+      "code": "CUSTOM_ELEC_GROUNDING",
+      "name": "Aterramento",
+      "category": "grounding",
+      "unit": "un",
+      "unit_cost": 180.0,
+      "description": "Grouped market-grade pricing for aterramento"
+    },
+    {
+      "code": "CUSTOM_ELEC_LIGHT",
+      "name": "Luminaria",
+      "category": "light",
+      "unit": "un",
+      "unit_cost": 135.0,
+      "description": "Grouped market-grade pricing for luminaria"
+    },
+    {
+      "code": "CUSTOM_ELEC_OUTLET",
+      "name": "Ponto de tomada",
+      "category": "outlet",
+      "unit": "un",
+      "unit_cost": 95.0,
+      "description": "Grouped market-grade pricing for ponto de tomada"
+    },
+    {
+      "code": "CUSTOM_ELEC_PANEL",
+      "name": "Quadro eletrico",
+      "category": "panel",
+      "unit": "un",
+      "unit_cost": 680.0,
+      "description": "Grouped market-grade pricing for quadro eletrico"
+    },
+    {
+      "code": "CUSTOM_ELEC_SPDA",
+      "name": "Componente SPDA",
+      "category": "spda",
+      "unit": "un",
+      "unit_cost": 240.0,
+      "description": "Grouped market-grade pricing for componente spda"
+    },
+    {
+      "code": "CUSTOM_ELEC_SWITCH",
+      "name": "Interruptor",
+      "category": "switch",
+      "unit": "un",
+      "unit_cost": 38.0,
+      "description": "Grouped market-grade pricing for interruptor"
+    },
+    {
+      "code": "CUSTOM_HYD_DRAINAGE",
+      "name": "Drenagem e caixa",
+      "category": "drainage",
+      "unit": "un",
+      "unit_cost": 84.0,
+      "description": "Grouped market-grade pricing for drenagem e caixa"
+    },
+    {
+      "code": "CUSTOM_HYD_FITTING",
+      "name": "Conexao hidraulica",
+      "category": "fitting",
+      "unit": "un",
+      "unit_cost": 24.0,
+      "description": "Grouped market-grade pricing for conexao hidraulica"
+    },
+    {
+      "code": "CUSTOM_HYD_FIXTURE",
+      "name": "Louca e metal",
+      "category": "sanitary",
+      "unit": "un",
+      "unit_cost": 260.0,
+      "description": "Grouped market-grade pricing for louca e metal"
+    },
+    {
+      "code": "CUSTOM_HYD_PIPE",
+      "name": "Tubulacao hidraulica",
+      "category": "pipe",
+      "unit": "m",
+      "unit_cost": 16.0,
+      "description": "Grouped market-grade pricing for tubulacao hidraulica"
+    },
+    {
+      "code": "CUSTOM_HYD_PUMP",
+      "name": "Bomba",
+      "category": "pump",
+      "unit": "un",
+      "unit_cost": 1450.0,
+      "description": "Grouped market-grade pricing for bomba"
+    },
+    {
+      "code": "CUSTOM_HYD_RESERVOIR",
+      "name": "Reservatorio",
+      "category": "reservoir",
+      "unit": "un",
+      "unit_cost": 890.0,
+      "description": "Grouped market-grade pricing for reservatorio"
+    },
+    {
+      "code": "CUSTOM_HYD_VALVE",
+      "name": "Valvula hidraulica",
+      "category": "valve",
+      "unit": "un",
+      "unit_cost": 62.0,
+      "description": "Grouped market-grade pricing for valvula hidraulica"
+    },
+    {
+      "code": "CUSTOM_INTERIOR_JOINERY",
+      "name": "Marcenaria e mobiliario fixo",
+      "category": "cabinetry",
+      "unit": "m",
+      "unit_cost": 420.0,
+      "description": "Grouped market-grade pricing for marcenaria e mobiliario fixo"
+    },
+    {
+      "code": "CUSTOM_LANDSCAPE_ITEM",
+      "name": "Paisagismo construido",
+      "category": "vegetation",
+      "unit": "un",
+      "unit_cost": 145.0,
+      "description": "Grouped market-grade pricing for paisagismo construido"
+    },
+    {
+      "code": "CUSTOM_POOL_WATERPROOFING",
+      "name": "Piscina e impermeabilizacao",
+      "category": "pool",
+      "unit": "m2",
+      "unit_cost": 128.0,
+      "description": "Grouped market-grade pricing for piscina e impermeabilizacao"
+    },
+    {
+      "code": "CUSTOM_STRUCT_FORMWORK",
+      "name": "Forma estrutural",
+      "category": "formwork",
+      "unit": "m2",
+      "unit_cost": 98.0,
+      "description": "Grouped market-grade pricing for forma estrutural"
+    },
+    {
+      "code": "CUSTOM_STRUCT_FOUNDATION",
+      "name": "Fundacao em concreto",
+      "category": "foundation",
+      "unit": "m3",
+      "unit_cost": 420.0,
+      "description": "Grouped market-grade pricing for fundacao em concreto"
+    },
+    {
+      "code": "CUSTOM_STRUCT_REBAR",
+      "name": "Armadura estrutural",
+      "category": "rebar",
+      "unit": "kg",
+      "unit_cost": 11.5,
+      "description": "Grouped market-grade pricing for armadura estrutural"
+    },
+    {
+      "code": "CUSTOM_TERRAIN_INFRA",
+      "name": "Infraestrutura externa",
+      "category": "external_flooring",
+      "unit": "m2",
+      "unit_cost": 58.0,
+      "description": "Grouped market-grade pricing for infraestrutura externa"
+    },
+    {
+      "code": "SINAPI_001",
+      "name": "Parede e vedacao base",
+      "category": "wall",
+      "unit": "m2",
+      "unit_cost": 150.0,
+      "description": "Grouped market-grade pricing for parede e vedacao base"
+    },
+    {
+      "code": "SINAPI_002",
+      "name": "Estrutura de concreto base",
+      "category": "slab",
+      "unit": "m2",
+      "unit_cost": 200.0,
+      "description": "Grouped market-grade pricing for estrutura de concreto base"
+    },
+    {
+      "code": "SINAPI_003",
+      "name": "Porta base",
+      "category": "door",
+      "unit": "un",
+      "unit_cost": 500.0,
+      "description": "Grouped market-grade pricing for porta base"
+    },
+    {
+      "code": "SINAPI_004",
+      "name": "Janela base",
+      "category": "window",
+      "unit": "un",
+      "unit_cost": 300.0,
+      "description": "Grouped market-grade pricing for janela base"
+    }
+  ],
+  "updated_at": "2026-03-20T12:18:10.319350Z"
+}

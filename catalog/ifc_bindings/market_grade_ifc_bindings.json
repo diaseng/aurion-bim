@@ -1,0 +1,1030 @@
+{
+  "generated_at": "2026-03-20T12:18:10.877982Z",
+  "items": [
+    {
+      "family_type": "beam_rc_rect",
+      "ifc_class": "IfcBeam",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "beam_rc_rect",
+          "SINAPICode": "SINAPI_002",
+          "CompositionCode": "STRU-BEAM-001",
+          "LOD": 100,
+          "Rules": [
+            "load-path",
+            "pre-dimensioning"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.227,
+          "height": 0.464,
+          "depth": 6.18
+        }
+      }
+    },
+    {
+      "family_type": "beam_steel_i",
+      "ifc_class": "IfcBeam",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "beam_steel_i",
+          "SINAPICode": "SINAPI_002",
+          "CompositionCode": "STRU-BEAM-007",
+          "LOD": 200,
+          "Rules": [
+            "load-path",
+            "pre-dimensioning"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.233,
+          "height": 0.477,
+          "depth": 6.36
+        }
+      }
+    },
+    {
+      "family_type": "column_rc_rect",
+      "ifc_class": "IfcColumn",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "column_rc_rect",
+          "SINAPICode": "SINAPI_002",
+          "CompositionCode": "STRU-COLU-001",
+          "LOD": 100,
+          "Rules": [
+            "continuity-check",
+            "pre-dimensioning"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.258,
+          "height": 3.193,
+          "depth": 0.258
+        }
+      }
+    },
+    {
+      "family_type": "column_steel_h",
+      "ifc_class": "IfcColumn",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "column_steel_h",
+          "SINAPICode": "SINAPI_002",
+          "CompositionCode": "STRU-COLU-007",
+          "LOD": 200,
+          "Rules": [
+            "continuity-check",
+            "pre-dimensioning"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.265,
+          "height": 3.286,
+          "depth": 0.265
+        }
+      }
+    },
+    {
+      "family_type": "door_fire_standard",
+      "ifc_class": "IfcDoor",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "door_fire_standard",
+          "SINAPICode": "SINAPI_003",
+          "CompositionCode": "VEST-DOOR-004",
+          "LOD": 300,
+          "Rules": [
+            "clear-opening",
+            "hosted-openings"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.9,
+          "height": 2.1,
+          "depth": 0.05
+        }
+      }
+    },
+    {
+      "family_type": "door_pivot_standard",
+      "ifc_class": "IfcDoor",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "door_pivot_standard",
+          "SINAPICode": "SINAPI_003",
+          "CompositionCode": "VEST-DOOR-003",
+          "LOD": 200,
+          "Rules": [
+            "clear-opening",
+            "hosted-openings"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.062,
+          "height": 2.478,
+          "depth": 0.059
+        }
+      }
+    },
+    {
+      "family_type": "door_single_standard",
+      "ifc_class": "IfcDoor",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "door_single_standard",
+          "SINAPICode": "SINAPI_003",
+          "CompositionCode": "VEST-DOOR-001",
+          "LOD": 300,
+          "Rules": [
+            "clear-opening",
+            "hosted-openings"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.008,
+          "height": 2.352,
+          "depth": 0.056
+        }
+      }
+    },
+    {
+      "family_type": "door_sliding_standard",
+      "ifc_class": "IfcDoor",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "door_sliding_standard",
+          "SINAPICode": "SINAPI_003",
+          "CompositionCode": "VEST-DOOR-002",
+          "LOD": 100,
+          "Rules": [
+            "clear-opening",
+            "hosted-openings"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.035,
+          "height": 2.415,
+          "depth": 0.057
+        }
+      }
+    },
+    {
+      "family_type": "electrical_conduit_pvc_25mm",
+      "ifc_class": "IfcCableCarrierSegment",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_conduit_pvc_25mm",
+          "SINAPICode": "CUSTOM_ELEC_CONDUIT",
+          "CompositionCode": "ELEC-COND-001",
+          "LOD": 300,
+          "Rules": [
+            "material-summary",
+            "routing-hint"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "diameter": 0.027,
+          "depth": 3.27
+        }
+      }
+    },
+    {
+      "family_type": "electrical_conduit_pvc_32mm",
+      "ifc_class": "IfcCableCarrierSegment",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_conduit_pvc_32mm",
+          "SINAPICode": "CUSTOM_ELEC_CONDUIT",
+          "CompositionCode": "ELEC-COND-002",
+          "LOD": 100,
+          "Rules": [
+            "material-summary",
+            "routing-hint"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "diameter": 0.028,
+          "depth": 3.36
+        }
+      }
+    },
+    {
+      "family_type": "electrical_light_led_panel",
+      "ifc_class": "IfcLightFixture",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_light_led_panel",
+          "SINAPICode": "CUSTOM_ELEC_LIGHT",
+          "CompositionCode": "ELEC-LIGH-001",
+          "LOD": 200,
+          "Rules": [
+            "emergency-check",
+            "lighting-density"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.636,
+          "height": 0.095,
+          "depth": 0.636
+        }
+      }
+    },
+    {
+      "family_type": "electrical_light_linear",
+      "ifc_class": "IfcLightFixture",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_light_linear",
+          "SINAPICode": "CUSTOM_ELEC_LIGHT",
+          "CompositionCode": "ELEC-LIGH-002",
+          "LOD": 300,
+          "Rules": [
+            "emergency-check",
+            "lighting-density"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.654,
+          "height": 0.098,
+          "depth": 0.654
+        }
+      }
+    },
+    {
+      "family_type": "electrical_outlet_floor",
+      "ifc_class": "IfcOutlet",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_outlet_floor",
+          "SINAPICode": "CUSTOM_ELEC_OUTLET",
+          "CompositionCode": "ELEC-OUTL-002",
+          "LOD": 300,
+          "Rules": [
+            "circuit-balance",
+            "room-demand"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.12,
+          "height": 0.12,
+          "depth": 0.055
+        }
+      }
+    },
+    {
+      "family_type": "electrical_outlet_standard",
+      "ifc_class": "IfcOutlet",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_outlet_standard",
+          "SINAPICode": "CUSTOM_ELEC_OUTLET",
+          "CompositionCode": "ELEC-OUTL-001",
+          "LOD": 200,
+          "Rules": [
+            "circuit-balance",
+            "room-demand"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.117,
+          "height": 0.117,
+          "depth": 0.053
+        }
+      }
+    },
+    {
+      "family_type": "electrical_panel_board_small",
+      "ifc_class": "IfcElectricDistributionBoard",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_panel_board_small",
+          "SINAPICode": "CUSTOM_ELEC_PANEL",
+          "CompositionCode": "ELEC-PANE-001",
+          "LOD": 100,
+          "Rules": [
+            "breaker-suggestion",
+            "panel-sizing"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.392,
+          "height": 0.616,
+          "depth": 0.179
+        }
+      }
+    },
+    {
+      "family_type": "electrical_panel_main",
+      "ifc_class": "IfcElectricDistributionBoard",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "electrical_panel_main",
+          "SINAPICode": "CUSTOM_ELEC_PANEL",
+          "CompositionCode": "ELEC-PANE-002",
+          "LOD": 200,
+          "Rules": [
+            "breaker-suggestion",
+            "panel-sizing"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.402,
+          "height": 0.632,
+          "depth": 0.184
+        }
+      }
+    },
+    {
+      "family_type": "foundation_footing_rc",
+      "ifc_class": "IfcFooting",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "foundation_footing_rc",
+          "SINAPICode": "CUSTOM_STRUCT_FOUNDATION",
+          "CompositionCode": "STRU-FOUN-001",
+          "LOD": 200,
+          "Rules": [
+            "soil-support-hint",
+            "volume-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.236,
+          "height": 0.412,
+          "depth": 1.236
+        }
+      }
+    },
+    {
+      "family_type": "foundation_strip_rc",
+      "ifc_class": "IfcFooting",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "foundation_strip_rc",
+          "SINAPICode": "CUSTOM_STRUCT_FOUNDATION",
+          "CompositionCode": "STRU-FOUN-002",
+          "LOD": 300,
+          "Rules": [
+            "soil-support-hint",
+            "volume-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.272,
+          "height": 0.424,
+          "depth": 1.272
+        }
+      }
+    },
+    {
+      "family_type": "furniture_compact_sofa",
+      "ifc_class": "IfcFurniture",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "furniture_compact_sofa",
+          "SINAPICode": "CUSTOM_INTERIOR_JOINERY",
+          "CompositionCode": "INTE-FURN-002",
+          "LOD": 300,
+          "Rules": [
+            "ergonomic-clearance",
+            "room-template"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.236,
+          "height": 0.803,
+          "depth": 0.618
+        }
+      }
+    },
+    {
+      "family_type": "furniture_meeting_table",
+      "ifc_class": "IfcFurniture",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "furniture_meeting_table",
+          "SINAPICode": "CUSTOM_INTERIOR_JOINERY",
+          "CompositionCode": "INTE-FURN-004",
+          "LOD": 100,
+          "Rules": [
+            "ergonomic-clearance",
+            "room-template"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.416,
+          "height": 0.92,
+          "depth": 0.708
+        }
+      }
+    },
+    {
+      "family_type": "furniture_modular_shelf",
+      "ifc_class": "IfcFurniture",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "furniture_modular_shelf",
+          "SINAPICode": "CUSTOM_INTERIOR_JOINERY",
+          "CompositionCode": "INTE-FURN-003",
+          "LOD": 300,
+          "Rules": [
+            "ergonomic-clearance",
+            "room-template"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.38,
+          "height": 0.897,
+          "depth": 0.69
+        }
+      }
+    },
+    {
+      "family_type": "furniture_workstation",
+      "ifc_class": "IfcFurniture",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "furniture_workstation",
+          "SINAPICode": "CUSTOM_INTERIOR_JOINERY",
+          "CompositionCode": "INTE-FURN-001",
+          "LOD": 200,
+          "Rules": [
+            "ergonomic-clearance",
+            "room-template"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.2,
+          "height": 0.78,
+          "depth": 0.6
+        }
+      }
+    },
+    {
+      "family_type": "grass_bermuda_roll",
+      "ifc_class": "IfcGeographicElement",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "grass_bermuda_roll",
+          "SINAPICode": "CUSTOM_LANDSCAPE_ITEM",
+          "CompositionCode": "FLOR-VEGE-007",
+          "LOD": 100,
+          "Rules": [
+            "landscape-grouping",
+            "terrain-anchor"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.008,
+          "height": 3.136,
+          "depth": 1.008
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_fitting_elbow_90",
+      "ifc_class": "IfcPipeFitting",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_fitting_elbow_90",
+          "SINAPICode": "CUSTOM_HYD_FITTING",
+          "CompositionCode": "HYDR-FITT-001",
+          "LOD": 300,
+          "Rules": [
+            "network-junction",
+            "pressure-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.087,
+          "height": 0.087,
+          "depth": 0.087
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_fitting_tee",
+      "ifc_class": "IfcPipeFitting",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_fitting_tee",
+          "SINAPICode": "CUSTOM_HYD_FITTING",
+          "CompositionCode": "HYDR-FITT-002",
+          "LOD": 100,
+          "Rules": [
+            "network-junction",
+            "pressure-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.09,
+          "height": 0.09,
+          "depth": 0.09
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_fixture_basin",
+      "ifc_class": "IfcSanitaryTerminal",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_fixture_basin",
+          "SINAPICode": "CUSTOM_HYD_FIXTURE",
+          "CompositionCode": "HYDR-SANI-001",
+          "LOD": 100,
+          "Rules": [
+            "fixture-connection",
+            "room-preset"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.567,
+          "height": 0.875,
+          "depth": 0.67
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_fixture_sink",
+      "ifc_class": "IfcSanitaryTerminal",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_fixture_sink",
+          "SINAPICode": "CUSTOM_HYD_FIXTURE",
+          "CompositionCode": "HYDR-SANI-002",
+          "LOD": 300,
+          "Rules": [
+            "fixture-connection",
+            "room-preset"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.6,
+          "height": 0.926,
+          "depth": 0.709
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_fixture_toilet",
+      "ifc_class": "IfcSanitaryTerminal",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_fixture_toilet",
+          "SINAPICode": "CUSTOM_HYD_FIXTURE",
+          "CompositionCode": "HYDR-SANI-003",
+          "LOD": 200,
+          "Rules": [
+            "fixture-connection",
+            "room-preset"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.583,
+          "height": 0.901,
+          "depth": 0.689
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "ifc_class": "IfcPipeSegment",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_pipe_ppr_32mm",
+          "SINAPICode": "CUSTOM_HYD_PIPE",
+          "CompositionCode": "HYDR-PIPE-002",
+          "LOD": 100,
+          "Rules": [
+            "continuity-check",
+            "pressure-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "diameter": 0.028,
+          "depth": 3.36
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "ifc_class": "IfcPipeSegment",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_pipe_pvc_25mm",
+          "SINAPICode": "CUSTOM_HYD_PIPE",
+          "CompositionCode": "HYDR-PIPE-001",
+          "LOD": 300,
+          "Rules": [
+            "continuity-check",
+            "pressure-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "diameter": 0.027,
+          "depth": 3.27
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_pump_booster",
+      "ifc_class": "IfcPump",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_pump_booster",
+          "SINAPICode": "CUSTOM_HYD_PUMP",
+          "CompositionCode": "HYDR-PUMP-001",
+          "LOD": 100,
+          "Rules": [
+            "equipment-sizing",
+            "hydraulic-summary"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.47,
+          "height": 0.627,
+          "depth": 0.381
+        }
+      }
+    },
+    {
+      "family_type": "hydraulic_pump_recirculation",
+      "ifc_class": "IfcPump",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "hydraulic_pump_recirculation",
+          "SINAPICode": "CUSTOM_HYD_PUMP",
+          "CompositionCode": "HYDR-PUMP-002",
+          "LOD": 200,
+          "Rules": [
+            "equipment-sizing",
+            "hydraulic-summary"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.483,
+          "height": 0.644,
+          "depth": 0.391
+        }
+      }
+    },
+    {
+      "family_type": "roof_ceramic_gable",
+      "ifc_class": "IfcRoof",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "roof_ceramic_gable",
+          "SINAPICode": "CUSTOM_ARCH_ROOF_LIGHT",
+          "CompositionCode": "VEST-ROOF-002",
+          "LOD": 200,
+          "Rules": [
+            "drainage-hint",
+            "slope-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 4.452,
+          "depth": 5.724,
+          "thickness": 0.191
+        }
+      }
+    },
+    {
+      "family_type": "roof_fibercement_light",
+      "ifc_class": "IfcRoof",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "roof_fibercement_light",
+          "SINAPICode": "CUSTOM_ARCH_ROOF_LIGHT",
+          "CompositionCode": "VEST-ROOF-001",
+          "LOD": 100,
+          "Rules": [
+            "drainage-hint",
+            "slope-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 4.326,
+          "depth": 5.562,
+          "thickness": 0.185
+        }
+      }
+    },
+    {
+      "family_type": "roof_metal_zip",
+      "ifc_class": "IfcRoof",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "roof_metal_zip",
+          "SINAPICode": "CUSTOM_ARCH_ROOF_LIGHT",
+          "CompositionCode": "VEST-ROOF-003",
+          "LOD": 300,
+          "Rules": [
+            "drainage-hint",
+            "slope-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 4.578,
+          "depth": 5.886,
+          "thickness": 0.196
+        }
+      }
+    },
+    {
+      "family_type": "shrub_ornamental_round",
+      "ifc_class": "IfcGeographicElement",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "shrub_ornamental_round",
+          "SINAPICode": "CUSTOM_LANDSCAPE_ITEM",
+          "CompositionCode": "FLOR-VEGE-005",
+          "LOD": 300,
+          "Rules": [
+            "landscape-grouping",
+            "terrain-anchor"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.981,
+          "height": 3.052,
+          "depth": 0.981
+        }
+      }
+    },
+    {
+      "family_type": "slab_composite_light",
+      "ifc_class": "IfcSlab",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "slab_composite_light",
+          "SINAPICode": "SINAPI_002",
+          "CompositionCode": "VEST-SLAB-005",
+          "LOD": 300,
+          "Rules": [
+            "level-anchor",
+            "quantity-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 4.24,
+          "depth": 4.24,
+          "thickness": 0.127
+        }
+      }
+    },
+    {
+      "family_type": "slab_concrete_12cm",
+      "ifc_class": "IfcSlab",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "slab_concrete_12cm",
+          "SINAPICode": "SINAPI_002",
+          "CompositionCode": "VEST-SLAB-002",
+          "LOD": 200,
+          "Rules": [
+            "level-anchor",
+            "quantity-check"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 4.12,
+          "depth": 4.12,
+          "thickness": 0.124
+        }
+      }
+    },
+    {
+      "family_type": "stair_compact_u",
+      "ifc_class": "IfcStair",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "stair_compact_u",
+          "SINAPICode": "CUSTOM_ARCH_STAIR",
+          "CompositionCode": "VEST-STAI-003",
+          "LOD": 200,
+          "Rules": [
+            "access-route",
+            "rise-run-balance"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.38,
+          "height": 3.565,
+          "depth": 4.37
+        }
+      }
+    },
+    {
+      "family_type": "stair_concrete_basic",
+      "ifc_class": "IfcStair",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "stair_concrete_basic",
+          "SINAPICode": "CUSTOM_ARCH_STAIR",
+          "CompositionCode": "VEST-STAI-001",
+          "LOD": 300,
+          "Rules": [
+            "access-route",
+            "rise-run-balance"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.308,
+          "height": 3.379,
+          "depth": 4.142
+        }
+      }
+    },
+    {
+      "family_type": "stair_steel_u",
+      "ifc_class": "IfcStair",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "stair_steel_u",
+          "SINAPICode": "CUSTOM_ARCH_STAIR",
+          "CompositionCode": "VEST-STAI-002",
+          "LOD": 100,
+          "Rules": [
+            "access-route",
+            "rise-run-balance"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.344,
+          "height": 3.472,
+          "depth": 4.256
+        }
+      }
+    },
+    {
+      "family_type": "tree_native_medium",
+      "ifc_class": "IfcGeographicElement",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "tree_native_medium",
+          "SINAPICode": "CUSTOM_LANDSCAPE_ITEM",
+          "CompositionCode": "FLOR-VEGE-001",
+          "LOD": 200,
+          "Rules": [
+            "landscape-grouping",
+            "terrain-anchor"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 0.954,
+          "height": 2.968,
+          "depth": 0.954
+        }
+      }
+    },
+    {
+      "family_type": "tree_tropical_tall",
+      "ifc_class": "IfcGeographicElement",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "tree_tropical_tall",
+          "SINAPICode": "CUSTOM_LANDSCAPE_ITEM",
+          "CompositionCode": "FLOR-VEGE-002",
+          "LOD": 200,
+          "Rules": [
+            "landscape-grouping",
+            "terrain-anchor"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.035,
+          "height": 3.22,
+          "depth": 1.035
+        }
+      }
+    },
+    {
+      "family_type": "wall_block_19cm",
+      "ifc_class": "IfcWall",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "wall_block_19cm",
+          "SINAPICode": "SINAPI_001",
+          "CompositionCode": "VEST-WALL-020",
+          "LOD": 200,
+          "Rules": [
+            "quantity-check",
+            "wall-hosting"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 3.816,
+          "height": 2.968,
+          "thickness": 0.148
+        }
+      }
+    },
+    {
+      "family_type": "wall_brick_14cm",
+      "ifc_class": "IfcWall",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "wall_brick_14cm",
+          "SINAPICode": "SINAPI_001",
+          "CompositionCode": "VEST-WALL-013",
+          "LOD": 100,
+          "Rules": [
+            "quantity-check",
+            "wall-hosting"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 3.708,
+          "height": 2.884,
+          "thickness": 0.144
+        }
+      }
+    },
+    {
+      "family_type": "window_casement_standard",
+      "ifc_class": "IfcWindow",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "window_casement_standard",
+          "SINAPICode": "SINAPI_004",
+          "CompositionCode": "VEST-WIND-002",
+          "LOD": 100,
+          "Rules": [
+            "hosted-openings",
+            "room-daylight"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.38,
+          "height": 1.38,
+          "depth": 0.138
+        }
+      }
+    },
+    {
+      "family_type": "window_fixed_standard",
+      "ifc_class": "IfcWindow",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "window_fixed_standard",
+          "SINAPICode": "SINAPI_004",
+          "CompositionCode": "VEST-WIND-003",
+          "LOD": 200,
+          "Rules": [
+            "hosted-openings",
+            "room-daylight"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.416,
+          "height": 1.416,
+          "depth": 0.142
+        }
+      }
+    },
+    {
+      "family_type": "window_maxim_air_standard",
+      "ifc_class": "IfcWindow",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "window_maxim_air_standard",
+          "SINAPICode": "SINAPI_004",
+          "CompositionCode": "VEST-WIND-004",
+          "LOD": 300,
+          "Rules": [
+            "hosted-openings",
+            "room-daylight"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.2,
+          "height": 1.2,
+          "depth": 0.12
+        }
+      }
+    },
+    {
+      "family_type": "window_sliding_standard",
+      "ifc_class": "IfcWindow",
+      "ifc_properties": {
+        "Pset_AurionCatalog": {
+          "FamilyType": "window_sliding_standard",
+          "SINAPICode": "SINAPI_004",
+          "CompositionCode": "VEST-WIND-001",
+          "LOD": 300,
+          "Rules": [
+            "hosted-openings",
+            "room-daylight"
+          ]
+        },
+        "Pset_AurionDimensions": {
+          "width": 1.344,
+          "height": 1.344,
+          "depth": 0.134
+        }
+      }
+    }
+  ]
+}

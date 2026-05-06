@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_016",
+  "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_016",
+  "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 016",
+  "technical_name": "Cuba base Aurion",
+  "discipline": "hydraulic",
+  "category": "sanitary",
+  "family_id": "hydraulic_fixture_sink",
+  "ifc_class": "IfcSanitaryTerminal",
+  "sinapi_code": "CUSTOM_HYD_FIXTURE",
+  "dimensions": {
+    "width": 0.567,
+    "height": 0.875,
+    "depth": 0.67
+  },
+  "dimensions_m": {
+    "width": 0.567,
+    "depth": 0.67,
+    "height": 0.875
+  },
+  "performance_fields": {
+    "pressure_class": "PN 12.5",
+    "thermal_hint": "rede predial"
+  },
+  "rules_applicable": [
+    "fixture-connection",
+    "room-preset"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 8160",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_sink_016/hydraulic_fixtures_hydraulic_fixture_sink_016_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_sink_016/hydraulic_fixtures_hydraulic_fixture_sink_016_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_sink_016/hydraulic_fixtures_hydraulic_fixture_sink_016_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_sink_016/hydraulic_fixtures_hydraulic_fixture_sink_016_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:42.860372+00:00"
+}

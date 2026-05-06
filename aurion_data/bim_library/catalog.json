@@ -1,0 +1,23 @@
+{
+  "catalog_id": "aurion_bim_library_index_v1",
+  "generated_at": "2026-03-20T11:09:40.832355Z",
+  "safe_mode": true,
+  "catalogs": [
+    {
+      "catalog_id": "core_bim_infra_predial_prod_v2",
+      "path": "aurion_data/bim_library/core_bim_infra_predial/catalog.json",
+      "library_root": "aurion_data/bim_library/core_bim_infra_predial",
+      "item_count": 11
+    },
+    {
+      "catalog_id": "codex_catalog_sprint45_v1",
+      "path": "catalog/catalog.json",
+      "library_root": "catalog",
+      "item_count": 1248
+    }
+  ],
+  "notes": [
+    "Umbrella BIM library manifest maintained in SAFE MODE.",
+    "Sprint 45 adds a mass catalog bundle under catalog/ with shared fallback assets and auditable family bindings."
+  ]
+}

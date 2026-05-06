@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_pool_edge_modular",
+  "label": "Borda modular de piscina",
+  "category": "aquatic_element",
+  "asset_type": "pool_edge",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_preview.png",
+  "metadata_comercial": {
+    "categoria": "borda_piscina",
+    "maintenance_hint": "rejunte_e_limpeza",
+    "outdoor_tags": [
+      "piscina",
+      "borda",
+      "deck_molhado"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:50.685267+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_reservoir_fire",
+  "human_label": "Reservatorio tecnico de incendio",
+  "discipline": "hydraulic",
+  "category": "reservoir",
+  "sinapi_code": "CUSTOM_HYD_RESERVOIR",
+  "composition_code": "HYDR-RESE-004",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "storage-capacity",
+    "hydraulic-summary"
+  ]
+}

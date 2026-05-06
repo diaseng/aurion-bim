@@ -1,0 +1,22 @@
+{
+  "family_type": "shrub_ornamental_round",
+  "human_label": "Arbusto ornamental base Aurion",
+  "discipline": "flora",
+  "category": "vegetation",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "composition_code": "FLOR-VEGE-005",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.927,
+    "height": 2.884,
+    "depth": 0.927
+  },
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ]
+}

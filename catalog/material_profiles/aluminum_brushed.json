@@ -1,0 +1,22 @@
+{
+  "material_id": "aluminum_brushed",
+  "label": "Aluminio Escovado",
+  "finish": "semi_gloss",
+  "base_color": "#b8c0c7",
+  "accent_color": "#8c959d",
+  "discipline_applicability": [
+    "vesta",
+    "interior"
+  ],
+  "abnt_hints": [
+    "NBR 10821"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/aluminum_brushed/albedo.png",
+    "normal": "catalog/texture_sets/aluminum_brushed/normal.png",
+    "roughness": "catalog/texture_sets/aluminum_brushed/roughness.png",
+    "ao": "catalog/texture_sets/aluminum_brushed/ao.png",
+    "preview": "catalog/texture_sets/aluminum_brushed/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.302704+00:00"
+}

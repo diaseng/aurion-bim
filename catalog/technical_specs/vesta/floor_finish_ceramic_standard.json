@@ -1,0 +1,16 @@
+{
+  "family_type": "floor_finish_ceramic_standard",
+  "human_label": "Piso ceramico standard",
+  "discipline": "vesta",
+  "category": "floor_finish",
+  "sinapi_code": "CUSTOM_ARCH_FINISH",
+  "composition_code": "VEST-FLOO-001",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "rules_applicable": []
+}

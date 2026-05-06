@@ -1,0 +1,241 @@
+{
+  "projects": {
+    "SPR48_DEMO": {
+      "project_id": "SPR48_DEMO",
+      "true_north": 0.0,
+      "project_north": 0.0,
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "source": "sprint48_report",
+      "facade_axis": 0.0,
+      "orientation_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "updated_at": "2026-03-20T13:07:35.132313+00:00",
+      "shadow_context_summary": {
+        "project_id": "SPR48_DEMO",
+        "preferred_sun_face": "north",
+        "facade_cardinal": "north",
+        "true_north_cardinal": "north",
+        "shadow_note": "Main facade faces north; prefer north-oriented openings for balanced sun."
+      },
+      "facade_start": [
+        0.0,
+        0.0
+      ],
+      "facade_end": [
+        18.0,
+        0.0
+      ]
+    },
+    "SPR48": {
+      "project_id": "SPR48",
+      "true_north": 15.0,
+      "project_north": 5.537677791974383,
+      "latitude": -23.55,
+      "longitude": -46.63,
+      "source": "smoke",
+      "facade_axis": 9.462322208025617,
+      "orientation_matrix": [
+        [
+          0.995333,
+          -0.0965,
+          0.0
+        ],
+        [
+          0.0965,
+          0.995333,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "updated_at": "2026-03-20T13:08:15.599367+00:00",
+      "shadow_context_summary": {
+        "project_id": "SPR48",
+        "preferred_sun_face": "north",
+        "facade_cardinal": "north",
+        "true_north_cardinal": "north",
+        "shadow_note": "Main facade faces north; prefer north-oriented openings for balanced sun."
+      },
+      "facade_start": [
+        0.0,
+        0.0
+      ],
+      "facade_end": [
+        12.0,
+        2.0
+      ]
+    },
+    "HF_DEMO_PROJECT": {
+      "project_id": "HF_DEMO_PROJECT",
+      "true_north": 0.0,
+      "project_north": 0.0,
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "source": "hf_demo",
+      "facade_axis": 0.0,
+      "orientation_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "updated_at": "2026-03-25T15:07:53.019513+00:00",
+      "shadow_context_summary": {
+        "project_id": "HF_DEMO_PROJECT",
+        "hemisphere": "southern",
+        "preferred_sun_face": "north",
+        "recommended_primary_facade": "north",
+        "recommended_service_face": "south",
+        "facade_cardinal": "north",
+        "back_cardinal": "south",
+        "true_north_cardinal": "north",
+        "solar_strategy": "Prioritize balanced winter sun capture on the north facade and stronger summer shading on west/east edges.",
+        "alignment_note": "Main facade already faces north; keep primary living spaces on this side.",
+        "implantation_note": "Use south for technical yard/service access and keep the principal address on the north side.",
+        "shadow_note": "Main facade faces north; prefer north-oriented openings for balanced sun."
+      },
+      "facade_start": [
+        0.0,
+        0.0
+      ],
+      "facade_end": [
+        18.0,
+        0.0
+      ],
+      "facade_axis_relative_to_true_north_deg": 0.0,
+      "orientation_story": "Main facade already faces north; keep primary living spaces on this side."
+    },
+    "SPRINT55_HF": {
+      "project_id": "SPRINT55_HF",
+      "true_north": 0.0,
+      "project_north": 0.0,
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "source": "hf_demo",
+      "facade_axis": 0.0,
+      "orientation_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "updated_at": "2026-03-23T13:24:32.650655+00:00",
+      "shadow_context_summary": {
+        "project_id": "SPRINT55_HF",
+        "hemisphere": "southern",
+        "preferred_sun_face": "north",
+        "recommended_primary_facade": "north",
+        "recommended_service_face": "south",
+        "facade_cardinal": "north",
+        "back_cardinal": "south",
+        "true_north_cardinal": "north",
+        "solar_strategy": "Prioritize balanced winter sun capture on the north facade and stronger summer shading on west/east edges.",
+        "alignment_note": "Main facade already faces north; keep primary living spaces on this side.",
+        "implantation_note": "Use south for technical yard/service access and keep the principal address on the north side.",
+        "shadow_note": "Main facade faces north; prefer north-oriented openings for balanced sun."
+      },
+      "facade_axis_relative_to_true_north_deg": 0.0,
+      "orientation_story": "Main facade already faces north; keep primary living spaces on this side.",
+      "facade_start": [
+        0.0,
+        0.0
+      ],
+      "facade_end": [
+        18.0,
+        0.0
+      ]
+    },
+    "SPR60_DEMO": {
+      "project_id": "SPR60_DEMO",
+      "true_north": 0.0,
+      "project_north": 0.0,
+      "latitude": -23.5505,
+      "longitude": -46.6333,
+      "source": "hf_demo",
+      "facade_axis": 0.0,
+      "orientation_matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "updated_at": "2026-03-24T11:14:10.683097+00:00",
+      "shadow_context_summary": {
+        "project_id": "SPR60_DEMO",
+        "hemisphere": "southern",
+        "preferred_sun_face": "north",
+        "recommended_primary_facade": "north",
+        "recommended_service_face": "south",
+        "facade_cardinal": "north",
+        "back_cardinal": "south",
+        "true_north_cardinal": "north",
+        "solar_strategy": "Prioritize balanced winter sun capture on the north facade and stronger summer shading on west/east edges.",
+        "alignment_note": "Main facade already faces north; keep primary living spaces on this side.",
+        "implantation_note": "Use south for technical yard/service access and keep the principal address on the north side.",
+        "shadow_note": "Main facade faces north; prefer north-oriented openings for balanced sun."
+      },
+      "facade_axis_relative_to_true_north_deg": 0.0,
+      "orientation_story": "Main facade already faces north; keep primary living spaces on this side.",
+      "facade_start": [
+        0.0,
+        0.0
+      ],
+      "facade_end": [
+        18.0,
+        0.0
+      ]
+    }
+  }
+}

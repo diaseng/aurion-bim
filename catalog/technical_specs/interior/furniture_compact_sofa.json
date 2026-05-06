@@ -1,0 +1,23 @@
+{
+  "family_type": "furniture_compact_sofa",
+  "human_label": "Sofa compacto base Aurion",
+  "discipline": "interior",
+  "category": "furniture",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-FURN-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 1.236,
+    "height": 0.803,
+    "depth": 0.618
+  },
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "ergonomic-clearance",
+    "room-template"
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "generated_at": "2026-03-20T11:09:40.690634Z",
+  "count": 24,
+  "items": [
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_001",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_002",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_003",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_004",
+      "family_id": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 1.308,
+        "height": 0.436
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_005",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 1.344,
+        "height": 0.448
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_006",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 1.38,
+        "height": 0.46
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_007",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 1.416,
+        "height": 0.472
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_008",
+      "family_id": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_009",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_010",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_011",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 1.308,
+        "height": 0.436
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_012",
+      "family_id": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 1.344,
+        "height": 0.448
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_013",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 1.38,
+        "height": 0.46
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_014",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 1.416,
+        "height": 0.472
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_015",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_016",
+      "family_id": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_017",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_018",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 1.308,
+        "height": 0.436
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_019",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 1.344,
+        "height": 0.448
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_020",
+      "family_id": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 1.38,
+        "height": 0.46
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_021",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 1.416,
+        "height": 0.472
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_1",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_022",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 1.2,
+        "height": 0.4
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_2",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_footing_rc_023",
+      "family_id": "foundation_footing_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 1.236,
+        "height": 0.412
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_3",
+        "label": "Foundation Footing Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_foundations_foundation_strip_rc_024",
+      "family_id": "foundation_strip_rc",
+      "discipline": "structural",
+      "category": "foundation",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 1.272,
+        "height": 0.424
+      },
+      "material_profile": {
+        "material_id": "structural_foundation_4",
+        "label": "Foundation Strip Rc",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

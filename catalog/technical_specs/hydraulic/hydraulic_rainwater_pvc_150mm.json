@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_rainwater_pvc_150mm",
+  "human_label": "Tubo aguas pluviais PVC 150 mm",
+  "discipline": "hydraulic",
+  "category": "rainwater_pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-RAIN-002",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10844"
+  ],
+  "rules_applicable": [
+    "rainfall-capacity",
+    "drainage-check"
+  ]
+}

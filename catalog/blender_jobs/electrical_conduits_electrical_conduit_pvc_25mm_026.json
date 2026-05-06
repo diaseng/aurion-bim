@@ -1,0 +1,15 @@
+{
+  "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_026",
+  "discipline": "electrical",
+  "category": "conduit",
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_026/electrical_conduits_electrical_conduit_pvc_25mm_026_proxy.glb",
+    "full": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_026/electrical_conduits_electrical_conduit_pvc_25mm_026_full.glb",
+    "hero": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_026/electrical_conduits_electrical_conduit_pvc_25mm_026_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_026/electrical_conduits_electrical_conduit_pvc_25mm_026_preview.png",
+  "technical_spec_path": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_026/electrical_conduits_electrical_conduit_pvc_25mm_026_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:35.821059+00:00"
+}

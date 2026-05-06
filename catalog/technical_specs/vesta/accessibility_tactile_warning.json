@@ -1,0 +1,15 @@
+{
+  "family_type": "accessibility_tactile_warning",
+  "human_label": "Piso tatil de alerta",
+  "discipline": "vesta",
+  "category": "accessibility",
+  "sinapi_code": "CUSTOM_ARCH_FINISH",
+  "composition_code": "VEST-ACCE-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": []
+}

@@ -1,0 +1,15 @@
+{
+  "family_type": "accessibility_contrast_signage",
+  "human_label": "Sinalizacao acessivel de contraste",
+  "discipline": "vesta",
+  "category": "accessibility",
+  "sinapi_code": "CUSTOM_ARCH_FINISH",
+  "composition_code": "VEST-ACCE-004",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": []
+}

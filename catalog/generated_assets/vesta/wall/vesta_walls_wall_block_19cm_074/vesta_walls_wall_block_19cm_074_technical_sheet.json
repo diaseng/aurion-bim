@@ -1,0 +1,42 @@
+{
+  "catalog_item_id": "vesta_walls_wall_block_19cm_074",
+  "asset_id": "vesta_walls_wall_block_19cm_074",
+  "display_name": "Vesta Walls Wall Block 19Cm 074",
+  "technical_name": "Bloco de concreto 19 cm base Aurion",
+  "discipline": "vesta",
+  "category": "wall",
+  "family_id": "wall_block_19cm",
+  "ifc_class": "IfcWall",
+  "sinapi_code": "SINAPI_001",
+  "dimensions": {
+    "width": 3.924,
+    "height": 3.052,
+    "thickness": 0.153
+  },
+  "dimensions_m": {
+    "length": 3.924,
+    "height": 3.052,
+    "depth": 0.153
+  },
+  "performance_fields": {
+    "fire_rating": "60min",
+    "acoustic_rating": "Rw 37 dB",
+    "thermal_hint": "vedacao 0.15m"
+  },
+  "rules_applicable": [
+    "quantity-check",
+    "wall-hosting"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 15961"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_074/vesta_walls_wall_block_19cm_074_proxy.glb",
+    "full": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_074/vesta_walls_wall_block_19cm_074_full.glb",
+    "hero": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_074/vesta_walls_wall_block_19cm_074_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_074/vesta_walls_wall_block_19cm_074_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:05:50.692979+00:00"
+}

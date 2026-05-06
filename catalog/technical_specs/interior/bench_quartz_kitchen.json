@@ -1,0 +1,18 @@
+{
+  "family_type": "bench_quartz_kitchen",
+  "human_label": "Bancada de quartzo cozinha",
+  "discipline": "interior",
+  "category": "bench",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-BENC-002",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "counter-height",
+    "wet-area-fit"
+  ]
+}

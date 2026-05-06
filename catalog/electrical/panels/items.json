@@ -1,0 +1,1526 @@
+{
+  "generated_at": "2026-03-20T11:09:40.615493Z",
+  "count": 20,
+  "items": [
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_001",
+      "asset_id": "electrical_panels_electrical_panel_board_small_001",
+      "display_name": "Electrical Panels Electrical Panel Board Small 001",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.35,
+        "depth": 0.16,
+        "height": 0.55
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_1",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.35,
+          "depth": 0.16,
+          "height": 0.55
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_002",
+      "asset_id": "electrical_panels_electrical_panel_board_small_002",
+      "display_name": "Electrical Panels Electrical Panel Board Small 002",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.36,
+        "depth": 0.165,
+        "height": 0.567
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_2",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.36,
+          "depth": 0.165,
+          "height": 0.567
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_003",
+      "asset_id": "electrical_panels_electrical_panel_board_small_003",
+      "display_name": "Electrical Panels Electrical Panel Board Small 003",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.371,
+        "depth": 0.17,
+        "height": 0.583
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_3",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.371,
+          "depth": 0.17,
+          "height": 0.583
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_main_004",
+      "asset_id": "electrical_panels_electrical_panel_main_004",
+      "display_name": "Electrical Panels Electrical Panel Main 004",
+      "description": "Electrical | panels | family electrical_panel_main | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_main",
+      "family_type": "electrical_panel_main",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.382,
+        "depth": 0.174,
+        "height": 0.6
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_main",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_geral_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_4",
+        "label": "Electrical Panel Main",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.382,
+          "depth": 0.174,
+          "height": 0.6
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_005",
+      "asset_id": "electrical_panels_electrical_panel_board_small_005",
+      "display_name": "Electrical Panels Electrical Panel Board Small 005",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.392,
+        "depth": 0.179,
+        "height": 0.616
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_1",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.392,
+          "depth": 0.179,
+          "height": 0.616
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_006",
+      "asset_id": "electrical_panels_electrical_panel_board_small_006",
+      "display_name": "Electrical Panels Electrical Panel Board Small 006",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.402,
+        "depth": 0.184,
+        "height": 0.632
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_2",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.402,
+          "depth": 0.184,
+          "height": 0.632
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_007",
+      "asset_id": "electrical_panels_electrical_panel_board_small_007",
+      "display_name": "Electrical Panels Electrical Panel Board Small 007",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.413,
+        "depth": 0.189,
+        "height": 0.649
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_3",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.413,
+          "depth": 0.189,
+          "height": 0.649
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_main_008",
+      "asset_id": "electrical_panels_electrical_panel_main_008",
+      "display_name": "Electrical Panels Electrical Panel Main 008",
+      "description": "Electrical | panels | family electrical_panel_main | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_main",
+      "family_type": "electrical_panel_main",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.35,
+        "depth": 0.16,
+        "height": 0.55
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_main",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_geral_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_4",
+        "label": "Electrical Panel Main",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.35,
+          "depth": 0.16,
+          "height": 0.55
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_009",
+      "asset_id": "electrical_panels_electrical_panel_board_small_009",
+      "display_name": "Electrical Panels Electrical Panel Board Small 009",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.36,
+        "depth": 0.165,
+        "height": 0.567
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_1",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.36,
+          "depth": 0.165,
+          "height": 0.567
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_010",
+      "asset_id": "electrical_panels_electrical_panel_board_small_010",
+      "display_name": "Electrical Panels Electrical Panel Board Small 010",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.371,
+        "depth": 0.17,
+        "height": 0.583
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_2",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.371,
+          "depth": 0.17,
+          "height": 0.583
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_011",
+      "asset_id": "electrical_panels_electrical_panel_board_small_011",
+      "display_name": "Electrical Panels Electrical Panel Board Small 011",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.382,
+        "depth": 0.174,
+        "height": 0.6
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_3",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.382,
+          "depth": 0.174,
+          "height": 0.6
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_main_012",
+      "asset_id": "electrical_panels_electrical_panel_main_012",
+      "display_name": "Electrical Panels Electrical Panel Main 012",
+      "description": "Electrical | panels | family electrical_panel_main | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_main",
+      "family_type": "electrical_panel_main",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.392,
+        "depth": 0.179,
+        "height": 0.616
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_main",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_geral_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_4",
+        "label": "Electrical Panel Main",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.392,
+          "depth": 0.179,
+          "height": 0.616
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_013",
+      "asset_id": "electrical_panels_electrical_panel_board_small_013",
+      "display_name": "Electrical Panels Electrical Panel Board Small 013",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.402,
+        "depth": 0.184,
+        "height": 0.632
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_1",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.402,
+          "depth": 0.184,
+          "height": 0.632
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_014",
+      "asset_id": "electrical_panels_electrical_panel_board_small_014",
+      "display_name": "Electrical Panels Electrical Panel Board Small 014",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.413,
+        "depth": 0.189,
+        "height": 0.649
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_2",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.413,
+          "depth": 0.189,
+          "height": 0.649
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_015",
+      "asset_id": "electrical_panels_electrical_panel_board_small_015",
+      "display_name": "Electrical Panels Electrical Panel Board Small 015",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.35,
+        "depth": 0.16,
+        "height": 0.55
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_3",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.35,
+          "depth": 0.16,
+          "height": 0.55
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_main_016",
+      "asset_id": "electrical_panels_electrical_panel_main_016",
+      "display_name": "Electrical Panels Electrical Panel Main 016",
+      "description": "Electrical | panels | family electrical_panel_main | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_main",
+      "family_type": "electrical_panel_main",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.36,
+        "depth": 0.165,
+        "height": 0.567
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_main",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_geral_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_4",
+        "label": "Electrical Panel Main",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.36,
+          "depth": 0.165,
+          "height": 0.567
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_017",
+      "asset_id": "electrical_panels_electrical_panel_board_small_017",
+      "display_name": "Electrical Panels Electrical Panel Board Small 017",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.371,
+        "depth": 0.17,
+        "height": 0.583
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_1",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.371,
+          "depth": 0.17,
+          "height": 0.583
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_018",
+      "asset_id": "electrical_panels_electrical_panel_board_small_018",
+      "display_name": "Electrical Panels Electrical Panel Board Small 018",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.382,
+        "depth": 0.174,
+        "height": 0.6
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_2",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.382,
+          "depth": 0.174,
+          "height": 0.6
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_board_small_019",
+      "asset_id": "electrical_panels_electrical_panel_board_small_019",
+      "display_name": "Electrical Panels Electrical Panel Board Small 019",
+      "description": "Electrical | panels | family electrical_panel_board_small | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_board_small",
+      "family_type": "electrical_panel_board_small",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.392,
+        "depth": 0.179,
+        "height": 0.616
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_board_small",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_3",
+        "label": "Electrical Panel Board Small",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.392,
+          "depth": 0.179,
+          "height": 0.616
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "electrical_panels_electrical_panel_main_020",
+      "asset_id": "electrical_panels_electrical_panel_main_020",
+      "display_name": "Electrical Panels Electrical Panel Main 020",
+      "description": "Electrical | panels | family electrical_panel_main | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "electrical",
+      "category": "panel",
+      "family_id": "electrical_panel_main",
+      "family_type": "electrical_panel_main",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.402,
+        "depth": 0.184,
+        "height": 0.632
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "tags": [
+        "electrical",
+        "panels",
+        "electrical",
+        "panel",
+        "electrical_panel_main",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcElectricDistributionBoard",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "cost_composition": {
+        "code": "CUSTOM_ELEC_PANEL",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "quadro_geral_distribuicao",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "electrical_panel_4",
+        "label": "Electrical Panel Main",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "panel",
+        "proxy_type": "panel",
+        "dimensions_m": {
+          "width": 0.402,
+          "depth": 0.184,
+          "height": 0.632
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-03-23T14:15:36.711358+00:00",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "blender_executable": "C:\\aurion\\blender\\4.5.6\\blender.exe",
+  "count": 26,
+  "items": [
+    {
+      "asset_id": "pilot_tree_ipe_amarelo",
+      "label": "Ipe amarelo urbano",
+      "category": "vegetation",
+      "asset_type": "tree",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_tree_ipe_amarelo/pilot_tree_ipe_amarelo_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_tree_ipe_amarelo/pilot_tree_ipe_amarelo_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_tree_ipe_amarelo/pilot_tree_ipe_amarelo_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_tree_ipe_amarelo/pilot_tree_ipe_amarelo_preview.png",
+      "metadata_comercial": {
+        "categoria": "vegetation",
+        "maintenance_hint": "poda_anual",
+        "outdoor_tags": [
+          "arvore_urbana",
+          "mata_atlantica",
+          "floracao"
+        ],
+        "biome": "mata_atlantica",
+        "porte": "medio"
+      },
+      "generated_at": "2026-03-23T14:14:11.349541+00:00"
+    },
+    {
+      "asset_id": "pilot_palm_imperial_tall",
+      "label": "Palmeira imperial",
+      "category": "vegetation",
+      "asset_type": "tree",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_preview.png",
+      "metadata_comercial": {
+        "categoria": "vegetation",
+        "maintenance_hint": "limpeza_de_folhas",
+        "outdoor_tags": [
+          "palmeira",
+          "tropical",
+          "vertical"
+        ],
+        "biome": "tropical",
+        "porte": "alto"
+      },
+      "generated_at": "2026-03-23T14:14:14.467131+00:00"
+    },
+    {
+      "asset_id": "pilot_shrub_ornamental_mass",
+      "label": "Macico ornamental",
+      "category": "vegetation",
+      "asset_type": "shrub",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_shrub_ornamental_mass/pilot_shrub_ornamental_mass_preview.png",
+      "metadata_comercial": {
+        "categoria": "vegetation",
+        "maintenance_hint": "poda_trimestral",
+        "outdoor_tags": [
+          "arbusto",
+          "canteiro",
+          "ornamental"
+        ],
+        "biome": "cerrado",
+        "porte": "baixo"
+      },
+      "generated_at": "2026-03-23T14:14:17.762463+00:00"
+    },
+    {
+      "asset_id": "pilot_grass_esmeralda_patch",
+      "label": "Gramado esmeralda",
+      "category": "vegetation",
+      "asset_type": "grass",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_grass_esmeralda_patch/pilot_grass_esmeralda_patch_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_grass_esmeralda_patch/pilot_grass_esmeralda_patch_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_grass_esmeralda_patch/pilot_grass_esmeralda_patch_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_grass_esmeralda_patch/pilot_grass_esmeralda_patch_preview.png",
+      "metadata_comercial": {
+        "categoria": "vegetation",
+        "maintenance_hint": "corte_quinzenal",
+        "outdoor_tags": [
+          "gramado",
+          "forracao",
+          "pisavel"
+        ],
+        "biome": "tropical",
+        "porte": "forracao"
+      },
+      "generated_at": "2026-03-23T14:14:21.195470+00:00"
+    },
+    {
+      "asset_id": "pilot_deck_modular_wood",
+      "label": "Deck modular de madeira",
+      "category": "landscape_element",
+      "asset_type": "deck",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_preview.png",
+      "metadata_comercial": {
+        "categoria": "deck",
+        "maintenance_hint": "hidrofugante_anual",
+        "outdoor_tags": [
+          "deck",
+          "convivencia",
+          "madeira"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:24.316404+00:00"
+    },
+    {
+      "asset_id": "pilot_pergola_wood_garden",
+      "label": "Pergolado de jardim",
+      "category": "landscape_element",
+      "asset_type": "pergola",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_wood_garden/pilot_pergola_wood_garden_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_wood_garden/pilot_pergola_wood_garden_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_wood_garden/pilot_pergola_wood_garden_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_wood_garden/pilot_pergola_wood_garden_preview.png",
+      "metadata_comercial": {
+        "categoria": "pergola",
+        "maintenance_hint": "verniz_anual",
+        "outdoor_tags": [
+          "pergolado",
+          "sombra",
+          "convivencia"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:27.571255+00:00"
+    },
+    {
+      "asset_id": "pilot_bench_urban_modern",
+      "label": "Banco urbano moderno",
+      "category": "urban_furniture",
+      "asset_type": "bench",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_urban_modern/pilot_bench_urban_modern_preview.png",
+      "metadata_comercial": {
+        "categoria": "banco",
+        "maintenance_hint": "inspecao_semestral",
+        "outdoor_tags": [
+          "banco",
+          "mobiliario_urbano",
+          "praca"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:30.683606+00:00"
+    },
+    {
+      "asset_id": "pilot_planter_round_concrete",
+      "label": "Floreira de concreto",
+      "category": "urban_furniture",
+      "asset_type": "planter",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_preview.png",
+      "metadata_comercial": {
+        "categoria": "floreira",
+        "maintenance_hint": "limpeza_mensal",
+        "outdoor_tags": [
+          "floreira",
+          "praca",
+          "paisagismo"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:33.999726+00:00"
+    },
+    {
+      "asset_id": "pilot_bollard_light_exterior",
+      "label": "Balizador externo",
+      "category": "urban_furniture",
+      "asset_type": "bollard_light",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_preview.png",
+      "metadata_comercial": {
+        "categoria": "iluminacao",
+        "maintenance_hint": "troca_led_periodica",
+        "outdoor_tags": [
+          "balizador",
+          "iluminacao_externa",
+          "calcada"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:37.488809+00:00"
+    },
+    {
+      "asset_id": "pilot_playground_slide_compact",
+      "label": "Playground compacto",
+      "category": "landscape_element",
+      "asset_type": "playground",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_slide_compact/pilot_playground_slide_compact_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_slide_compact/pilot_playground_slide_compact_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_slide_compact/pilot_playground_slide_compact_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_slide_compact/pilot_playground_slide_compact_preview.png",
+      "metadata_comercial": {
+        "categoria": "playground",
+        "maintenance_hint": "inspecao_mensal",
+        "outdoor_tags": [
+          "playground",
+          "parque",
+          "familia"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:40.933395+00:00"
+    },
+    {
+      "asset_id": "pilot_water_mirror_minimal",
+      "label": "Espelho d agua minimalista",
+      "category": "aquatic_element",
+      "asset_type": "water_mirror",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_water_mirror_minimal/pilot_water_mirror_minimal_preview.png",
+      "metadata_comercial": {
+        "categoria": "espelho_dagua",
+        "maintenance_hint": "limpeza_quinzenal",
+        "outdoor_tags": [
+          "espelho_dagua",
+          "ornamental",
+          "naiade"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:44.315876+00:00"
+    },
+    {
+      "asset_id": "pilot_fountain_round_simple",
+      "label": "Fonte circular simples",
+      "category": "aquatic_element",
+      "asset_type": "fountain",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_fountain_round_simple/pilot_fountain_round_simple_preview.png",
+      "metadata_comercial": {
+        "categoria": "fonte",
+        "maintenance_hint": "limpeza_e_bomba_mensal",
+        "outdoor_tags": [
+          "fonte",
+          "ornamental",
+          "praca"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:47.533604+00:00"
+    },
+    {
+      "asset_id": "pilot_pool_edge_modular",
+      "label": "Borda modular de piscina",
+      "category": "aquatic_element",
+      "asset_type": "pool_edge",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_pool_edge_modular/pilot_pool_edge_modular_preview.png",
+      "metadata_comercial": {
+        "categoria": "borda_piscina",
+        "maintenance_hint": "rejunte_e_limpeza",
+        "outdoor_tags": [
+          "piscina",
+          "borda",
+          "deck_molhado"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:50.685267+00:00"
+    },
+    {
+      "asset_id": "pilot_sidewalk_intertravado",
+      "label": "Calcada intertravada",
+      "category": "landscape_element",
+      "asset_type": "sidewalk",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_preview.png",
+      "metadata_comercial": {
+        "categoria": "calcada",
+        "maintenance_hint": "varricao_e_rejunte",
+        "outdoor_tags": [
+          "calcada",
+          "intertravado",
+          "acesso"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:53.983782+00:00"
+    },
+    {
+      "asset_id": "pilot_terrain_stair_slope",
+      "label": "Escada adaptada ao terreno",
+      "category": "landscape_element",
+      "asset_type": "terrain_stair",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_terrain_stair_slope/pilot_terrain_stair_slope_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_terrain_stair_slope/pilot_terrain_stair_slope_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_terrain_stair_slope/pilot_terrain_stair_slope_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_terrain_stair_slope/pilot_terrain_stair_slope_preview.png",
+      "metadata_comercial": {
+        "categoria": "escada_terreno",
+        "maintenance_hint": "inspecao_estrutural",
+        "outdoor_tags": [
+          "escada_terreno",
+          "patamar",
+          "implantacao"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:14:57.347637+00:00"
+    },
+    {
+      "asset_id": "pilot_fence_metal_light",
+      "label": "Cercamento metalico leve",
+      "category": "landscape_element",
+      "asset_type": "fence",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fence_metal_light/pilot_fence_metal_light_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fence_metal_light/pilot_fence_metal_light_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_fence_metal_light/pilot_fence_metal_light_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_fence_metal_light/pilot_fence_metal_light_preview.png",
+      "metadata_comercial": {
+        "categoria": "cerca",
+        "maintenance_hint": "repintura_periodica",
+        "outdoor_tags": [
+          "cercamento",
+          "seguranca",
+          "parque"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:00.953415+00:00"
+    },
+    {
+      "asset_id": "pilot_kiosk_park_light",
+      "label": "Quiosque leve de parque",
+      "category": "landscape_element",
+      "asset_type": "kiosk",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_kiosk_park_light/pilot_kiosk_park_light_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_kiosk_park_light/pilot_kiosk_park_light_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_kiosk_park_light/pilot_kiosk_park_light_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_kiosk_park_light/pilot_kiosk_park_light_preview.png",
+      "metadata_comercial": {
+        "categoria": "quiosque",
+        "maintenance_hint": "limpeza_semanal",
+        "outdoor_tags": [
+          "quiosque",
+          "apoio",
+          "parque"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:05.054667+00:00"
+    },
+    {
+      "asset_id": "pilot_footbridge_park_light",
+      "label": "Passarela leve de parque",
+      "category": "landscape_element",
+      "asset_type": "footbridge",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_preview.png",
+      "metadata_comercial": {
+        "categoria": "passarela",
+        "maintenance_hint": "inspecao_trimestral",
+        "outdoor_tags": [
+          "passarela",
+          "ponte_leve",
+          "parque"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:09.043415+00:00"
+    },
+    {
+      "asset_id": "pilot_bleacher_light_concrete",
+      "label": "Arquibancada leve",
+      "category": "landscape_element",
+      "asset_type": "bleacher",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bleacher_light_concrete/pilot_bleacher_light_concrete_preview.png",
+      "metadata_comercial": {
+        "categoria": "arquibancada",
+        "maintenance_hint": "inspecao_estrutural",
+        "outdoor_tags": [
+          "arquibancada",
+          "apoio_esportivo",
+          "stadium"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:12.689591+00:00"
+    },
+    {
+      "asset_id": "pilot_drainage_channel_linear",
+      "label": "Canaleta de drenagem leve",
+      "category": "landscape_element",
+      "asset_type": "drainage_channel",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_drainage_channel_linear/pilot_drainage_channel_linear_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_drainage_channel_linear/pilot_drainage_channel_linear_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_drainage_channel_linear/pilot_drainage_channel_linear_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_drainage_channel_linear/pilot_drainage_channel_linear_preview.png",
+      "metadata_comercial": {
+        "categoria": "drenagem",
+        "maintenance_hint": "limpeza_apos_chuva",
+        "outdoor_tags": [
+          "drenagem",
+          "canaleta",
+          "superficial"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:16.359208+00:00"
+    },
+    {
+      "asset_id": "pilot_sign_wayfinding_park",
+      "label": "Sinalizacao de parque",
+      "category": "urban_furniture",
+      "asset_type": "sign",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_preview.png",
+      "metadata_comercial": {
+        "categoria": "sinalizacao",
+        "maintenance_hint": "limpeza_bimestral",
+        "outdoor_tags": [
+          "sinalizacao",
+          "wayfinding",
+          "praca"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:19.799378+00:00"
+    },
+    {
+      "asset_id": "pilot_streetlight_pole_led",
+      "label": "Poste LED externo",
+      "category": "urban_furniture",
+      "asset_type": "streetlight",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_streetlight_pole_led/pilot_streetlight_pole_led_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_streetlight_pole_led/pilot_streetlight_pole_led_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_streetlight_pole_led/pilot_streetlight_pole_led_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_streetlight_pole_led/pilot_streetlight_pole_led_preview.png",
+      "metadata_comercial": {
+        "categoria": "poste_led",
+        "maintenance_hint": "troca_led_periodica",
+        "outdoor_tags": [
+          "poste",
+          "iluminacao_externa",
+          "parque"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:22.998690+00:00"
+    },
+    {
+      "asset_id": "pilot_deck_boardwalk_rustic",
+      "label": "Deck passarela rustico",
+      "category": "landscape_element",
+      "asset_type": "deck",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_boardwalk_rustic/pilot_deck_boardwalk_rustic_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_boardwalk_rustic/pilot_deck_boardwalk_rustic_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_boardwalk_rustic/pilot_deck_boardwalk_rustic_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_boardwalk_rustic/pilot_deck_boardwalk_rustic_preview.png",
+      "metadata_comercial": {
+        "categoria": "deck",
+        "maintenance_hint": "hidrofugante_anual",
+        "outdoor_tags": [
+          "deck",
+          "passarela",
+          "rustico"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:26.426610+00:00"
+    },
+    {
+      "asset_id": "pilot_pergola_metal_plaza",
+      "label": "Pergolado metalico de praca",
+      "category": "landscape_element",
+      "asset_type": "pergola",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_preview.png",
+      "metadata_comercial": {
+        "categoria": "pergola",
+        "maintenance_hint": "inspecao_anual",
+        "outdoor_tags": [
+          "pergolado",
+          "praca",
+          "metal"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:29.899100+00:00"
+    },
+    {
+      "asset_id": "pilot_bench_picnic_set",
+      "label": "Banco picnic conjunto",
+      "category": "urban_furniture",
+      "asset_type": "bench",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_picnic_set/pilot_bench_picnic_set_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_picnic_set/pilot_bench_picnic_set_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_picnic_set/pilot_bench_picnic_set_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bench_picnic_set/pilot_bench_picnic_set_preview.png",
+      "metadata_comercial": {
+        "categoria": "banco",
+        "maintenance_hint": "inspecao_semestral",
+        "outdoor_tags": [
+          "banco",
+          "convivencia",
+          "picnic"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:33.275939+00:00"
+    },
+    {
+      "asset_id": "pilot_playground_rope_tower",
+      "label": "Playground torre de cordas",
+      "category": "landscape_element",
+      "asset_type": "playground",
+      "source_type": "landscape_catalog_pilot",
+      "generation_mode": "blender_generated",
+      "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_proxy.glb",
+      "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_full.glb",
+      "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_hero.glb",
+      "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_preview.png",
+      "metadata_comercial": {
+        "categoria": "playground",
+        "maintenance_hint": "inspecao_mensal",
+        "outdoor_tags": [
+          "playground",
+          "torre",
+          "familia"
+        ],
+        "biome": null,
+        "porte": null
+      },
+      "generated_at": "2026-03-23T14:15:36.710360+00:00"
+    }
+  ],
+  "failures": []
+}

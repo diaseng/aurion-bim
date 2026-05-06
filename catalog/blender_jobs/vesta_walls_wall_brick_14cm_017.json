@@ -1,0 +1,16 @@
+{
+  "asset_id": "vesta_walls_wall_brick_14cm_017",
+  "discipline": "vesta",
+  "category": "wall",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_017/vesta_walls_wall_brick_14cm_017_proxy.glb",
+    "full": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_017/vesta_walls_wall_brick_14cm_017_full.glb",
+    "hero": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_017/vesta_walls_wall_brick_14cm_017_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_017/vesta_walls_wall_brick_14cm_017_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_017/vesta_walls_wall_brick_14cm_017_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "wall",
+  "generated_at": "2026-03-20T14:14:35.010869+00:00"
+}

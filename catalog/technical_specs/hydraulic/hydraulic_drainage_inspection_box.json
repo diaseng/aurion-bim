@@ -1,0 +1,19 @@
+{
+  "family_type": "hydraulic_drainage_inspection_box",
+  "human_label": "Caixa de inspecao",
+  "discipline": "hydraulic",
+  "category": "drainage",
+  "sinapi_code": "CUSTOM_HYD_DRAINAGE",
+  "composition_code": "HYDR-DRAI-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10844",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "external-drainage",
+    "inspection-access"
+  ]
+}

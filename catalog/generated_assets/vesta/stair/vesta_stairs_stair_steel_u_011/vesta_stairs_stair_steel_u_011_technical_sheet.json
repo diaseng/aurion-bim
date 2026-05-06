@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "vesta_stairs_stair_steel_u_011",
+  "asset_id": "vesta_stairs_stair_steel_u_011",
+  "display_name": "Vesta Stairs Stair Steel U 011",
+  "technical_name": "Escada metalica em U base Aurion",
+  "discipline": "vesta",
+  "category": "stair",
+  "family_id": "stair_steel_u",
+  "ifc_class": "IfcStair",
+  "sinapi_code": "CUSTOM_ARCH_STAIR",
+  "dimensions": {
+    "width": 1.308,
+    "height": 3.379,
+    "depth": 4.142
+  },
+  "dimensions_m": {
+    "width": 1.308,
+    "depth": 4.142,
+    "height": 3.379
+  },
+  "performance_fields": {
+    "thermal_hint": "safe-mode technical profile"
+  },
+  "rules_applicable": [
+    "access-route",
+    "rise-run-balance"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 9077"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_steel_u_011/vesta_stairs_stair_steel_u_011_proxy.glb",
+    "full": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_steel_u_011/vesta_stairs_stair_steel_u_011_full.glb",
+    "hero": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_steel_u_011/vesta_stairs_stair_steel_u_011_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_steel_u_011/vesta_stairs_stair_steel_u_011_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:25:21.217086+00:00"
+}

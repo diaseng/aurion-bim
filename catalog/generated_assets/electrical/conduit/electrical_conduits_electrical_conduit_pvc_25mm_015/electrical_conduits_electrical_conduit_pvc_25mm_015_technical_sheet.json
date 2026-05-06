@@ -1,0 +1,39 @@
+{
+  "catalog_item_id": "electrical_conduits_electrical_conduit_pvc_25mm_015",
+  "asset_id": "electrical_conduits_electrical_conduit_pvc_25mm_015",
+  "display_name": "Electrical Conduits Electrical Conduit Pvc 25Mm 015",
+  "technical_name": "Eletroduto PVC 25 mm base Aurion",
+  "discipline": "electrical",
+  "category": "conduit",
+  "family_id": "electrical_conduit_pvc_25mm",
+  "ifc_class": "IfcCableCarrierSegment",
+  "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+  "dimensions": {
+    "diameter": 0.025,
+    "depth": 3.0
+  },
+  "dimensions_m": {
+    "length": 3.0,
+    "width": 0.025,
+    "height": 0.025
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "material-summary",
+    "routing-hint"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_015/electrical_conduits_electrical_conduit_pvc_25mm_015_proxy.glb",
+    "full": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_015/electrical_conduits_electrical_conduit_pvc_25mm_015_full.glb",
+    "hero": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_015/electrical_conduits_electrical_conduit_pvc_25mm_015_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/conduit/electrical_conduits_electrical_conduit_pvc_25mm_015/electrical_conduits_electrical_conduit_pvc_25mm_015_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:35.408298+00:00"
+}

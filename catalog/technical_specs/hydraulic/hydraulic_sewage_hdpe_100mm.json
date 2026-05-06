@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_sewage_hdpe_100mm",
+  "human_label": "Tubo esgoto HDPE 100 mm",
+  "discipline": "hydraulic",
+  "category": "sewage_pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-SEWA-004",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "slope-check",
+    "continuity-check"
+  ]
+}

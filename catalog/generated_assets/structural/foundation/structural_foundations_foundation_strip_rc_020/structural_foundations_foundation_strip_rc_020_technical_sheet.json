@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_foundations_foundation_strip_rc_020",
+  "asset_id": "structural_foundations_foundation_strip_rc_020",
+  "display_name": "Structural Foundations Foundation Strip Rc 020",
+  "technical_name": "Sapata corrida base Aurion",
+  "discipline": "structural",
+  "category": "foundation",
+  "family_id": "foundation_strip_rc",
+  "ifc_class": "IfcFooting",
+  "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+  "dimensions": {
+    "width": 1.38,
+    "height": 0.46,
+    "depth": 1.38
+  },
+  "dimensions_m": {
+    "width": 1.38,
+    "depth": 1.38,
+    "height": 0.46
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "soil-support-hint",
+    "volume-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6122"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_strip_rc_020/structural_foundations_foundation_strip_rc_020_proxy.glb",
+    "full": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_strip_rc_020/structural_foundations_foundation_strip_rc_020_full.glb",
+    "hero": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_strip_rc_020/structural_foundations_foundation_strip_rc_020_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_strip_rc_020/structural_foundations_foundation_strip_rc_020_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:28:31.407277+00:00"
+}

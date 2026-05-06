@@ -1,0 +1,453 @@
+{
+  "wall_brick_14cm": {
+    "sinapi_code": "SINAPI_001",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "alvenaria_ceramica_14cm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "wall_block_19cm": {
+    "sinapi_code": "SINAPI_001",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "bloco_concreto_19cm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "door_single_standard": {
+    "sinapi_code": "SINAPI_003",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "porta_madeira_abrir",
+        "coef": 1.0
+      }
+    ]
+  },
+  "door_sliding_standard": {
+    "sinapi_code": "SINAPI_003",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "porta_correr_aluminio",
+        "coef": 1.0
+      }
+    ]
+  },
+  "door_pivot_standard": {
+    "sinapi_code": "SINAPI_003",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "porta_pivotante_madeira",
+        "coef": 1.0
+      }
+    ]
+  },
+  "door_fire_standard": {
+    "sinapi_code": "SINAPI_003",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "porta_corta_fogo",
+        "coef": 1.0
+      }
+    ]
+  },
+  "window_sliding_standard": {
+    "sinapi_code": "SINAPI_004",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "janela_correr_aluminio",
+        "coef": 1.0
+      }
+    ]
+  },
+  "window_casement_standard": {
+    "sinapi_code": "SINAPI_004",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "janela_abrir_aluminio",
+        "coef": 1.0
+      }
+    ]
+  },
+  "window_fixed_standard": {
+    "sinapi_code": "SINAPI_004",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "janela_fixa_vidro",
+        "coef": 1.0
+      }
+    ]
+  },
+  "window_maxim_air_standard": {
+    "sinapi_code": "SINAPI_004",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "janela_maxim_ar",
+        "coef": 1.0
+      }
+    ]
+  },
+  "slab_concrete_12cm": {
+    "sinapi_code": "SINAPI_002",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "laje_macica_12cm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "slab_composite_light": {
+    "sinapi_code": "SINAPI_002",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "laje_mista_steel_deck",
+        "coef": 1.0
+      }
+    ]
+  },
+  "roof_fibercement_light": {
+    "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "cobertura_fibrocimento",
+        "coef": 1.0
+      }
+    ]
+  },
+  "roof_ceramic_gable": {
+    "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "cobertura_ceramica_duas_aguas",
+        "coef": 1.0
+      }
+    ]
+  },
+  "roof_metal_zip": {
+    "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+    "unit": "m2",
+    "quantity_method": "area",
+    "composition": [
+      {
+        "item": "cobertura_metalica_zipada",
+        "coef": 1.0
+      }
+    ]
+  },
+  "stair_concrete_basic": {
+    "sinapi_code": "CUSTOM_ARCH_STAIR",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "escada_concreto_armado",
+        "coef": 1.0
+      }
+    ]
+  },
+  "stair_steel_u": {
+    "sinapi_code": "CUSTOM_ARCH_STAIR",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "escada_metalica_u",
+        "coef": 1.0
+      }
+    ]
+  },
+  "stair_compact_u": {
+    "sinapi_code": "CUSTOM_ARCH_STAIR",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "escada_compacta_u",
+        "coef": 1.0
+      }
+    ]
+  },
+  "beam_rc_rect": {
+    "sinapi_code": "SINAPI_002",
+    "unit": "m",
+    "quantity_method": "length",
+    "composition": [
+      {
+        "item": "viga_concreto_armado",
+        "coef": 1.0
+      }
+    ]
+  },
+  "beam_steel_i": {
+    "sinapi_code": "SINAPI_002",
+    "unit": "m",
+    "quantity_method": "length",
+    "composition": [
+      {
+        "item": "viga_metalica_i",
+        "coef": 1.0
+      }
+    ]
+  },
+  "column_rc_rect": {
+    "sinapi_code": "SINAPI_002",
+    "unit": "m",
+    "quantity_method": "height",
+    "composition": [
+      {
+        "item": "pilar_concreto_armado",
+        "coef": 1.0
+      }
+    ]
+  },
+  "column_steel_h": {
+    "sinapi_code": "SINAPI_002",
+    "unit": "m",
+    "quantity_method": "height",
+    "composition": [
+      {
+        "item": "pilar_metalico_h",
+        "coef": 1.0
+      }
+    ]
+  },
+  "foundation_footing_rc": {
+    "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+    "unit": "m3",
+    "quantity_method": "volume",
+    "composition": [
+      {
+        "item": "sapata_concreto_armado",
+        "coef": 1.0
+      }
+    ]
+  },
+  "foundation_strip_rc": {
+    "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+    "unit": "m3",
+    "quantity_method": "volume",
+    "composition": [
+      {
+        "item": "viga_baldrame_concreto_armado",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_outlet_standard": {
+    "sinapi_code": "CUSTOM_ELEC_OUTLET",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "ponto_tomada",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_outlet_floor": {
+    "sinapi_code": "CUSTOM_ELEC_OUTLET",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "ponto_tomada_piso",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_light_led_panel": {
+    "sinapi_code": "CUSTOM_ELEC_LIGHT",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "ponto_iluminacao",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_light_linear": {
+    "sinapi_code": "CUSTOM_ELEC_LIGHT",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "ponto_iluminacao_linear",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_panel_board_small": {
+    "sinapi_code": "CUSTOM_ELEC_PANEL",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "quadro_distribuicao",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_panel_main": {
+    "sinapi_code": "CUSTOM_ELEC_PANEL",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "quadro_geral_distribuicao",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_conduit_pvc_25mm": {
+    "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+    "unit": "m",
+    "quantity_method": "length",
+    "composition": [
+      {
+        "item": "eletroduto_pvc_25mm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "electrical_conduit_pvc_32mm": {
+    "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+    "unit": "m",
+    "quantity_method": "length",
+    "composition": [
+      {
+        "item": "eletroduto_pvc_32mm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_pipe_pvc_25mm": {
+    "sinapi_code": "CUSTOM_HYD_PIPE",
+    "unit": "m",
+    "quantity_method": "length",
+    "composition": [
+      {
+        "item": "tubo_pvc_25mm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_pipe_ppr_32mm": {
+    "sinapi_code": "CUSTOM_HYD_PIPE",
+    "unit": "m",
+    "quantity_method": "length",
+    "composition": [
+      {
+        "item": "tubo_ppr_32mm",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_fitting_elbow_90": {
+    "sinapi_code": "CUSTOM_HYD_FITTING",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "conexao_cotovelo_90",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_fitting_tee": {
+    "sinapi_code": "CUSTOM_HYD_FITTING",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "conexao_tee",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_fixture_basin": {
+    "sinapi_code": "CUSTOM_HYD_FIXTURE",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "ponto_lavatorio",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_fixture_toilet": {
+    "sinapi_code": "CUSTOM_HYD_FIXTURE",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "vaso_sanitario",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_fixture_sink": {
+    "sinapi_code": "CUSTOM_HYD_FIXTURE",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "pia_cozinha",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_pump_booster": {
+    "sinapi_code": "CUSTOM_HYD_PUMP",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "bomba_pressurizacao",
+        "coef": 1.0
+      }
+    ]
+  },
+  "hydraulic_pump_recirculation": {
+    "sinapi_code": "CUSTOM_HYD_PUMP",
+    "unit": "un",
+    "quantity_method": "count",
+    "composition": [
+      {
+        "item": "bomba_recirculacao",
+        "coef": 1.0
+      }
+    ]
+  }
+}

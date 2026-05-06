@@ -1,0 +1,23 @@
+{
+  "family_type": "electrical_light_led_panel",
+  "human_label": "Painel LED base Aurion",
+  "discipline": "electrical",
+  "category": "light",
+  "sinapi_code": "CUSTOM_ELEC_LIGHT",
+  "composition_code": "ELEC-LIGH-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.6,
+    "height": 0.09,
+    "depth": 0.6
+  },
+  "abnt_norms_applicable": [
+    "NBR 5413",
+    "NBR 5410"
+  ],
+  "rules_applicable": [
+    "lighting-density",
+    "emergency-check"
+  ]
+}

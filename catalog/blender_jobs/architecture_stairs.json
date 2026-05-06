@@ -1,0 +1,646 @@
+{
+  "generated_at": "2026-03-20T11:09:40.683402Z",
+  "count": 20,
+  "items": [
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_001",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 3.8,
+        "height": 3.1
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_1",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_002",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 3.914,
+        "height": 3.193
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_2",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_steel_u_003",
+      "family_id": "stair_steel_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 4.028,
+        "height": 3.286
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_3",
+        "label": "Stair Steel U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_compact_u_004",
+      "family_id": "stair_compact_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 4.142,
+        "height": 3.379
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_4",
+        "label": "Stair Compact U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_005",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 4.256,
+        "height": 3.472
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_1",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_006",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 4.37,
+        "height": 3.565
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_2",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_steel_u_007",
+      "family_id": "stair_steel_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 4.484,
+        "height": 3.658
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_3",
+        "label": "Stair Steel U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_compact_u_008",
+      "family_id": "stair_compact_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 3.8,
+        "height": 3.1
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_4",
+        "label": "Stair Compact U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_009",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 3.914,
+        "height": 3.193
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_1",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_010",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 4.028,
+        "height": 3.286
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_2",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_steel_u_011",
+      "family_id": "stair_steel_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 4.142,
+        "height": 3.379
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_3",
+        "label": "Stair Steel U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_compact_u_012",
+      "family_id": "stair_compact_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 4.256,
+        "height": 3.472
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_4",
+        "label": "Stair Compact U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_013",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 4.37,
+        "height": 3.565
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_1",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_014",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.416,
+        "depth": 4.484,
+        "height": 3.658
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_2",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_steel_u_015",
+      "family_id": "stair_steel_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.2,
+        "depth": 3.8,
+        "height": 3.1
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_3",
+        "label": "Stair Steel U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_compact_u_016",
+      "family_id": "stair_compact_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.236,
+        "depth": 3.914,
+        "height": 3.193
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_4",
+        "label": "Stair Compact U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_017",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.272,
+        "depth": 4.028,
+        "height": 3.286
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_1",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_concrete_basic_018",
+      "family_id": "stair_concrete_basic",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.308,
+        "depth": 4.142,
+        "height": 3.379
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_2",
+        "label": "Stair Concrete Basic",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_steel_u_019",
+      "family_id": "stair_steel_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.344,
+        "depth": 4.256,
+        "height": 3.472
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_3",
+        "label": "Stair Steel U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_stairs_stair_compact_u_020",
+      "family_id": "stair_compact_u",
+      "discipline": "vesta",
+      "category": "stair",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.38,
+        "depth": 4.37,
+        "height": 3.565
+      },
+      "material_profile": {
+        "material_id": "vesta_stair_4",
+        "label": "Stair Compact U",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "electrical_panel_board_small",
+  "human_label": "Quadro de distribuicao pequeno base Aurion",
+  "discipline": "electrical",
+  "category": "panel",
+  "sinapi_code": "CUSTOM_ELEC_PANEL",
+  "composition_code": "ELEC-PANE-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.35,
+    "height": 0.55,
+    "depth": 0.16
+  },
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR IEC 61439"
+  ],
+  "rules_applicable": [
+    "panel-sizing",
+    "breaker-suggestion"
+  ]
+}

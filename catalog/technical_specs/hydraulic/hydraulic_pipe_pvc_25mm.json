@@ -1,0 +1,21 @@
+{
+  "family_type": "hydraulic_pipe_pvc_25mm",
+  "human_label": "Tubo PVC agua fria 25 mm base Aurion",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-PIPE-001",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {
+    "diameter": 0.025,
+    "depth": 3.0
+  },
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "pressure-check",
+    "continuity-check"
+  ]
+}

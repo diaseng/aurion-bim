@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_slabs_slab_composite_light_052",
+  "discipline": "vesta",
+  "category": "slab",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_052/vesta_slabs_slab_composite_light_052_proxy.glb",
+    "full": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_052/vesta_slabs_slab_composite_light_052_full.glb",
+    "hero": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_052/vesta_slabs_slab_composite_light_052_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_052/vesta_slabs_slab_composite_light_052_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/slab/vesta_slabs_slab_composite_light_052/vesta_slabs_slab_composite_light_052_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:06.250822+00:00"
+}

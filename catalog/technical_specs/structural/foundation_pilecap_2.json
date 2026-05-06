@@ -1,0 +1,19 @@
+{
+  "family_type": "foundation_pilecap_2",
+  "human_label": "Bloco sobre estacas 2 apoios",
+  "discipline": "structural",
+  "category": "foundation",
+  "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+  "composition_code": "STRU-FOUN-004",
+  "unit": "m3",
+  "quantity_method": "volume",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6122",
+    "NBR 6118"
+  ],
+  "rules_applicable": [
+    "soil-support-hint",
+    "volume-check"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_015",
+  "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_015",
+  "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 015",
+  "technical_name": "Bacia sanitaria base Aurion",
+  "discipline": "hydraulic",
+  "category": "sanitary",
+  "family_id": "hydraulic_fixture_toilet",
+  "ifc_class": "IfcSanitaryTerminal",
+  "sinapi_code": "CUSTOM_HYD_FIXTURE",
+  "dimensions": {
+    "width": 0.55,
+    "height": 0.85,
+    "depth": 0.65
+  },
+  "dimensions_m": {
+    "width": 0.55,
+    "depth": 0.65,
+    "height": 0.85
+  },
+  "performance_fields": {
+    "pressure_class": "PN 12.5",
+    "thermal_hint": "rede predial"
+  },
+  "rules_applicable": [
+    "fixture-connection",
+    "room-preset"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 8160",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_015/hydraulic_fixtures_hydraulic_fixture_toilet_015_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_015/hydraulic_fixtures_hydraulic_fixture_toilet_015_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_015/hydraulic_fixtures_hydraulic_fixture_toilet_015_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/sanitary/hydraulic_fixtures_hydraulic_fixture_toilet_015/hydraulic_fixtures_hydraulic_fixture_toilet_015_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:42.818926+00:00"
+}

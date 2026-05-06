@@ -1,0 +1,16 @@
+{
+  "asset_id": "vesta_stairs_stair_concrete_basic_018",
+  "discipline": "vesta",
+  "category": "stair",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_018/vesta_stairs_stair_concrete_basic_018_proxy.glb",
+    "full": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_018/vesta_stairs_stair_concrete_basic_018_full.glb",
+    "hero": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_018/vesta_stairs_stair_concrete_basic_018_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_018/vesta_stairs_stair_concrete_basic_018_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_018/vesta_stairs_stair_concrete_basic_018_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "stair",
+  "generated_at": "2026-03-20T14:26:05.777473+00:00"
+}

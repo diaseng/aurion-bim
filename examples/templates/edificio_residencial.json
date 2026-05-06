@@ -1,0 +1,58 @@
+{
+  "seed_id": "tpl_edificio_residencial_seed",
+  "template_id": "edificio_residencial",
+  "label": "Edificio residencial",
+  "source_type": "template_payload",
+  "source_path": "examples/templates/edificio_residencial.json",
+  "created_at": "2026-03-23T18:45:00Z",
+  "project": { "id": "tpl_edificio_residencial", "name": "Edificio residencial", "use_type": "multi_family", "domain": "architecture" },
+  "levels": [
+    { "id": "L1", "name": "Terreo", "elevation_m": 0.0 },
+    { "id": "L2", "name": "Tipo", "elevation_m": 3.2 },
+    { "id": "L3", "name": "Cobertura", "elevation_m": 6.4 }
+  ],
+  "grids": [
+    { "id": "A", "axis": "X", "x1": 0.0, "y1": -1.0, "x2": 0.0, "y2": 17.0, "label": "A" },
+    { "id": "B", "axis": "X", "x1": 12.0, "y1": -1.0, "x2": 12.0, "y2": 17.0, "label": "B" },
+    { "id": "1", "axis": "Y", "x1": -1.0, "y1": 0.0, "x2": 13.0, "y2": 0.0, "label": "1" },
+    { "id": "2", "axis": "Y", "x1": -1.0, "y1": 16.0, "x2": 13.0, "y2": 16.0, "label": "2" }
+  ],
+  "walls": [
+    { "id": "W1", "level_id": "L1", "x1": 0.0, "y1": 0.0, "x2": 12.0, "y2": 0.0, "height_m": 3.0, "thickness_m": 0.18, "material": "Concrete Block" },
+    { "id": "W2", "level_id": "L1", "x1": 12.0, "y1": 0.0, "x2": 12.0, "y2": 16.0, "height_m": 3.0, "thickness_m": 0.18, "material": "Concrete Block" },
+    { "id": "W3", "level_id": "L1", "x1": 12.0, "y1": 16.0, "x2": 0.0, "y2": 16.0, "height_m": 3.0, "thickness_m": 0.18, "material": "Concrete Block" },
+    { "id": "W4", "level_id": "L1", "x1": 0.0, "y1": 16.0, "x2": 0.0, "y2": 0.0, "height_m": 3.0, "thickness_m": 0.18, "material": "Concrete Block" }
+  ],
+  "doors": [
+    { "id": "D1", "level_id": "L1", "wall_id": "W1", "offset_m": 5.5, "width_m": 1.4, "height_m": 2.3, "material": "Aluminum" }
+  ],
+  "windows": [
+    { "id": "WIN1", "level_id": "L1", "wall_id": "W2", "offset_m": 4.5, "sill_m": 1.1, "width_m": 1.5, "height_m": 1.2, "material": "Aluminum" },
+    { "id": "WIN2", "level_id": "L1", "wall_id": "W4", "offset_m": 4.5, "sill_m": 1.1, "width_m": 1.5, "height_m": 1.2, "material": "Aluminum" }
+  ],
+  "slabs": [
+    { "id": "SLAB1", "level_id": "L1", "polygon": [[0.0, 0.0], [12.0, 0.0], [12.0, 16.0], [0.0, 16.0]], "thickness_m": 0.14, "material": "Concrete" }
+  ],
+  "roofs": [
+    { "id": "ROOF1", "level_id": "L3", "footprint": [[-0.6, -0.6], [12.6, -0.6], [12.6, 16.6], [-0.6, 16.6]], "height_m": 1.4, "thickness_m": 0.08, "material": "Metal Roof" }
+  ],
+  "rooms": [
+    { "id": "LOBBY", "level_id": "L1", "name": "Lobby", "polygon": [[0.8, 0.8], [11.2, 0.8], [11.2, 3.6], [0.8, 3.6]], "height_m": 2.9 },
+    { "id": "APT_A", "level_id": "L1", "name": "Apartamento A", "polygon": [[0.8, 4.2], [5.8, 4.2], [5.8, 15.2], [0.8, 15.2]], "height_m": 2.8 }
+  ],
+  "zones": [
+    { "id": "ZONE_IMPLANT", "name": "Implantacao frontal", "module": "flora", "role": "hardscape_zone" },
+    { "id": "ZONE_COST", "name": "Handoff custo", "module": "saturno", "role": "cost_seed" }
+  ],
+  "catalog_placements": [
+    { "asset_id": "vesta_doors_door_single_090_001", "discipline": "vesta", "category": "door", "quantity": 8 }
+  ],
+  "cost_seed": { "uf": "SP", "month": "2026-03", "target_budget_brl": 1840000 },
+  "orientation_seed": { "north_deg": 0, "facade_axis": "south", "site_type": "urban_midrise" },
+  "module_handoffs": [
+    { "module": "vesta", "status": "ready" },
+    { "module": "vulcano", "status": "suggested" },
+    { "module": "saturno", "status": "ready" }
+  ],
+  "preview_metrics": { "gross_area_m2": 192.0, "outdoor_area_m2": 110.0, "levels": 3 }
+}

@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "interior_kitchens_furniture_workstation_001",
+  "asset_id": "interior_kitchens_furniture_workstation_001",
+  "display_name": "Interior Kitchens Furniture Workstation 001",
+  "technical_name": "Estacao de trabalho base Aurion",
+  "discipline": "interior",
+  "category": "furniture",
+  "family_id": "furniture_workstation",
+  "ifc_class": "IfcFurniture",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "dimensions": {
+    "width": 1.2,
+    "height": 0.78,
+    "depth": 0.6
+  },
+  "dimensions_m": {
+    "width": 1.2,
+    "depth": 0.6,
+    "height": 0.78
+  },
+  "performance_fields": {
+    "acoustic_rating": "uso interno",
+    "thermal_hint": "ambiente interno"
+  },
+  "rules_applicable": [
+    "ergonomic-clearance",
+    "room-template"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/interior/furniture/interior_kitchens_furniture_workstation_001/interior_kitchens_furniture_workstation_001_proxy.glb",
+    "full": "catalog/generated_assets/interior/furniture/interior_kitchens_furniture_workstation_001/interior_kitchens_furniture_workstation_001_full.glb",
+    "hero": "catalog/generated_assets/interior/furniture/interior_kitchens_furniture_workstation_001/interior_kitchens_furniture_workstation_001_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/interior/furniture/interior_kitchens_furniture_workstation_001/interior_kitchens_furniture_workstation_001_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:48.925265+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "plan": "enterprise",
+  "machine_fingerprint": "replace-with-local-machine-fingerprint",
+  "licensed_modules": [],
+  "notes": "Use only for local development workstations."
+}

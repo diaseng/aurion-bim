@@ -1,0 +1,60 @@
+{
+  "revision_id": "r0001",
+  "project_id": "example_house_rc_v1",
+  "created_at": "2026-03-17T12:00:00Z",
+  "created_by": "release_candidate",
+  "description": "Release candidate seed revision for the house example.",
+  "parent_revision": null,
+  "discipline": "federation",
+  "timestamp": "2026-03-17T12:00:00Z",
+  "delta_payload": {
+    "source": "examples/house_project",
+    "modules": [
+      "Vesta",
+      "Lares",
+      "Saturno"
+    ]
+  },
+  "budget_snapshot": {
+    "currency": "BRL",
+    "items": [
+      {
+        "id": "budget_wall_finish",
+        "description": "Wall finish package",
+        "quantity": 42.0,
+        "unit": "m2",
+        "unitPrice": 85.0,
+        "totalPrice": 3570.0
+      },
+      {
+        "id": "budget_floor_finish",
+        "description": "Floor finish package",
+        "quantity": 24.0,
+        "unit": "m2",
+        "unitPrice": 112.0,
+        "totalPrice": 2688.0
+      }
+    ],
+    "totals": {
+      "cost_subtotal": 6258.0,
+      "currency": "BRL"
+    }
+  },
+  "quantities": {
+    "walls": {
+      "count": 2,
+      "area_m2": 30.0
+    },
+    "doors": {
+      "count": 1
+    },
+    "windows": {
+      "count": 1
+    }
+  },
+  "sinapi_refs": [
+    "SINAPI-87447",
+    "SINAPI-87519"
+  ],
+  "total_cost": 6258.0
+}

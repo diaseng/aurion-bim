@@ -1,0 +1,23 @@
+{
+  "family_type": "wall_block_19cm",
+  "human_label": "Bloco de concreto 19 cm base Aurion",
+  "discipline": "vesta",
+  "category": "wall",
+  "sinapi_code": "SINAPI_001",
+  "composition_code": "VEST-WALL-020",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {
+    "width": 3.708,
+    "height": 2.884,
+    "thickness": 0.144
+  },
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 15961"
+  ],
+  "rules_applicable": [
+    "wall-hosting",
+    "quantity-check"
+  ]
+}

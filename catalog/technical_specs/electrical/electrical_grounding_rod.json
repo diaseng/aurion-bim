@@ -1,0 +1,16 @@
+{
+  "family_type": "electrical_grounding_rod",
+  "human_label": "Haste de aterramento",
+  "discipline": "electrical",
+  "category": "grounding",
+  "sinapi_code": "CUSTOM_ELEC_GROUNDING",
+  "composition_code": "ELEC-GROU-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 5419"
+  ],
+  "rules_applicable": []
+}

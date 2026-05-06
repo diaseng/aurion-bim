@@ -1,0 +1,19 @@
+{
+  "family_type": "electrical_outlet_industrial",
+  "human_label": "Tomada industrial",
+  "discipline": "electrical",
+  "category": "outlet",
+  "sinapi_code": "CUSTOM_ELEC_OUTLET",
+  "composition_code": "ELEC-OUTL-010",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "circuit-balance",
+    "room-demand"
+  ]
+}

@@ -1,0 +1,2185 @@
+{
+  "generated_at": "2026-03-20T12:18:10.892885Z",
+  "modules": {
+    "vesta": [
+      {
+        "function": "walls multilayer",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/walls",
+          "/vesta/walls/update",
+          "/vesta/walls/{wall_id}"
+        ],
+        "payloads": [
+          "wall geometry, levels, material layers"
+        ],
+        "outputs": [
+          "walls, quantities"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "hosted doors/windows",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/doors",
+          "/vesta/doors/{door_id}",
+          "/vesta/windows",
+          "/vesta/windows/{window_id}"
+        ],
+        "payloads": [
+          "opening host, offsets"
+        ],
+        "outputs": [
+          "hosted openings"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "roofs",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/roofs",
+          "/vesta/roofs/{roof_id}"
+        ],
+        "payloads": [
+          "roof sketches"
+        ],
+        "outputs": [
+          "roof geometry"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "stairs",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/stairs",
+          "/vesta/stairs/{stair_id}"
+        ],
+        "payloads": [
+          "stair presets"
+        ],
+        "outputs": [
+          "stairs"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Edificius"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "levels and grids",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/scene/summary"
+        ],
+        "payloads": [
+          "scene state"
+        ],
+        "outputs": [
+          "level summary"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": true,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "rooms",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/scene/quantities",
+          "/vesta/scene/summary"
+        ],
+        "payloads": [
+          "scene"
+        ],
+        "outputs": [
+          "room data, quantities"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "massing to building",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/massing/clear",
+          "/vesta/massing/generate-building",
+          "/vesta/massing/reset"
+        ],
+        "payloads": [
+          "massing seed"
+        ],
+        "outputs": [
+          "building geometry"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Edificius",
+          "Revit"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "documentation generate",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/documentation/generate"
+        ],
+        "payloads": [
+          "scene, sheet options"
+        ],
+        "outputs": [
+          "pdf, json"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": true,
+          "sinapi": false,
+          "rules": true,
+          "viewer": false,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "library placements",
+        "status": "implemented",
+        "endpoints": [
+          "/vesta/library/catalog",
+          "/vesta/library/placements",
+          "/vesta/library/placements/{placement_id}"
+        ],
+        "payloads": [
+          "catalog item, host context"
+        ],
+        "outputs": [
+          "placements"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair"
+        ],
+        "market_reference": [
+          "Revit",
+          "Promob"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      }
+    ],
+    "structural": [
+      {
+        "function": "beams columns foundations",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/structural/analysis"
+        ],
+        "payloads": [
+          "loads, grid, presets"
+        ],
+        "outputs": [
+          "members, analysis"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "beam",
+          "column",
+          "foundation",
+          "slab"
+        ],
+        "market_reference": [
+          "Eberick",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "pre-dimensioning",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/structural/analysis"
+        ],
+        "payloads": [
+          "spans, loads"
+        ],
+        "outputs": [
+          "section hints"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "beam",
+          "column",
+          "foundation",
+          "slab"
+        ],
+        "market_reference": [
+          "Eberick"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "load path explainability",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/analysis/structural"
+        ],
+        "payloads": [
+          "revision"
+        ],
+        "outputs": [
+          "warnings, summaries"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "beam",
+          "column",
+          "foundation",
+          "slab"
+        ],
+        "market_reference": [
+          "Eberick"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "NBR 6118 validation",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/analysis/structural"
+        ],
+        "payloads": [
+          "analysis state"
+        ],
+        "outputs": [
+          "issue list"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "beam",
+          "column",
+          "foundation",
+          "slab"
+        ],
+        "market_reference": [
+          "Eberick"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      }
+    ],
+    "hydraulic": [
+      {
+        "function": "water network",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/hydraulic/network"
+        ],
+        "payloads": [
+          "fixtures, floors"
+        ],
+        "outputs": [
+          "segments, summary"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "Hydros",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "sewage and rain separation",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/hydraulic/network"
+        ],
+        "payloads": [
+          "network seeds"
+        ],
+        "outputs": [
+          "network classes"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "Hydros"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "pressure and slope hints",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/analysis/hydraulic"
+        ],
+        "payloads": [
+          "hydraulic revision"
+        ],
+        "outputs": [
+          "warnings"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "Hydros"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "fixture presets brasileiros",
+        "status": "partial",
+        "endpoints": [
+          "/catalog/items",
+          "/lares/furniture"
+        ],
+        "payloads": [
+          "catalog filters"
+        ],
+        "outputs": [
+          "fixture presets"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "Hydros",
+          "Promob"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      }
+    ],
+    "electrical": [
+      {
+        "function": "points circuits conduits",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/electrical/circuits",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/condutos",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/points"
+        ],
+        "payloads": [
+          "room intent, panel template"
+        ],
+        "outputs": [
+          "points, circuits, conduits"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "outlet",
+          "panel",
+          "conduit",
+          "light"
+        ],
+        "market_reference": [
+          "Lumine",
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "circuit auto-design",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/electrical/circuits"
+        ],
+        "payloads": [
+          "panel template"
+        ],
+        "outputs": [
+          "starter circuits"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "outlet",
+          "panel",
+          "conduit",
+          "light"
+        ],
+        "market_reference": [
+          "Lumine"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "cable sizing and breaker suggestions",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/electrical/dimensioning"
+        ],
+        "payloads": [
+          "circuits, loads"
+        ],
+        "outputs": [
+          "cable sizes, breaker hints"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "outlet",
+          "panel",
+          "conduit",
+          "light"
+        ],
+        "market_reference": [
+          "Lumine"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "NBR 5410 issue messages",
+        "status": "implemented",
+        "endpoints": [
+          "/projects/{project_id}/revisions/{revision_id}/analysis/electrical"
+        ],
+        "payloads": [
+          "electrical revision"
+        ],
+        "outputs": [
+          "issues"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "outlet",
+          "panel",
+          "conduit",
+          "light"
+        ],
+        "market_reference": [
+          "Lumine"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      }
+    ],
+    "interior": [
+      {
+        "function": "furniture placement",
+        "status": "partial",
+        "endpoints": [
+          "/catalog/items",
+          "/lares/furniture"
+        ],
+        "payloads": [
+          "catalog item, room"
+        ],
+        "outputs": [
+          "placements"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [
+          "furniture"
+        ],
+        "market_reference": [
+          "Promob",
+          "Revit"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "room presets",
+        "status": "partial",
+        "endpoints": [
+          "/lares/ergonomics"
+        ],
+        "payloads": [
+          "room program"
+        ],
+        "outputs": [
+          "layout summary"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [
+          "furniture"
+        ],
+        "market_reference": [
+          "Promob"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "kitchen bathroom bedroom office templates",
+        "status": "partial",
+        "endpoints": [
+          "/lares/ergonomics"
+        ],
+        "payloads": [
+          "preset type"
+        ],
+        "outputs": [
+          "template arrangement"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [
+          "furniture"
+        ],
+        "market_reference": [
+          "Promob"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      }
+    ],
+    "topos": [
+      {
+        "function": "osm context terrain import",
+        "status": "implemented",
+        "endpoints": [
+          "/topos/terrain",
+          "/topos/terrain/import"
+        ],
+        "payloads": [
+          "lat, lon, bbox"
+        ],
+        "outputs": [
+          "terrain mesh"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "environment detect",
+        "status": "implemented",
+        "endpoints": [
+          "/topos/environment/detect"
+        ],
+        "payloads": [
+          "terrain session"
+        ],
+        "outputs": [
+          "flora, water hints"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "geo anchoring and geoSession persistence",
+        "status": "partial",
+        "endpoints": [
+          "/topos/geosession"
+        ],
+        "payloads": [
+          "geo anchor"
+        ],
+        "outputs": [
+          "project anchor"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": false,
+          "ifc": true,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "cut fill hooks",
+        "status": "implemented",
+        "endpoints": [
+          "/topos/excavation"
+        ],
+        "payloads": [
+          "terrain, excavation"
+        ],
+        "outputs": [
+          "cut fill summary"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Civil workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      }
+    ],
+    "flora": [
+      {
+        "function": "plant database and groups",
+        "status": "implemented",
+        "endpoints": [
+          "/flora/plants"
+        ],
+        "payloads": [
+          "plant filters"
+        ],
+        "outputs": [
+          "plant sets"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [
+          "vegetation"
+        ],
+        "market_reference": [
+          "Landscape workflow"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "irrigation grouping",
+        "status": "implemented",
+        "endpoints": [
+          "/flora/irrigation"
+        ],
+        "payloads": [
+          "zones"
+        ],
+        "outputs": [
+          "irrigation summary"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [
+          "vegetation"
+        ],
+        "market_reference": [
+          "Landscape workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "terrain integration",
+        "status": "implemented",
+        "endpoints": [
+          "/flora/terrain"
+        ],
+        "payloads": [
+          "terrain mesh"
+        ],
+        "outputs": [
+          "landscape terrain"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [
+          "vegetation"
+        ],
+        "market_reference": [
+          "Edificius"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      }
+    ],
+    "naiade": [
+      {
+        "function": "pools spas lakes",
+        "status": "implemented",
+        "endpoints": [
+          "/naiade/water-features",
+          "/naiade/water-features/{{feature_id}}"
+        ],
+        "payloads": [
+          "pool preset"
+        ],
+        "outputs": [
+          "water features"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pool",
+          "pump"
+        ],
+        "market_reference": [
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "hydraulic and topos integration",
+        "status": "implemented",
+        "endpoints": [
+          "/naiade/water-features",
+          "/naiade/water-features/{{feature_id}}"
+        ],
+        "payloads": [
+          "terrain, hydraulic hints"
+        ],
+        "outputs": [
+          "integrated summary"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pool",
+          "pump"
+        ],
+        "market_reference": [
+          "Edificius"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      },
+      {
+        "function": "waterproofing cost hooks",
+        "status": "partial",
+        "endpoints": [
+          "/saturno/cost/estimate/from-project"
+        ],
+        "payloads": [
+          "family mapping"
+        ],
+        "outputs": [
+          "cost hooks"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "pool",
+          "pump"
+        ],
+        "market_reference": [
+          "5D workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": false,
+          "documentation": true
+        },
+        "code_functions": []
+      }
+    ],
+    "saturno": [
+      {
+        "function": "cost estimate from project",
+        "status": "implemented",
+        "endpoints": [
+          "/saturno/cost/estimate/from-project"
+        ],
+        "payloads": [
+          "project_id, revision_id"
+        ],
+        "outputs": [
+          "discipline totals, elements"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "SINAPI",
+          "5D"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": false,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "by-family sinapi mapping",
+        "status": "implemented",
+        "endpoints": [
+          "/saturno/sinapi/by-family",
+          "/saturno/sinapi/families"
+        ],
+        "payloads": [
+          "family_id, discipline, category"
+        ],
+        "outputs": [
+          "binding detail"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "SINAPI"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": false,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "coverage and missing mapping hints",
+        "status": "implemented",
+        "endpoints": [
+          "/saturno/sinapi/coverage/report"
+        ],
+        "payloads": [
+          "filters"
+        ],
+        "outputs": [
+          "coverage report"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "SINAPI"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": false,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "scene and vesta estimation",
+        "status": "implemented",
+        "endpoints": [
+          "/saturno/budget/from_scene",
+          "/saturno/budget/from_vesta"
+        ],
+        "payloads": [
+          "scene"
+        ],
+        "outputs": [
+          "budget snapshot"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump"
+        ],
+        "market_reference": [
+          "5D"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": false,
+          "documentation": true
+        },
+        "code_functions": []
+      }
+    ],
+    "catalog": [
+      {
+        "function": "family search and filters",
+        "status": "implemented",
+        "endpoints": [
+          "/catalog/items",
+          "/catalog/items/{item_id}",
+          "/catalog/marketplace"
+        ],
+        "payloads": [
+          "discipline, category, lod, sinapi"
+        ],
+        "outputs": [
+          "catalog lists"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump",
+          "furniture",
+          "vegetation"
+        ],
+        "market_reference": [
+          "Revit",
+          "Promob"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "technical sheet rendering",
+        "status": "implemented",
+        "endpoints": [
+          "/catalog/items/{item_id}"
+        ],
+        "payloads": [
+          "item_id"
+        ],
+        "outputs": [
+          "technical sheet"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump",
+          "furniture",
+          "vegetation"
+        ],
+        "market_reference": [
+          "Revit",
+          "Marketplace"
+        ],
+        "refinement_priority": "high",
+        "relations": {
+          "catalog": true,
+          "ifc": true,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": true
+        },
+        "code_functions": []
+      },
+      {
+        "function": "marketplace presentation",
+        "status": "implemented",
+        "endpoints": [
+          "/catalog/marketplace"
+        ],
+        "payloads": [
+          "filters"
+        ],
+        "outputs": [
+          "marketplace-ready items"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "door",
+          "window",
+          "slab",
+          "roof",
+          "stair",
+          "beam",
+          "column",
+          "foundation",
+          "outlet",
+          "panel",
+          "conduit",
+          "light",
+          "pipe",
+          "fitting",
+          "sanitary",
+          "pump",
+          "furniture",
+          "vegetation"
+        ],
+        "market_reference": [
+          "Marketplace"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": false,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": []
+      }
+    ],
+    "ifc": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/capabilities",
+          "/ifc/capabilities",
+          "/ifc/health",
+          "/ifc/import/ifc",
+          "/ifc/importIFC",
+          "/ifc/imports/{{import_id}}",
+          "/ifc/imports/{{import_id}}/manifest",
+          "/ifc/info",
+          "/ifc/jobs/queue",
+          "/ifc/jobs/submit",
+          "/ifc/jobs/{{job_id}}",
+          "/ifc/version",
+          "/mercurio/projects/{project_id}/load",
+          "/mercurio/projects/{project_id}/publish",
+          "/projects/{project_id}/revisions/{revision_id}/ifc/import",
+          "/tools/mercurio/convert",
+          "/tools/mercurio/status"
+        ],
+        "payloads": [
+          "ifc_file",
+          "import_id"
+        ],
+        "outputs": [
+          "manifest",
+          "glb_proxy",
+          "federated_revision"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Revit",
+          "Edificius",
+          "OpenBIM"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": true,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "engine_capabilities",
+          "ensure_imports_dir",
+          "get_import",
+          "get_import_file_path",
+          "get_import_manifest"
+        ]
+      }
+    ],
+    "core": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/capabilities",
+          "/health",
+          "/projects/{project_id}/collaboration",
+          "/projects/{project_id}/collaboration/lock",
+          "/projects/{project_id}/collaboration/locks",
+          "/projects/{project_id}/collaboration/locks/{element_id}",
+          "/projects/{project_id}/collaboration/session",
+          "/projects/{project_id}/collaboration/session/{user_id}",
+          "/projects/{project_id}/reviews",
+          "/projects/{project_id}/reviews/approve",
+          "/projects/{project_id}/reviews/assign",
+          "/projects/{project_id}/reviews/comments",
+          "/projects/{project_id}/reviews/request-changes",
+          "/projects/{project_id}/revisions/{revision_id}/coordination/clashes",
+          "/projects/{project_id}/revisions/{revision_id}/coordination/clashes/{clash_id}/ignore",
+          "/projects/{project_id}/revisions/{revision_id}/coordination/clashes/{clash_id}/resolve",
+          "/projects/{project_id}/revisions/{revision_id}/coordination/clashes/{clash_id}/review",
+          "/projects/{project_id}/revisions/{revision_id}/coordination/run",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/circuits",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/condutos",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/dimensioning",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/materials",
+          "/projects/{project_id}/revisions/{revision_id}/electrical/points",
+          "/projects/{project_id}/revisions/{revision_id}/elements/update",
+          "/projects/{project_id}/revisions/{revision_id}/hydraulic/network",
+          "/projects/{project_id}/revisions/{revision_id}/interior/layout",
+          "/projects/{project_id}/revisions/{revision_id}/structural/analysis",
+          "/system/modules"
+        ],
+        "payloads": [
+          "projects",
+          "revisions",
+          "elements",
+          "sessions",
+          "locks"
+        ],
+        "outputs": [
+          "reviews",
+          "collaboration_state",
+          "analysis_contracts"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Revit cloud coordination",
+          "SaaS workspace"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": false,
+          "documentation": false
+        },
+        "code_functions": [
+          "build_module_registry",
+          "capabilities",
+          "collaboration_lock_create",
+          "collaboration_lock_delete",
+          "collaboration_locks_create",
+          "collaboration_locks_delete"
+        ]
+      }
+    ],
+    "orchestrator": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/api/health/engines",
+          "/capabilities",
+          "/engine/{engine_name}/{path:path}",
+          "/engines",
+          "/health",
+          "/jobs/submit",
+          "/jobs/{job_id}",
+          "/jobs/{job_id}/cancel",
+          "/legal/accept",
+          "/legal/commercial",
+          "/legal/privacy",
+          "/legal/product-spec",
+          "/legal/terms",
+          "/plugins/execute",
+          "/plugins/install",
+          "/plugins/list",
+          "/projects",
+          "/projects/{project_id}",
+          "/projects/{project_id}/export-ifc",
+          "/projects/{project_id}/federation",
+          "/projects/{project_id}/latest",
+          "/projects/{project_id}/load",
+          "/projects/{project_id}/publish",
+          "/projects/{project_id}/revisions",
+          "/projects/{project_id}/revisions/create",
+          "/registry",
+          "/registry/health",
+          "/simulation/city-model",
+          "/simulation/energy-district",
+          "/simulation/urban-metrics",
+          "/system/health",
+          "/system/integrity",
+          "/system/metrics/basic",
+          "/system/metrics/history",
+          "/system/ready",
+          "/tools/blender/run",
+          "/tools/mercurio/convert",
+          "/tools/mercurio/status",
+          "/{module}/{path:path}"
+        ],
+        "payloads": [
+          "engine_requests",
+          "project_requests",
+          "plugin_requests"
+        ],
+        "outputs": [
+          "proxied_responses",
+          "project_registry",
+          "health_registry"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "SaaS integration"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": false,
+          "documentation": false
+        },
+        "code_functions": [
+          "accept_legal_terms",
+          "api_health_engines",
+          "capabilities",
+          "create_project",
+          "delete_project",
+          "engine_proxy"
+        ]
+      }
+    ],
+    "knowledge": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/knowledge/presets",
+          "/knowledge/summary"
+        ],
+        "payloads": [
+          "query",
+          "knowledge_presets"
+        ],
+        "outputs": [
+          "knowledge_catalog_items",
+          "preset_responses"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Knowledge base",
+          "Prompted assistance"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "build_knowledge_catalog_items",
+          "build_knowledge_summary",
+          "get_knowledge_presets",
+          "get_knowledge_rule",
+          "get_knowledge_workflows",
+          "knowledge_presets_get"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/ai/artifacts/{{filename}}",
+          "/ai/capabilities",
+          "/ai/health",
+          "/ai/info",
+          "/ai/jobs/queue",
+          "/ai/jobs/submit",
+          "/ai/jobs/{{job_id}}",
+          "/ai/materials/library",
+          "/ai/version",
+          "/capabilities"
+        ],
+        "payloads": [
+          "jobs",
+          "review_requests",
+          "material_prompts"
+        ],
+        "outputs": [
+          "job_results",
+          "review_suggestions",
+          "material_presets"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "AI co-pilot"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "ai_materials_library_get",
+          "capabilities",
+          "engine_capabilities",
+          "get_artifact",
+          "get_job",
+          "get_job_status"
+        ]
+      }
+    ],
+    "stadium": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/capabilities",
+          "/stadium/capabilities",
+          "/stadium/courts",
+          "/stadium/equipment",
+          "/stadium/health",
+          "/stadium/info",
+          "/stadium/jobs/queue",
+          "/stadium/jobs/submit",
+          "/stadium/jobs/{{job_id}}",
+          "/stadium/lighting",
+          "/stadium/version"
+        ],
+        "payloads": [
+          "courts",
+          "equipment",
+          "lighting"
+        ],
+        "outputs": [
+          "sports_layouts"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Sports layout workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "create_court",
+          "create_equipment",
+          "create_lighting",
+          "engine_capabilities",
+          "get_courts"
+        ]
+      }
+    ],
+    "apolo": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/capabilities",
+          "/health",
+          "/solar-systems",
+          "/solar-systems/{system_id}",
+          "/solar-systems/{system_id}/calculate-efficiency",
+          "/solar-systems/{system_id}/inverters",
+          "/solar-systems/{system_id}/panels",
+          "/solar-systems/{system_id}/simulate-generation"
+        ],
+        "payloads": [
+          "solar_systems",
+          "panels",
+          "inverters"
+        ],
+        "outputs": [
+          "generation_simulation"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Solar workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "add_inverter",
+          "add_panel",
+          "calculate_efficiency",
+          "capabilities",
+          "create_solar_system",
+          "delete_solar_system"
+        ]
+      }
+    ],
+    "athena": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/athena/artifacts/{{filename}}",
+          "/athena/capabilities",
+          "/athena/health",
+          "/athena/jobs/queue",
+          "/athena/jobs/submit",
+          "/athena/jobs/{{job_id}}"
+        ],
+        "payloads": [
+          "jobs",
+          "prompts",
+          "artifact_requests"
+        ],
+        "outputs": [
+          "job_results",
+          "artifacts",
+          "review_payloads"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "AI analysis"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "get_artifact",
+          "get_job_status",
+          "health",
+          "init_dirs",
+          "list_jobs"
+        ]
+      }
+    ],
+    "minerva": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/capabilities",
+          "/minerva/capabilities",
+          "/minerva/health",
+          "/minerva/info",
+          "/minerva/jobs/queue",
+          "/minerva/jobs/submit",
+          "/minerva/jobs/{{job_id}}",
+          "/minerva/version"
+        ],
+        "payloads": [
+          "queries",
+          "review_context",
+          "suggestion_requests"
+        ],
+        "outputs": [
+          "suggestions",
+          "knowledge_answers"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "AI review"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "engine_capabilities",
+          "get_job",
+          "get_queue",
+          "health",
+          "info"
+        ]
+      }
+    ],
+    "apollo": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/apollo/artifacts/{{filename}}",
+          "/apollo/capabilities",
+          "/apollo/health",
+          "/apollo/jobs/queue",
+          "/apollo/jobs/submit",
+          "/apollo/jobs/{{job_id}}"
+        ],
+        "payloads": [
+          "render_jobs",
+          "scene_exports"
+        ],
+        "outputs": [
+          "render_artifacts",
+          "preview_payloads"
+        ],
+        "sinapi_applicability": false,
+        "catalog_types": [],
+        "market_reference": [
+          "Rendering workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": false,
+          "ifc": false,
+          "sinapi": false,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "get_artifact",
+          "get_job_status",
+          "health",
+          "list_jobs",
+          "process_render"
+        ]
+      }
+    ],
+    "poseidon": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/poseidon/artifacts/{{filename}}",
+          "/poseidon/capabilities",
+          "/poseidon/health",
+          "/poseidon/jobs/queue",
+          "/poseidon/jobs/submit",
+          "/poseidon/jobs/{{job_id}}"
+        ],
+        "payloads": [
+          "structural_jobs",
+          "load_cases"
+        ],
+        "outputs": [
+          "analysis_jobs",
+          "structural_artifacts"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "beam",
+          "column",
+          "foundation"
+        ],
+        "market_reference": [
+          "Structural compute"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "get_artifact",
+          "get_job_status",
+          "health",
+          "list_jobs",
+          "process_structural_analysis"
+        ]
+      }
+    ],
+    "hephaestus": [
+      {
+        "function": "engine surface and integration",
+        "status": "implemented",
+        "endpoints": [
+          "/hephaestus/artifacts/{{filename}}",
+          "/hephaestus/capabilities",
+          "/hephaestus/health",
+          "/hephaestus/jobs/queue",
+          "/hephaestus/jobs/submit",
+          "/hephaestus/jobs/{{job_id}}"
+        ],
+        "payloads": [
+          "constructive_jobs",
+          "assemblies",
+          "fabrication_requests"
+        ],
+        "outputs": [
+          "constructive_payloads",
+          "fabrication_artifacts"
+        ],
+        "sinapi_applicability": true,
+        "catalog_types": [
+          "wall",
+          "slab",
+          "roof",
+          "beam",
+          "column"
+        ],
+        "market_reference": [
+          "Constructive workflow"
+        ],
+        "refinement_priority": "medium",
+        "relations": {
+          "catalog": true,
+          "ifc": false,
+          "sinapi": true,
+          "rules": true,
+          "viewer": true,
+          "documentation": false
+        },
+        "code_functions": [
+          "capabilities",
+          "get_artifact",
+          "get_job_status",
+          "health",
+          "list_jobs",
+          "process_construction_detailing"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "vesta": {
+      "implemented": 9
+    },
+    "structural": {
+      "implemented": 4
+    },
+    "hydraulic": {
+      "implemented": 3,
+      "partial": 1
+    },
+    "electrical": {
+      "implemented": 4
+    },
+    "interior": {
+      "partial": 3
+    },
+    "topos": {
+      "implemented": 3,
+      "partial": 1
+    },
+    "flora": {
+      "implemented": 3
+    },
+    "naiade": {
+      "implemented": 2,
+      "partial": 1
+    },
+    "saturno": {
+      "implemented": 4
+    },
+    "catalog": {
+      "implemented": 3
+    },
+    "ifc": {
+      "implemented": 1
+    },
+    "core": {
+      "implemented": 1
+    },
+    "orchestrator": {
+      "implemented": 1
+    },
+    "knowledge": {
+      "implemented": 1
+    },
+    "ai": {
+      "implemented": 1
+    },
+    "stadium": {
+      "implemented": 1
+    },
+    "apolo": {
+      "implemented": 1
+    },
+    "athena": {
+      "implemented": 1
+    },
+    "minerva": {
+      "implemented": 1
+    },
+    "apollo": {
+      "implemented": 1
+    },
+    "poseidon": {
+      "implemented": 1
+    },
+    "hephaestus": {
+      "implemented": 1
+    }
+  }
+}

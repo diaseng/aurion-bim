@@ -1,0 +1,15 @@
+{
+  "asset_id": "flora_shrubs_shrub_ornamental_round_010",
+  "discipline": "flora",
+  "category": "vegetation",
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_010/flora_shrubs_shrub_ornamental_round_010_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_010/flora_shrubs_shrub_ornamental_round_010_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_010/flora_shrubs_shrub_ornamental_round_010_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_010/flora_shrubs_shrub_ornamental_round_010_preview.png",
+  "technical_spec_path": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_010/flora_shrubs_shrub_ornamental_round_010_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:55.707137+00:00"
+}

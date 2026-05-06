@@ -1,0 +1,19 @@
+{
+  "family_type": "cabinetry_commercial_counter",
+  "human_label": "Balcao comercial",
+  "discipline": "interior",
+  "category": "cabinetry",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-CABI-005",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "kitchen-template",
+    "joinery-fit"
+  ]
+}

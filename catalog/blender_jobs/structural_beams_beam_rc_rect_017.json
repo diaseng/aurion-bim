@@ -1,0 +1,15 @@
+{
+  "asset_id": "structural_beams_beam_rc_rect_017",
+  "discipline": "structural",
+  "category": "beam",
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_017/structural_beams_beam_rc_rect_017_proxy.glb",
+    "full": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_017/structural_beams_beam_rc_rect_017_full.glb",
+    "hero": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_017/structural_beams_beam_rc_rect_017_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_017/structural_beams_beam_rc_rect_017_preview.png",
+  "technical_spec_path": "catalog/generated_assets/structural/beam/structural_beams_beam_rc_rect_017/structural_beams_beam_rc_rect_017_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "beam_rectangular_basic",
+  "generated_at": "2026-03-20T13:06:11.376175+00:00"
+}

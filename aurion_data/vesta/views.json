@@ -1,0 +1,43 @@
+{
+  "projects": {
+    "prj_c5cea88a4dd8": {
+      "project_id": "prj_c5cea88a4dd8",
+      "active_view_id": "VIEW_FLOOR_PLAN_L1",
+      "items": [
+        {
+          "id": "VIEW_FLOOR_PLAN_L1",
+          "name": "Floor Plan",
+          "view_type": "floor_plan",
+          "level_id": "level_0",
+          "isolate_element_ids": [],
+          "section_box": false
+        },
+        {
+          "id": "VIEW_3D_DEFAULT",
+          "name": "3D",
+          "view_type": "3d",
+          "level_id": null,
+          "isolate_element_ids": [],
+          "section_box": false
+        },
+        {
+          "id": "VIEW_SECTION_DEFAULT",
+          "name": "Section",
+          "view_type": "section",
+          "level_id": "level_0",
+          "isolate_element_ids": [],
+          "section_box": true
+        },
+        {
+          "id": "VIEW_ELEVATION_DEFAULT",
+          "name": "Elevation",
+          "view_type": "elevation",
+          "level_id": "level_0",
+          "isolate_element_ids": [],
+          "section_box": false
+        }
+      ],
+      "updated_at": "2026-05-05T15:46:07.657625+00:00"
+    }
+  }
+}

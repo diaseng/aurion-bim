@@ -1,0 +1,1926 @@
+{
+  "generated_at": "2026-03-20T11:09:40.694745Z",
+  "count": 60,
+  "items": [
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_001",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_002",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_003",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_004",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_005",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_006",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_007",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_008",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_009",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_010",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_011",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_012",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_013",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_014",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_015",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_016",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_017",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_018",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_019",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_020",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_021",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_022",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_023",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_024",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_025",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_026",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_027",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_028",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_029",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_030",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_031",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_032",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_033",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_034",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_035",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_036",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_037",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_038",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_039",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_040",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_041",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_042",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_043",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_044",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_045",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_046",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_047",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_048",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_049",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_050",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_051",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_052",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_053",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_054",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.123,
+        "depth": 0.056,
+        "height": 0.123
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_055",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.127,
+        "depth": 0.057,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_056",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.13,
+        "depth": 0.059,
+        "height": 0.13
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_057",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.11,
+        "depth": 0.05,
+        "height": 0.11
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_1",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_058",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.113,
+        "depth": 0.052,
+        "height": 0.113
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_2",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_standard_059",
+      "family_id": "electrical_outlet_standard",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.117,
+        "depth": 0.053,
+        "height": 0.117
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_3",
+        "label": "Electrical Outlet Standard",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "electrical_outlets_electrical_outlet_floor_060",
+      "family_id": "electrical_outlet_floor",
+      "discipline": "electrical",
+      "category": "outlet",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.12,
+        "depth": 0.055,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "electrical_outlet_4",
+        "label": "Electrical Outlet Floor",
+        "category": "electrical",
+        "palette": [
+          "#F4D35E",
+          "#243B53",
+          "#F7F9FC"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

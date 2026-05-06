@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_pergola_metal_plaza",
+  "label": "Pergolado metalico de praca",
+  "category": "landscape_element",
+  "asset_type": "pergola",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_pergola_metal_plaza/pilot_pergola_metal_plaza_preview.png",
+  "metadata_comercial": {
+    "categoria": "pergola",
+    "maintenance_hint": "inspecao_anual",
+    "outdoor_tags": [
+      "pergolado",
+      "praca",
+      "metal"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:15:29.899100+00:00"
+}

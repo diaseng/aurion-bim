@@ -1,0 +1,18 @@
+{
+  "family_type": "external_flooring_pool_deck",
+  "human_label": "Deck externo para piscina",
+  "discipline": "topos",
+  "category": "external_flooring",
+  "sinapi_code": "CUSTOM_TERRAIN_INFRA",
+  "composition_code": "TOPO-EXTE-001",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "external-access",
+    "terrain-anchor"
+  ]
+}

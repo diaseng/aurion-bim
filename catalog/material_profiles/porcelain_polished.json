@@ -1,0 +1,22 @@
+{
+  "material_id": "porcelain_polished",
+  "label": "Porcelanato",
+  "finish": "polished",
+  "base_color": "#ddd7ce",
+  "accent_color": "#b8b1a7",
+  "discipline_applicability": [
+    "interior",
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 15463"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/porcelain_polished/albedo.png",
+    "normal": "catalog/texture_sets/porcelain_polished/normal.png",
+    "roughness": "catalog/texture_sets/porcelain_polished/roughness.png",
+    "ao": "catalog/texture_sets/porcelain_polished/ao.png",
+    "preview": "catalog/texture_sets/porcelain_polished/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.401651+00:00"
+}

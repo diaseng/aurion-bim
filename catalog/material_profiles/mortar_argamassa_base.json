@@ -1,0 +1,21 @@
+{
+  "material_id": "mortar_argamassa_base",
+  "label": "Argamassa Base",
+  "finish": "matte",
+  "base_color": "#d8cec0",
+  "accent_color": "#c5b9aa",
+  "discipline_applicability": [
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 13749"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/mortar_argamassa_base/albedo.png",
+    "normal": "catalog/texture_sets/mortar_argamassa_base/normal.png",
+    "roughness": "catalog/texture_sets/mortar_argamassa_base/roughness.png",
+    "ao": "catalog/texture_sets/mortar_argamassa_base/ao.png",
+    "preview": "catalog/texture_sets/mortar_argamassa_base/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.195781+00:00"
+}

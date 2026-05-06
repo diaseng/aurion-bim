@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="MINERVA technical AI icon">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Brain outline -->
+  <path d="
+    M196 160
+    C156 160 128 188 128 228
+    C128 252 140 272 160 284
+    C140 298 128 320 128 344
+    C128 388 164 424 208 424
+    C228 424 246 416 260 404
+    L260 220
+    C252 180 228 160 196 160
+    Z
+    M316 160
+    C356 160 384 188 384 228
+    C384 252 372 272 352 284
+    C372 298 384 320 384 344
+    C384 388 348 424 304 424
+    C284 424 266 416 252 404
+    L252 220
+    C260 180 284 160 316 160
+    Z"
+    fill="none" stroke="#5DADE2" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Central hub -->
+  <circle cx="256" cy="260" r="18" fill="#FFFFFF" stroke="#5DADE2" stroke-width="12"/>
+
+  <!-- Spokes -->
+  <g stroke="#5DADE2" stroke-width="14" stroke-linecap="round">
+    <line x1="256" y1="260" x2="192" y2="220"/>
+    <line x1="256" y1="260" x2="208" y2="300"/>
+    <line x1="256" y1="260" x2="320" y2="220"/>
+    <line x1="256" y1="260" x2="320" y2="300"/>
+    <line x1="256" y1="260" x2="256" y2="332"/>
+  </g>
+
+  <!-- Nodes -->
+  <g>
+    <circle cx="192" cy="220" r="16" fill="#5DADE2"/>
+    <circle cx="208" cy="300" r="16" fill="#5DADE2" opacity="0.9"/>
+    <circle cx="320" cy="220" r="16" fill="#FFFFFF" stroke="#5DADE2" stroke-width="10"/>
+    <circle cx="320" cy="300" r="16" fill="#5DADE2" opacity="0.9"/>
+    <circle cx="256" cy="332" r="16" fill="#5DADE2" opacity="0.85"/>
+  </g>
+</svg>

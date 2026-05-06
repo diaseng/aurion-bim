@@ -1,0 +1,19 @@
+{
+  "family_type": "electrical_switch_three_way",
+  "human_label": "Interruptor paralelo",
+  "discipline": "electrical",
+  "category": "switch",
+  "sinapi_code": "CUSTOM_ELEC_SWITCH",
+  "composition_code": "ELEC-SWIT-003",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "switching-logic",
+    "accessibility-height"
+  ]
+}

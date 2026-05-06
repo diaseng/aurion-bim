@@ -1,0 +1,47 @@
+{
+  "version": "aurion.registry@1",
+  "generated_at": "2026-02-18 08:48:17",
+  "entries": [
+    {
+      "id": "engine-vesta",
+      "kind": "engine",
+      "base_url": "http://127.0.0.1:7011",
+      "routes": {
+        "health": "/health",
+        "capabilities": "/capabilities",
+        "jobs_submit": "/jobs/submit"
+      }
+    },
+    {
+      "id": "engine-saturno",
+      "kind": "engine",
+      "base_url": "http://127.0.0.1:7012",
+      "routes": {
+        "health": "/health",
+        "capabilities": "/capabilities",
+        "jobs_submit": "/jobs/submit"
+      }
+    },
+    {
+      "id": "engine-topos",
+      "kind": "engine",
+      "base_url": "http://127.0.0.1:7013",
+      "routes": {
+        "health": "/health",
+        "capabilities": "/capabilities",
+        "jobs_submit": "/jobs/submit"
+      }
+    },
+    {
+      "id": "minerva",
+      "kind": "orchestrator",
+      "base_url": "http://127.0.0.1:7000",
+      "routes": {
+        "health": "/health",
+        "capabilities": "/capabilities",
+        "registry": "/registry",
+        "ifc_central": "/ifc/central"
+      }
+    }
+  ]
+}

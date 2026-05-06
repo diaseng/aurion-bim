@@ -1,0 +1,21 @@
+{
+  "material_id": "metal_roof_panel",
+  "label": "Cobertura Metalica",
+  "finish": "semi_gloss",
+  "base_color": "#84929d",
+  "accent_color": "#5d6a74",
+  "discipline_applicability": [
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 14513"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/metal_roof_panel/albedo.png",
+    "normal": "catalog/texture_sets/metal_roof_panel/normal.png",
+    "roughness": "catalog/texture_sets/metal_roof_panel/roughness.png",
+    "ao": "catalog/texture_sets/metal_roof_panel/ao.png",
+    "preview": "catalog/texture_sets/metal_roof_panel/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.587931+00:00"
+}

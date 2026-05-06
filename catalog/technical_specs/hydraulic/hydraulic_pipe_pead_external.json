@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_pipe_pead_external",
+  "human_label": "Tubulacao PEAD externa",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-PIPE-006",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "pressure-check",
+    "continuity-check"
+  ]
+}

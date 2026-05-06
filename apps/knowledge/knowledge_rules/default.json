@@ -1,0 +1,60 @@
+{
+  "rules": [
+    {
+      "rule_id": "revit.parametric_hosting",
+      "discipline": "interior",
+      "title": "Portas e janelas devem hospedar em parede",
+      "summary": "Inspirado nos fluxos de familias hospedadas do Revit, com encaixe e corte seguro na parede mais proxima.",
+      "source_ids": ["revit_pdf"],
+      "next_actions": ["Hospedar o elemento em uma parede valida", "Aplicar corte seguro na parede", "Manter offset e orientacao coerentes com o host"]
+    },
+    {
+      "rule_id": "revit.layered_walls",
+      "discipline": "interior",
+      "title": "Paredes com composicao multicamada",
+      "summary": "Paredes devem preservar camadas basicas de acabamento e nucleo para manter leitura profissional.",
+      "source_ids": ["revit_pdf"],
+      "next_actions": ["Definir camadas do tipo de parede", "Sincronizar espessura total com a composicao", "Sugerir materiais por camada"]
+    },
+    {
+      "rule_id": "lumine.circuit_dimensioning",
+      "discipline": "electrical",
+      "title": "Circuitos precisam ser distribuidos e dimensionados",
+      "summary": "Reforca agrupamento de cargas, distribuicao por circuito e leitura de quadro eletrico em SAFE MODE.",
+      "source_ids": ["lumine_pdf"],
+      "next_actions": ["Dividir cargas entre circuitos", "Revisar queda de tensao", "Conferir quadro e alimentacao"]
+    },
+    {
+      "rule_id": "hydros.network_hierarchy",
+      "discipline": "hydraulic",
+      "title": "Rede hidraulica precisa de hierarquia e continuidade",
+      "summary": "Colunas, rede de alimentacao e fixtures devem manter continuidade e fonte de alimentacao reconhecivel.",
+      "source_ids": ["altoqi_hydros_pdf"],
+      "next_actions": ["Garantir fonte ou reservatorio", "Conectar fixtures a trechos validos", "Separar tronco, coluna e ramais quando necessario"]
+    },
+    {
+      "rule_id": "eberick.structural_continuity",
+      "discipline": "structural",
+      "title": "Estrutura precisa de continuidade entre pilares, vigas, lajes e fundacoes",
+      "summary": "Transcreve a logica de lancamento basico do Eberick em regras explicaveis e nao destrutivas.",
+      "source_ids": ["altoqi_structural_pdf"],
+      "next_actions": ["Apoiar vigas em pilares", "Associar pilares a fundacoes", "Evitar elementos estruturais isolados"]
+    },
+    {
+      "rule_id": "promob.catalog_templates",
+      "discipline": "interior",
+      "title": "Catalogo deve oferecer composicoes prontas por ambiente",
+      "summary": "Biblioteca e templates comerciais por ambiente elevam velocidade de venda e modelagem.",
+      "source_ids": ["promob_pdf"],
+      "next_actions": ["Oferecer kits de cozinha, banheiro e quarto", "Permitir insercao com poucos cliques", "Preservar biblioteca reutilizavel"]
+    },
+    {
+      "rule_id": "edificius.workflow_continuity",
+      "discipline": "cross",
+      "title": "Fluxo continuo de modelar para analisar e corrigir",
+      "summary": "Acoes contextuais devem reduzir atrito entre modelagem, analise, review e correcao.",
+      "source_ids": ["edificius_playlist"],
+      "next_actions": ["Sugerir proxima acao no workspace", "Reduzir cliques para rodar analise e abrir review", "Manter contexto do elemento selecionado"]
+    }
+  ]
+}

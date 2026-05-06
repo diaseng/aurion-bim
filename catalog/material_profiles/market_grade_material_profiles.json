@@ -1,0 +1,544 @@
+{
+  "generated_at": "2026-03-20T12:18:10.876997Z",
+  "items": [
+    {
+      "material_id": "vesta_wall_3",
+      "label": "Wall Brick 14Cm",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "vesta_wall_4",
+      "label": "Wall Block 19Cm",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "vesta_door_1",
+      "label": "Door Single Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_door_2",
+      "label": "Door Sliding Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_door_3",
+      "label": "Door Pivot Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_door_4",
+      "label": "Door Fire Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_window_1",
+      "label": "Window Sliding Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_window_2",
+      "label": "Window Casement Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_window_3",
+      "label": "Window Fixed Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_window_4",
+      "label": "Window Maxim Air Standard",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "structural_slab_3",
+      "label": "Slab Concrete 12Cm",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "structural_slab_4",
+      "label": "Slab Composite Light",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "vesta_roof_2",
+      "label": "Roof Fibercement Light",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_roof_3",
+      "label": "Roof Ceramic Gable",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_roof_4",
+      "label": "Roof Metal Zip",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_stair_2",
+      "label": "Stair Concrete Basic",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_stair_3",
+      "label": "Stair Steel U",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "vesta_stair_4",
+      "label": "Stair Compact U",
+      "category": "vesta",
+      "palette": [
+        "#D9D2C3",
+        "#8F8573",
+        "#F4F1EB"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "structural_beam_3",
+      "label": "Beam Rc Rect",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "structural_beam_4",
+      "label": "Beam Steel I",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "structural_column_3",
+      "label": "Column Rc Rect",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "structural_column_4",
+      "label": "Column Steel H",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "structural_foundation_3",
+      "label": "Foundation Footing Rc",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "structural_foundation_4",
+      "label": "Foundation Strip Rc",
+      "category": "structural",
+      "palette": [
+        "#B4B8BF",
+        "#7C828C",
+        "#E3E7ED"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "electrical_outlet_3",
+      "label": "Electrical Outlet Standard",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "electrical_outlet_4",
+      "label": "Electrical Outlet Floor",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "electrical_panel_3",
+      "label": "Electrical Panel Board Small",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "electrical_panel_4",
+      "label": "Electrical Panel Main",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "electrical_conduit_3",
+      "label": "Electrical Conduit Pvc 25Mm",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "electrical_conduit_4",
+      "label": "Electrical Conduit Pvc 32Mm",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "electrical_light_3",
+      "label": "Electrical Light Led Panel",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "electrical_light_4",
+      "label": "Electrical Light Linear",
+      "category": "electrical",
+      "palette": [
+        "#F4D35E",
+        "#243B53",
+        "#F7F9FC"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_pipe_3",
+      "label": "Hydraulic Pipe Pvc 25Mm",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "hydraulic_pipe_4",
+      "label": "Hydraulic Pipe Ppr 32Mm",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "matte"
+    },
+    {
+      "material_id": "hydraulic_fitting_3",
+      "label": "Hydraulic Fitting Elbow 90",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_fitting_4",
+      "label": "Hydraulic Fitting Tee",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_sanitary_2",
+      "label": "Hydraulic Fixture Basin",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_sanitary_3",
+      "label": "Hydraulic Fixture Toilet",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_sanitary_4",
+      "label": "Hydraulic Fixture Sink",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_pump_3",
+      "label": "Hydraulic Pump Booster",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "hydraulic_pump_4",
+      "label": "Hydraulic Pump Recirculation",
+      "category": "hydraulic",
+      "palette": [
+        "#4DA8DA",
+        "#0F4C75",
+        "#EAF6FF"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "interior_furniture_1",
+      "label": "Furniture Workstation",
+      "category": "interior",
+      "palette": [
+        "#C8B6A6",
+        "#6D4C41",
+        "#F7F2EE"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "interior_furniture_2",
+      "label": "Furniture Compact Sofa",
+      "category": "interior",
+      "palette": [
+        "#C8B6A6",
+        "#6D4C41",
+        "#F7F2EE"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "interior_furniture_3",
+      "label": "Furniture Modular Shelf",
+      "category": "interior",
+      "palette": [
+        "#C8B6A6",
+        "#6D4C41",
+        "#F7F2EE"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "interior_furniture_4",
+      "label": "Furniture Meeting Table",
+      "category": "interior",
+      "palette": [
+        "#C8B6A6",
+        "#6D4C41",
+        "#F7F2EE"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "flora_vegetation_1",
+      "label": "Tree Native Medium",
+      "category": "flora",
+      "palette": [
+        "#7BC043",
+        "#517C2D",
+        "#DDF4C7"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "flora_vegetation_2",
+      "label": "Shrub Ornamental Round",
+      "category": "flora",
+      "palette": [
+        "#7BC043",
+        "#517C2D",
+        "#DDF4C7"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "flora_vegetation_3",
+      "label": "Grass Bermuda Roll",
+      "category": "flora",
+      "palette": [
+        "#7BC043",
+        "#517C2D",
+        "#DDF4C7"
+      ],
+      "finish": "satin"
+    },
+    {
+      "material_id": "flora_vegetation_4",
+      "label": "Tree Tropical Tall",
+      "category": "flora",
+      "palette": [
+        "#7BC043",
+        "#517C2D",
+        "#DDF4C7"
+      ],
+      "finish": "satin"
+    }
+  ]
+}

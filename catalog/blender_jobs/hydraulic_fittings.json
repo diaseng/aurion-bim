@@ -1,0 +1,1286 @@
+{
+  "generated_at": "2026-03-20T11:09:40.703309Z",
+  "count": 40,
+  "items": [
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_001",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.08
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_002",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.082,
+        "depth": 0.082,
+        "height": 0.082
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_003",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.085
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_004",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.087,
+        "depth": 0.087,
+        "height": 0.087
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_005",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.09
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_006",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.092,
+        "depth": 0.092,
+        "height": 0.092
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_007",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.094,
+        "depth": 0.094,
+        "height": 0.094
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_008",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.08
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_009",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.082,
+        "depth": 0.082,
+        "height": 0.082
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_010",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.085
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_011",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.087,
+        "depth": 0.087,
+        "height": 0.087
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_012",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.09
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_013",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.092,
+        "depth": 0.092,
+        "height": 0.092
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_014",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.094,
+        "depth": 0.094,
+        "height": 0.094
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_015",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.08
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_016",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.082,
+        "depth": 0.082,
+        "height": 0.082
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_017",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.085
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_018",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.087,
+        "depth": 0.087,
+        "height": 0.087
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_019",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.09
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_020",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.092,
+        "depth": 0.092,
+        "height": 0.092
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_021",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.094,
+        "depth": 0.094,
+        "height": 0.094
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_022",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.08
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_023",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.082,
+        "depth": 0.082,
+        "height": 0.082
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_024",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.085
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_025",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.087,
+        "depth": 0.087,
+        "height": 0.087
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_026",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.09
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_027",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.092,
+        "depth": 0.092,
+        "height": 0.092
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_028",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.094,
+        "depth": 0.094,
+        "height": 0.094
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_029",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.08
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_030",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.082,
+        "depth": 0.082,
+        "height": 0.082
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_031",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.085
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_032",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.087,
+        "depth": 0.087,
+        "height": 0.087
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_033",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.09
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_034",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.092,
+        "depth": 0.092,
+        "height": 0.092
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_035",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.094,
+        "depth": 0.094,
+        "height": 0.094
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_036",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.08
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_037",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.082,
+        "depth": 0.082,
+        "height": 0.082
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_1",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_038",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.085
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_2",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_elbow_90_039",
+      "family_id": "hydraulic_fitting_elbow_90",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.087,
+        "depth": 0.087,
+        "height": 0.087
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_3",
+        "label": "Hydraulic Fitting Elbow 90",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_fittings_hydraulic_fitting_tee_040",
+      "family_id": "hydraulic_fitting_tee",
+      "discipline": "hydraulic",
+      "category": "fitting",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.09
+      },
+      "material_profile": {
+        "material_id": "hydraulic_fitting_4",
+        "label": "Hydraulic Fitting Tee",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

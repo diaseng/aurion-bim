@@ -1,0 +1,42 @@
+{
+  "catalog_item_id": "vesta_doors_door_pivot_standard_015",
+  "asset_id": "vesta_doors_door_pivot_standard_015",
+  "display_name": "Vesta Doors Door Pivot Standard 015",
+  "technical_name": "Porta pivotante standard base Aurion",
+  "discipline": "vesta",
+  "category": "door",
+  "family_id": "door_pivot_standard",
+  "ifc_class": "IfcDoor",
+  "sinapi_code": "SINAPI_003",
+  "dimensions": {
+    "width": 0.9,
+    "height": 2.1,
+    "depth": 0.05
+  },
+  "dimensions_m": {
+    "width": 0.9,
+    "height": 2.1,
+    "depth": 0.05
+  },
+  "performance_fields": {
+    "fire_rating": "30min",
+    "acoustic_rating": "Rw 32 dB",
+    "thermal_hint": "folha 0.90x2.10m"
+  },
+  "rules_applicable": [
+    "clear-opening",
+    "hosted-openings"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15930",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/door/vesta_doors_door_pivot_standard_015/vesta_doors_door_pivot_standard_015_proxy.glb",
+    "full": "catalog/generated_assets/vesta/door/vesta_doors_door_pivot_standard_015/vesta_doors_door_pivot_standard_015_full.glb",
+    "hero": "catalog/generated_assets/vesta/door/vesta_doors_door_pivot_standard_015/vesta_doors_door_pivot_standard_015_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/door/vesta_doors_door_pivot_standard_015/vesta_doors_door_pivot_standard_015_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:05:51.858711+00:00"
+}

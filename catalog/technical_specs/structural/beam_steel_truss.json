@@ -1,0 +1,19 @@
+{
+  "family_type": "beam_steel_truss",
+  "human_label": "Viga trelicada metalica",
+  "discipline": "structural",
+  "category": "beam",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-BEAM-010",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "load-path"
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "catalog_id": "core_bim_infra_predial_prod_v2",
+  "generated_at": "2026-03-16T15:01:23.019157Z",
+  "safe_mode": true,
+  "library_root": "aurion_data/bim_library/core_bim_infra_predial",
+  "naming_policy": [
+    "*_proxy.glb",
+    "*_full.glb",
+    "*_hero.glb"
+  ],
+  "notes": [
+    "Assets are production-safe GLBs generated with Blender headless from deterministic parametric specs.",
+    "The runtime Vesta catalog remains this file to preserve the existing contract and viewer integration.",
+    "Target library coverage includes doors, windows, stairs, furniture, sanitary, lighting, electrical and structural families through the current catalog taxonomy."
+  ],
+  "items": [
+    {
+      "discipline": "vesta",
+      "category": "doors",
+      "asset_id": "door_single_090",
+      "display_name": "Door Single 0.90",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "thickness": 0.05,
+        "frame": 0.1
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_proxy.glb",
+          "size_bytes": 6664,
+          "sha256": "facf5bf56535ff00cfc95ed54fadbae3421c2ef9e3706b73b7b0260f7717e1f4"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_full.glb",
+          "size_bytes": 33124,
+          "sha256": "af8e1ec7182ea8763ca17d93ff51c27e0c6446ec99233aa2c1f0f9d07483f0ad"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_hero.glb",
+          "size_bytes": 43444,
+          "sha256": "e5641634790a5b3bcae694bb59838a5be3bc10b030763d1de18bde850afc1e47"
+        }
+      }
+    },
+    {
+      "discipline": "vesta",
+      "category": "windows",
+      "asset_id": "window_sliding_120",
+      "display_name": "Window Sliding 1.20",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 1.2,
+        "height": 1.2,
+        "depth": 0.12,
+        "frame": 0.08
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_proxy.glb",
+          "size_bytes": 12860,
+          "sha256": "b19115aa749add1594c2ce8bba3e1db8800425192823d3ee68276d550210117d"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_full.glb",
+          "size_bytes": 33784,
+          "sha256": "4cb32ab6e4f716f2cb0174876f2c759abb032602891ba8166cdda7a9f9aabfd7"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_hero.glb",
+          "size_bytes": 38660,
+          "sha256": "128a67148815c8f058a76191c0753d087d663e461ac65ce28f1694a9e4aac61c"
+        }
+      }
+    },
+    {
+      "discipline": "vesta",
+      "category": "stairs",
+      "asset_id": "stair_straight_basic",
+      "display_name": "Stair Straight Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 1.1,
+        "rise": 2.8,
+        "run": 3.6,
+        "steps": 14
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_proxy.glb",
+          "size_bytes": 2100,
+          "sha256": "cdcc9299a813314db402691134c71c48dd4f9313313f9ac3a0c9fe7cd6a0ccdb"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_full.glb",
+          "size_bytes": 24392,
+          "sha256": "762d72bf919308fe6afacf5b6111bf5e2a0f2852c3dda4d0876262715e78ff04"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_hero.glb",
+          "size_bytes": 145328,
+          "sha256": "d0362cf6f79c3f33111c943519a6f22821e9bda8c46a72844a918d0c7db6cd48"
+        }
+      }
+    },
+    {
+      "discipline": "vesta",
+      "category": "furniture",
+      "asset_id": "chair_office_basic",
+      "display_name": "Chair Office Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 0.52,
+        "depth": 0.56,
+        "seat_height": 0.46
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "size_bytes": 9740,
+          "sha256": "36077f79ee2c8302cd2b873d7c14fa91f87e1d5b268244fbe9a7b8853e170628"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "size_bytes": 24520,
+          "sha256": "685262f7c20dbc7740b96fae61ec8b036bd943421db80bf39e196dcaeabdd453"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb",
+          "size_bytes": 27480,
+          "sha256": "4f42a5765918b7372244683580ad677b1cf714539f9e9e88301afa33cb034674"
+        }
+      }
+    },
+    {
+      "discipline": "vesta",
+      "category": "sanitary",
+      "asset_id": "toilet_floor_basic",
+      "display_name": "Toilet Floor Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 0.38,
+        "depth": 0.68,
+        "height": 0.78
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "size_bytes": 13008,
+          "sha256": "b676dc8bd05f95dad83cf34eea2421d74169ef0583e4be803aee8cfd7e1a7470"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "size_bytes": 27556,
+          "sha256": "11bb7a447ce8fdf86ebf283b5795105ead38d82a3dbe63e0b56af75f074c42b3"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb",
+          "size_bytes": 41636,
+          "sha256": "77896a65f397e62ee53a43f3698630e5a0c8e57be2e339cc648b398b790db169"
+        }
+      }
+    },
+    {
+      "discipline": "vulcano",
+      "category": "beams",
+      "asset_id": "beam_rectangular_basic",
+      "display_name": "Beam Rectangular Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.24,
+        "depth": 0.45
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+          "size_bytes": 2048,
+          "sha256": "51bc400c5af65eab9b0aafcefedc5519b180216eae95c70c693da7bf07cfe345"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+          "size_bytes": 4920,
+          "sha256": "6899b814fd35cdba69c4c22537bc6ae6524d459f87e628acac768bdeb5b22763"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb",
+          "size_bytes": 20940,
+          "sha256": "0183b75412ea1218da3f6bd4a720709f30fad99d843d351afedadb6ec05e02c1"
+        }
+      }
+    },
+    {
+      "discipline": "vulcano",
+      "category": "columns",
+      "asset_id": "column_rectangular_basic",
+      "display_name": "Column Rectangular Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 0.35,
+        "depth": 0.35,
+        "height": 3.2
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+          "size_bytes": 2084,
+          "sha256": "a03140543faf7eb7e34076c5e935ff4fe6e92a2c85f23d3f9691238a5aa7dfd7"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+          "size_bytes": 5044,
+          "sha256": "a4fb930856811a856c748dbd5e09dc84016232d2fccb29dd99a981fe1041b86a"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb",
+          "size_bytes": 29476,
+          "sha256": "67951c04b31a9fdb29ac552d883a0703731a29fe1a137c19472ba73ae2649e31"
+        }
+      }
+    },
+    {
+      "discipline": "netuno",
+      "category": "pumps",
+      "asset_id": "pump_centrifugal_basic",
+      "display_name": "Pump Centrifugal Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "length": 1.1,
+        "width": 0.45,
+        "height": 0.55
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_proxy.glb",
+          "size_bytes": 11764,
+          "sha256": "6f8ff92537e4fd1f3d84d873f797d0c8a6339dd50976095cfb7d3218eaa315dc"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_full.glb",
+          "size_bytes": 17772,
+          "sha256": "f5a18702e61a8598f22f9dbf7a8753b3c3d2ee82967b86f1caea0419ce96861c"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_hero.glb",
+          "size_bytes": 27680,
+          "sha256": "4831b6a7b7b5159be60446412b3680ba91324f310b0ab320fa8cf595de3f6ce2"
+        }
+      }
+    },
+    {
+      "discipline": "jupiter",
+      "category": "lights",
+      "asset_id": "light_linear_basic",
+      "display_name": "Light Linear Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "length": 1.4,
+        "width": 0.14,
+        "height": 0.08
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_proxy.glb",
+          "size_bytes": 3892,
+          "sha256": "ef94db8f79d08c9f0e69bb3ddb4fde17149c920e867a65b0c877e47ff9894407"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_full.glb",
+          "size_bytes": 12276,
+          "sha256": "df0fb174cc7b46d58950135960fbcb384427b81000eb1e13a9271529ecc8afda"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_hero.glb",
+          "size_bytes": 18744,
+          "sha256": "81ff25c772ee404fdf63e06d03fdd72fb2f7d726e1ddcd0710ce514cebb0b621"
+        }
+      }
+    },
+    {
+      "discipline": "jupiter",
+      "category": "outlets",
+      "asset_id": "outlet_2p_t_basic",
+      "display_name": "Outlet 2P+T Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "width": 0.12,
+        "height": 0.08,
+        "depth": 0.018
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+          "size_bytes": 9180,
+          "sha256": "311998bac8ab5754f2ec005b204bea60c0e292934409f342455f0a978d235e77"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+          "size_bytes": 19088,
+          "sha256": "310b53b9c79502676c7e51274ae86d1545af359a01a01305acb36c0c09bd95dc"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb",
+          "size_bytes": 25116,
+          "sha256": "db62729b17ec53abdc2d53978643f3581f7fd479a639701bbd3f462bfcb8f8fc"
+        }
+      }
+    },
+    {
+      "discipline": "naiade",
+      "category": "pools",
+      "asset_id": "pool_rectangular_basic",
+      "display_name": "Pool Rectangular Basic",
+      "placeholder": false,
+      "source_hint": "tools/blender/generate_bim_library_assets.py",
+      "generated_with": "Blender headless",
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 3.0,
+        "depth": 1.5,
+        "wall": 0.18
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_hero.glb"
+      },
+      "profile_stats": {
+        "proxy": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_proxy.glb",
+          "size_bytes": 7756,
+          "sha256": "2ccba187343848a0da465b63268c02f9fb9f68b807b29f305c253b3a19b6aab8"
+        },
+        "full": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_full.glb",
+          "size_bytes": 9036,
+          "sha256": "069bc822a702c61c2e840a697b146accd3ab57729d31306f1040c2d549e7b2e8"
+        },
+        "hero": {
+          "path": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_hero.glb",
+          "size_bytes": 24392,
+          "sha256": "a2693d0a444b16964d07a45acbdc758a3dc5af1034784dd307912b4f9306bfd2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "beam_rc_rect",
+  "human_label": "Viga retangular concreto armado base Aurion",
+  "discipline": "structural",
+  "category": "beam",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-BEAM-001",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {
+    "width": 0.22,
+    "height": 0.45,
+    "depth": 6.0
+  },
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "load-path"
+  ]
+}

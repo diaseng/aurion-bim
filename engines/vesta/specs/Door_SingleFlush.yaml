@@ -1,0 +1,15 @@
+family_type: door
+sinapi_code: null
+params:
+  width: 0.90
+  height: 2.10
+  thickness: 0.04
+  frame: 0.05
+ui:
+  group: "Portas"
+  display_name: "Porta - Folha Simples"
+  fields:
+    - {key: width, label: "Largura (m)", type: number, min: 0.60, max: 1.20, step: 0.01}
+    - {key: height, label: "Altura (m)", type: number, min: 1.80, max: 2.40, step: 0.01}
+    - {key: thickness, label: "Espessura (m)", type: number, min: 0.02, max: 0.10, step: 0.01}
+    - {key: frame, label: "Marco (m)", type: number, min: 0.03, max: 0.12, step: 0.01}

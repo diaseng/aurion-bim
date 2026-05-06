@@ -1,0 +1,22 @@
+{
+  "material_id": "paver_interlocking",
+  "label": "Piso Intertravado",
+  "finish": "rough",
+  "base_color": "#b38f73",
+  "accent_color": "#8d6b51",
+  "discipline_applicability": [
+    "topos",
+    "vesta"
+  ],
+  "abnt_hints": [
+    "acessibilidade"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/paver_interlocking/albedo.png",
+    "normal": "catalog/texture_sets/paver_interlocking/normal.png",
+    "roughness": "catalog/texture_sets/paver_interlocking/roughness.png",
+    "ao": "catalog/texture_sets/paver_interlocking/ao.png",
+    "preview": "catalog/texture_sets/paver_interlocking/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.539289+00:00"
+}

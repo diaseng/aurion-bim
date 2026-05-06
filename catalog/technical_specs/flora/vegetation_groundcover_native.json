@@ -1,0 +1,18 @@
+{
+  "family_type": "vegetation_groundcover_native",
+  "human_label": "Forracao nativa",
+  "discipline": "flora",
+  "category": "vegetation",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "composition_code": "FLOR-VEGE-008",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ]
+}

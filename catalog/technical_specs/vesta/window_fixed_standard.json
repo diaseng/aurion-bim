@@ -1,0 +1,23 @@
+{
+  "family_type": "window_fixed_standard",
+  "human_label": "Janela fixa standard base Aurion",
+  "discipline": "vesta",
+  "category": "window",
+  "sinapi_code": "SINAPI_004",
+  "composition_code": "VEST-WIND-003",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 1.272,
+    "height": 1.272,
+    "depth": 0.127
+  },
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ]
+}

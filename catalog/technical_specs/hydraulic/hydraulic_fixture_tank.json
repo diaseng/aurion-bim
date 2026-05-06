@@ -1,0 +1,19 @@
+{
+  "family_type": "hydraulic_fixture_tank",
+  "human_label": "Tanque de servico",
+  "discipline": "hydraulic",
+  "category": "sanitary",
+  "sinapi_code": "CUSTOM_HYD_FIXTURE",
+  "composition_code": "HYDR-SANI-006",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "fixture-connection",
+    "room-preset"
+  ]
+}

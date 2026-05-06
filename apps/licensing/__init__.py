@@ -1,0 +1,2 @@
+"""Licensing domain package."""
+

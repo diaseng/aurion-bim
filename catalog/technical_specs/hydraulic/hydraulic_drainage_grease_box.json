@@ -1,0 +1,19 @@
+{
+  "family_type": "hydraulic_drainage_grease_box",
+  "human_label": "Caixa de gordura",
+  "discipline": "hydraulic",
+  "category": "drainage",
+  "sinapi_code": "CUSTOM_HYD_DRAINAGE",
+  "composition_code": "HYDR-DRAI-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10844",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "external-drainage",
+    "inspection-access"
+  ]
+}

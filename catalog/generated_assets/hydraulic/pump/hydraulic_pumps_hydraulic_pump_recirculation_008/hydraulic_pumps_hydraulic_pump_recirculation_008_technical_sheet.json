@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "hydraulic_pumps_hydraulic_pump_recirculation_008",
+  "asset_id": "hydraulic_pumps_hydraulic_pump_recirculation_008",
+  "display_name": "Hydraulic Pumps Hydraulic Pump Recirculation 008",
+  "technical_name": "Bomba de recirculacao base Aurion",
+  "discipline": "hydraulic",
+  "category": "pump",
+  "family_id": "hydraulic_pump_recirculation",
+  "ifc_class": "IfcPump",
+  "sinapi_code": "CUSTOM_HYD_PUMP",
+  "dimensions": {
+    "width": 0.42,
+    "height": 0.56,
+    "depth": 0.34
+  },
+  "dimensions_m": {
+    "width": 0.42,
+    "depth": 0.34,
+    "height": 0.56
+  },
+  "performance_fields": {
+    "pressure_class": "PN 12.5",
+    "thermal_hint": "rede predial"
+  },
+  "rules_applicable": [
+    "equipment-sizing",
+    "hydraulic-summary"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_008/hydraulic_pumps_hydraulic_pump_recirculation_008_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_008/hydraulic_pumps_hydraulic_pump_recirculation_008_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_008/hydraulic_pumps_hydraulic_pump_recirculation_008_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_recirculation_008/hydraulic_pumps_hydraulic_pump_recirculation_008_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:31:09.292349+00:00"
+}

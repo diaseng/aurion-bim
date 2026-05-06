@@ -1,0 +1,104 @@
+{
+  "viewerQuality": "balanced",
+  "totalElements": 7,
+  "elements": [
+    {
+      "id": "SB-WALL-001",
+      "type": "wall",
+      "name": "Ground floor wall",
+      "discipline": "vesta",
+      "geometry": {
+        "position": [5.0, 0.0, 1.7],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [10.0, 0.2, 3.4]
+      },
+      "properties": {
+        "ifc_class": "IfcWall"
+      }
+    },
+    {
+      "id": "SB-SLAB-001",
+      "type": "slab",
+      "name": "Ground slab",
+      "discipline": "vesta",
+      "geometry": {
+        "position": [5.0, 3.0, 0.09],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [10.0, 6.0, 0.18]
+      },
+      "properties": {
+        "ifc_class": "IfcSlab"
+      }
+    },
+    {
+      "id": "SB-PUMP-001",
+      "type": "pump",
+      "name": "Water supply pump",
+      "discipline": "netuno",
+      "geometry": {
+        "position": [1.2, 1.2, 0.4],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.2, 0.8, 0.8]
+      },
+      "properties": {
+        "service": "water_supply"
+      }
+    },
+    {
+      "id": "SB-LIGHT-001",
+      "type": "light",
+      "name": "Open office light",
+      "discipline": "jupiter",
+      "geometry": {
+        "position": [4.0, 2.5, 3.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.4, 0.2, 0.2]
+      },
+      "properties": {
+        "circuit": "LGT-01"
+      }
+    },
+    {
+      "id": "SB-OUTLET-001",
+      "type": "outlet",
+      "name": "Ground floor outlet",
+      "discipline": "jupiter",
+      "geometry": {
+        "position": [8.5, 0.2, 0.25],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [0.25, 0.1, 0.25]
+      },
+      "properties": {
+        "circuit": "PWR-01"
+      }
+    },
+    {
+      "id": "SB-SOLAR-001",
+      "type": "solar-panel",
+      "name": "Rooftop PV array",
+      "discipline": "apolo",
+      "geometry": {
+        "position": [6.0, 3.0, 3.7],
+        "rotation": [-0.35, 0.0, 0.0],
+        "scale": [3.2, 1.8, 0.12]
+      },
+      "properties": {
+        "panel_count": 8
+      }
+    },
+    {
+      "id": "SB-INVERTER-001",
+      "type": "solar-inverter",
+      "name": "PV inverter",
+      "discipline": "apolo",
+      "geometry": {
+        "position": [1.0, 4.8, 1.2],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [0.8, 0.3, 1.4]
+      },
+      "properties": {
+        "system_id": "SOL-01"
+      }
+    }
+  ]
+}

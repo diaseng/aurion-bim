@@ -1,0 +1,15 @@
+{
+  "asset_id": "structural_columns_column_steel_h_020",
+  "discipline": "structural",
+  "category": "column",
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/column/structural_columns_column_steel_h_020/structural_columns_column_steel_h_020_proxy.glb",
+    "full": "catalog/generated_assets/structural/column/structural_columns_column_steel_h_020/structural_columns_column_steel_h_020_full.glb",
+    "hero": "catalog/generated_assets/structural/column/structural_columns_column_steel_h_020/structural_columns_column_steel_h_020_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/column/structural_columns_column_steel_h_020/structural_columns_column_steel_h_020_preview.png",
+  "technical_spec_path": "catalog/generated_assets/structural/column/structural_columns_column_steel_h_020/structural_columns_column_steel_h_020_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "column_rectangular_basic",
+  "generated_at": "2026-03-20T13:06:17.988141+00:00"
+}

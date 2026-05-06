@@ -1,0 +1,16 @@
+{
+  "asset_id": "hydraulic_pumps_hydraulic_pump_booster_015",
+  "discipline": "hydraulic",
+  "category": "pump",
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_015/hydraulic_pumps_hydraulic_pump_booster_015_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_015/hydraulic_pumps_hydraulic_pump_booster_015_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_015/hydraulic_pumps_hydraulic_pump_booster_015_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_015/hydraulic_pumps_hydraulic_pump_booster_015_preview.png",
+  "technical_spec_path": "catalog/generated_assets/hydraulic/pump/hydraulic_pumps_hydraulic_pump_booster_015/hydraulic_pumps_hydraulic_pump_booster_015_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "pump",
+  "generated_at": "2026-03-20T14:31:44.186106+00:00"
+}

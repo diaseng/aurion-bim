@@ -1,0 +1,23 @@
+{
+  "family_type": "hydraulic_fitting_tee",
+  "human_label": "Te hidraulico base Aurion",
+  "discipline": "hydraulic",
+  "category": "fitting",
+  "sinapi_code": "CUSTOM_HYD_FITTING",
+  "composition_code": "HYDR-FITT-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.087,
+    "height": 0.087,
+    "depth": 0.087
+  },
+  "abnt_norms_applicable": [
+    "NBR 5626",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "network-junction",
+    "pressure-check"
+  ]
+}

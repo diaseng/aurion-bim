@@ -1,0 +1,24 @@
+{
+  "example_id": "urban_block",
+  "project_id": "example_urban_block_rc_v1",
+  "name": "Aurion RC Example - Urban Block",
+  "description": "Urban block sample for terrain, urban simulation and landscape walkthroughs.",
+  "created_at": "2026-03-17T12:30:00Z",
+  "modules": [
+    "Topos",
+    "Urban",
+    "Flora"
+  ],
+  "disciplines": [
+    "topos",
+    "urban",
+    "flora"
+  ],
+  "active_revision": "r0001",
+  "copy_target": "aurion_data/projects/example_urban_block_rc_v1",
+  "viewer_payload": "viewer_scene.json",
+  "notes": [
+    "Use this sample to validate terrain, urban blocks and landscape overlays.",
+    "The viewer payload includes topography, city massing and vegetation in one scene."
+  ]
+}

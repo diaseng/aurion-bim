@@ -1,0 +1,19 @@
+{
+  "family_type": "slab_ribbed_light",
+  "human_label": "Laje nervurada leve",
+  "discipline": "vesta",
+  "category": "slab",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "VEST-SLAB-004",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Door_SingleFlush",
+  "family_type": "Door",
+  "name": "Porta lisa simples",
+  "params": {
+    "width_m": 0.9,
+    "height_m": 2.1,
+    "thickness_m": 0.04,
+    "frame_m": 0.06,
+    "sill_m": 0.02,
+    "material": "Generic",
+    "sinapi_code": ""
+  }
+}

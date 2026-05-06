@@ -1,0 +1,21 @@
+version: '3.8'
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+  worker:
+    image: python:3.10
+    command: python apps/worker/worker.py
+    volumes:
+      - .:/app
+  storage:
+    image: postgres:14
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-aurion}
+      POSTGRES_USER: ${POSTGRES_USER:-aurion}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "5432:5432"

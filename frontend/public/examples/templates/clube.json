@@ -1,0 +1,85 @@
+{
+  "seed_id": "tpl_clube_seed",
+  "template_id": "clube",
+  "label": "Clube",
+  "source_type": "template_payload",
+  "source_path": "examples/templates/clube.json",
+  "created_at": "2026-03-23T18:45:00Z",
+  "project": { "id": "tpl_clube", "name": "Clube", "use_type": "club_facility", "domain": "mixed_outdoor" },
+  "levels": [
+    { "id": "L1", "name": "Implantacao", "elevation_m": 0.0 },
+    { "id": "L2", "name": "Cobertura apoio", "elevation_m": 3.2 }
+  ],
+  "grids": [
+    { "id": "A", "axis": "X", "x1": 0.0, "y1": -3.0, "x2": 0.0, "y2": 33.0, "label": "A" },
+    { "id": "B", "axis": "X", "x1": 24.0, "y1": -3.0, "x2": 24.0, "y2": 33.0, "label": "B" },
+    { "id": "1", "axis": "Y", "x1": -3.0, "y1": 0.0, "x2": 27.0, "y2": 0.0, "label": "1" },
+    { "id": "2", "axis": "Y", "x1": -3.0, "y1": 30.0, "x2": 27.0, "y2": 30.0, "label": "2" }
+  ],
+  "walls": [
+    { "id": "W1", "level_id": "L1", "x1": 2.0, "y1": 2.0, "x2": 10.0, "y2": 2.0, "height_m": 3.0, "thickness_m": 0.15, "material": "Concrete Block" },
+    { "id": "W2", "level_id": "L1", "x1": 10.0, "y1": 2.0, "x2": 10.0, "y2": 8.0, "height_m": 3.0, "thickness_m": 0.15, "material": "Concrete Block" },
+    { "id": "W3", "level_id": "L1", "x1": 10.0, "y1": 8.0, "x2": 2.0, "y2": 8.0, "height_m": 3.0, "thickness_m": 0.15, "material": "Concrete Block" },
+    { "id": "W4", "level_id": "L1", "x1": 2.0, "y1": 8.0, "x2": 2.0, "y2": 2.0, "height_m": 3.0, "thickness_m": 0.15, "material": "Concrete Block" }
+  ],
+  "doors": [
+    { "id": "D1", "level_id": "L1", "wall_id": "W1", "offset_m": 3.0, "width_m": 1.2, "height_m": 2.2, "material": "Aluminum" }
+  ],
+  "windows": [],
+  "slabs": [
+    { "id": "CLUB_SUPPORT", "level_id": "L1", "polygon": [[2.0, 2.0], [10.0, 2.0], [10.0, 8.0], [2.0, 8.0]], "thickness_m": 0.12, "material": "Concrete" },
+    { "id": "CLUB_DECK", "level_id": "L1", "polygon": [[12.0, 10.0], [20.0, 10.0], [20.0, 16.0], [12.0, 16.0]], "thickness_m": 0.08, "material": "Deck" }
+  ],
+  "roofs": [
+    { "id": "ROOF_SUPPORT", "level_id": "L2", "footprint": [[1.4, 1.4], [10.6, 1.4], [10.6, 8.6], [1.4, 8.6]], "height_m": 1.0, "thickness_m": 0.08, "material": "Metal Roof" }
+  ],
+  "rooms": [
+    { "id": "ROOM_SUPPORT", "level_id": "L1", "name": "Apoio do clube", "polygon": [[2.5, 2.5], [9.5, 2.5], [9.5, 7.5], [2.5, 7.5]], "height_m": 2.8 }
+  ],
+  "zones": [
+    { "id": "POOL_ZONE", "name": "Piscina e deck molhado", "module": "naiade", "role": "pool_type" },
+    { "id": "PARK_ZONE", "name": "Convivencia e paisagismo", "module": "flora", "role": "park_preset" },
+    { "id": "SPORT_ZONE", "name": "Apoio esportivo", "module": "stadium", "role": "support_zone" }
+  ],
+  "catalog_placements": [
+    { "asset_id": "pilot_pool_edge_modular", "discipline": "naiade", "category": "pool_edge", "quantity": 1 },
+    { "asset_id": "pilot_deck_modular_wood", "discipline": "flora", "category": "deck", "quantity": 1 },
+    { "asset_id": "pilot_pergola_metal_plaza", "discipline": "flora", "category": "pergola", "quantity": 1 },
+    { "asset_id": "pilot_bleacher_light_concrete", "discipline": "stadium", "category": "bleacher", "quantity": 1 }
+  ],
+  "outdoor_seed": {
+    "planting_zones": [
+      { "id": "PARK_ZONE", "points": [[11.5, 9.5], [23.0, 9.5], [23.0, 20.0], [11.5, 20.0]], "species_grouping": "jardim_clube" }
+    ],
+    "hardscape_zones": [
+      { "id": "CLUB_DECK_ZONE", "points": [[12.0, 10.0], [20.0, 10.0], [20.0, 16.0], [12.0, 16.0]], "permeability_hint": "impermeavel_controlado" }
+    ],
+    "water_leisure_zones": [
+      { "id": "POOL_ZONE", "points": [[12.0, 18.0], [22.0, 18.0], [22.0, 26.0], [12.0, 26.0]], "naiade_hint": "pool_and_deck" }
+    ],
+    "support_zones": [
+      { "id": "SPORT_ZONE", "points": [[1.0, 10.0], [10.0, 10.0], [10.0, 18.0], [1.0, 18.0]], "spectator_support": "club_support" }
+    ],
+    "lighting_hooks": [
+      { "id": "LIGHT_CLUB", "type": "perimeter_outdoor", "coverage_area_m2": 260.0 }
+    ],
+    "drainage_hints": [
+      { "id": "DRN_CLUB", "type": "deck_runoff", "target_zone": "CLUB_DECK_ZONE" }
+    ],
+    "outdoor_catalog_placements": [
+      { "asset_id": "pilot_deck_modular_wood", "module": "flora", "zone_id": "CLUB_DECK_ZONE" },
+      { "asset_id": "pilot_pergola_metal_plaza", "module": "flora", "zone_id": "PARK_ZONE" },
+      { "asset_id": "pilot_pool_edge_modular", "module": "naiade", "zone_id": "POOL_ZONE" },
+      { "asset_id": "pilot_bleacher_light_concrete", "module": "stadium", "zone_id": "SPORT_ZONE" }
+    ]
+  },
+  "cost_seed": { "uf": "BA", "month": "2026-03", "target_budget_brl": 1960000 },
+  "orientation_seed": { "north_deg": 14, "facade_axis": "club_entry", "site_type": "club_lot" },
+  "module_handoffs": [
+    { "module": "vesta", "status": "ready" },
+    { "module": "flora", "status": "ready" },
+    { "module": "naiade", "status": "ready" },
+    { "module": "stadium", "status": "ready" }
+  ],
+  "preview_metrics": { "gross_area_m2": 96.0, "outdoor_area_m2": 612.0, "levels": 2 }
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "beam_steel_i",
+  "human_label": "Viga I metalica base Aurion",
+  "discipline": "structural",
+  "category": "beam",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-BEAM-007",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {
+    "width": 0.24,
+    "height": 0.491,
+    "depth": 6.54
+  },
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "load-path"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "family_type": "excavation_manual_foundation",
+  "human_label": "Escavacao manual para fundacao",
+  "discipline": "structural",
+  "category": "excavation",
+  "sinapi_code": "CUSTOM_TERRAIN_INFRA",
+  "composition_code": "STRU-EXCA-001",
+  "unit": "m3",
+  "quantity_method": "volume",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 12266"
+  ],
+  "rules_applicable": []
+}

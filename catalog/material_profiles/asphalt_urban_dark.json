@@ -1,0 +1,21 @@
+{
+  "material_id": "asphalt_urban_dark",
+  "label": "Asfalto",
+  "finish": "matte",
+  "base_color": "#4a4f55",
+  "accent_color": "#2c3137",
+  "discipline_applicability": [
+    "topos"
+  ],
+  "abnt_hints": [
+    "mobilidade"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/asphalt_urban_dark/albedo.png",
+    "normal": "catalog/texture_sets/asphalt_urban_dark/normal.png",
+    "roughness": "catalog/texture_sets/asphalt_urban_dark/roughness.png",
+    "ao": "catalog/texture_sets/asphalt_urban_dark/ao.png",
+    "preview": "catalog/texture_sets/asphalt_urban_dark/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.562866+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "roof_ceramic_gable",
+  "human_label": "Cobertura ceramica duas aguas base Aurion",
+  "discipline": "vesta",
+  "category": "roof",
+  "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+  "composition_code": "VEST-ROOF-002",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {
+    "width": 4.452,
+    "depth": 5.724,
+    "thickness": 0.191
+  },
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9575"
+  ],
+  "rules_applicable": [
+    "drainage-hint",
+    "slope-check"
+  ]
+}

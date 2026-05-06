@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "electrical_lighting_electrical_light_led_panel_003",
+  "asset_id": "electrical_lighting_electrical_light_led_panel_003",
+  "display_name": "Electrical Lighting Electrical Light Led Panel 003",
+  "technical_name": "Painel LED base Aurion",
+  "discipline": "electrical",
+  "category": "light",
+  "family_id": "electrical_light_led_panel",
+  "ifc_class": "IfcLightFixture",
+  "sinapi_code": "CUSTOM_ELEC_LIGHT",
+  "dimensions": {
+    "width": 0.636,
+    "height": 0.095,
+    "depth": 0.636
+  },
+  "dimensions_m": {
+    "width": 0.636,
+    "depth": 0.636,
+    "height": 0.095
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "emergency-check",
+    "lighting-density"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 5413"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_led_panel_003/electrical_lighting_electrical_light_led_panel_003_proxy.glb",
+    "full": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_led_panel_003/electrical_lighting_electrical_light_led_panel_003_full.glb",
+    "hero": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_led_panel_003/electrical_lighting_electrical_light_led_panel_003_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/light/electrical_lighting_electrical_light_led_panel_003/electrical_lighting_electrical_light_led_panel_003_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T16:52:55.292123+00:00"
+}

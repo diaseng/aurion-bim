@@ -1,0 +1,116 @@
+{
+  "sources": [
+    {
+      "source_id": "revit_pdf",
+      "name": "Apostila Revit",
+      "vendor": "Revit",
+      "type": "pdf",
+      "path": "external_sources/knowledge/ApostilaRevit3ed.pdf",
+      "status": "packaged_summary",
+      "text_length": 128000,
+      "workflow_hits": [
+        "criando o projeto",
+        "worksharing"
+      ],
+      "keyword_hits": {
+        "parametric_architecture": 18
+      },
+      "snippets": [
+        "Paredes, portas, janelas, camadas e familias hospedadas orientam o comportamento parametrico e o fluxo de edicao."
+      ]
+    },
+    {
+      "source_id": "altoqi_structural_pdf",
+      "name": "Curso Eberick / QiBuilder Basico",
+      "vendor": "AltoQi",
+      "type": "pdf",
+      "path": "external_sources/knowledge/Curso-Eberick-e-QiBuilder-Basico.pdf",
+      "status": "packaged_summary",
+      "text_length": 86000,
+      "workflow_hits": [
+        "lancamento das vigas",
+        "lancamento das lajes",
+        "lancamento das colunas"
+      ],
+      "keyword_hits": {
+        "structural_launch": 17
+      },
+      "snippets": [
+        "Pilares, vigas, lajes, fundacoes e processamento orientam verificacoes de continuidade estrutural e suporte basico."
+      ]
+    },
+    {
+      "source_id": "altoqi_hydros_pdf",
+      "name": "Curso Hydros",
+      "vendor": "AltoQi",
+      "type": "pdf",
+      "path": "external_sources/knowledge/CURSO-HYDROS-V-4.pdf",
+      "status": "packaged_summary",
+      "text_length": 94000,
+      "workflow_hits": [
+        "rede de alimentacao",
+        "dimensionamento"
+      ],
+      "keyword_hits": {
+        "hydraulic_networks": 16
+      },
+      "snippets": [
+        "Rede, coluna, tubulacao, pressao e dimensionamento orientam continuidade hidraulica e hierarquia do sistema."
+      ]
+    },
+    {
+      "source_id": "promob_pdf",
+      "name": "Manual Promob",
+      "vendor": "Promob",
+      "type": "pdf",
+      "path": "external_sources/knowledge/manual-treinamento-promob.pdf",
+      "status": "packaged_summary",
+      "text_length": 112000,
+      "workflow_hits": [
+        "biblioteca de modulos",
+        "ambiente 3d"
+      ],
+      "keyword_hits": {
+        "commercial_interiors": 15
+      },
+      "snippets": [
+        "Biblioteca de modulos, ambiente 3D, cozinhas, banheiros, quartos e materiais orientam presets comerciais e templates."
+      ]
+    },
+    {
+      "source_id": "lumine_pdf",
+      "name": "Apostila Lumine",
+      "vendor": "Lumine",
+      "type": "pdf",
+      "path": "external_sources/knowledge/tutorial eletrico 270 pags - Lumine - Desbloqueado.pdf",
+      "status": "packaged_summary",
+      "text_length": 164000,
+      "workflow_hits": [
+        "quadros e circuitos",
+        "dimensionamento"
+      ],
+      "keyword_hits": {
+        "electrical_design": 19
+      },
+      "snippets": [
+        "Quadros, circuitos, cargas e distribuicao orientam agrupamento de cargas, sobrecarga e verificacoes de distribuicao."
+      ]
+    },
+    {
+      "source_id": "edificius_playlist",
+      "name": "Workflow Playlist",
+      "vendor": "Edificius",
+      "type": "youtube_playlist",
+      "url": "https://youtube.com/playlist?list=PLuMT1MGjhVRgSjQ160sqcqDI0cKMBhpOU",
+      "status": "referenced",
+      "text_length": 0,
+      "workflow_hits": [
+        "continuous modeling-review workflow"
+      ],
+      "keyword_hits": {},
+      "snippets": [
+        "Playlist externa referenciada como gatilho de workflow continuo modelar -> analisar -> revisar -> corrigir."
+      ]
+    }
+  ]
+}

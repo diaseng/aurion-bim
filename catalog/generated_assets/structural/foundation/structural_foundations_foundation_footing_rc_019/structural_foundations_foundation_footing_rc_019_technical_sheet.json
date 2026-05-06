@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_foundations_foundation_footing_rc_019",
+  "asset_id": "structural_foundations_foundation_footing_rc_019",
+  "display_name": "Structural Foundations Foundation Footing Rc 019",
+  "technical_name": "Sapata isolada base Aurion",
+  "discipline": "structural",
+  "category": "foundation",
+  "family_id": "foundation_footing_rc",
+  "ifc_class": "IfcFooting",
+  "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+  "dimensions": {
+    "width": 1.344,
+    "height": 0.448,
+    "depth": 1.344
+  },
+  "dimensions_m": {
+    "width": 1.344,
+    "depth": 1.344,
+    "height": 0.448
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "soil-support-hint",
+    "volume-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6122"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_019/structural_foundations_foundation_footing_rc_019_proxy.glb",
+    "full": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_019/structural_foundations_foundation_footing_rc_019_full.glb",
+    "hero": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_019/structural_foundations_foundation_footing_rc_019_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_019/structural_foundations_foundation_footing_rc_019_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:28:26.515028+00:00"
+}

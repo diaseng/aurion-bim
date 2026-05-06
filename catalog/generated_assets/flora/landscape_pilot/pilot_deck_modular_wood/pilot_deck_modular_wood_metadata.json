@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_deck_modular_wood",
+  "label": "Deck modular de madeira",
+  "category": "landscape_element",
+  "asset_type": "deck",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_deck_modular_wood/pilot_deck_modular_wood_preview.png",
+  "metadata_comercial": {
+    "categoria": "deck",
+    "maintenance_hint": "hidrofugante_anual",
+    "outdoor_tags": [
+      "deck",
+      "convivencia",
+      "madeira"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:24.316404+00:00"
+}

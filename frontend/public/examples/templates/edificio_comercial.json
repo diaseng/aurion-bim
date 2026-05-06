@@ -1,0 +1,59 @@
+{
+  "seed_id": "tpl_edificio_comercial_seed",
+  "template_id": "edificio_comercial",
+  "label": "Edificio comercial",
+  "source_type": "template_payload",
+  "source_path": "examples/templates/edificio_comercial.json",
+  "created_at": "2026-03-23T18:45:00Z",
+  "project": { "id": "tpl_edificio_comercial", "name": "Edificio comercial", "use_type": "commercial", "domain": "architecture" },
+  "levels": [
+    { "id": "L1", "name": "Terreo", "elevation_m": 0.0 },
+    { "id": "L2", "name": "Pavimento comercial", "elevation_m": 3.6 },
+    { "id": "L3", "name": "Cobertura", "elevation_m": 7.2 }
+  ],
+  "grids": [
+    { "id": "A", "axis": "X", "x1": 0.0, "y1": -1.0, "x2": 0.0, "y2": 19.0, "label": "A" },
+    { "id": "B", "axis": "X", "x1": 15.0, "y1": -1.0, "x2": 15.0, "y2": 19.0, "label": "B" },
+    { "id": "1", "axis": "Y", "x1": -1.0, "y1": 0.0, "x2": 16.0, "y2": 0.0, "label": "1" },
+    { "id": "2", "axis": "Y", "x1": -1.0, "y1": 18.0, "x2": 16.0, "y2": 18.0, "label": "2" }
+  ],
+  "walls": [
+    { "id": "W1", "level_id": "L1", "x1": 0.0, "y1": 0.0, "x2": 15.0, "y2": 0.0, "height_m": 3.2, "thickness_m": 0.2, "material": "Concrete Block" },
+    { "id": "W2", "level_id": "L1", "x1": 15.0, "y1": 0.0, "x2": 15.0, "y2": 18.0, "height_m": 3.2, "thickness_m": 0.2, "material": "Concrete Block" },
+    { "id": "W3", "level_id": "L1", "x1": 15.0, "y1": 18.0, "x2": 0.0, "y2": 18.0, "height_m": 3.2, "thickness_m": 0.2, "material": "Concrete Block" },
+    { "id": "W4", "level_id": "L1", "x1": 0.0, "y1": 18.0, "x2": 0.0, "y2": 0.0, "height_m": 3.2, "thickness_m": 0.2, "material": "Concrete Block" }
+  ],
+  "doors": [
+    { "id": "D1", "level_id": "L1", "wall_id": "W1", "offset_m": 6.0, "width_m": 2.0, "height_m": 2.6, "material": "Glass" }
+  ],
+  "windows": [
+    { "id": "WIN1", "level_id": "L1", "wall_id": "W2", "offset_m": 6.0, "sill_m": 0.8, "width_m": 2.2, "height_m": 1.8, "material": "Glass" },
+    { "id": "WIN2", "level_id": "L1", "wall_id": "W4", "offset_m": 6.0, "sill_m": 0.8, "width_m": 2.2, "height_m": 1.8, "material": "Glass" }
+  ],
+  "slabs": [
+    { "id": "SLAB1", "level_id": "L1", "polygon": [[0.0, 0.0], [15.0, 0.0], [15.0, 18.0], [0.0, 18.0]], "thickness_m": 0.16, "material": "Concrete" }
+  ],
+  "roofs": [
+    { "id": "ROOF1", "level_id": "L3", "footprint": [[-0.5, -0.5], [15.5, -0.5], [15.5, 18.5], [-0.5, 18.5]], "height_m": 1.2, "thickness_m": 0.08, "material": "Metal Roof" }
+  ],
+  "rooms": [
+    { "id": "SHOP_FLOOR", "level_id": "L1", "name": "Piso comercial", "polygon": [[0.8, 0.8], [14.2, 0.8], [14.2, 17.2], [0.8, 17.2]], "height_m": 3.0 }
+  ],
+  "zones": [
+    { "id": "ZONE_LOADING", "name": "Doca leve", "module": "mercurio", "role": "reference_base" },
+    { "id": "ZONE_VISITOR_ENTRY", "name": "Acesso principal", "module": "flora", "role": "hardscape_zone" }
+  ],
+  "catalog_placements": [
+    { "asset_id": "template-electrical-circuit-basic", "discipline": "jupiter", "category": "template", "quantity": 1 },
+    { "asset_id": "template-hydraulic-network-basic", "discipline": "netuno", "category": "template", "quantity": 1 }
+  ],
+  "cost_seed": { "uf": "RJ", "month": "2026-03", "target_budget_brl": 2360000 },
+  "orientation_seed": { "north_deg": 355, "facade_axis": "avenue_front", "site_type": "commercial_corner" },
+  "module_handoffs": [
+    { "module": "vesta", "status": "ready" },
+    { "module": "jupiter", "status": "ready" },
+    { "module": "netuno", "status": "ready" },
+    { "module": "saturno", "status": "ready" }
+  ],
+  "preview_metrics": { "gross_area_m2": 270.0, "outdoor_area_m2": 75.0, "levels": 3 }
+}

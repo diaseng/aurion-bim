@@ -1,0 +1,21 @@
+{
+  "family_type": "electrical_conduit_pvc_32mm",
+  "human_label": "Eletroduto PVC 32 mm base Aurion",
+  "discipline": "electrical",
+  "category": "conduit",
+  "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+  "composition_code": "ELEC-COND-002",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {
+    "diameter": 0.027,
+    "depth": 3.27
+  },
+  "abnt_norms_applicable": [
+    "NBR 5410"
+  ],
+  "rules_applicable": [
+    "routing-hint",
+    "material-summary"
+  ]
+}

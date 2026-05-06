@@ -1,0 +1,42 @@
+{
+  "catalog_item_id": "vesta_doors_door_fire_standard_080",
+  "asset_id": "vesta_doors_door_fire_standard_080",
+  "display_name": "Vesta Doors Door Fire Standard 080",
+  "technical_name": "Porta corta-fogo standard base Aurion",
+  "discipline": "vesta",
+  "category": "door",
+  "family_id": "door_fire_standard",
+  "ifc_class": "IfcDoor",
+  "sinapi_code": "SINAPI_003",
+  "dimensions": {
+    "width": 0.954,
+    "height": 2.226,
+    "depth": 0.053
+  },
+  "dimensions_m": {
+    "width": 0.954,
+    "height": 2.226,
+    "depth": 0.053
+  },
+  "performance_fields": {
+    "fire_rating": "90min",
+    "acoustic_rating": "Rw 32 dB",
+    "thermal_hint": "folha 0.95x2.23m"
+  },
+  "rules_applicable": [
+    "clear-opening",
+    "hosted-openings"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15930",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_080/vesta_doors_door_fire_standard_080_proxy.glb",
+    "full": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_080/vesta_doors_door_fire_standard_080_full.glb",
+    "hero": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_080/vesta_doors_door_fire_standard_080_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_080/vesta_doors_door_fire_standard_080_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:05:55.511010+00:00"
+}

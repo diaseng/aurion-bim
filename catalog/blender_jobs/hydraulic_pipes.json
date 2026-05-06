@@ -1,0 +1,1286 @@
+{
+  "generated_at": "2026-03-20T11:09:40.701405Z",
+  "count": 40,
+  "items": [
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_001",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_002",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_003",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_004",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_005",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_006",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_007",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_008",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_009",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_010",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_011",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_012",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_013",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_014",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_015",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_016",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_017",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_018",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_019",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_020",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_021",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_022",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_023",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_024",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_025",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_026",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_027",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_028",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_029",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_030",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_031",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_032",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_033",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_034",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.45,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_035",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.54,
+        "width": 0.029,
+        "height": 0.029
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_036",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.0,
+        "width": 0.025,
+        "height": 0.025
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_037",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.09,
+        "width": 0.026,
+        "height": 0.026
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_1",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_038",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 3.18,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_2",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_pvc_25mm_039",
+      "family_id": "hydraulic_pipe_pvc_25mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 3.27,
+        "width": 0.027,
+        "height": 0.027
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_3",
+        "label": "Hydraulic Pipe Pvc 25Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_040",
+      "family_id": "hydraulic_pipe_ppr_32mm",
+      "discipline": "hydraulic",
+      "category": "pipe",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 3.36,
+        "width": 0.028,
+        "height": 0.028
+      },
+      "material_profile": {
+        "material_id": "hydraulic_pipe_4",
+        "label": "Hydraulic Pipe Ppr 32Mm",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

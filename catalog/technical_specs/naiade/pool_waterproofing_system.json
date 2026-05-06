@@ -1,0 +1,19 @@
+{
+  "family_type": "pool_waterproofing_system",
+  "human_label": "Sistema de impermeabilizacao para piscina",
+  "discipline": "naiade",
+  "category": "pool",
+  "sinapi_code": "CUSTOM_POOL_WATERPROOFING",
+  "composition_code": "NAIA-POOL-004",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10339",
+    "NBR 9575"
+  ],
+  "rules_applicable": [
+    "waterproofing-hook",
+    "hydraulic-integration"
+  ]
+}

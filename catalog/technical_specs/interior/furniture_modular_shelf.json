@@ -1,0 +1,23 @@
+{
+  "family_type": "furniture_modular_shelf",
+  "human_label": "Estante modular base Aurion",
+  "discipline": "interior",
+  "category": "furniture",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-FURN-003",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 1.272,
+    "height": 0.827,
+    "depth": 0.636
+  },
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "ergonomic-clearance",
+    "room-template"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "material_id": "ceramic_tile_white",
+  "label": "Ceramica Branca",
+  "finish": "gloss",
+  "base_color": "#f1efea",
+  "accent_color": "#d8d2c8",
+  "discipline_applicability": [
+    "interior",
+    "hydraulic"
+  ],
+  "abnt_hints": [
+    "NBR 13753"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/ceramic_tile_white/albedo.png",
+    "normal": "catalog/texture_sets/ceramic_tile_white/normal.png",
+    "roughness": "catalog/texture_sets/ceramic_tile_white/roughness.png",
+    "ao": "catalog/texture_sets/ceramic_tile_white/ao.png",
+    "preview": "catalog/texture_sets/ceramic_tile_white/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.376496+00:00"
+}

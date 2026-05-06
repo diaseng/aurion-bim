@@ -1,0 +1,13 @@
+{
+  "id": "aurion-go-to-market-demo",
+  "title": "Aurion BIM GEO to Documentation Demo",
+  "summary": "Narrativa curta para demonstrar contexto real, massa, edificio inicial, analise, custo e documentacao MVP.",
+  "steps": [
+    "1. Carregar contexto GEO em Topos com OSM, satelite e terreno.",
+    "2. Detectar arvores e agua e converter em Flora/Naiade quando disponivel.",
+    "3. Abrir Vesta e gerar edificio inicial a partir de uma massa simples.",
+    "4. Publicar revisao, analisar o projeto e revisar issues no viewer.",
+    "5. Gerar custo basico no Saturno e documentacao MVP em PDF/JSON."
+  ],
+  "target_module": "vesta"
+}

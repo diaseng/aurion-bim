@@ -1,0 +1,104 @@
+{
+  "viewerQuality": "balanced",
+  "totalElements": 7,
+  "elements": [
+    {
+      "id": "UB-TERRAIN-001",
+      "type": "terrain",
+      "name": "Terrain pad",
+      "discipline": "topos",
+      "geometry": {
+        "position": [15.0, 10.0, 0.04],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [30.0, 20.0, 0.08]
+      },
+      "properties": {
+        "source": "topos"
+      }
+    },
+    {
+      "id": "UB-PLOT-001",
+      "type": "plot",
+      "name": "North plot",
+      "discipline": "urban",
+      "geometry": {
+        "position": [8.0, 10.0, 0.05],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [10.0, 8.0, 0.1]
+      },
+      "properties": {
+        "area": 420.0
+      }
+    },
+    {
+      "id": "UB-PLOT-002",
+      "type": "plot",
+      "name": "South plot",
+      "discipline": "urban",
+      "geometry": {
+        "position": [22.0, 10.0, 0.05],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [10.0, 8.0, 0.1]
+      },
+      "properties": {
+        "area": 380.0
+      }
+    },
+    {
+      "id": "UB-BLDG-001",
+      "type": "urban-building",
+      "name": "Tower A",
+      "discipline": "urban",
+      "geometry": {
+        "position": [8.0, 10.0, 9.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [5.0, 5.0, 18.0]
+      },
+      "properties": {
+        "floor_area": 1200.0
+      }
+    },
+    {
+      "id": "UB-BLDG-002",
+      "type": "urban-building",
+      "name": "Tower B",
+      "discipline": "urban",
+      "geometry": {
+        "position": [22.0, 10.0, 7.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [4.5, 4.5, 14.0]
+      },
+      "properties": {
+        "floor_area": 950.0
+      }
+    },
+    {
+      "id": "UB-PLANT-001",
+      "type": "plant-canopy",
+      "name": "Street tree",
+      "discipline": "flora",
+      "geometry": {
+        "position": [4.0, 4.0, 2.5],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [3.0, 3.0, 5.0]
+      },
+      "properties": {
+        "species": "ipae"
+      }
+    },
+    {
+      "id": "UB-IRR-001",
+      "type": "irrigation",
+      "name": "Landscape irrigation zone",
+      "discipline": "flora",
+      "geometry": {
+        "position": [26.0, 4.0, 0.04],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [6.0, 6.0, 0.08]
+      },
+      "properties": {
+        "coverage_area": 120.0
+      }
+    }
+  ]
+}

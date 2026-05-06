@@ -1,0 +1,19 @@
+{
+  "family_type": "window_balcony_door",
+  "human_label": "Porta-janela de varanda",
+  "discipline": "vesta",
+  "category": "window",
+  "sinapi_code": "SINAPI_004",
+  "composition_code": "VEST-WIND-008",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ]
+}

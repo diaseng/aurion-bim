@@ -1,0 +1,23 @@
+{
+  "family_type": "electrical_light_linear",
+  "human_label": "Luminaria linear base Aurion",
+  "discipline": "electrical",
+  "category": "light",
+  "sinapi_code": "CUSTOM_ELEC_LIGHT",
+  "composition_code": "ELEC-LIGH-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.654,
+    "height": 0.098,
+    "depth": 0.654
+  },
+  "abnt_norms_applicable": [
+    "NBR 5413",
+    "NBR 5410"
+  ],
+  "rules_applicable": [
+    "lighting-density",
+    "emergency-check"
+  ]
+}

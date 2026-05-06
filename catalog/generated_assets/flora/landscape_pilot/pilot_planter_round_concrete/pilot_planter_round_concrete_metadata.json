@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_planter_round_concrete",
+  "label": "Floreira de concreto",
+  "category": "urban_furniture",
+  "asset_type": "planter",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_planter_round_concrete/pilot_planter_round_concrete_preview.png",
+  "metadata_comercial": {
+    "categoria": "floreira",
+    "maintenance_hint": "limpeza_mensal",
+    "outdoor_tags": [
+      "floreira",
+      "praca",
+      "paisagismo"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:33.999726+00:00"
+}

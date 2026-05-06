@@ -1,0 +1,19 @@
+{
+  "family_type": "stair_fire_escape",
+  "human_label": "Escada de emergencia",
+  "discipline": "vesta",
+  "category": "stair",
+  "sinapi_code": "CUSTOM_ARCH_STAIR",
+  "composition_code": "VEST-STAI-005",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 9077"
+  ],
+  "rules_applicable": [
+    "rise-run-balance",
+    "access-route"
+  ]
+}

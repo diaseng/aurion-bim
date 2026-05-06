@@ -1,0 +1,23 @@
+{
+  "family_type": "column_steel_h",
+  "human_label": "Pilar H metalico base Aurion",
+  "discipline": "structural",
+  "category": "column",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-COLU-007",
+  "unit": "m",
+  "quantity_method": "height",
+  "dimensions": {
+    "width": 0.273,
+    "height": 3.379,
+    "depth": 0.273
+  },
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "continuity-check"
+  ]
+}

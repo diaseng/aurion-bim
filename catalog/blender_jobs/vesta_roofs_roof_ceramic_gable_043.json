@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_roofs_roof_ceramic_gable_043",
+  "discipline": "vesta",
+  "category": "roof",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_ceramic_gable_043/vesta_roofs_roof_ceramic_gable_043_proxy.glb",
+    "full": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_ceramic_gable_043/vesta_roofs_roof_ceramic_gable_043_full.glb",
+    "hero": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_ceramic_gable_043/vesta_roofs_roof_ceramic_gable_043_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_ceramic_gable_043/vesta_roofs_roof_ceramic_gable_043_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_ceramic_gable_043/vesta_roofs_roof_ceramic_gable_043_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:08.348946+00:00"
+}

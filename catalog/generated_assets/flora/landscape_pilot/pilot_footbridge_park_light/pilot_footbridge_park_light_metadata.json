@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_footbridge_park_light",
+  "label": "Passarela leve de parque",
+  "category": "landscape_element",
+  "asset_type": "footbridge",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_footbridge_park_light/pilot_footbridge_park_light_preview.png",
+  "metadata_comercial": {
+    "categoria": "passarela",
+    "maintenance_hint": "inspecao_trimestral",
+    "outdoor_tags": [
+      "passarela",
+      "ponte_leve",
+      "parque"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:15:09.043415+00:00"
+}

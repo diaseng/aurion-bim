@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_doors_door_fire_standard_100",
+  "discipline": "vesta",
+  "category": "door",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_100/vesta_doors_door_fire_standard_100_proxy.glb",
+    "full": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_100/vesta_doors_door_fire_standard_100_full.glb",
+    "hero": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_100/vesta_doors_door_fire_standard_100_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_100/vesta_doors_door_fire_standard_100_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/door/vesta_doors_door_fire_standard_100/vesta_doors_door_fire_standard_100_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "door_single_090",
+  "generated_at": "2026-03-20T13:05:56.753705+00:00"
+}

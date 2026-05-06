@@ -1,0 +1,16 @@
+{
+  "asset_id": "vesta_walls_wall_block_19cm_018",
+  "discipline": "vesta",
+  "category": "wall",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_018/vesta_walls_wall_block_19cm_018_proxy.glb",
+    "full": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_018/vesta_walls_wall_block_19cm_018_full.glb",
+    "hero": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_018/vesta_walls_wall_block_19cm_018_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_018/vesta_walls_wall_block_19cm_018_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/wall/vesta_walls_wall_block_19cm_018/vesta_walls_wall_block_19cm_018_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "wall",
+  "generated_at": "2026-03-20T14:14:40.071395+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "revit.architecture_core",
+      "discipline": "interior",
+      "name": "Modelagem arquitetonica basica",
+      "steps": ["Criar niveis e eixos", "Modelar paredes", "Inserir portas e janelas", "Ajustar tipo e parametros"],
+      "source_ids": ["revit_pdf"]
+    },
+    {
+      "workflow_id": "eberick.launch_process",
+      "discipline": "structural",
+      "name": "Lancamento estrutural basico",
+      "steps": ["Posicionar pilares", "Lancar vigas", "Inserir fundacoes", "Inserir lajes", "Processar a estrutura"],
+      "source_ids": ["altoqi_structural_pdf"]
+    },
+    {
+      "workflow_id": "hydros.network_launch",
+      "discipline": "hydraulic",
+      "name": "Lancamento de colunas e rede de alimentacao",
+      "steps": ["Lancar coluna de alimentacao", "Conectar rede principal", "Definir fixtures", "Revisar dimensionamento"],
+      "source_ids": ["altoqi_hydros_pdf"]
+    },
+    {
+      "workflow_id": "lumine.circuits_panels",
+      "discipline": "electrical",
+      "name": "Quadros e circuitos",
+      "steps": ["Definir quadro", "Criar circuitos", "Agrupar cargas", "Gerar quadro de cargas"],
+      "source_ids": ["lumine_pdf"]
+    },
+    {
+      "workflow_id": "promob.commercial_rooms",
+      "discipline": "interior",
+      "name": "Composicao comercial por ambiente",
+      "steps": ["Selecionar ambiente", "Inserir modulos da biblioteca", "Aplicar materiais", "Ajustar composicao final"],
+      "source_ids": ["promob_pdf"]
+    },
+    {
+      "workflow_id": "edificius.continuous_loop",
+      "discipline": "cross",
+      "name": "Modelar -> analisar -> revisar -> corrigir",
+      "steps": ["Modelar", "Rodar analise", "Abrir review", "Aplicar correcao"],
+      "source_ids": ["edificius_playlist"]
+    }
+  ]
+}

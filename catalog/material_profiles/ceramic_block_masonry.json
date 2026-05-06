@@ -1,0 +1,22 @@
+{
+  "material_id": "ceramic_block_masonry",
+  "label": "Bloco Ceramico",
+  "finish": "rough",
+  "base_color": "#c98d5e",
+  "accent_color": "#9a6640",
+  "discipline_applicability": [
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 15270",
+    "NBR 15575"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/ceramic_block_masonry/albedo.png",
+    "normal": "catalog/texture_sets/ceramic_block_masonry/normal.png",
+    "roughness": "catalog/texture_sets/ceramic_block_masonry/roughness.png",
+    "ao": "catalog/texture_sets/ceramic_block_masonry/ao.png",
+    "preview": "catalog/texture_sets/ceramic_block_masonry/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.220181+00:00"
+}

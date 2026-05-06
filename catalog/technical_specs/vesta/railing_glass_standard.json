@@ -1,0 +1,16 @@
+{
+  "family_type": "railing_glass_standard",
+  "human_label": "Guarda-corpo em vidro",
+  "discipline": "vesta",
+  "category": "railing",
+  "sinapi_code": "CUSTOM_ARCH_RAILING",
+  "composition_code": "VEST-RAIL-002",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 14718",
+    "NBR 9050"
+  ],
+  "rules_applicable": []
+}

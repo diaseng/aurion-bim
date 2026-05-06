@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "flora_shrubs_tree_native_medium_009",
+  "asset_id": "flora_shrubs_tree_native_medium_009",
+  "display_name": "Flora Shrubs Tree Native Medium 009",
+  "technical_name": "Arvore nativa medio porte base Aurion",
+  "discipline": "flora",
+  "category": "vegetation",
+  "family_id": "tree_native_medium",
+  "ifc_class": "IfcGeographicElement",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "dimensions": {
+    "width": 0.927,
+    "height": 2.884,
+    "depth": 0.927
+  },
+  "dimensions_m": {
+    "width": 0.927,
+    "depth": 0.927,
+    "height": 2.884
+  },
+  "performance_fields": {
+    "thermal_hint": "uso externo",
+    "structural_class": "implantacao"
+  },
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_native_medium_009/flora_shrubs_tree_native_medium_009_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_native_medium_009/flora_shrubs_tree_native_medium_009_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_native_medium_009/flora_shrubs_tree_native_medium_009_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_native_medium_009/flora_shrubs_tree_native_medium_009_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:55.645872+00:00"
+}

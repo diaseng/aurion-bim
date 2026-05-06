@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-03-20T12:18:10.879005Z",
+  "items": [
+    {
+      "family_type": "beam_rc_rect",
+      "sinapi_code": "SINAPI_002",
+      "composition_code": "STRU-BEAM-001",
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    {
+      "family_type": "beam_steel_i",
+      "sinapi_code": "SINAPI_002",
+      "composition_code": "STRU-BEAM-007",
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    {
+      "family_type": "column_rc_rect",
+      "sinapi_code": "SINAPI_002",
+      "composition_code": "STRU-COLU-001",
+      "unit": "m",
+      "quantity_method": "height"
+    },
+    {
+      "family_type": "column_steel_h",
+      "sinapi_code": "SINAPI_002",
+      "composition_code": "STRU-COLU-007",
+      "unit": "m",
+      "quantity_method": "height"
+    },
+    {
+      "family_type": "door_fire_standard",
+      "sinapi_code": "SINAPI_003",
+      "composition_code": "VEST-DOOR-004",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "door_pivot_standard",
+      "sinapi_code": "SINAPI_003",
+      "composition_code": "VEST-DOOR-003",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "door_single_standard",
+      "sinapi_code": "SINAPI_003",
+      "composition_code": "VEST-DOOR-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "door_sliding_standard",
+      "sinapi_code": "SINAPI_003",
+      "composition_code": "VEST-DOOR-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "electrical_conduit_pvc_25mm",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "composition_code": "ELEC-COND-001",
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    {
+      "family_type": "electrical_conduit_pvc_32mm",
+      "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+      "composition_code": "ELEC-COND-002",
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    {
+      "family_type": "electrical_light_led_panel",
+      "sinapi_code": "CUSTOM_ELEC_LIGHT",
+      "composition_code": "ELEC-LIGH-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "electrical_light_linear",
+      "sinapi_code": "CUSTOM_ELEC_LIGHT",
+      "composition_code": "ELEC-LIGH-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "electrical_outlet_floor",
+      "sinapi_code": "CUSTOM_ELEC_OUTLET",
+      "composition_code": "ELEC-OUTL-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "electrical_outlet_standard",
+      "sinapi_code": "CUSTOM_ELEC_OUTLET",
+      "composition_code": "ELEC-OUTL-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "electrical_panel_board_small",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "composition_code": "ELEC-PANE-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "electrical_panel_main",
+      "sinapi_code": "CUSTOM_ELEC_PANEL",
+      "composition_code": "ELEC-PANE-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "foundation_footing_rc",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "composition_code": "STRU-FOUN-001",
+      "unit": "m3",
+      "quantity_method": "volume"
+    },
+    {
+      "family_type": "foundation_strip_rc",
+      "sinapi_code": "CUSTOM_STRUCT_FOUNDATION",
+      "composition_code": "STRU-FOUN-002",
+      "unit": "m3",
+      "quantity_method": "volume"
+    },
+    {
+      "family_type": "furniture_compact_sofa",
+      "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+      "composition_code": "INTE-FURN-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "furniture_meeting_table",
+      "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+      "composition_code": "INTE-FURN-004",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "furniture_modular_shelf",
+      "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+      "composition_code": "INTE-FURN-003",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "furniture_workstation",
+      "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+      "composition_code": "INTE-FURN-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "grass_bermuda_roll",
+      "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+      "composition_code": "FLOR-VEGE-007",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_fitting_elbow_90",
+      "sinapi_code": "CUSTOM_HYD_FITTING",
+      "composition_code": "HYDR-FITT-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_fitting_tee",
+      "sinapi_code": "CUSTOM_HYD_FITTING",
+      "composition_code": "HYDR-FITT-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_fixture_basin",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "composition_code": "HYDR-SANI-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_fixture_sink",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "composition_code": "HYDR-SANI-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_fixture_toilet",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "composition_code": "HYDR-SANI-003",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_pipe_ppr_32mm",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "composition_code": "HYDR-PIPE-002",
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    {
+      "family_type": "hydraulic_pipe_pvc_25mm",
+      "sinapi_code": "CUSTOM_HYD_PIPE",
+      "composition_code": "HYDR-PIPE-001",
+      "unit": "m",
+      "quantity_method": "length"
+    },
+    {
+      "family_type": "hydraulic_pump_booster",
+      "sinapi_code": "CUSTOM_HYD_PUMP",
+      "composition_code": "HYDR-PUMP-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "hydraulic_pump_recirculation",
+      "sinapi_code": "CUSTOM_HYD_PUMP",
+      "composition_code": "HYDR-PUMP-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "roof_ceramic_gable",
+      "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+      "composition_code": "VEST-ROOF-002",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "roof_fibercement_light",
+      "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+      "composition_code": "VEST-ROOF-001",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "roof_metal_zip",
+      "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+      "composition_code": "VEST-ROOF-003",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "shrub_ornamental_round",
+      "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+      "composition_code": "FLOR-VEGE-005",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "slab_composite_light",
+      "sinapi_code": "SINAPI_002",
+      "composition_code": "VEST-SLAB-005",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "slab_concrete_12cm",
+      "sinapi_code": "SINAPI_002",
+      "composition_code": "VEST-SLAB-002",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "stair_compact_u",
+      "sinapi_code": "CUSTOM_ARCH_STAIR",
+      "composition_code": "VEST-STAI-003",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "stair_concrete_basic",
+      "sinapi_code": "CUSTOM_ARCH_STAIR",
+      "composition_code": "VEST-STAI-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "stair_steel_u",
+      "sinapi_code": "CUSTOM_ARCH_STAIR",
+      "composition_code": "VEST-STAI-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "tree_native_medium",
+      "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+      "composition_code": "FLOR-VEGE-001",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "tree_tropical_tall",
+      "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+      "composition_code": "FLOR-VEGE-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "wall_block_19cm",
+      "sinapi_code": "SINAPI_001",
+      "composition_code": "VEST-WALL-020",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "wall_brick_14cm",
+      "sinapi_code": "SINAPI_001",
+      "composition_code": "VEST-WALL-013",
+      "unit": "m2",
+      "quantity_method": "area"
+    },
+    {
+      "family_type": "window_casement_standard",
+      "sinapi_code": "SINAPI_004",
+      "composition_code": "VEST-WIND-002",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "window_fixed_standard",
+      "sinapi_code": "SINAPI_004",
+      "composition_code": "VEST-WIND-003",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "window_maxim_air_standard",
+      "sinapi_code": "SINAPI_004",
+      "composition_code": "VEST-WIND-004",
+      "unit": "un",
+      "quantity_method": "count"
+    },
+    {
+      "family_type": "window_sliding_standard",
+      "sinapi_code": "SINAPI_004",
+      "composition_code": "VEST-WIND-001",
+      "unit": "un",
+      "quantity_method": "count"
+    }
+  ]
+}

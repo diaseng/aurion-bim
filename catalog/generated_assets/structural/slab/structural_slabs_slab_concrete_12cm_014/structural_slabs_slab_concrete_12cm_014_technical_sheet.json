@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "structural_slabs_slab_concrete_12cm_014",
+  "asset_id": "structural_slabs_slab_concrete_12cm_014",
+  "display_name": "Structural Slabs Slab Concrete 12Cm 014",
+  "technical_name": "Laje macica 12 cm base Aurion",
+  "discipline": "structural",
+  "category": "slab",
+  "family_id": "slab_concrete_12cm",
+  "ifc_class": "IfcSlab",
+  "sinapi_code": "SINAPI_002",
+  "dimensions": {
+    "width": 4.72,
+    "depth": 4.72,
+    "thickness": 0.142
+  },
+  "dimensions_m": {
+    "width": 4.72,
+    "depth": 4.72,
+    "height": 0.142
+  },
+  "performance_fields": {
+    "structural_class": "C25 / CA50",
+    "fire_rating": "120min"
+  },
+  "rules_applicable": [
+    "level-anchor",
+    "quantity-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 6120"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_014/structural_slabs_slab_concrete_12cm_014_proxy.glb",
+    "full": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_014/structural_slabs_slab_concrete_12cm_014_full.glb",
+    "hero": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_014/structural_slabs_slab_concrete_12cm_014_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_014/structural_slabs_slab_concrete_12cm_014_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:26.768803+00:00"
+}

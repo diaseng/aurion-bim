@@ -1,0 +1,18 @@
+{
+  "family_type": "electrical_conduit_pvc_40mm",
+  "human_label": "Eletroduto PVC 40 mm",
+  "discipline": "electrical",
+  "category": "conduit",
+  "sinapi_code": "CUSTOM_ELEC_CONDUIT",
+  "composition_code": "ELEC-COND-003",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5410"
+  ],
+  "rules_applicable": [
+    "routing-hint",
+    "material-summary"
+  ]
+}

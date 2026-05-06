@@ -1,0 +1,19 @@
+{
+  "family_type": "beam_prestressed",
+  "human_label": "Viga protendida",
+  "discipline": "structural",
+  "category": "beam",
+  "sinapi_code": "SINAPI_002",
+  "composition_code": "STRU-BEAM-012",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 6118",
+    "NBR 7480"
+  ],
+  "rules_applicable": [
+    "pre-dimensioning",
+    "load-path"
+  ]
+}

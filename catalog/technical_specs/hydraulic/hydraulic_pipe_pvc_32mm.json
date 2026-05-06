@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_pipe_pvc_32mm",
+  "human_label": "Tubo PVC agua fria 32 mm",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "sinapi_code": "CUSTOM_HYD_PIPE",
+  "composition_code": "HYDR-PIPE-003",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "pressure-check",
+    "continuity-check"
+  ]
+}

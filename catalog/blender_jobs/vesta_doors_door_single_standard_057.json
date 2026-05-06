@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_doors_door_single_standard_057",
+  "discipline": "vesta",
+  "category": "door",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/door/vesta_doors_door_single_standard_057/vesta_doors_door_single_standard_057_proxy.glb",
+    "full": "catalog/generated_assets/vesta/door/vesta_doors_door_single_standard_057/vesta_doors_door_single_standard_057_full.glb",
+    "hero": "catalog/generated_assets/vesta/door/vesta_doors_door_single_standard_057/vesta_doors_door_single_standard_057_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/door/vesta_doors_door_single_standard_057/vesta_doors_door_single_standard_057_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/door/vesta_doors_door_single_standard_057/vesta_doors_door_single_standard_057_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "door_single_090",
+  "generated_at": "2026-03-20T13:05:54.137072+00:00"
+}

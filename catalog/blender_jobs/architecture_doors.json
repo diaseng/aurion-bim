@@ -1,0 +1,3846 @@
+{
+  "generated_at": "2026-03-20T11:09:40.669359Z",
+  "count": 120,
+  "items": [
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_001",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_002",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_003",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_004",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_005",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_006",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_007",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_008",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_009",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_010",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_011",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_012",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_013",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_014",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_015",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_016",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_017",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_018",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_019",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_020",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_021",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_022",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_023",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_024",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_025",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_026",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_027",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_028",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_029",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_030",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_031",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_032",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_033",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_034",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_035",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_036",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_037",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_038",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_039",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_040",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_041",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_042",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_043",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_044",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_045",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_046",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_047",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_048",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_049",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_050",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_051",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_052",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_053",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_054",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_055",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_056",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_057",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_058",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_059",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_060",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_061",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_062",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_063",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_064",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_065",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_066",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_067",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_068",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_069",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_070",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_071",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_072",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_073",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_074",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_075",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_076",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_077",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_078",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_079",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_080",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_081",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_082",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_083",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_084",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_085",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_086",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_087",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_088",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_089",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_090",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_091",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_092",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_093",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_094",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_095",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_096",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_097",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_098",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_099",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_100",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_101",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_102",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_103",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_104",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_105",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_106",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_107",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_108",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_109",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_110",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_111",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_112",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_113",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_114",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.927,
+        "height": 2.163,
+        "depth": 0.052
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_115",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 0.954,
+        "height": 2.226,
+        "depth": 0.053
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_116",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 0.981,
+        "height": 2.289,
+        "depth": 0.055
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_single_standard_117",
+      "family_id": "door_single_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 1.008,
+        "height": 2.352,
+        "depth": 0.056
+      },
+      "material_profile": {
+        "material_id": "vesta_door_1",
+        "label": "Door Single Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_sliding_standard_118",
+      "family_id": "door_sliding_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 1.035,
+        "height": 2.415,
+        "depth": 0.057
+      },
+      "material_profile": {
+        "material_id": "vesta_door_2",
+        "label": "Door Sliding Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_pivot_standard_119",
+      "family_id": "door_pivot_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 1.062,
+        "height": 2.478,
+        "depth": 0.059
+      },
+      "material_profile": {
+        "material_id": "vesta_door_3",
+        "label": "Door Pivot Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_doors_door_fire_standard_120",
+      "family_id": "door_fire_standard",
+      "discipline": "vesta",
+      "category": "door",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 2.1,
+        "depth": 0.05
+      },
+      "material_profile": {
+        "material_id": "vesta_door_4",
+        "label": "Door Fire Standard",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "family_type": "hydraulic_fixture_basin",
+  "human_label": "Lavatario base Aurion",
+  "discipline": "hydraulic",
+  "category": "sanitary",
+  "sinapi_code": "CUSTOM_HYD_FIXTURE",
+  "composition_code": "HYDR-SANI-001",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.55,
+    "height": 0.85,
+    "depth": 0.65
+  },
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "fixture-connection",
+    "room-preset"
+  ]
+}

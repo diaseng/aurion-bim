@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "electrical_outlets_electrical_outlet_standard_019",
+  "asset_id": "electrical_outlets_electrical_outlet_standard_019",
+  "display_name": "Electrical Outlets Electrical Outlet Standard 019",
+  "technical_name": "Tomada 10A standard base Aurion",
+  "discipline": "electrical",
+  "category": "outlet",
+  "family_id": "electrical_outlet_standard",
+  "ifc_class": "IfcOutlet",
+  "sinapi_code": "CUSTOM_ELEC_OUTLET",
+  "dimensions": {
+    "width": 0.123,
+    "height": 0.123,
+    "depth": 0.056
+  },
+  "dimensions_m": {
+    "width": 0.123,
+    "depth": 0.056,
+    "height": 0.123
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "circuit-balance",
+    "room-demand"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_019/electrical_outlets_electrical_outlet_standard_019_proxy.glb",
+    "full": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_019/electrical_outlets_electrical_outlet_standard_019_full.glb",
+    "hero": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_019/electrical_outlets_electrical_outlet_standard_019_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_019/electrical_outlets_electrical_outlet_standard_019_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:29.033022+00:00"
+}

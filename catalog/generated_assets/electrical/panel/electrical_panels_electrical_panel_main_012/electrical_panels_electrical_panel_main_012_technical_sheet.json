@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "electrical_panels_electrical_panel_main_012",
+  "asset_id": "electrical_panels_electrical_panel_main_012",
+  "display_name": "Electrical Panels Electrical Panel Main 012",
+  "technical_name": "Quadro geral base Aurion",
+  "discipline": "electrical",
+  "category": "panel",
+  "family_id": "electrical_panel_main",
+  "ifc_class": "IfcElectricDistributionBoard",
+  "sinapi_code": "CUSTOM_ELEC_PANEL",
+  "dimensions": {
+    "width": 0.392,
+    "height": 0.616,
+    "depth": 0.179
+  },
+  "dimensions_m": {
+    "width": 0.392,
+    "depth": 0.179,
+    "height": 0.616
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "breaker-suggestion",
+    "panel-sizing"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR IEC 61439"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_main_012/electrical_panels_electrical_panel_main_012_proxy.glb",
+    "full": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_main_012/electrical_panels_electrical_panel_main_012_full.glb",
+    "hero": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_main_012/electrical_panels_electrical_panel_main_012_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/panel/electrical_panels_electrical_panel_main_012/electrical_panels_electrical_panel_main_012_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:29:49.296439+00:00"
+}

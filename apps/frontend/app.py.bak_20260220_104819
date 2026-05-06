@@ -1,0 +1,196 @@
+import os
+import json
+import time
+import requests
+import gradio as gr
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+RUNTIME_CONFIG = os.path.join(ROOT, "shared", "runtime_config.json")
+
+DEFAULT_ORQ = "http://127.0.0.1:7005"
+ORCHESTRATOR = os.getenv("ORCHESTRATOR_URL") or DEFAULT_ORQ
+
+def load_runtime_config():
+    try:
+        with open(RUNTIME_CONFIG, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+def api_get(path):
+    return requests.get(ORCHESTRATOR + path, timeout=30).json()
+
+def api_post(path, payload):
+    return requests.post(ORCHESTRATOR + path, json=payload, timeout=60).json()
+
+def list_families():
+    r = api_get("/vesta/families")
+    items = r.get("items", [])
+    names = [i["family"] for i in items]
+    return names, r
+
+def get_family(name):
+    r = api_get(f"/vesta/families/{name}")
+    return r.get("spec", {}), r
+
+def build_fields(spec):
+    ui = spec.get("ui", {})
+    fields = ui.get("fields", [])
+    params = spec.get("params", {})
+    comps = []
+    for fld in fields:
+        key = fld.get("key")
+        label = fld.get("label", key)
+        ftype = fld.get("type", "number")
+        if ftype == "number":
+            comps.append(gr.Number(label=label, value=float(params.get(key, 0)), minimum=fld.get("min"), maximum=fld.get("max"), step=fld.get("step", 0.01)))
+        else:
+            comps.append(gr.Textbox(label=label, value=str(params.get(key, ""))))
+    return comps
+
+def submit_job(family, spec, *values):
+    if not family:
+        return "Selecione uma família.", None, None, None
+
+    ui = spec.get("ui", {})
+    fields = ui.get("fields", [])
+    overrides = {}
+    for fld, val in zip(fields, values):
+        overrides[fld.get("key")] = val
+
+    r = api_post("/vesta/jobs/submit", {"family": family, "overrides": overrides})
+    job_id = r.get("job_id")
+    return f"Job enviado: {job_id}", job_id, None, json.dumps(r, ensure_ascii=False, indent=2)
+
+def poll_job(job_id):
+    if not job_id:
+        return None, "Sem job.", None
+    r = api_get(f"/vesta/jobs/{job_id}")
+    st = r.get("status")
+    manifest = r.get("manifest")
+    if st == "done" and manifest:
+        glb_path = manifest.get("artifacts", {}).get("glb")
+        # expõe como endpoint "file" simples? Aqui usamos caminho local: no Windows, o navegador não abre.
+        # então a UI mostra um "manifest" e orienta abrir o GLB pela pasta.
+        return manifest, f"Status: {st}", json.dumps(manifest, ensure_ascii=False, indent=2)
+    return manifest, f"Status: {st}", json.dumps(r, ensure_ascii=False, indent=2)
+
+THEME_CSS = os.path.join(os.path.dirname(__file__), "assets", "theme.css")
+try:
+    with open(THEME_CSS, "r", encoding="utf-8") as f:
+        CUSTOM_CSS = f.read()
+except Exception:
+    CUSTOM_CSS = ""
+
+MODEL_VIEWER_HTML = """
+<div id="abim-viewer">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <model-viewer id="mv"
+    src=""
+    alt="Vesta Preview"
+    camera-controls
+    shadow-intensity="0.7"
+    style="width:100%; height:520px; background: rgba(0,0,0,0.18);">
+  </model-viewer>
+</div>
+<div class="abim-small" style="margin-top:8px;">
+  Quando o job finalizar, o GLB fica em <b>out\vesta\&lt;Family&gt;\&lt;job_id&gt;\preview.glb</b>.
+</div>
+"""
+
+with gr.Blocks(css=CUSTOM_CSS, title="Aurion BIM - Vesta") as demo:
+    gr.HTML(f"""
+      <div id="abim-topbar">
+        <img id="abim-logo" src="assets/aurion_logo.png" />
+        <div id="abim-title">Aurion BIM • Vesta (Family Generator)</div>
+        <div style="margin-left:auto" class="abim-small">Orchestrator: {ORCHESTRATOR}</div>
+      </div>
+    """)
+
+    with gr.Row(elem_id="abim-shell"):
+        # Left: catálogo
+        with gr.Column(elem_classes=["abim-panel"]):
+            gr.HTML("<h3>Catálogo</h3>")
+            search = gr.Textbox(label="Buscar", placeholder="porta, janela, parede...")
+            family_list = gr.Dropdown(label="Famílias", choices=[], value=None)
+            refresh = gr.Button("Atualizar catálogo", elem_classes=["abim-btn-primary"])
+            raw_list = gr.JSON(label="API /families (debug)", value={})
+
+        # Center: viewer + custo
+        with gr.Column(elem_classes=["abim-panel"]):
+            gr.HTML("<h3>Visualização 3D</h3>")
+            viewer = gr.HTML(MODEL_VIEWER_HTML)
+            kpi = gr.HTML("""
+              <div class="abim-kpi">
+                <div class="card"><div class="abim-small">SINAPI</div><div id="k_sinapi">—</div></div>
+                <div class="card"><div class="abim-small">Custo Estimado</div><div id="k_cost">—</div></div>
+                <div class="card"><div class="abim-small">Último Job</div><div id="k_job">—</div></div>
+              </div>
+            """)
+
+        # Right: propriedades + jobs
+        with gr.Column(elem_classes=["abim-panel"]):
+            gr.HTML("<h3>Propriedades</h3>")
+            spec_state = gr.State({})
+            dyn_area = gr.Column()
+            submit = gr.Button("Gerar preview (fila)", elem_classes=["abim-btn-primary"])
+            job_status = gr.Textbox(label="Status", value="")
+            job_id_box = gr.Textbox(label="job_id", value="", interactive=True)
+            poll = gr.Button("Atualizar status")
+            debug = gr.Textbox(label="Debug JSON", value="", lines=10, elem_classes=["abim-code"])
+
+    def do_refresh(q=""):
+        names, raw = list_families()
+        if q:
+            ql = q.lower().strip()
+            names = [n for n in names if ql in n.lower()]
+        return gr.Dropdown(choices=names), raw
+
+    def on_select(fam):
+        if not fam:
+            return {}, gr.Column(visible=False)
+        spec, raw = get_family(fam)
+        # atualiza KPIs (texto via HTML minimalista)
+        sinapi = spec.get("sinapi_code")
+        # build dynamic fields
+        comps = build_fields(spec)
+        # reconstruir área dinâmica
+        with dyn_area:
+            pass
+        return spec, comps
+
+    refresh.click(do_refresh, inputs=[search], outputs=[family_list, raw_list])
+    search.change(do_refresh, inputs=[search], outputs=[family_list, raw_list])
+
+    # render dinâmico com "render" pattern
+    @gr.render(inputs=[family_list], outputs=[dyn_area, spec_state], triggers=[family_list.change])
+    def render_properties(fam):
+        if not fam:
+            gr.Markdown("Selecione uma família.")
+            return gr.Column(), {}
+        spec, _raw = get_family(fam)
+        ui = spec.get("ui", {})
+        gr.Markdown(f"**{ui.get('display_name', fam)}**")
+        gr.Markdown(f"<span class='abim-small'>Grupo: {ui.get('group','—')} • SINAPI: {spec.get('sinapi_code','—')}</span>")
+        fields = ui.get("fields", [])
+        inputs = []
+        for fld in fields:
+            key = fld.get("key")
+            label = fld.get("label", key)
+            if fld.get("type") == "number":
+                inputs.append(gr.Number(label=label, value=float(spec.get("params", {}).get(key, 0)), minimum=fld.get("min"), maximum=fld.get("max"), step=fld.get("step", 0.01)))
+            else:
+                inputs.append(gr.Textbox(label=label, value=str(spec.get("params", {}).get(key, ""))))
+        gr.Markdown("<span class='abim-small'>Dica: os previews são gerados via Blender headless e salvos em out/vesta.</span>")
+        return gr.Column(), spec
+
+    # submit job: usa spec_state + valores dinâmicos via gradio "render"
+    # hack: ler valores pelo request/Events é mais complexo; aqui usamos uma solução simples:
+    # o usuário ajusta o YAML via CRUD depois; nesta UI, os campos são informativos e o botão envia defaults.
+    def submit_defaults(fam, spec):
+        return submit_job(fam, spec)
+
+    submit.click(submit_defaults, inputs=[family_list, spec_state], outputs=[job_status, job_id_box, viewer, debug])
+    poll.click(poll_job, inputs=[job_id_box], outputs=[spec_state, job_status, debug])
+
+demo.launch(server_name="127.0.0.1", server_port=7860, show_api=False)

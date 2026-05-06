@@ -1,0 +1,19 @@
+{
+  "orchestrator": {
+    "host": "127.0.0.1",
+    "port": 7005
+  },
+  "vesta": {
+    "host": "127.0.0.1",
+    "port": 7011,
+    "proxy_prefix": "/vesta",
+    "out_dir": "out/vesta",
+    "specs_dir": "engines/vesta/specs"
+  },
+  "saturno": {
+    "host": "127.0.0.1",
+    "port": 7012,
+    "specs_dir": "engines/saturno/specs",
+    "sinapi_monthly_dir": "engines/saturno/sinapi/monthly"
+  }
+}

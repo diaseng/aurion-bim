@@ -1,0 +1,15 @@
+{
+  "asset_id": "hydraulic_pipes_hydraulic_pipe_ppr_32mm_024",
+  "discipline": "hydraulic",
+  "category": "pipe",
+  "profiles": {
+    "proxy": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024_proxy.glb",
+    "full": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024_full.glb",
+    "hero": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024_preview.png",
+  "technical_spec_path": "catalog/generated_assets/hydraulic/pipe/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024/hydraulic_pipes_hydraulic_pipe_ppr_32mm_024_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:39.939581+00:00"
+}

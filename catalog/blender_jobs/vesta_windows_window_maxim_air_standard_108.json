@@ -1,0 +1,15 @@
+{
+  "asset_id": "vesta_windows_window_maxim_air_standard_108",
+  "discipline": "vesta",
+  "category": "window",
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_108/vesta_windows_window_maxim_air_standard_108_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_108/vesta_windows_window_maxim_air_standard_108_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_108/vesta_windows_window_maxim_air_standard_108_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_108/vesta_windows_window_maxim_air_standard_108_preview.png",
+  "technical_spec_path": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_108/vesta_windows_window_maxim_air_standard_108_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "window_sliding_120",
+  "generated_at": "2026-03-20T13:06:02.745134+00:00"
+}

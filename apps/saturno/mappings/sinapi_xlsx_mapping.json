@@ -1,0 +1,36 @@
+{
+  "_comment": "SINAPI XLSX Column Mapping Overrides - Optional",
+  "_usage": "If auto-detection fails, specify column names here by file type",
+  "insumos": {
+    "_comment": "Column name overrides for insumos_YYYY-MM.xlsx",
+    "codigo": null,
+    "descricao": null,
+    "unidade": null,
+    "tipo": null
+  },
+  "servicos": {
+    "_comment": "Column name overrides for servicos_YYYY-MM.xlsx",
+    "codigo": null,
+    "descricao": null,
+    "unidade": null
+  },
+  "precos": {
+    "_comment": "Column name overrides for precos_YYYY-MM.xlsx",
+    "codigo": null,
+    "descricao": null,
+    "unidade": null,
+    "preco": null
+  },
+  "composicoes": {
+    "_comment": "Column name overrides for composicoes_YYYY-MM.xlsx",
+    "codigo": null,
+    "descricao": null,
+    "unidade": null
+  },
+  "configuration": {
+    "auto_detect": true,
+    "allow_missing_columns": true,
+    "normalize_whitespace": true,
+    "ignore_empty_rows": true
+  }
+}

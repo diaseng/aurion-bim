@@ -1,0 +1,13 @@
+family: Window_Simple
+id: Window_Simple
+params:
+  width_mm: 1200
+  height_mm: 1300
+  thickness_mm: 100
+sinapi_code: 23456.78
+ifc:
+  entity: IfcWindow
+  type_entity: IfcWindowType
+  psets:
+    Pset_WindowCommon:
+      GlazingType: "SinglePanel"

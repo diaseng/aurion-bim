@@ -1,0 +1,22 @@
+{
+  "material_id": "grass_landscape",
+  "label": "Grama",
+  "finish": "matte",
+  "base_color": "#4f8f46",
+  "accent_color": "#376b31",
+  "discipline_applicability": [
+    "flora",
+    "topos"
+  ],
+  "abnt_hints": [
+    "paisagismo"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/grass_landscape/albedo.png",
+    "normal": "catalog/texture_sets/grass_landscape/normal.png",
+    "roughness": "catalog/texture_sets/grass_landscape/roughness.png",
+    "ao": "catalog/texture_sets/grass_landscape/ao.png",
+    "preview": "catalog/texture_sets/grass_landscape/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.458720+00:00"
+}

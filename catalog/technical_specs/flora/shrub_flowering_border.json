@@ -1,0 +1,18 @@
+{
+  "family_type": "shrub_flowering_border",
+  "human_label": "Arbusto florifero de borda",
+  "discipline": "flora",
+  "category": "vegetation",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "composition_code": "FLOR-VEGE-006",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ]
+}

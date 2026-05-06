@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_sidewalk_intertravado",
+  "label": "Calcada intertravada",
+  "category": "landscape_element",
+  "asset_type": "sidewalk",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_sidewalk_intertravado/pilot_sidewalk_intertravado_preview.png",
+  "metadata_comercial": {
+    "categoria": "calcada",
+    "maintenance_hint": "varricao_e_rejunte",
+    "outdoor_tags": [
+      "calcada",
+      "intertravado",
+      "acesso"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:53.983782+00:00"
+}

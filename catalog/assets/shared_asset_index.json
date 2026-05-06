@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-03-20T11:09:40.719400Z",
+  "strategy": "shared_fallback_assets",
+  "profiles_by_category": {
+    "door": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/doors/door_single_090_hero.glb"
+    },
+    "window": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/windows/window_sliding_120_hero.glb"
+    },
+    "stair": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/stairs/stair_straight_basic_hero.glb"
+    },
+    "furniture": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+    },
+    "sanitary": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+    },
+    "beam": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+    },
+    "column": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+    },
+    "pump": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/netuno/pumps/pump_centrifugal_basic_hero.glb"
+    },
+    "light": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/lights/light_linear_basic_hero.glb"
+    },
+    "outlet": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+    },
+    "pool": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/naiade/pools/pool_rectangular_basic_hero.glb"
+    },
+    "wall": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+    },
+    "slab": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+    },
+    "roof": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+    },
+    "foundation": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/columns/column_rectangular_basic_hero.glb"
+    },
+    "panel": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/jupiter/outlets/outlet_2p_t_basic_hero.glb"
+    },
+    "conduit": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+    },
+    "fitting": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vulcano/beams/beam_rectangular_basic_hero.glb"
+    },
+    "vegetation": {
+      "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+      "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+      "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+    }
+  }
+}

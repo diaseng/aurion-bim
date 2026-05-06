@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "id": "POOL_SCHEMA_SMOKE",
+      "level_id": "L1",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "length_m": 8.0,
+      "width_m": 3.0,
+      "depth_m": 1.4,
+      "pool_type": "lap_pool",
+      "finish": "tile",
+      "deck_integration": "deck_molhado",
+      "waterproofing_hint": "manta_flexivel",
+      "safety_hint": null,
+      "hydraulic_hook_id": null,
+      "electrical_hook_id": null,
+      "hydraulic_hooks": [
+        "NETUNO_MAIN"
+      ],
+      "electrical_hooks": [
+        "JUPITER_LIGHTS"
+      ],
+      "saturno_category": "pools"
+    }
+  ]
+}

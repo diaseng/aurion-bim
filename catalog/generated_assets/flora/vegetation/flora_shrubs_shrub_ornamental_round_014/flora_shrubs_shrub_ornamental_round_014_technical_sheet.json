@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "flora_shrubs_shrub_ornamental_round_014",
+  "asset_id": "flora_shrubs_shrub_ornamental_round_014",
+  "display_name": "Flora Shrubs Shrub Ornamental Round 014",
+  "technical_name": "Arbusto ornamental base Aurion",
+  "discipline": "flora",
+  "category": "vegetation",
+  "family_id": "shrub_ornamental_round",
+  "ifc_class": "IfcGeographicElement",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "dimensions": {
+    "width": 1.062,
+    "height": 3.304,
+    "depth": 1.062
+  },
+  "dimensions_m": {
+    "width": 1.062,
+    "depth": 1.062,
+    "height": 3.304
+  },
+  "performance_fields": {
+    "thermal_hint": "uso externo",
+    "structural_class": "implantacao"
+  },
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_014/flora_shrubs_shrub_ornamental_round_014_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_014/flora_shrubs_shrub_ornamental_round_014_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_014/flora_shrubs_shrub_ornamental_round_014_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_shrubs_shrub_ornamental_round_014/flora_shrubs_shrub_ornamental_round_014_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:55.922630+00:00"
+}

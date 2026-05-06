@@ -1,0 +1,15 @@
+{
+  "asset_id": "flora_shrubs_tree_tropical_tall_004",
+  "discipline": "flora",
+  "category": "vegetation",
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_004/flora_shrubs_tree_tropical_tall_004_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_004/flora_shrubs_tree_tropical_tall_004_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_004/flora_shrubs_tree_tropical_tall_004_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_004/flora_shrubs_tree_tropical_tall_004_preview.png",
+  "technical_spec_path": "catalog/generated_assets/flora/vegetation/flora_shrubs_tree_tropical_tall_004/flora_shrubs_tree_tropical_tall_004_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:55.389841+00:00"
+}

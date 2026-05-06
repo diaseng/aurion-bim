@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_playground_rope_tower",
+  "label": "Playground torre de cordas",
+  "category": "landscape_element",
+  "asset_type": "playground",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_playground_rope_tower/pilot_playground_rope_tower_preview.png",
+  "metadata_comercial": {
+    "categoria": "playground",
+    "maintenance_hint": "inspecao_mensal",
+    "outdoor_tags": [
+      "playground",
+      "torre",
+      "familia"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:15:36.710360+00:00"
+}

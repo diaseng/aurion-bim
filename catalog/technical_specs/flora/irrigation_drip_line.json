@@ -1,0 +1,18 @@
+{
+  "family_type": "irrigation_drip_line",
+  "human_label": "Linha de irrigacao por gotejamento",
+  "discipline": "flora",
+  "category": "irrigation",
+  "sinapi_code": "CUSTOM_TERRAIN_INFRA",
+  "composition_code": "FLOR-IRRI-001",
+  "unit": "m",
+  "quantity_method": "length",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "irrigation-grouping",
+    "terrain-anchor"
+  ]
+}

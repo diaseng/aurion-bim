@@ -1,0 +1,15 @@
+family_type: window
+sinapi_code: null
+params:
+  width: 1.20
+  height: 1.20
+  thickness: 0.10
+  frame: 0.06
+ui:
+  group: "Janelas"
+  display_name: "Janela - Fixa"
+  fields:
+    - {key: width, label: "Largura (m)", type: number, min: 0.60, max: 3.00, step: 0.01}
+    - {key: height, label: "Altura (m)", type: number, min: 0.60, max: 2.40, step: 0.01}
+    - {key: thickness, label: "Espessura (m)", type: number, min: 0.05, max: 0.30, step: 0.01}
+    - {key: frame, label: "Moldura (m)", type: number, min: 0.03, max: 0.15, step: 0.01}

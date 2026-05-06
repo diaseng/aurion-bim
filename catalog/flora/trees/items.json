@@ -1,0 +1,3906 @@
+{
+  "generated_at": "2026-03-20T11:09:40.655902Z",
+  "count": 60,
+  "items": [
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_001",
+      "asset_id": "flora_trees_tree_native_medium_001",
+      "display_name": "Flora Trees Tree Native Medium 001",
+      "description": "Flora | trees | family tree_native_medium | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_002",
+      "asset_id": "flora_trees_shrub_ornamental_round_002",
+      "display_name": "Flora Trees Shrub Ornamental Round 002",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_003",
+      "asset_id": "flora_trees_grass_bermuda_roll_003",
+      "display_name": "Flora Trees Grass Bermuda Roll 003",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_004",
+      "asset_id": "flora_trees_tree_tropical_tall_004",
+      "display_name": "Flora Trees Tree Tropical Tall 004",
+      "description": "Flora | trees | family tree_tropical_tall | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_005",
+      "asset_id": "flora_trees_tree_native_medium_005",
+      "display_name": "Flora Trees Tree Native Medium 005",
+      "description": "Flora | trees | family tree_native_medium | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_006",
+      "asset_id": "flora_trees_shrub_ornamental_round_006",
+      "display_name": "Flora Trees Shrub Ornamental Round 006",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_007",
+      "asset_id": "flora_trees_grass_bermuda_roll_007",
+      "display_name": "Flora Trees Grass Bermuda Roll 007",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_008",
+      "asset_id": "flora_trees_tree_tropical_tall_008",
+      "display_name": "Flora Trees Tree Tropical Tall 008",
+      "description": "Flora | trees | family tree_tropical_tall | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_009",
+      "asset_id": "flora_trees_tree_native_medium_009",
+      "display_name": "Flora Trees Tree Native Medium 009",
+      "description": "Flora | trees | family tree_native_medium | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_010",
+      "asset_id": "flora_trees_shrub_ornamental_round_010",
+      "display_name": "Flora Trees Shrub Ornamental Round 010",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_011",
+      "asset_id": "flora_trees_grass_bermuda_roll_011",
+      "display_name": "Flora Trees Grass Bermuda Roll 011",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_012",
+      "asset_id": "flora_trees_tree_tropical_tall_012",
+      "display_name": "Flora Trees Tree Tropical Tall 012",
+      "description": "Flora | trees | family tree_tropical_tall | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_013",
+      "asset_id": "flora_trees_tree_native_medium_013",
+      "display_name": "Flora Trees Tree Native Medium 013",
+      "description": "Flora | trees | family tree_native_medium | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_014",
+      "asset_id": "flora_trees_shrub_ornamental_round_014",
+      "display_name": "Flora Trees Shrub Ornamental Round 014",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_015",
+      "asset_id": "flora_trees_grass_bermuda_roll_015",
+      "display_name": "Flora Trees Grass Bermuda Roll 015",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_016",
+      "asset_id": "flora_trees_tree_tropical_tall_016",
+      "display_name": "Flora Trees Tree Tropical Tall 016",
+      "description": "Flora | trees | family tree_tropical_tall | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_017",
+      "asset_id": "flora_trees_tree_native_medium_017",
+      "display_name": "Flora Trees Tree Native Medium 017",
+      "description": "Flora | trees | family tree_native_medium | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_018",
+      "asset_id": "flora_trees_shrub_ornamental_round_018",
+      "display_name": "Flora Trees Shrub Ornamental Round 018",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_019",
+      "asset_id": "flora_trees_grass_bermuda_roll_019",
+      "display_name": "Flora Trees Grass Bermuda Roll 019",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_020",
+      "asset_id": "flora_trees_tree_tropical_tall_020",
+      "display_name": "Flora Trees Tree Tropical Tall 020",
+      "description": "Flora | trees | family tree_tropical_tall | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_021",
+      "asset_id": "flora_trees_tree_native_medium_021",
+      "display_name": "Flora Trees Tree Native Medium 021",
+      "description": "Flora | trees | family tree_native_medium | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_022",
+      "asset_id": "flora_trees_shrub_ornamental_round_022",
+      "display_name": "Flora Trees Shrub Ornamental Round 022",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_023",
+      "asset_id": "flora_trees_grass_bermuda_roll_023",
+      "display_name": "Flora Trees Grass Bermuda Roll 023",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_024",
+      "asset_id": "flora_trees_tree_tropical_tall_024",
+      "display_name": "Flora Trees Tree Tropical Tall 024",
+      "description": "Flora | trees | family tree_tropical_tall | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_025",
+      "asset_id": "flora_trees_tree_native_medium_025",
+      "display_name": "Flora Trees Tree Native Medium 025",
+      "description": "Flora | trees | family tree_native_medium | variant 025 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_026",
+      "asset_id": "flora_trees_shrub_ornamental_round_026",
+      "display_name": "Flora Trees Shrub Ornamental Round 026",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 026 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_027",
+      "asset_id": "flora_trees_grass_bermuda_roll_027",
+      "display_name": "Flora Trees Grass Bermuda Roll 027",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 027 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_028",
+      "asset_id": "flora_trees_tree_tropical_tall_028",
+      "display_name": "Flora Trees Tree Tropical Tall 028",
+      "description": "Flora | trees | family tree_tropical_tall | variant 028 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_029",
+      "asset_id": "flora_trees_tree_native_medium_029",
+      "display_name": "Flora Trees Tree Native Medium 029",
+      "description": "Flora | trees | family tree_native_medium | variant 029 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_030",
+      "asset_id": "flora_trees_shrub_ornamental_round_030",
+      "display_name": "Flora Trees Shrub Ornamental Round 030",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 030 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_031",
+      "asset_id": "flora_trees_grass_bermuda_roll_031",
+      "display_name": "Flora Trees Grass Bermuda Roll 031",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 031 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_032",
+      "asset_id": "flora_trees_tree_tropical_tall_032",
+      "display_name": "Flora Trees Tree Tropical Tall 032",
+      "description": "Flora | trees | family tree_tropical_tall | variant 032 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_033",
+      "asset_id": "flora_trees_tree_native_medium_033",
+      "display_name": "Flora Trees Tree Native Medium 033",
+      "description": "Flora | trees | family tree_native_medium | variant 033 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_034",
+      "asset_id": "flora_trees_shrub_ornamental_round_034",
+      "display_name": "Flora Trees Shrub Ornamental Round 034",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 034 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_035",
+      "asset_id": "flora_trees_grass_bermuda_roll_035",
+      "display_name": "Flora Trees Grass Bermuda Roll 035",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 035 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_036",
+      "asset_id": "flora_trees_tree_tropical_tall_036",
+      "display_name": "Flora Trees Tree Tropical Tall 036",
+      "description": "Flora | trees | family tree_tropical_tall | variant 036 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_037",
+      "asset_id": "flora_trees_tree_native_medium_037",
+      "display_name": "Flora Trees Tree Native Medium 037",
+      "description": "Flora | trees | family tree_native_medium | variant 037 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_038",
+      "asset_id": "flora_trees_shrub_ornamental_round_038",
+      "display_name": "Flora Trees Shrub Ornamental Round 038",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 038 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_039",
+      "asset_id": "flora_trees_grass_bermuda_roll_039",
+      "display_name": "Flora Trees Grass Bermuda Roll 039",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 039 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_040",
+      "asset_id": "flora_trees_tree_tropical_tall_040",
+      "display_name": "Flora Trees Tree Tropical Tall 040",
+      "description": "Flora | trees | family tree_tropical_tall | variant 040 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_041",
+      "asset_id": "flora_trees_tree_native_medium_041",
+      "display_name": "Flora Trees Tree Native Medium 041",
+      "description": "Flora | trees | family tree_native_medium | variant 041 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_042",
+      "asset_id": "flora_trees_shrub_ornamental_round_042",
+      "display_name": "Flora Trees Shrub Ornamental Round 042",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 042 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_043",
+      "asset_id": "flora_trees_grass_bermuda_roll_043",
+      "display_name": "Flora Trees Grass Bermuda Roll 043",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 043 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_044",
+      "asset_id": "flora_trees_tree_tropical_tall_044",
+      "display_name": "Flora Trees Tree Tropical Tall 044",
+      "description": "Flora | trees | family tree_tropical_tall | variant 044 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_045",
+      "asset_id": "flora_trees_tree_native_medium_045",
+      "display_name": "Flora Trees Tree Native Medium 045",
+      "description": "Flora | trees | family tree_native_medium | variant 045 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_046",
+      "asset_id": "flora_trees_shrub_ornamental_round_046",
+      "display_name": "Flora Trees Shrub Ornamental Round 046",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 046 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_047",
+      "asset_id": "flora_trees_grass_bermuda_roll_047",
+      "display_name": "Flora Trees Grass Bermuda Roll 047",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 047 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_048",
+      "asset_id": "flora_trees_tree_tropical_tall_048",
+      "display_name": "Flora Trees Tree Tropical Tall 048",
+      "description": "Flora | trees | family tree_tropical_tall | variant 048 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_049",
+      "asset_id": "flora_trees_tree_native_medium_049",
+      "display_name": "Flora Trees Tree Native Medium 049",
+      "description": "Flora | trees | family tree_native_medium | variant 049 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_050",
+      "asset_id": "flora_trees_shrub_ornamental_round_050",
+      "display_name": "Flora Trees Shrub Ornamental Round 050",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 050 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_051",
+      "asset_id": "flora_trees_grass_bermuda_roll_051",
+      "display_name": "Flora Trees Grass Bermuda Roll 051",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 051 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_052",
+      "asset_id": "flora_trees_tree_tropical_tall_052",
+      "display_name": "Flora Trees Tree Tropical Tall 052",
+      "description": "Flora | trees | family tree_tropical_tall | variant 052 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_053",
+      "asset_id": "flora_trees_tree_native_medium_053",
+      "display_name": "Flora Trees Tree Native Medium 053",
+      "description": "Flora | trees | family tree_native_medium | variant 053 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_054",
+      "asset_id": "flora_trees_shrub_ornamental_round_054",
+      "display_name": "Flora Trees Shrub Ornamental Round 054",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 054 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.008,
+        "depth": 1.008,
+        "height": 3.136
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.008,
+          "depth": 1.008,
+          "height": 3.136
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_055",
+      "asset_id": "flora_trees_grass_bermuda_roll_055",
+      "display_name": "Flora Trees Grass Bermuda Roll 055",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 055 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.035,
+        "depth": 1.035,
+        "height": 3.22
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.035,
+          "depth": 1.035,
+          "height": 3.22
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_056",
+      "asset_id": "flora_trees_tree_tropical_tall_056",
+      "display_name": "Flora Trees Tree Tropical Tall 056",
+      "description": "Flora | trees | family tree_tropical_tall | variant 056 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 1.062,
+        "depth": 1.062,
+        "height": 3.304
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 1.062,
+          "depth": 1.062,
+          "height": 3.304
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_native_medium_057",
+      "asset_id": "flora_trees_tree_native_medium_057",
+      "display_name": "Flora Trees Tree Native Medium 057",
+      "description": "Flora | trees | family tree_native_medium | variant 057 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_native_medium",
+      "family_type": "tree_native_medium",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.9,
+        "depth": 0.9,
+        "height": 2.8
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_native_medium",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_1",
+        "label": "Tree Native Medium",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.9,
+          "depth": 0.9,
+          "height": 2.8
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_shrub_ornamental_round_058",
+      "asset_id": "flora_trees_shrub_ornamental_round_058",
+      "display_name": "Flora Trees Shrub Ornamental Round 058",
+      "description": "Flora | trees | family shrub_ornamental_round | variant 058 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "shrub_ornamental_round",
+      "family_type": "shrub_ornamental_round",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.927,
+        "depth": 0.927,
+        "height": 2.884
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "shrub_ornamental_round",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_2",
+        "label": "Shrub Ornamental Round",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.927,
+          "depth": 0.927,
+          "height": 2.884
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_grass_bermuda_roll_059",
+      "asset_id": "flora_trees_grass_bermuda_roll_059",
+      "display_name": "Flora Trees Grass Bermuda Roll 059",
+      "description": "Flora | trees | family grass_bermuda_roll | variant 059 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "grass_bermuda_roll",
+      "family_type": "grass_bermuda_roll",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.954,
+        "depth": 0.954,
+        "height": 2.968
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "grass_bermuda_roll",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_3",
+        "label": "Grass Bermuda Roll",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.954,
+          "depth": 0.954,
+          "height": 2.968
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "flora_trees_tree_tropical_tall_060",
+      "asset_id": "flora_trees_tree_tropical_tall_060",
+      "display_name": "Flora Trees Tree Tropical Tall 060",
+      "description": "Flora | trees | family tree_tropical_tall | variant 060 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "flora",
+      "category": "vegetation",
+      "family_id": "tree_tropical_tall",
+      "family_type": "tree_tropical_tall",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.981,
+        "depth": 0.981,
+        "height": 3.052
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+      },
+      "tags": [
+        "flora",
+        "trees",
+        "flora",
+        "vegetation",
+        "tree_tropical_tall",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcGeographicElement",
+      "sinapi_code": null,
+      "cost_composition": null,
+      "material_profile": {
+        "material_id": "flora_vegetation_4",
+        "label": "Tree Tropical Tall",
+        "category": "flora",
+        "palette": [
+          "#7BC043",
+          "#517C2D",
+          "#DDF4C7"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "vegetation",
+        "proxy_type": "vegetation",
+        "dimensions_m": {
+          "width": 0.981,
+          "depth": 0.981,
+          "height": 3.052
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/furniture/chair_office_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

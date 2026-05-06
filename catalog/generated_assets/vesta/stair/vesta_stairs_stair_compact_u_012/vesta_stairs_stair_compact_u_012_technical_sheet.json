@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "vesta_stairs_stair_compact_u_012",
+  "asset_id": "vesta_stairs_stair_compact_u_012",
+  "display_name": "Vesta Stairs Stair Compact U 012",
+  "technical_name": "Escada compacta em U base Aurion",
+  "discipline": "vesta",
+  "category": "stair",
+  "family_id": "stair_compact_u",
+  "ifc_class": "IfcStair",
+  "sinapi_code": "CUSTOM_ARCH_STAIR",
+  "dimensions": {
+    "width": 1.344,
+    "height": 3.472,
+    "depth": 4.256
+  },
+  "dimensions_m": {
+    "width": 1.344,
+    "depth": 4.256,
+    "height": 3.472
+  },
+  "performance_fields": {
+    "thermal_hint": "safe-mode technical profile"
+  },
+  "rules_applicable": [
+    "access-route",
+    "rise-run-balance"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 9077"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_compact_u_012/vesta_stairs_stair_compact_u_012_proxy.glb",
+    "full": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_compact_u_012/vesta_stairs_stair_compact_u_012_full.glb",
+    "hero": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_compact_u_012/vesta_stairs_stair_compact_u_012_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_compact_u_012/vesta_stairs_stair_compact_u_012_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:25:27.371489+00:00"
+}

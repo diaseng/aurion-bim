@@ -1,0 +1,2566 @@
+{
+  "generated_at": "2026-03-20T11:09:40.684404Z",
+  "count": 80,
+  "items": [
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_001",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_002",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_003",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_004",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_005",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_006",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_007",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_008",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_009",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_010",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_011",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_012",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_013",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_014",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_015",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_016",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_017",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_018",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_019",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_020",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_021",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_022",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_023",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_024",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_025",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_026",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_027",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_028",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_029",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_030",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_031",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_032",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_033",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_034",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_035",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_036",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_037",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_038",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_039",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_040",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_041",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_042",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_043",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_044",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_045",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_046",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_047",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_048",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_049",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_050",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_051",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_052",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_053",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_054",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_055",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_056",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_057",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_058",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_059",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_060",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_061",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_062",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_063",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_064",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_065",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_066",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_067",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_068",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_069",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_070",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_071",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_072",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_073",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_074",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.54,
+        "width": 0.24,
+        "height": 0.491
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_075",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.72,
+        "width": 0.246,
+        "height": 0.504
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_076",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.9,
+        "width": 0.253,
+        "height": 0.517
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_077",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 7.08,
+        "width": 0.26,
+        "height": 0.531
+      },
+      "material_profile": {
+        "material_id": "structural_beam_1",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_078",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 300,
+      "dimensions_m": {
+        "length": 6.0,
+        "width": 0.22,
+        "height": 0.45
+      },
+      "material_profile": {
+        "material_id": "structural_beam_2",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_rc_rect_079",
+      "family_id": "beam_rc_rect",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 100,
+      "dimensions_m": {
+        "length": 6.18,
+        "width": 0.227,
+        "height": 0.464
+      },
+      "material_profile": {
+        "material_id": "structural_beam_3",
+        "label": "Beam Rc Rect",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_beams_beam_steel_i_080",
+      "family_id": "beam_steel_i",
+      "discipline": "structural",
+      "category": "beam",
+      "lod": 200,
+      "dimensions_m": {
+        "length": 6.36,
+        "width": 0.233,
+        "height": 0.477
+      },
+      "material_profile": {
+        "material_id": "structural_beam_4",
+        "label": "Beam Steel I",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

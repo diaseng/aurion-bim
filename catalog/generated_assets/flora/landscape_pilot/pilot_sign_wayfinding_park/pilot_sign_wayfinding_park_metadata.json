@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_sign_wayfinding_park",
+  "label": "Sinalizacao de parque",
+  "category": "urban_furniture",
+  "asset_type": "sign",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_sign_wayfinding_park/pilot_sign_wayfinding_park_preview.png",
+  "metadata_comercial": {
+    "categoria": "sinalizacao",
+    "maintenance_hint": "limpeza_bimestral",
+    "outdoor_tags": [
+      "sinalizacao",
+      "wayfinding",
+      "praca"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:15:19.799378+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_id": "electrical_outlets_electrical_outlet_standard_045",
+  "discipline": "electrical",
+  "category": "outlet",
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_045/electrical_outlets_electrical_outlet_standard_045_proxy.glb",
+    "full": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_045/electrical_outlets_electrical_outlet_standard_045_full.glb",
+    "hero": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_045/electrical_outlets_electrical_outlet_standard_045_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_045/electrical_outlets_electrical_outlet_standard_045_preview.png",
+  "technical_spec_path": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_standard_045/electrical_outlets_electrical_outlet_standard_045_technical_sheet.json",
+  "generation_mode": "real_template_fallback",
+  "template_asset_id": "outlet_2p_t_basic",
+  "generated_at": "2026-03-20T13:06:31.108090+00:00"
+}

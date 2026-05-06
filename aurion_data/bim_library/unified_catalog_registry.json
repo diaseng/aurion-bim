@@ -1,0 +1,202 @@
+{
+  "registry_id": "aurion_unified_catalog_registry_v1",
+  "generated_at": "2026-03-24T11:43:38Z",
+  "items": [
+    {
+      "id": "ifc-imported-interior-door",
+      "item_id": "ifc-imported-interior-door",
+      "name": "Door IFC Importado",
+      "category": "door",
+      "discipline": "interior",
+      "family_type": "ifc_generic",
+      "version": "v1",
+      "proxy_type": "door",
+      "default_parameters": {
+        "space_id": "ACCESS_01",
+        "layout_type": "door_layout",
+        "furniture_type": "door",
+        "dimensions": [
+          0.9,
+          0.15,
+          2.1
+        ],
+        "material": "wood",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zone_width_m": 3.0,
+        "zone_depth_m": 2.0
+      },
+      "asset_representations": {
+        "proxy_glb": null,
+        "full_glb": null,
+        "hero_glb": null,
+        "metadata_json": null
+      },
+      "preview_asset": null,
+      "tags": [
+        "interior",
+        "door",
+        "ifc",
+        "imported",
+        "ifcdoor"
+      ],
+      "source_type": "ifc_imported",
+      "source_ref": "ifc:door.ifc",
+      "placeholder": true,
+      "generation_metadata": {
+        "pipeline": "ifc_ingestion_foundation",
+        "entity_type": "IFCDOOR",
+        "derived_from_catalog_item": null
+      },
+      "lod": null,
+      "manufacturer": null,
+      "technical_name": null,
+      "technical_spec_path": null,
+      "dimensions": {
+        "width": null,
+        "height": null,
+        "depth": null,
+        "thickness": null,
+        "diameter": null
+      },
+      "performance_fields": {},
+      "rules_applicable": [],
+      "abnt_norms_applicable": [],
+      "family_id": "ifc_generic",
+      "catalog_item_id": "ifc-imported-interior-door",
+      "ifc_class": "IfcDoor",
+      "ifc_properties": {
+        "entity_type": "IfcDoor"
+      },
+      "sinapi_code": "SINAPI_003",
+      "cost_composition": {
+        "code": "SINAPI_003",
+        "unit": "un",
+        "quantity_method": "count",
+        "family_binding": "ifc_generic",
+        "source": "family_binding"
+      },
+      "material_profile": {
+        "material_preset": null,
+        "material_label": "wood",
+        "finish": null,
+        "base_color": null
+      },
+      "geometry_ref": {
+        "type": "door",
+        "proxy_type": "door",
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null,
+          "metadata_json": null
+        }
+      },
+      "description": "Door IFC Importado | interior | door | SAFE MODE.",
+      "thumbnail": null,
+      "ifc_compatible": true,
+      "marketplace_ready": false
+    },
+    {
+      "id": "ifc-imported-interior-wall",
+      "item_id": "ifc-imported-interior-wall",
+      "name": "Wall IFC Importado",
+      "category": "wall",
+      "discipline": "interior",
+      "family_type": "ifc_generic",
+      "version": "v1",
+      "proxy_type": "wall",
+      "default_parameters": {
+        "space_id": "IFC_WALL_01",
+        "layout_type": "ifc_wall_layout",
+        "furniture_type": "wall",
+        "dimensions": [
+          4.0,
+          0.15,
+          2.8
+        ],
+        "material": "concrete",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zone_width_m": 6.0,
+        "zone_depth_m": 6.0
+      },
+      "asset_representations": {
+        "proxy_glb": null,
+        "full_glb": null,
+        "hero_glb": null,
+        "metadata_json": null
+      },
+      "preview_asset": null,
+      "tags": [
+        "interior",
+        "wall",
+        "ifc",
+        "imported",
+        "ifcwall"
+      ],
+      "source_type": "ifc_imported",
+      "source_ref": "ifc:wall.ifc",
+      "placeholder": true,
+      "generation_metadata": {
+        "pipeline": "ifc_ingestion_foundation",
+        "entity_type": "IFCWALL",
+        "derived_from_catalog_item": null
+      },
+      "lod": null,
+      "manufacturer": null,
+      "technical_name": null,
+      "technical_spec_path": null,
+      "dimensions": {
+        "width": null,
+        "height": null,
+        "depth": null,
+        "thickness": null,
+        "diameter": null
+      },
+      "performance_fields": {},
+      "rules_applicable": [],
+      "abnt_norms_applicable": [],
+      "family_id": "ifc_generic",
+      "catalog_item_id": "ifc-imported-interior-wall",
+      "ifc_class": "IfcWall",
+      "ifc_properties": {
+        "entity_type": "IfcWall"
+      },
+      "sinapi_code": "SINAPI_001",
+      "cost_composition": {
+        "code": "SINAPI_001",
+        "unit": "m2",
+        "quantity_method": "area",
+        "family_binding": "ifc_generic",
+        "source": "family_binding"
+      },
+      "material_profile": {
+        "material_preset": null,
+        "material_label": "concrete",
+        "finish": null,
+        "base_color": null
+      },
+      "geometry_ref": {
+        "type": "wall",
+        "proxy_type": "wall",
+        "asset_representations": {
+          "proxy_glb": null,
+          "full_glb": null,
+          "hero_glb": null,
+          "metadata_json": null
+        }
+      },
+      "description": "Wall IFC Importado | interior | wall | SAFE MODE.",
+      "thumbnail": null,
+      "ifc_compatible": true,
+      "marketplace_ready": false
+    }
+  ]
+}

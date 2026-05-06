@@ -1,0 +1,22 @@
+{
+  "material_id": "earth_soil_compact",
+  "label": "Terra Compactada",
+  "finish": "rough",
+  "base_color": "#8b6a49",
+  "accent_color": "#5f452d",
+  "discipline_applicability": [
+    "topos",
+    "flora"
+  ],
+  "abnt_hints": [
+    "drenagem"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/earth_soil_compact/albedo.png",
+    "normal": "catalog/texture_sets/earth_soil_compact/normal.png",
+    "roughness": "catalog/texture_sets/earth_soil_compact/roughness.png",
+    "ao": "catalog/texture_sets/earth_soil_compact/ao.png",
+    "preview": "catalog/texture_sets/earth_soil_compact/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.487983+00:00"
+}

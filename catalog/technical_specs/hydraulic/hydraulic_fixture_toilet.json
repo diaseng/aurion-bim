@@ -1,0 +1,23 @@
+{
+  "family_type": "hydraulic_fixture_toilet",
+  "human_label": "Bacia sanitaria base Aurion",
+  "discipline": "hydraulic",
+  "category": "sanitary",
+  "sinapi_code": "CUSTOM_HYD_FIXTURE",
+  "composition_code": "HYDR-SANI-003",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.583,
+    "height": 0.901,
+    "depth": 0.689
+  },
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 8160"
+  ],
+  "rules_applicable": [
+    "fixture-connection",
+    "room-preset"
+  ]
+}

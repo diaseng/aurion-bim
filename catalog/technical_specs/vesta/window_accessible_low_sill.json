@@ -1,0 +1,19 @@
+{
+  "family_type": "window_accessible_low_sill",
+  "human_label": "Esquadria peitoril reduzido",
+  "discipline": "vesta",
+  "category": "window",
+  "sinapi_code": "SINAPI_004",
+  "composition_code": "VEST-WIND-012",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "asset_id": "interior_furniture_furniture_workstation_009",
+  "discipline": "interior",
+  "category": "furniture",
+  "profiles": {
+    "proxy": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_workstation_009/interior_furniture_furniture_workstation_009_proxy.glb",
+    "full": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_workstation_009/interior_furniture_furniture_workstation_009_full.glb",
+    "hero": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_workstation_009/interior_furniture_furniture_workstation_009_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_workstation_009/interior_furniture_furniture_workstation_009_preview.png",
+  "technical_spec_path": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_workstation_009/interior_furniture_furniture_workstation_009_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "workstation",
+  "generated_at": "2026-03-20T16:52:14.733730+00:00"
+}

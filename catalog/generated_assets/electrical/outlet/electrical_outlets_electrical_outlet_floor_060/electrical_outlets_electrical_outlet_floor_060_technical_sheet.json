@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "electrical_outlets_electrical_outlet_floor_060",
+  "asset_id": "electrical_outlets_electrical_outlet_floor_060",
+  "display_name": "Electrical Outlets Electrical Outlet Floor 060",
+  "technical_name": "Tomada de piso base Aurion",
+  "discipline": "electrical",
+  "category": "outlet",
+  "family_id": "electrical_outlet_floor",
+  "ifc_class": "IfcOutlet",
+  "sinapi_code": "CUSTOM_ELEC_OUTLET",
+  "dimensions": {
+    "width": 0.12,
+    "height": 0.12,
+    "depth": 0.055
+  },
+  "dimensions_m": {
+    "width": 0.12,
+    "depth": 0.055,
+    "height": 0.12
+  },
+  "performance_fields": {
+    "voltage_current": "127/220V",
+    "structural_class": "instalacao leve"
+  },
+  "rules_applicable": [
+    "circuit-balance",
+    "room-demand"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 5410",
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_floor_060/electrical_outlets_electrical_outlet_floor_060_proxy.glb",
+    "full": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_floor_060/electrical_outlets_electrical_outlet_floor_060_full.glb",
+    "hero": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_floor_060/electrical_outlets_electrical_outlet_floor_060_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/electrical/outlet/electrical_outlets_electrical_outlet_floor_060/electrical_outlets_electrical_outlet_floor_060_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:06:32.439876+00:00"
+}

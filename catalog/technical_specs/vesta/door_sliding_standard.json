@@ -1,0 +1,23 @@
+{
+  "family_type": "door_sliding_standard",
+  "human_label": "Porta de correr standard base Aurion",
+  "discipline": "vesta",
+  "category": "door",
+  "sinapi_code": "SINAPI_003",
+  "composition_code": "VEST-DOOR-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.927,
+    "height": 2.163,
+    "depth": 0.052
+  },
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 15930"
+  ],
+  "rules_applicable": [
+    "hosted-openings",
+    "clear-opening"
+  ]
+}

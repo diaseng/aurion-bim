@@ -1,0 +1,19 @@
+{
+  "family_type": "roof_green_extensive",
+  "human_label": "Cobertura verde extensiva",
+  "discipline": "vesta",
+  "category": "roof",
+  "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+  "composition_code": "VEST-ROOF-007",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9575"
+  ],
+  "rules_applicable": [
+    "drainage-hint",
+    "slope-check"
+  ]
+}

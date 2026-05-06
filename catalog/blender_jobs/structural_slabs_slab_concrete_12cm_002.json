@@ -1,0 +1,15 @@
+{
+  "asset_id": "structural_slabs_slab_concrete_12cm_002",
+  "discipline": "structural",
+  "category": "slab",
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_002/structural_slabs_slab_concrete_12cm_002_proxy.glb",
+    "full": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_002/structural_slabs_slab_concrete_12cm_002_full.glb",
+    "hero": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_002/structural_slabs_slab_concrete_12cm_002_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_002/structural_slabs_slab_concrete_12cm_002_preview.png",
+  "technical_spec_path": "catalog/generated_assets/structural/slab/structural_slabs_slab_concrete_12cm_002/structural_slabs_slab_concrete_12cm_002_technical_sheet.json",
+  "generation_mode": "trimesh_parametric_fallback",
+  "template_asset_id": null,
+  "generated_at": "2026-03-20T13:06:25.847218+00:00"
+}

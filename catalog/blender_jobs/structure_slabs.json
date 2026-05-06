@@ -1,0 +1,774 @@
+{
+  "generated_at": "2026-03-20T11:09:40.692641Z",
+  "count": 24,
+  "items": [
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_001",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_002",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_003",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_004",
+      "family_id": "slab_composite_light",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_005",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_006",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_007",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_008",
+      "family_id": "slab_composite_light",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_009",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_010",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_011",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_012",
+      "family_id": "slab_composite_light",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_013",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_014",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_015",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_016",
+      "family_id": "slab_composite_light",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_017",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_018",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.36,
+        "depth": 4.36,
+        "height": 0.131
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_019",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.48,
+        "depth": 4.48,
+        "height": 0.134
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_020",
+      "family_id": "slab_composite_light",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.6,
+        "depth": 4.6,
+        "height": 0.138
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_021",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.72,
+        "depth": 4.72,
+        "height": 0.142
+      },
+      "material_profile": {
+        "material_id": "structural_slab_1",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_022",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.0,
+        "depth": 4.0,
+        "height": 0.12
+      },
+      "material_profile": {
+        "material_id": "structural_slab_2",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_concrete_12cm_023",
+      "family_id": "slab_concrete_12cm",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.12,
+        "depth": 4.12,
+        "height": 0.124
+      },
+      "material_profile": {
+        "material_id": "structural_slab_3",
+        "label": "Slab Concrete 12Cm",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "structural_slabs_slab_composite_light_024",
+      "family_id": "slab_composite_light",
+      "discipline": "structural",
+      "category": "slab",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.24,
+        "depth": 4.24,
+        "height": 0.127
+      },
+      "material_profile": {
+        "material_id": "structural_slab_4",
+        "label": "Slab Composite Light",
+        "category": "structural",
+        "palette": [
+          "#B4B8BF",
+          "#7C828C",
+          "#E3E7ED"
+        ],
+        "finish": "matte"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}

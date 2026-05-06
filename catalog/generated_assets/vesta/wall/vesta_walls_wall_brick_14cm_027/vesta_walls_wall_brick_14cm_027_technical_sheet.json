@@ -1,0 +1,42 @@
+{
+  "catalog_item_id": "vesta_walls_wall_brick_14cm_027",
+  "asset_id": "vesta_walls_wall_brick_14cm_027",
+  "display_name": "Vesta Walls Wall Brick 14Cm 027",
+  "technical_name": "Alvenaria ceramica 14 cm base Aurion",
+  "discipline": "vesta",
+  "category": "wall",
+  "family_id": "wall_brick_14cm",
+  "ifc_class": "IfcWall",
+  "sinapi_code": "SINAPI_001",
+  "dimensions": {
+    "width": 4.14,
+    "height": 3.22,
+    "thickness": 0.161
+  },
+  "dimensions_m": {
+    "length": 4.14,
+    "height": 3.22,
+    "depth": 0.161
+  },
+  "performance_fields": {
+    "fire_rating": "60min",
+    "acoustic_rating": "Rw 37 dB",
+    "thermal_hint": "vedacao 0.16m"
+  },
+  "rules_applicable": [
+    "quantity-check",
+    "wall-hosting"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 15961"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_027/vesta_walls_wall_brick_14cm_027_proxy.glb",
+    "full": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_027/vesta_walls_wall_brick_14cm_027_full.glb",
+    "hero": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_027/vesta_walls_wall_brick_14cm_027_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/wall/vesta_walls_wall_brick_14cm_027/vesta_walls_wall_brick_14cm_027_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:05:49.541651+00:00"
+}

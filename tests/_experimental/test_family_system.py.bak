@@ -1,0 +1,222 @@
+"""
+Test Family System
+==================
+
+Tests for the parametric family system.
+"""
+
+import os
+import sys
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+import pytest
+from apps.kernel.families import (
+    FamilyRegistry, FamilyDefinition, FamilyInstance,
+    FamilyParameter, family_registry, create_instance,
+    update_instance, serialize_family
+)
+
+
+class TestFamilySystem:
+    """Test cases for family system functionality"""
+
+    def test_create_family_definition(self):
+        """Test creating a family definition"""
+        registry = FamilyRegistry()
+
+        # Create a test family
+        family = FamilyDefinition(
+            family_id="test_wall",
+            element_type="wall",
+        )
+        registry = FamilyRegistry()
+            import pytest
+            from apps.kernel.families import FamilyRegistry, FamilyDefinition
+
+
+                registry = FamilyRegistry()
+                fam = FamilyDefinition(
+                    family_id="test_wall",
+                    category="walls",
+                    params_schema={"height": "float"},
+                    default_values={"height": 2.5}
+                )
+                registry.register_family(fam)
+                assert registry.serialize_family("test_wall")["family_id"] == "test_wall"
+
+    def test_update_instance_parameters(self):
+                registry = FamilyRegistry()
+                fam = FamilyDefinition(
+                    family_id="test_wall",
+                    category="walls",
+                    params_schema={"height": "float"},
+                    default_values={"height": 2.5}
+                )
+                registry.register_family(fam)
+                instance = registry.create_instance("test_wall")
+                assert instance.family_id == "test_wall"
+                assert instance.params["height"] == 2.5
+
+        """Test updating instance parameters"""
+                registry = FamilyRegistry()
+                fam = FamilyDefinition(
+                    family_id="test_wall",
+                    category="walls",
+                    params_schema={"height": "float"},
+                    default_values={"height": 2.5}
+                )
+                registry.register_family(fam)
+                instance = registry.create_instance("test_wall")
+                registry.update_instance(instance.id, params={"height": 3.0})
+                assert instance.params["height"] == 3.0
+        registry = FamilyRegistry()
+
+        # Create instance
+        instance = registry.create_instance("basic_wall", "Test Wall")
+
+        # Update parameters
+        registry.update_instance(instance.instance_id, {
+            "parameters": {
+                "length": 10.0,
+                "height": 4.0
+            }
+        })
+
+        # Verify updates
+        updated_instance = registry.get_instance(instance.instance_id)
+        assert updated_instance.parameters["length"] == 10.0
+        assert updated_instance.parameters["height"] == 4.0
+
+    def test_serialize_family(self):
+        """Test serializing a family definition"""
+        registry = FamilyRegistry()
+
+        # Get basic_wall family
+        family = registry.get_family("basic_wall")
+        assert family is not None
+
+        # Serialize
+        serialized = registry.serialize_family("basic_wall")
+
+        assert serialized["family_id"] == "basic_wall"
+        assert serialized["category"] == "walls"
+        assert "parameters" in serialized
+        assert "length" in serialized["parameters"]
+        assert "height" in serialized["parameters"]
+
+    def test_serialize_instance(self):
+        """Test serializing a family instance"""
+        registry = FamilyRegistry()
+
+        # Create instance
+        instance = registry.create_instance("basic_wall", "Test Wall")
+
+        # Serialize
+        serialized = registry.serialize_instance(instance.instance_id)
+
+        assert serialized["instance_id"] == instance.instance_id
+        assert serialized["family_id"] == "basic_wall"
+        assert serialized["name"] == "Test Wall"
+        assert "parameters" in serialized
+        assert "placement" in serialized
+
+    def test_list_families_by_category(self):
+        """Test listing families by category"""
+        registry = FamilyRegistry()
+
+        walls = registry.list_families("walls")
+        assert len(walls) > 0
+        assert all(f.category == "walls" for f in walls)
+
+        structural = registry.list_families("structural")
+        assert len(structural) > 0
+        assert all(f.category == "structural" for f in structural)
+
+    def test_list_instances_by_family(self):
+        """Test listing instances by family"""
+        registry = FamilyRegistry()
+
+        # Create multiple instances
+        instance1 = registry.create_instance("basic_wall", "Wall 1")
+        instance2 = registry.create_instance("basic_wall", "Wall 2")
+        instance3 = registry.create_instance("basic_column", "Column 1")
+
+        # List instances for basic_wall
+        wall_instances = registry.list_instances("basic_wall")
+        assert len(wall_instances) == 2
+        assert all(i.family_id == "basic_wall" for i in wall_instances)
+
+        # List instances for basic_column
+        column_instances = registry.list_instances("basic_column")
+        assert len(column_instances) == 1
+        assert column_instances[0].family_id == "basic_column"
+
+    def test_delete_instance(self):
+        """Test deleting a family instance"""
+        registry = FamilyRegistry()
+
+        # Create instance
+        instance = registry.create_instance("basic_wall", "Test Wall")
+        instance_id = instance.instance_id
+
+        # Verify it exists
+        assert registry.get_instance(instance_id) is not None
+
+        # Delete it
+        registry.delete_instance(instance_id)
+
+        # Verify it's gone
+        assert registry.get_instance(instance_id) is None
+
+    def test_global_functions(self):
+        """Test global convenience functions"""
+        # Test create_instance
+        instance = create_instance("basic_wall", "Global Test Wall")
+        assert instance is not None
+        assert instance.family_id == "basic_wall"
+
+        # Test update_instance
+        update_instance(instance.instance_id, {
+            "parameters": {"length": 15.0}
+        })
+
+        # Verify update
+        updated = family_registry.get_instance(instance.instance_id)
+        assert updated.parameters["length"] == 15.0
+
+        # Test serialize_family
+        serialized = serialize_family("basic_wall")
+        assert serialized["family_id"] == "basic_wall"
+
+    def test_parameter_validation(self):
+        """Test parameter validation in families"""
+        registry = FamilyRegistry()
+
+        # Get basic_wall family
+        family = registry.get_family("basic_wall")
+        length_param = family.parameters["length"]
+
+        # Check parameter properties
+        assert length_param.min_value == 0.1
+        assert length_param.unit == "m"
+        assert length_param.type == "float"
+
+    def test_family_categories(self):
+        """Test that all standard families have valid categories"""
+        registry = FamilyRegistry()
+
+        valid_categories = ["walls", "doors", "windows", "structural", "mep", "landscape", "systems"]
+
+        for family_id, family in registry.families.items():
+            assert family.category in valid_categories, f"Invalid category for {family_id}: {family.category}"
+
+    def test_family_disciplines(self):
+        """Test that all standard families have valid disciplines"""
+        registry = FamilyRegistry()
+
+        valid_disciplines = ["flora", "netuno", "jupiter", "atlas"]
+
+        for family_id, family in registry.families.items():
+            assert family.discipline in valid_disciplines, f"Invalid discipline for {family_id}: {family.discipline}"

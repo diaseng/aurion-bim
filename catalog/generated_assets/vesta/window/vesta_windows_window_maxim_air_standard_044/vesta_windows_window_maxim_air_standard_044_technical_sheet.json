@@ -1,0 +1,41 @@
+{
+  "catalog_item_id": "vesta_windows_window_maxim_air_standard_044",
+  "asset_id": "vesta_windows_window_maxim_air_standard_044",
+  "display_name": "Vesta Windows Window Maxim Air Standard 044",
+  "technical_name": "Janela maxim-ar standard base Aurion",
+  "discipline": "vesta",
+  "category": "window",
+  "family_id": "window_maxim_air_standard",
+  "ifc_class": "IfcWindow",
+  "sinapi_code": "SINAPI_004",
+  "dimensions": {
+    "width": 1.236,
+    "height": 1.236,
+    "depth": 0.124
+  },
+  "dimensions_m": {
+    "width": 1.236,
+    "height": 1.236,
+    "depth": 0.124
+  },
+  "performance_fields": {
+    "acoustic_rating": "Rw 28 dB",
+    "thermal_hint": "esquadria 1.24x1.24m"
+  },
+  "rules_applicable": [
+    "hosted-openings",
+    "room-daylight"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 10821",
+    "NBR 15575"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_044/vesta_windows_window_maxim_air_standard_044_proxy.glb",
+    "full": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_044/vesta_windows_window_maxim_air_standard_044_full.glb",
+    "hero": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_044/vesta_windows_window_maxim_air_standard_044_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/window/vesta_windows_window_maxim_air_standard_044/vesta_windows_window_maxim_air_standard_044_preview.png",
+  "generation_mode": "real_template_fallback",
+  "generated_at": "2026-03-20T13:05:59.876024+00:00"
+}

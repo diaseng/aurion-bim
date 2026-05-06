@@ -1,0 +1,21 @@
+{
+  "material_id": "glass_clear_tempered",
+  "label": "Vidro Claro",
+  "finish": "gloss",
+  "base_color": "#9ed0df",
+  "accent_color": "#72adc2",
+  "discipline_applicability": [
+    "vesta"
+  ],
+  "abnt_hints": [
+    "NBR 7199"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/glass_clear_tempered/albedo.png",
+    "normal": "catalog/texture_sets/glass_clear_tempered/normal.png",
+    "roughness": "catalog/texture_sets/glass_clear_tempered/roughness.png",
+    "ao": "catalog/texture_sets/glass_clear_tempered/ao.png",
+    "preview": "catalog/texture_sets/glass_clear_tempered/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.327751+00:00"
+}

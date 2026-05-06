@@ -1,0 +1,16 @@
+{
+  "asset_id": "interior_furniture_furniture_compact_sofa_010",
+  "discipline": "interior",
+  "category": "furniture",
+  "profiles": {
+    "proxy": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_compact_sofa_010/interior_furniture_furniture_compact_sofa_010_proxy.glb",
+    "full": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_compact_sofa_010/interior_furniture_furniture_compact_sofa_010_full.glb",
+    "hero": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_compact_sofa_010/interior_furniture_furniture_compact_sofa_010_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_compact_sofa_010/interior_furniture_furniture_compact_sofa_010_preview.png",
+  "technical_spec_path": "catalog/generated_assets/interior/furniture/interior_furniture_furniture_compact_sofa_010/interior_furniture_furniture_compact_sofa_010_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "sofa",
+  "generated_at": "2026-03-20T16:52:17.336368+00:00"
+}

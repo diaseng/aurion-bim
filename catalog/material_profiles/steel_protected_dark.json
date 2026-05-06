@@ -1,0 +1,22 @@
+{
+  "material_id": "steel_protected_dark",
+  "label": "Aco Protegido",
+  "finish": "semi_gloss",
+  "base_color": "#6b7278",
+  "accent_color": "#454c52",
+  "discipline_applicability": [
+    "structural",
+    "electrical"
+  ],
+  "abnt_hints": [
+    "NBR 8800"
+  ],
+  "texture_set": {
+    "albedo": "catalog/texture_sets/steel_protected_dark/albedo.png",
+    "normal": "catalog/texture_sets/steel_protected_dark/normal.png",
+    "roughness": "catalog/texture_sets/steel_protected_dark/roughness.png",
+    "ao": "catalog/texture_sets/steel_protected_dark/ao.png",
+    "preview": "catalog/texture_sets/steel_protected_dark/preview.png"
+  },
+  "generated_at": "2026-03-20T13:05:31.353443+00:00"
+}

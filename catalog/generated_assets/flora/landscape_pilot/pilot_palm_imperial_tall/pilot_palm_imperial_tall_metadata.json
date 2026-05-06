@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_palm_imperial_tall",
+  "label": "Palmeira imperial",
+  "category": "vegetation",
+  "asset_type": "tree",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_palm_imperial_tall/pilot_palm_imperial_tall_preview.png",
+  "metadata_comercial": {
+    "categoria": "vegetation",
+    "maintenance_hint": "limpeza_de_folhas",
+    "outdoor_tags": [
+      "palmeira",
+      "tropical",
+      "vertical"
+    ],
+    "biome": "tropical",
+    "porte": "alto"
+  },
+  "generated_at": "2026-03-23T14:14:14.467131+00:00"
+}

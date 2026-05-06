@@ -1,0 +1,24 @@
+{
+  "asset_id": "pilot_bollard_light_exterior",
+  "label": "Balizador externo",
+  "category": "urban_furniture",
+  "asset_type": "bollard_light",
+  "source_type": "landscape_catalog_pilot",
+  "generation_mode": "blender_generated",
+  "proxy_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_proxy.glb",
+  "full_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_full.glb",
+  "hero_glb": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_hero.glb",
+  "preview": "catalog/generated_assets/flora/landscape_pilot/pilot_bollard_light_exterior/pilot_bollard_light_exterior_preview.png",
+  "metadata_comercial": {
+    "categoria": "iluminacao",
+    "maintenance_hint": "troca_led_periodica",
+    "outdoor_tags": [
+      "balizador",
+      "iluminacao_externa",
+      "calcada"
+    ],
+    "biome": null,
+    "porte": null
+  },
+  "generated_at": "2026-03-23T14:14:37.488809+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_valve_check",
+  "human_label": "Valvula de retencao",
+  "discipline": "hydraulic",
+  "category": "valve",
+  "sinapi_code": "CUSTOM_HYD_VALVE",
+  "composition_code": "HYDR-VALV-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "maintenance-access",
+    "network-control"
+  ]
+}

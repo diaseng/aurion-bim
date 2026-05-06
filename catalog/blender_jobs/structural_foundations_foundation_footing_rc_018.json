@@ -1,0 +1,16 @@
+{
+  "asset_id": "structural_foundations_foundation_footing_rc_018",
+  "discipline": "structural",
+  "category": "foundation",
+  "profiles": {
+    "proxy": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_018/structural_foundations_foundation_footing_rc_018_proxy.glb",
+    "full": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_018/structural_foundations_foundation_footing_rc_018_full.glb",
+    "hero": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_018/structural_foundations_foundation_footing_rc_018_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_018/structural_foundations_foundation_footing_rc_018_preview.png",
+  "technical_spec_path": "catalog/generated_assets/structural/foundation/structural_foundations_foundation_footing_rc_018/structural_foundations_foundation_footing_rc_018_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "foundation",
+  "generated_at": "2026-03-20T14:28:21.463354+00:00"
+}

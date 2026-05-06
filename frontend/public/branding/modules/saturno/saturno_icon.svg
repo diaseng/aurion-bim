@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="SATURNO 5D Costs icon">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Stacked layers -->
+  <g fill="#E67E22">
+    <path d="M96 224 L256 144 L416 224 L256 304 Z" rx="24"/>
+    <path d="M112 272 L256 200 L400 272 L256 344 Z" opacity="0.9"/>
+    <path d="M128 320 L256 256 L384 320 L256 384 Z" opacity="0.8"/>
+  </g>
+
+  <!-- Cost circle -->
+  <g transform="translate(320,224)">
+    <circle cx="0" cy="56" r="56" fill="#E67E22"/>
+    <!-- Currency symbol -->
+    <path d="M-6 28
+             C-22 28 -30 38 -30 52
+             C-30 66 -18 72 0 76
+             C18 80 26 86 26 98
+             C26 114 14 124 -6 124
+             M-6 20 V28
+             M-6 124 V136"
+          fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- Chart bars -->
+  <g fill="#E67E22">
+    <rect x="368" y="168" width="24" height="56" rx="6"/>
+    <rect x="400" y="152" width="24" height="72" rx="6"/>
+    <rect x="432" y="128" width="24" height="96" rx="6"/>
+  </g>
+</svg>

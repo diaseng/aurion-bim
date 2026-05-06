@@ -1,0 +1,15 @@
+{
+  "family_type": "ceiling_pvc_standard",
+  "human_label": "Forro em PVC",
+  "discipline": "vesta",
+  "category": "ceiling",
+  "sinapi_code": "CUSTOM_ARCH_CEILING",
+  "composition_code": "VEST-CEIL-003",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575"
+  ],
+  "rules_applicable": []
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="MUROS icon">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Icon group (centered) -->
+  <g transform="translate(96 220)">
+    <!-- Left: stacked blocks (bricks) -->
+    <g fill="#7F8C8D">
+      <!-- Row 1 -->
+      <rect x="40" y="0" width="140" height="56" rx="8"/>
+      <!-- Row 2 -->
+      <rect x="0"  y="76" width="140" height="56" rx="8"/>
+      <rect x="160" y="76" width="140" height="56" rx="8"/>
+      <!-- Row 3 -->
+      <rect x="0"  y="152" width="70" height="56" rx="8"/>
+      <rect x="90" y="152" width="140" height="56" rx="8"/>
+      <!-- Row 4 -->
+      <rect x="40" y="228" width="170" height="56" rx="8"/>
+      <rect x="230" y="228" width="50" height="56" rx="8"/>
+    </g>
+
+    <!-- Right: retaining wall with step -->
+    <g transform="translate(290, 44)">
+      <!-- Grey mass -->
+      <path fill="#7F8C8D" d="
+        M 0 240
+        L 0 156
+        L 72 156
+        L 72 104
+        L 144 104
+        L 144 52
+        L 216 52
+        L 216 0
+        L 320 0
+        L 320 240
+        Z"/>
+      <!-- Inner step highlight (negative space line) -->
+      <path d="
+        M 40 240
+        L 40 176
+        L 104 176
+        L 104 124
+        L 176 124
+        L 176 72
+        L 248 72
+        L 248 40
+        L 320 40"
+        fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

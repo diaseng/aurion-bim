@@ -1,0 +1,19 @@
+{
+  "family_type": "wall_concrete_block_14cm_base",
+  "human_label": "Bloco de concreto 14 cm vedacao base",
+  "discipline": "vesta",
+  "category": "wall",
+  "sinapi_code": "SINAPI_001",
+  "composition_code": "VEST-WALL-014",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 15961"
+  ],
+  "rules_applicable": [
+    "wall-hosting",
+    "quantity-check"
+  ]
+}

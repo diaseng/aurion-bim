@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#FFFFFF"/>
+  <!-- Credit card -->
+  <rect x="28" y="56" width="168" height="112" rx="18" fill="none" stroke="#0B3C5D" stroke-width="14"/>
+  <rect x="42" y="82" width="140" height="16" rx="8" fill="#0B3C5D" opacity="0.18"/>
+  <rect x="52" y="112" width="52" height="40" rx="8" fill="none" stroke="#0B3C5D" stroke-width="10"/>
+  <line x1="70" y1="112" x2="70" y2="152" stroke="#0B3C5D" stroke-width="8" opacity="0.8"/>
+  <line x1="52" y1="132" x2="104" y2="132" stroke="#0B3C5D" stroke-width="8" opacity="0.8"/>
+
+  <!-- Gear (plans/limits/settings) -->
+  <path d="M 224.00 192.00 L 212.33 200.42 L 214.63 214.63 L 200.42 212.33 L 192.00 224.00 L 183.58 212.33 L 169.37 214.63 L 171.67 200.42 L 160.00 192.00 L 171.67 183.58 L 169.37 169.37 L 183.58 171.67 L 192.00 160.00 L 200.42 171.67 L 214.63 169.37 L 212.33 183.58 Z" fill="#0B3C5D"/>
+  <circle cx="192" cy="192" r="14" fill="#FFFFFF"/>
+  <circle cx="192" cy="192" r="6" fill="#0B3C5D"/>
+
+  <!-- Subtle sparkle dot to hint SaaS automation -->
+  <circle cx="218" cy="150" r="6" fill="#0B3C5D" opacity="0.35"/>
+</svg>

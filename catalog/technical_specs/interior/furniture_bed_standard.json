@@ -1,0 +1,19 @@
+{
+  "family_type": "furniture_bed_standard",
+  "human_label": "Cama standard",
+  "discipline": "interior",
+  "category": "furniture",
+  "sinapi_code": "CUSTOM_INTERIOR_JOINERY",
+  "composition_code": "INTE-FURN-005",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9050"
+  ],
+  "rules_applicable": [
+    "ergonomic-clearance",
+    "room-template"
+  ]
+}

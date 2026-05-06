@@ -1,0 +1,34 @@
+{
+  "revision_id": "r0001",
+  "project_id": "example_small_building_rc_v1",
+  "created_at": "2026-03-17T12:15:00Z",
+  "created_by": "release_candidate",
+  "description": "Release candidate seed revision for the small building example.",
+  "parent_revision": null,
+  "discipline": "federation",
+  "timestamp": "2026-03-17T12:15:00Z",
+  "delta_payload": {
+    "source": "examples/small_building",
+    "modules": [
+      "Vesta",
+      "Netuno",
+      "Jupiter",
+      "Apolo"
+    ]
+  },
+  "budget_snapshot": null,
+  "quantities": {
+    "walls": {
+      "count": 1,
+      "area_m2": 30.0
+    },
+    "lights": {
+      "count": 2
+    },
+    "solar_panels": {
+      "count": 8
+    }
+  },
+  "sinapi_refs": [],
+  "total_cost": null
+}

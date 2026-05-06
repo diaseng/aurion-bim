@@ -1,0 +1,22 @@
+{
+  "family_type": "hydraulic_pump_recirculation",
+  "human_label": "Bomba de recirculacao base Aurion",
+  "discipline": "hydraulic",
+  "category": "pump",
+  "sinapi_code": "CUSTOM_HYD_PUMP",
+  "composition_code": "HYDR-PUMP-002",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {
+    "width": 0.458,
+    "height": 0.61,
+    "depth": 0.371
+  },
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "hydraulic-summary",
+    "equipment-sizing"
+  ]
+}

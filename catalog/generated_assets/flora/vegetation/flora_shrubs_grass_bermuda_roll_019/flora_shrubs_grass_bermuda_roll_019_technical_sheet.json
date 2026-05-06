@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "flora_shrubs_grass_bermuda_roll_019",
+  "asset_id": "flora_shrubs_grass_bermuda_roll_019",
+  "display_name": "Flora Shrubs Grass Bermuda Roll 019",
+  "technical_name": "Grama bermuda em tapete base Aurion",
+  "discipline": "flora",
+  "category": "vegetation",
+  "family_id": "grass_bermuda_roll",
+  "ifc_class": "IfcGeographicElement",
+  "sinapi_code": "CUSTOM_LANDSCAPE_ITEM",
+  "dimensions": {
+    "width": 1.008,
+    "height": 3.136,
+    "depth": 1.008
+  },
+  "dimensions_m": {
+    "width": 1.008,
+    "depth": 1.008,
+    "height": 3.136
+  },
+  "performance_fields": {
+    "thermal_hint": "uso externo",
+    "structural_class": "implantacao"
+  },
+  "rules_applicable": [
+    "landscape-grouping",
+    "terrain-anchor"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_shrubs_grass_bermuda_roll_019/flora_shrubs_grass_bermuda_roll_019_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_shrubs_grass_bermuda_roll_019/flora_shrubs_grass_bermuda_roll_019_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_shrubs_grass_bermuda_roll_019/flora_shrubs_grass_bermuda_roll_019_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_shrubs_grass_bermuda_roll_019/flora_shrubs_grass_bermuda_roll_019_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:56.158384+00:00"
+}

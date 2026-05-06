@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "vesta_roofs_roof_fibercement_light_002",
+  "asset_id": "vesta_roofs_roof_fibercement_light_002",
+  "display_name": "Vesta Roofs Roof Fibercement Light 002",
+  "technical_name": "Cobertura fibrocimento leve base Aurion",
+  "discipline": "vesta",
+  "category": "roof",
+  "family_id": "roof_fibercement_light",
+  "ifc_class": "IfcRoof",
+  "sinapi_code": "CUSTOM_ARCH_ROOF_LIGHT",
+  "dimensions": {
+    "width": 4.326,
+    "depth": 5.562,
+    "thickness": 0.185
+  },
+  "dimensions_m": {
+    "width": 4.326,
+    "depth": 5.562,
+    "height": 0.185
+  },
+  "performance_fields": {
+    "thermal_hint": "safe-mode technical profile"
+  },
+  "rules_applicable": [
+    "drainage-hint",
+    "slope-check"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 15575",
+    "NBR 9575"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_fibercement_light_002/vesta_roofs_roof_fibercement_light_002_proxy.glb",
+    "full": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_fibercement_light_002/vesta_roofs_roof_fibercement_light_002_full.glb",
+    "hero": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_fibercement_light_002/vesta_roofs_roof_fibercement_light_002_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/roof/vesta_roofs_roof_fibercement_light_002/vesta_roofs_roof_fibercement_light_002_preview.png",
+  "generation_mode": "trimesh_parametric_fallback",
+  "generated_at": "2026-03-20T13:06:06.656219+00:00"
+}

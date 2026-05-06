@@ -1,0 +1,18 @@
+{
+  "family_type": "hydraulic_valve_ball",
+  "human_label": "Registro esfera",
+  "discipline": "hydraulic",
+  "category": "valve",
+  "sinapi_code": "CUSTOM_HYD_VALVE",
+  "composition_code": "HYDR-VALV-004",
+  "unit": "un",
+  "quantity_method": "count",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 5626"
+  ],
+  "rules_applicable": [
+    "maintenance-access",
+    "network-control"
+  ]
+}

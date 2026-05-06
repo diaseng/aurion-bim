@@ -1,0 +1,19 @@
+{
+  "family_type": "pool_skimmer_concrete",
+  "human_label": "Piscina em concreto com skimmer",
+  "discipline": "naiade",
+  "category": "pool",
+  "sinapi_code": "CUSTOM_POOL_WATERPROOFING",
+  "composition_code": "NAIA-POOL-001",
+  "unit": "m2",
+  "quantity_method": "area",
+  "dimensions": {},
+  "abnt_norms_applicable": [
+    "NBR 10339",
+    "NBR 9575"
+  ],
+  "rules_applicable": [
+    "waterproofing-hook",
+    "hydraulic-integration"
+  ]
+}

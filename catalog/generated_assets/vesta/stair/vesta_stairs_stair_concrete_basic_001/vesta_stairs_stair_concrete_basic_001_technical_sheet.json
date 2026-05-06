@@ -1,0 +1,40 @@
+{
+  "catalog_item_id": "vesta_stairs_stair_concrete_basic_001",
+  "asset_id": "vesta_stairs_stair_concrete_basic_001",
+  "display_name": "Vesta Stairs Stair Concrete Basic 001",
+  "technical_name": "Escada de concreto base Aurion",
+  "discipline": "vesta",
+  "category": "stair",
+  "family_id": "stair_concrete_basic",
+  "ifc_class": "IfcStair",
+  "sinapi_code": "CUSTOM_ARCH_STAIR",
+  "dimensions": {
+    "width": 1.2,
+    "height": 3.1,
+    "depth": 3.8
+  },
+  "dimensions_m": {
+    "width": 1.2,
+    "depth": 3.8,
+    "height": 3.1
+  },
+  "performance_fields": {
+    "thermal_hint": "safe-mode technical profile"
+  },
+  "rules_applicable": [
+    "access-route",
+    "rise-run-balance"
+  ],
+  "abnt_norms_applicable": [
+    "NBR 9050",
+    "NBR 9077"
+  ],
+  "profiles": {
+    "proxy": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_001/vesta_stairs_stair_concrete_basic_001_proxy.glb",
+    "full": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_001/vesta_stairs_stair_concrete_basic_001_full.glb",
+    "hero": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_001/vesta_stairs_stair_concrete_basic_001_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/vesta/stair/vesta_stairs_stair_concrete_basic_001/vesta_stairs_stair_concrete_basic_001_preview.png",
+  "generation_mode": "blender_generated",
+  "generated_at": "2026-03-20T14:24:19.236348+00:00"
+}

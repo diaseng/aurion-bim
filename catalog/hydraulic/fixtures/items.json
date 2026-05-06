@@ -1,0 +1,4566 @@
+{
+  "generated_at": "2026-03-20T11:09:40.636714Z",
+  "count": 60,
+  "items": [
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_001",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_001",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 001",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 001 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_002",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_002",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 002",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 002 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_003",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_003",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 003",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 003 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_004",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_004",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 004",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 004 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_005",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_005",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 005",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 005 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_006",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_006",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 006",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 006 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_007",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_007",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 007",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 007 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_008",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_008",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 008",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 008 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_009",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_009",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 009",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 009 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_010",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_010",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 010",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 010 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_011",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_011",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 011",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 011 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_012",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_012",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 012",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 012 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_013",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_013",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 013",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 013 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_014",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_014",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 014",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 014 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_015",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_015",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 015",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 015 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_016",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_016",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 016",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 016 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_017",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_017",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 017",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 017 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_018",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_018",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 018",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 018 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_019",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_019",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 019",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 019 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_020",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_020",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 020",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 020 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_021",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_021",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 021",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 021 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_022",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_022",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 022",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 022 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_023",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_023",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 023",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 023 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_024",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_024",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 024",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 024 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_025",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_025",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 025",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 025 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_026",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_026",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 026",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 026 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_027",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_027",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 027",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 027 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_028",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_028",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 028",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 028 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_029",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_029",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 029",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 029 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_030",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_030",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 030",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 030 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_031",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_031",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 031",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 031 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_032",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_032",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 032",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 032 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_033",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_033",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 033",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 033 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_034",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_034",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 034",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 034 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_035",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_035",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 035",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 035 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_036",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_036",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 036",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 036 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_037",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_037",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 037",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 037 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_038",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_038",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 038",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 038 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_039",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_039",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 039",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 039 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_040",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_040",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 040",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 040 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_041",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_041",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 041",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 041 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_042",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_042",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 042",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 042 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_043",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_043",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 043",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 043 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_044",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_044",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 044",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 044 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_045",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_045",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 045",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 045 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_046",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_046",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 046",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 046 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_047",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_047",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 047",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 047 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_048",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_048",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 048",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 048 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_049",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_049",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 049",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 049 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_050",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_050",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 050",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 050 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_051",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_051",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 051",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 051 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_052",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_052",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 052",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 052 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_053",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_053",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 053",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 053 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_054",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_054",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 054",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 054 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.616,
+        "depth": 0.728,
+        "height": 0.952
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.616,
+          "depth": 0.728,
+          "height": 0.952
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_055",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_055",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 055",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 055 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.632,
+        "depth": 0.747,
+        "height": 0.977
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.632,
+          "depth": 0.747,
+          "height": 0.977
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_056",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_056",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 056",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 056 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.649,
+        "depth": 0.767,
+        "height": 1.003
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.649,
+          "depth": 0.767,
+          "height": 1.003
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_057",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_057",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 057",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 057 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.55,
+        "depth": 0.65,
+        "height": 0.85
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_1",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.55,
+          "depth": 0.65,
+          "height": 0.85
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_basin_058",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_basin_058",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Basin 058",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_basin | variant 058 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_basin",
+      "family_type": "hydraulic_fixture_basin",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.567,
+        "depth": 0.67,
+        "height": 0.875
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_basin",
+        "lod-100",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 100,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "ponto_lavatorio",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_2",
+        "label": "Hydraulic Fixture Basin",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.567,
+          "depth": 0.67,
+          "height": 0.875
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_toilet_059",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_toilet_059",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Toilet 059",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_toilet | variant 059 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_toilet",
+      "family_type": "hydraulic_fixture_toilet",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.583,
+        "depth": 0.689,
+        "height": 0.901
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_toilet",
+        "lod-200",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 200,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "vaso_sanitario",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_3",
+        "label": "Hydraulic Fixture Toilet",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.583,
+          "depth": 0.689,
+          "height": 0.901
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    },
+    {
+      "catalog_item_id": "hydraulic_fixtures_hydraulic_fixture_sink_060",
+      "asset_id": "hydraulic_fixtures_hydraulic_fixture_sink_060",
+      "display_name": "Hydraulic Fixtures Hydraulic Fixture Sink 060",
+      "description": "Hydraulic | fixtures | family hydraulic_fixture_sink | variant 060 | SAFE MODE catalog generated for Sprint 45.",
+      "discipline": "hydraulic",
+      "category": "sanitary",
+      "family_id": "hydraulic_fixture_sink",
+      "family_type": "hydraulic_fixture_sink",
+      "placeholder": true,
+      "source_hint": "tools/codex_generate_catalog.py",
+      "generated_with": "Codex catalog generator (shared fallback assets)",
+      "dimensions_m": {
+        "width": 0.6,
+        "depth": 0.709,
+        "height": 0.926
+      },
+      "profiles": {
+        "proxy": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+        "full": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+        "hero": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+      },
+      "tags": [
+        "hydraulic",
+        "fixtures",
+        "hydraulic",
+        "sanitary",
+        "hydraulic_fixture_sink",
+        "lod-300",
+        "safe-mode",
+        "catalog-generated"
+      ],
+      "lod": 300,
+      "ifc_class": "IfcSanitaryTerminal",
+      "sinapi_code": "CUSTOM_HYD_FIXTURE",
+      "cost_composition": {
+        "code": "CUSTOM_HYD_FIXTURE",
+        "unit": "un",
+        "quantity_method": "count",
+        "source": "sinapi_table",
+        "composition": [
+          {
+            "item": "pia_cozinha",
+            "coef": 1.0
+          }
+        ]
+      },
+      "material_profile": {
+        "material_id": "hydraulic_sanitary_4",
+        "label": "Hydraulic Fixture Sink",
+        "category": "hydraulic",
+        "palette": [
+          "#4DA8DA",
+          "#0F4C75",
+          "#EAF6FF"
+        ],
+        "finish": "satin"
+      },
+      "geometry_ref": {
+        "type": "sanitary",
+        "proxy_type": "sanitary",
+        "dimensions_m": {
+          "width": 0.6,
+          "depth": 0.709,
+          "height": 0.926
+        },
+        "asset_representations": {
+          "proxy_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_proxy.glb",
+          "full_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_full.glb",
+          "hero_glb": "aurion_data/bim_library/core_bim_infra_predial/vesta/sanitary/toilet_floor_basic_hero.glb"
+        },
+        "orientation": "aurion_canonical",
+        "pivot": "center_bottom",
+        "units": "meters"
+      }
+    }
+  ]
+}

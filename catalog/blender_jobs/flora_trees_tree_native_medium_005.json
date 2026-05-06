@@ -1,0 +1,16 @@
+{
+  "asset_id": "flora_trees_tree_native_medium_005",
+  "discipline": "flora",
+  "category": "vegetation",
+  "profiles": {
+    "proxy": "catalog/generated_assets/flora/vegetation/flora_trees_tree_native_medium_005/flora_trees_tree_native_medium_005_proxy.glb",
+    "full": "catalog/generated_assets/flora/vegetation/flora_trees_tree_native_medium_005/flora_trees_tree_native_medium_005_full.glb",
+    "hero": "catalog/generated_assets/flora/vegetation/flora_trees_tree_native_medium_005/flora_trees_tree_native_medium_005_hero.glb"
+  },
+  "preview_asset": "catalog/generated_assets/flora/vegetation/flora_trees_tree_native_medium_005/flora_trees_tree_native_medium_005_preview.png",
+  "technical_spec_path": "catalog/generated_assets/flora/vegetation/flora_trees_tree_native_medium_005/flora_trees_tree_native_medium_005_technical_sheet.json",
+  "generation_mode": "blender_generated",
+  "template_asset_id": null,
+  "asset_type": "tree",
+  "generated_at": "2026-03-20T16:52:34.476744+00:00"
+}

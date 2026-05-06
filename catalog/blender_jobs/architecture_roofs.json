@@ -1,0 +1,1926 @@
+{
+  "generated_at": "2026-03-20T11:09:40.680403Z",
+  "count": 60,
+  "items": [
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_001",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_002",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_003",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_004",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_005",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_006",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_007",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_008",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_009",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_010",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_011",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_012",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_013",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_014",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_015",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_016",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_017",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_018",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_019",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_020",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_021",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_022",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_023",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_024",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_025",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_026",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_027",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_028",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_029",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_030",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_031",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_032",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_033",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_034",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_035",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_036",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_037",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_038",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_039",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_040",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_041",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_042",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_043",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_044",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_045",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_046",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_047",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_048",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_049",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_050",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_051",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_052",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_053",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_054",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.704,
+        "depth": 6.048,
+        "height": 0.202
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_055",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.83,
+        "depth": 6.21,
+        "height": 0.207
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_056",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.956,
+        "depth": 6.372,
+        "height": 0.212
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_057",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.2,
+        "depth": 5.4,
+        "height": 0.18
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_1",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_fibercement_light_058",
+      "family_id": "roof_fibercement_light",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 100,
+      "dimensions_m": {
+        "width": 4.326,
+        "depth": 5.562,
+        "height": 0.185
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_2",
+        "label": "Roof Fibercement Light",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_ceramic_gable_059",
+      "family_id": "roof_ceramic_gable",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 200,
+      "dimensions_m": {
+        "width": 4.452,
+        "depth": 5.724,
+        "height": 0.191
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_3",
+        "label": "Roof Ceramic Gable",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    },
+    {
+      "catalog_item_id": "vesta_roofs_roof_metal_zip_060",
+      "family_id": "roof_metal_zip",
+      "discipline": "vesta",
+      "category": "roof",
+      "lod": 300,
+      "dimensions_m": {
+        "width": 4.578,
+        "depth": 5.886,
+        "height": 0.196
+      },
+      "material_profile": {
+        "material_id": "vesta_roof_4",
+        "label": "Roof Metal Zip",
+        "category": "vesta",
+        "palette": [
+          "#D9D2C3",
+          "#8F8573",
+          "#F4F1EB"
+        ],
+        "finish": "satin"
+      },
+      "output_profiles": [
+        "proxy_glb",
+        "full_glb",
+        "hero_glb"
+      ],
+      "safe_mode_asset_strategy": "shared_fallback_assets",
+      "orientation": "aurion_canonical",
+      "pivot": "center_bottom",
+      "units": "meters"
+    }
+  ]
+}
