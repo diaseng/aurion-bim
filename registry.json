@@ -1,0 +1,60 @@
+{
+  "engines": [
+    {
+      "name": "vesta",
+      "path": "src/engines/vesta/engine_vesta_app.py"
+    },
+    {
+      "name": "saturno",
+      "path": "src/engines/saturno/engine_saturno_app.py"
+    },
+    {
+      "name": "vulcano",
+      "path": "src/engines/vulcano/engine_vulcano_app.py"
+    },
+    {
+      "name": "netuno",
+      "path": "src/engines/netuno/engine_netuno_app.py"
+    },
+    {
+      "name": "jupiter",
+      "path": "src/engines/jupiter/engine_jupiter_app.py"
+    },
+    {
+      "name": "apolo",
+      "path": "src/engines/apolo/engine_apolo_app.py"
+    },
+    {
+      "name": "flora",
+      "path": "src/engines/flora/engine_flora_app.py"
+    },
+    {
+      "name": "naiade",
+      "path": "src/engines/naiade/engine_naiade_app.py"
+    },
+    {
+      "name": "lares",
+      "path": "src/engines/lares/engine_lares_app.py"
+    },
+    {
+      "name": "stadium",
+      "path": "src/engines/stadium/engine_stadium_app.py"
+    },
+    {
+      "name": "topos",
+      "path": "src/engines/topos/engine_topos_app.py"
+    },
+    {
+      "name": "hermes",
+      "path": "src/engines/hermes/engine_hermes_app.py"
+    },
+    {
+      "name": "mercurio",
+      "path": "src/engines/mercurio/engine_mercurio_app.py"
+    },
+    {
+      "name": "minerva",
+      "path": "src/engines/minerva/engine_minerva_app.py"
+    }
+  ]
+}
