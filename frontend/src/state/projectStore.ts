@@ -17,6 +17,7 @@ import {
   generateVestaDocumentationPackage,
   type VestaDocumentationPackage,
 } from '@/modules/shared/vestaDocumentationEngine'
+import { AURION_DEFAULT_VISIBILITY, type AurionViewType } from '@/modules/shared/viewSheetSystem'
 
 export type ProjectResourceBucket =
   | 'walls'
@@ -80,10 +81,14 @@ export interface ProjectBimSemanticItem {
 }
 
 export interface ProjectViewSystem {
+  all: ProjectItem[]
+  plans: ProjectItem[]
   floorPlans: ProjectItem[]
   sections: ProjectItem[]
   elevations: ProjectItem[]
   view3D: ProjectItem[]
+  schedules: ProjectItem[]
+  quantities: ProjectItem[]
 }
 
 export interface ProjectBimModel {
@@ -142,14 +147,23 @@ export interface ProjectStoreState extends ProjectSceneSnapshot {
 }
 
 function projectItemFromBimView(view: BimView): ProjectItem {
+  const professionalType: AurionViewType = view.viewType === 'floor_plan' ? 'plan' : view.viewType
   return {
     id: view.id,
     name: view.name,
     kind: view.kind,
     view_type: view.viewType,
+    type: professionalType,
     level_id: view.levelId ?? null,
+    levelId: view.levelId ?? null,
     section_box: Boolean(view.sectionBox),
     scale_label: view.scaleLabel,
+    scale: view.scaleLabel ?? '1:100',
+    cropRegion: null,
+    visibility: { ...AURION_DEFAULT_VISIBILITY },
+    detailLevel: 'medium',
+    style: view.viewType === '3d' ? 'derived-preview-image' : 'technical-linework',
+    sourceModelRevision: 0,
     marker: view.marker ? { ...view.marker } : null,
   }
 }
@@ -253,14 +267,72 @@ function mergeDefaultProjectViews(layouts: ProjectItem[] = []): ProjectItem[] {
   return mergeById(DEFAULT_PROJECT_LAYOUTS, layouts)
 }
 
-function buildProjectViews(layouts: ProjectItem[] = []): ProjectViewSystem {
-  const merged = mergeDefaultProjectViews(layouts).map(cloneItem)
-  const viewKind = (item: ProjectItem) => String(item.view_type ?? item.kind ?? '').toLowerCase()
+function professionalViewType(item: ProjectItem): AurionViewType {
+  const raw = String(item.type ?? item.view_type ?? item.kind ?? '').toLowerCase()
+  if (raw === 'floor_plan' || raw === 'floorplan' || raw === 'plan') return 'plan'
+  if (raw === 'section') return 'section'
+  if (raw === 'elevation') return 'elevation'
+  if (raw === '3d' || raw === 'view3d') return '3d'
+  if (raw === 'schedule') return 'schedule'
+  if (raw === 'quantity' || raw === 'quantities') return 'quantity'
+  return 'plan'
+}
+
+function stripViewGeometry(item: ProjectItem): ProjectItem {
+  const {
+    walls,
+    doors,
+    windows,
+    openings,
+    furniture,
+    terrain,
+    geometry,
+    elements,
+    bimModel,
+    ifcModel,
+    ...rest
+  } = item
+  void walls
+  void doors
+  void windows
+  void openings
+  void furniture
+  void terrain
+  void geometry
+  void elements
+  void bimModel
+  void ifcModel
+  return rest
+}
+
+function professionalProjectView(item: ProjectItem, sourceModelRevision: number): ProjectItem {
+  const view = stripViewGeometry(cloneItem(item))
+  const type = professionalViewType(view)
   return {
-    floorPlans: merged.filter((item) => viewKind(item) === 'floor_plan'),
+    ...view,
+    type,
+    levelId: view.levelId ?? view.level_id ?? null,
+    scale: view.scale ?? view.scale_label ?? '1:100',
+    cropRegion: view.cropRegion ?? view.crop_region ?? null,
+    visibility: view.visibility ?? { ...AURION_DEFAULT_VISIBILITY },
+    detailLevel: view.detailLevel ?? view.detail_level ?? 'medium',
+    style: view.style ?? (type === '3d' ? 'derived-preview-image' : type === 'schedule' || type === 'quantity' ? 'tabular' : 'technical-linework'),
+    sourceModelRevision,
+  }
+}
+
+function buildProjectViews(layouts: ProjectItem[] = [], sourceModelRevision = 0): ProjectViewSystem {
+  const merged = mergeDefaultProjectViews(layouts).map((item) => professionalProjectView(item, sourceModelRevision))
+  const viewKind = (item: ProjectItem) => professionalViewType(item)
+  return {
+    all: merged,
+    plans: merged.filter((item) => viewKind(item) === 'plan'),
+    floorPlans: merged.filter((item) => viewKind(item) === 'plan'),
     sections: merged.filter((item) => viewKind(item) === 'section'),
     elevations: merged.filter((item) => viewKind(item) === 'elevation'),
-    view3D: merged.filter((item) => viewKind(item) === '3d' || viewKind(item) === 'view3d'),
+    view3D: merged.filter((item) => viewKind(item) === '3d'),
+    schedules: merged.filter((item) => viewKind(item) === 'schedule'),
+    quantities: merged.filter((item) => viewKind(item) === 'quantity'),
   }
 }
 
@@ -654,7 +726,7 @@ function buildBimModel(
           level: terrain.level_id ?? 'site',
         })
       ),
-    views: buildProjectViews(snapshot.layouts),
+    views: buildProjectViews(snapshot.layouts, revision),
     ifcModel,
   }
 }
@@ -992,7 +1064,9 @@ let projectDocumentationCache: ProjectDocumentationCache | null = null
 let projectDocumentationTimer: ReturnType<typeof setTimeout> | null = null
 
 export function regenerateProjectDocumentation(state: ProjectStoreState = useProjectStore.getState()): VestaDocumentationPackage {
-  const documentation = generateVestaDocumentationPackage(projectSnapshotFromState(state))
+  const documentation = generateVestaDocumentationPackage(projectSnapshotFromState(state), {
+    sourceModelRevision: Number(state.revision ?? 0),
+  })
   projectDocumentationCache = {
     revision: Number(state.revision ?? 0),
     documentation,

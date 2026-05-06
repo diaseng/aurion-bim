@@ -93,6 +93,7 @@ docs/reports/*
 !docs/reports/cloud_first_pipeline_blocked.md
 !docs/reports/cloud_first_validation.md
 !docs/reports/cloud_first_sprint121_ready.md
+!docs/reports/sprint121_*.md
 !docs/reports/colab_light_validation.md
 !docs/reports/colab_llm_heavy_report.md
 !docs/reports/colab_blender_gpu_report.md

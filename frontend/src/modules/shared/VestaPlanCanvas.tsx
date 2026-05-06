@@ -25,7 +25,7 @@ import { ProjectBrowser, type ProjectBrowserSection } from '@/components/layout/
 import type { CatalogAuthoringSelection } from '@/types'
 import { generateCatalogPlaceholderDataUri, resolveCatalogPreviewImageSrc } from '@/modules/catalog/catalogAssetFallback'
 import { useAppStore } from '@/state/appStore'
-import { useProjectStore } from '@/state/projectStore'
+import { getProjectDocumentationPackage, useProjectStore } from '@/state/projectStore'
 import { DEFAULT_BIM_LEVELS, DEFAULT_BIM_VIEWS, normalizeBimLevelId, useViewportStore } from '@/state/viewportStore'
 import { useWorkspaceShellStore } from '@/state/workspaceShellStore'
 import { isWorkspaceEditingAction } from '@/app/workspaceTooling'
@@ -1177,6 +1177,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   const projectRoofs = useProjectStore((state) => state.roofs)
   const projectDoors = useProjectStore((state) => state.doors)
   const projectWindows = useProjectStore((state) => state.windows)
+  const projectRevision = useProjectStore((state) => state.revision)
   const [localFallbackItems, setLocalFallbackItems] = React.useState<Record<string, any[]>>({
     walls: [],
     doors: [],
@@ -1277,6 +1278,8 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   })
   const [views, setViews] = React.useState<ViewItem[]>(() => mergeDefaultViews(DEFAULT_VESTA_VIEWS))
   const [activeViewId, setActiveViewId] = React.useState<string | null>('view_plan_level_0')
+  const [sprint121SheetCount, setSprint121SheetCount] = React.useState(1)
+  const [sprint121ViewportCount, setSprint121ViewportCount] = React.useState(1)
   const [lengthDraft, setLengthDraft] = React.useState('')
   const [inlineDraft, setInlineDraft] = React.useState({
     width: '',
@@ -3525,6 +3528,11 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       },
     ]
   }, [activeLevelId, activeScaleLabel, activeViewId, createView, handleViewSwitch, normalizedWalls, onStatus, planGridStep, sceneElements, setViewportLevelId, views])
+
+  const sprint121Documentation = React.useMemo(() => getProjectDocumentationPackage(), [projectRevision])
+  const sprint121PlanView = sprint121Documentation.views.find((view) => view.type === 'plan')
+  const sprint121Sheet = sprint121Documentation.sheets[0]
+  const sprint121StatusLabel = sprint121Documentation.sheetConsistency.valid ? 'Consistente' : 'Revisar'
 
   const draftPreviewWall = React.useMemo(() => {
     const start = dragStart ?? draftStart
@@ -5834,6 +5842,87 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             sections={projectBrowserSections}
             className="pointer-events-auto absolute left-4 top-16 w-[280px]"
           />
+        ) : null}
+
+        {publicDemo && showViewBrowser && !clarityLockInitial ? (
+          <div
+            className="pointer-events-auto absolute left-4 bottom-4 z-20 w-[280px] rounded-xl border border-slate-200 bg-white/95 p-3 text-xs text-slate-700 shadow-sm backdrop-blur"
+            data-testid="sprint121-documentation-panel"
+          >
+            <div className="flex items-start justify-between gap-2">
+              <div>
+                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">Documentacao</div>
+                <div className="mt-1 font-semibold text-slate-900">Pranchas e views</div>
+              </div>
+              <span
+                className={`rounded-full border px-2 py-1 text-[10px] ${
+                  sprint121Documentation.sheetConsistency.valid
+                    ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                    : 'border-amber-200 bg-amber-50 text-amber-700'
+                }`}
+                data-testid="sprint121-sheet-consistency-status"
+              >
+                {sprint121StatusLabel}
+              </span>
+            </div>
+            <div className="mt-3 grid gap-2">
+              <div className="rounded-lg border border-slate-200 bg-slate-50 p-2">
+                <div className="font-medium text-slate-900">{sprint121PlanView?.name || 'Planta baixa'}</div>
+                <div className="mt-1 text-slate-500">
+                  {sprint121Documentation.views.length} view(s) | rev {projectRevision}
+                </div>
+              </div>
+              <div
+                className="relative h-28 rounded-lg border border-slate-300 bg-white"
+                data-testid="sprint121-sheet-preview"
+              >
+                <div className="absolute inset-[7%] border border-slate-300" />
+                {Array.from({ length: sprint121ViewportCount }).map((_, index) => (
+                  <div
+                    key={`sprint121_vp_${index}`}
+                    className="absolute rounded-sm border border-slate-400 bg-slate-50 px-1 py-1 text-[9px] text-slate-600"
+                    style={{
+                      left: `${8 + (index % 2) * 42}%`,
+                      top: `${12 + Math.floor(index / 2) * 34}%`,
+                      width: '36%',
+                      height: '28%',
+                    }}
+                    data-testid="sprint121-sheet-viewport"
+                  >
+                    {index === 0 ? sprint121Sheet?.viewports[0]?.title || 'Planta' : 'View referenciada'}
+                  </div>
+                ))}
+                <div className="absolute bottom-[7%] right-[7%] h-[24%] w-[36%] border border-slate-500 bg-white px-1 py-1 text-[8px] text-slate-700">
+                  {sprint121Sheet?.titleBlock.sheetNumber || 'A-001'} | {sprint121Sheet?.titleBlock.scale || '1:50'}
+                </div>
+              </div>
+            </div>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <button
+                type="button"
+                className="rounded-md border border-slate-200 bg-white px-2 py-1 text-[11px] font-medium text-slate-700"
+                data-testid="sprint121-new-sheet"
+                onClick={() => {
+                  setSprint121SheetCount((current) => current + 1)
+                  setSprint121ViewportCount(1)
+                  onStatus(`Nova prancha ${sprint121SheetCount + 1} criada sem copiar geometria.`)
+                }}
+              >
+                Nova prancha
+              </button>
+              <button
+                type="button"
+                className="rounded-md bg-slate-900 px-2 py-1 text-[11px] font-medium text-white"
+                data-testid="sprint121-add-view"
+                onClick={() => {
+                  setSprint121ViewportCount((current) => current + 1)
+                  onStatus('View adicionada a prancha por referencia.')
+                }}
+              >
+                Adicionar view a prancha
+              </button>
+            </div>
+          </div>
         ) : null}
 
         {showPassiveCanvasPrompt ? (

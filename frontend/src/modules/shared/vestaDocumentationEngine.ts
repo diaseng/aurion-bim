@@ -4,6 +4,41 @@ import {
   normalizeVestaParametricSnapshot,
   type VestaParametricSnapshot,
 } from './vestaParametricCore'
+import {
+  createDefaultSheet,
+  createProfessionalViews,
+  renderSheet2D,
+  validateSheetConsistency,
+  type AurionDocumentationView,
+  type AurionRenderedSheet,
+  type AurionSheet,
+  type AurionSheetConsistencyResult,
+} from './viewSheetSystem'
+
+export {
+  AURION_DEFAULT_TITLE_BLOCK,
+  AURION_DEFAULT_VISIBILITY,
+  AURION_PAPER_SIZES,
+  addViewToSheet,
+  createDefaultSheet,
+  createProfessionalViews,
+  paperDefinition,
+  renderSheet2D,
+  validateSheetConsistency,
+  type AurionCropRegion,
+  type AurionDetailLevel,
+  type AurionDocumentationView,
+  type AurionPaperDefinition,
+  type AurionPaperSize,
+  type AurionRenderedSheet,
+  type AurionSheet,
+  type AurionSheetConsistencyResult,
+  type AurionSheetOrientation,
+  type AurionSheetViewport,
+  type AurionTitleBlock,
+  type AurionViewType,
+  type AurionVisibilitySettings,
+} from './viewSheetSystem'
 
 type VestaItem = Record<string, any>
 
@@ -198,11 +233,16 @@ export interface VestaDocumentationPackage {
     generated_by: 'vesta_documentation_engine'
     cut_height_m: number
     default_scale: string
+    source_model_revision: number
   }
   floor_plans: VestaFloorPlanView[]
   sections: VestaSectionView[]
   elevations: VestaElevationView[]
   quantities: VestaDocumentationQuantities
+  views: AurionDocumentationView[]
+  sheets: AurionSheet[]
+  sheetConsistency: AurionSheetConsistencyResult
+  sheetRenderPreview: AurionRenderedSheet
   consistency: VestaDocumentationConsistency
 }
 
@@ -212,7 +252,13 @@ export interface GenerateVestaDocumentationOptions {
   sectionScale?: string
   elevationScale?: string
   cutHeightM?: number
+  sourceModelRevision?: number
 }
+
+type VestaDocumentationCorePackage = Pick<
+  VestaDocumentationPackage,
+  'metadata' | 'floor_plans' | 'sections' | 'elevations' | 'quantities'
+>
 
 const EPSILON = 0.001
 
@@ -696,7 +742,7 @@ function buildElevation(
   }
 }
 
-function viewPropertiesComplete(packageResult: Omit<VestaDocumentationPackage, 'consistency'>): boolean {
+function viewPropertiesComplete(packageResult: VestaDocumentationCorePackage): boolean {
   const views = [
     ...packageResult.floor_plans,
     ...packageResult.sections,
@@ -721,7 +767,7 @@ function modelOpenings(snapshot: VestaParametricSnapshot): VestaItem[] {
 
 export function validateVestaDocumentConsistency(
   snapshot: VestaParametricSnapshot,
-  documentation: Omit<VestaDocumentationPackage, 'consistency'> | VestaDocumentationPackage
+  documentation: VestaDocumentationCorePackage | VestaDocumentationPackage
 ): VestaDocumentationValidationResult {
   const normalized = normalizeVestaParametricSnapshot(snapshot)
   const levelId = documentation.floor_plans[0]?.level_id ?? levelIdFor(normalized)
@@ -823,7 +869,7 @@ export function validateVestaDocumentConsistency(
 
 function buildConsistency(
   snapshot: VestaParametricSnapshot,
-  packageResult: Omit<VestaDocumentationPackage, 'consistency'>
+  packageResult: VestaDocumentationCorePackage
 ): VestaDocumentationConsistency {
   const issues: string[] = []
   if (!packageResult.floor_plans.length) issues.push('missing floor plan')
@@ -858,6 +904,7 @@ export function generateVestaDocumentationPackage(
   options: GenerateVestaDocumentationOptions = {}
 ): VestaDocumentationPackage {
   const normalized = normalizeVestaParametricSnapshot(snapshot)
+  const sourceModelRevision = Math.max(0, Math.trunc(safeNumber(options.sourceModelRevision ?? (snapshot as VestaItem).revision, 0)))
   const levelId = levelIdFor(normalized, options.levelId)
   const planScale = options.planScale ?? '1:50'
   const sectionScale = options.sectionScale ?? '1:50'
@@ -874,11 +921,12 @@ export function generateVestaDocumentationPackage(
     door_count: doors.length,
     window_count: windows.length,
   }
-  const packageResult: Omit<VestaDocumentationPackage, 'consistency'> = {
+  const packageResult: VestaDocumentationCorePackage = {
     metadata: {
       generated_by: 'vesta_documentation_engine',
       cut_height_m: cutHeightM,
       default_scale: planScale,
+      source_model_revision: sourceModelRevision,
     },
     floor_plans: [floorPlan],
     sections: [
@@ -890,9 +938,29 @@ export function generateVestaDocumentationPackage(
     ),
     quantities,
   }
+  const views = createProfessionalViews(
+    { ...normalized, revision: sourceModelRevision },
+    packageResult,
+    { sourceModelRevision, defaultScale: planScale }
+  )
+  const sheets = [
+    createDefaultSheet(views, {
+      id: 'sheet_a3_landscape_001',
+      name: 'Prancha principal',
+      paperSize: 'A3',
+      orientation: 'landscape',
+      sourceModelRevision,
+    }),
+  ]
+  const sheetConsistency = validateSheetConsistency({ ...normalized, revision: sourceModelRevision }, views, sheets)
+  const sheetRenderPreview = renderSheet2D(sheets[0], views, packageResult)
 
   return {
     ...packageResult,
+    views,
+    sheets,
+    sheetConsistency,
+    sheetRenderPreview,
     consistency: buildConsistency(normalized, packageResult),
   }
 }

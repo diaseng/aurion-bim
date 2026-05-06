@@ -130,6 +130,18 @@ describe('vestaDocumentationEngine', () => {
       cut_engine_consistent: true,
       issues: [],
     })
+    expect(documentation.views.map((view) => view.type)).toEqual(
+      expect.arrayContaining(['plan', 'section', 'elevation', '3d', 'schedule', 'quantity'])
+    )
+    expect(documentation.sheets[0]).toMatchObject({
+      paperSize: 'A3',
+      orientation: 'landscape',
+      viewports: [expect.objectContaining({ viewId: 'view_plan_level_0' })],
+    })
+    expect(documentation.sheetConsistency.valid).toBe(true)
+    expect(documentation.sheetRenderPreview.primitives.map((primitive) => primitive.kind)).toEqual(
+      expect.arrayContaining(['paper', 'margin', 'viewport', 'view_preview', 'title_block'])
+    )
   })
 
   it('uses room areas as source of truth for built area when rooms exist', () => {

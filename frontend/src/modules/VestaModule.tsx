@@ -5,7 +5,7 @@ import { projectsAPI } from '@/api/projects'
 import { vestaAPI, type LibraryCatalogItem } from '@/api/vesta'
 import { saturnoAPI } from '@/api/saturno'
 import { useAppStore } from '@/state/appStore'
-import { useProjectStore } from '@/state/projectStore'
+import { getProjectDocumentationPackage, useProjectStore } from '@/state/projectStore'
 import { useRuntimeFeedbackStore } from '@/state/runtimeFeedbackStore'
 import { DEFAULT_BIM_LEVELS, normalizeBimLevelId } from '@/state/viewportStore'
 import type { FederationSurface, RevisionSummary } from '@/types'
@@ -16,6 +16,7 @@ import { loadSiteGeoContext, type SiteGeoContext } from './shared/geoSession'
 import { FederationVisibilityPanel } from './shared/FederationVisibilityPanel'
 import { VestaDirectModelingPanel } from './shared/VestaDirectModelingPanel'
 import { VestaPlanCanvas } from './shared/VestaPlanCanvas'
+import { VestaSheetDocumentationPanel } from './shared/VestaSheetDocumentationPanel'
 import { WorkspaceNoticeStrip } from './shared/WorkspaceNoticeStrip'
 import { isProductSurfaceTechnicalErrorMessage } from './shared/WorkspaceStatePanel'
 import { buildVestaSprintScene } from './shared/vestaGeoScene'
@@ -612,12 +613,18 @@ function summarizeDocumentationUsability(documentationResult: any, rooms: any[])
     Number(documentationResult?.elevations?.length ?? 0)
 
   return {
-    scaleLabel: String(documentationResult?.metadata?.scale || documentationResult?.abnt_features?.visible_scale || '1:100'),
+    scaleLabel: String(
+      documentationResult?.metadata?.scale ||
+        documentationResult?.metadata?.default_scale ||
+        documentationResult?.sheets?.[0]?.titleBlock?.scale ||
+        documentationResult?.abnt_features?.visible_scale ||
+        '1:100'
+    ),
     namedRooms,
     unnamedRooms,
     readableViews,
-    sheetCount: Number(documentationResult?.sheet_count ?? 0),
-    sheetName: String(documentationResult?.sheet_name || 'Prancha principal'),
+    sheetCount: Number(documentationResult?.sheets?.length ?? documentationResult?.sheet_count ?? 0),
+    sheetName: String(documentationResult?.sheets?.[0]?.name || documentationResult?.sheet_name || 'Prancha principal'),
   }
 }
 
@@ -1973,7 +1980,21 @@ export const VestaModule: React.FC = () => {
                 rooms,
                 selectedWallId: selectedWall?.id ?? null,
               }))
-        const documentationUsability = summarizeDocumentationUsability(documentationResult, rooms)
+        const derivedDocumentation = getProjectDocumentationPackage()
+        const professionalDocumentation = documentationResult
+          ? {
+              ...derivedDocumentation,
+              ...documentationResult,
+              views: documentationResult.views ?? derivedDocumentation.views,
+              sheets: documentationResult.sheets ?? derivedDocumentation.sheets,
+              sheetConsistency: documentationResult.sheetConsistency ?? derivedDocumentation.sheetConsistency,
+              sheetRenderPreview: documentationResult.sheetRenderPreview ?? derivedDocumentation.sheetRenderPreview,
+            }
+          : derivedDocumentation
+        const documentationUsability = summarizeDocumentationUsability(professionalDocumentation, rooms)
+        const centralDocumentationRevision = Number(
+          professionalDocumentation.metadata?.source_model_revision ?? useProjectStore.getState().revision ?? 0
+        )
         const documentationCue = {
           scaleLabel: documentationUsability.scaleLabel,
           roomNames: documentationUsability.namedRooms.slice(0, 5),
@@ -2003,6 +2024,32 @@ export const VestaModule: React.FC = () => {
               },
             ]
           : []
+        const professionalDocumentationViewGroups = [
+          {
+            label: 'Plantas baixas',
+            items: (professionalDocumentation.views ?? [])
+              .filter((view: any) => view.type === 'plan')
+              .map((view: any) => String(view.name || view.id)),
+          },
+          {
+            label: 'Cortes',
+            items: (professionalDocumentation.views ?? [])
+              .filter((view: any) => view.type === 'section')
+              .map((view: any) => String(view.name || view.id)),
+          },
+          {
+            label: 'Elevacoes',
+            items: (professionalDocumentation.views ?? [])
+              .filter((view: any) => view.type === 'elevation')
+              .map((view: any) => String(view.name || view.id)),
+          },
+          {
+            label: 'Tabelas',
+            items: (professionalDocumentation.views ?? [])
+              .filter((view: any) => view.type === 'schedule' || view.type === 'quantity')
+              .map((view: any) => String(view.name || view.id)),
+          },
+        ]
         const activeDocumentationScale = String(documentationUsability.scaleLabel || '1:100').trim().toLowerCase()
         const documentationScaleLadder = ['1:100', '1:50', '1:25', documentationUsability.scaleLabel || 'custom']
         const sceneCounts = summaryPayload?.counts ?? {
@@ -2501,12 +2548,12 @@ export const VestaModule: React.FC = () => {
               </div>
             ) : null}
 
-            {documentationResult ? (
+            {professionalDocumentation ? (
               <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-                <div>Plantas: {documentationResult.floor_plans?.length ?? 0}</div>
-                <div>Cortes: {documentationResult.sections?.length ?? 0} | fachadas: {documentationResult.elevations?.length ?? 0}</div>
-                <div>PDF: {documentationResult.exports?.pdf_url || 'n/a'}</div>
-                <div>JSON: {documentationResult.exports?.json_url || 'n/a'}</div>
+                <div>Plantas: {professionalDocumentation.floor_plans?.length ?? 0}</div>
+                <div>Cortes: {professionalDocumentation.sections?.length ?? 0} | fachadas: {professionalDocumentation.elevations?.length ?? 0}</div>
+                <div>PDF: {professionalDocumentation.exports?.pdf_url || 'n/a'}</div>
+                <div>JSON: {professionalDocumentation.exports?.json_url || 'n/a'}</div>
                 <div>Escala visivel: {documentationUsability.scaleLabel} | prancha: {documentationUsability.sheetName}</div>
                 <div>
                   Rooms nomeados: {documentationUsability.namedRooms.length}/{rooms.length} | sem nome: {documentationUsability.unnamedRooms}
@@ -2527,7 +2574,7 @@ export const VestaModule: React.FC = () => {
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
                     <div className="text-[11px] uppercase tracking-wide text-slate-500">Views browser</div>
                     <div className="mt-2 grid gap-2">
-                      {documentationViewGroups.map((group) => (
+                      {professionalDocumentationViewGroups.map((group) => (
                         <div key={group.label} className="rounded-md border border-slate-200 bg-white p-2 text-xs">
                           <div className="font-medium uppercase tracking-wide text-slate-500">{group.label}</div>
                           <div className="mt-2 flex flex-wrap gap-1">
@@ -2550,8 +2597,8 @@ export const VestaModule: React.FC = () => {
                     <div className="mt-2 text-xs text-slate-600">
                       <div className="font-medium text-slate-900">{documentationUsability.sheetName}</div>
                       <div className="mt-1">{documentationUsability.sheetCount} prancha(s) gerada(s)</div>
-                      <div className="mt-1">PDF {documentationResult.exports?.pdf_url || 'n/a'}</div>
-                      <div className="mt-1">JSON {documentationResult.exports?.json_url || 'n/a'}</div>
+                      <div className="mt-1">PDF {professionalDocumentation.exports?.pdf_url || 'n/a'}</div>
+                      <div className="mt-1">JSON {professionalDocumentation.exports?.json_url || 'n/a'}</div>
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
@@ -2578,6 +2625,14 @@ export const VestaModule: React.FC = () => {
                       escala ativa: {documentationUsability.scaleLabel}
                     </div>
                   </div>
+                </div>
+                <div className="mt-4">
+                  <VestaSheetDocumentationPanel
+                    documentation={professionalDocumentation}
+                    modelRevision={centralDocumentationRevision}
+                    projectName={currentProject?.name || 'Aurion BIM'}
+                    onStatus={setStatusMessage}
+                  />
                 </div>
               </div>
             ) : null}
