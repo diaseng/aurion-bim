@@ -20,13 +20,6 @@ DEFAULT_REGISTRY_PATH = ROOT / "catalog" / "assets" / "landscape_pilot_registry.
 SCRIPT_PATH = ROOT / "tools" / "blender" / "generate_bim_library_asset.py"
 
 PROFILE_NAMES = ("proxy", "full", "hero")
-BLENDER_EXECUTABLE_CANDIDATES = (
-    r"C:\aurion\blender\4.5.6\blender.exe",
-    r"C:\Program Files\Blender Foundation\Blender 4.5\blender.exe",
-    r"C:\Program Files\Blender Foundation\Blender\blender.exe",
-)
-
-
 def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
@@ -41,7 +34,6 @@ def _find_blender() -> Path | None:
         env_candidate,
         shutil.which("blender") or "",
         shutil.which("blender.exe") or "",
-        *BLENDER_EXECUTABLE_CANDIDATES,
     ]
     for candidate in candidates:
         if candidate and Path(candidate).exists():

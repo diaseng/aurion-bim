@@ -45,9 +45,6 @@ def _find_blender() -> Path | None:
         os.environ.get("BLENDER_EXE", "").strip(),
         shutil.which("blender") or "",
         shutil.which("blender.exe") or "",
-        r"C:\aurion\blender\4.5.6\blender.exe",
-        r"C:\Program Files\Blender Foundation\Blender 4.5\blender.exe",
-        r"C:\Program Files\Blender Foundation\Blender\blender.exe",
     ]
     for candidate in candidates:
         if candidate and Path(candidate).exists():

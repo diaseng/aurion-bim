@@ -146,7 +146,7 @@ def inline_logo_html(logo_path: Optional[str]) -> str:
     """
     if not logo_path:
         return "<div style='font-weight:700;font-size:18px;'>AURION BIM</div>"
-    # Em Windows, <img src="file:///C:/..."> nem sempre funciona no browser por sandbox.
+    # Em Windows, <img src="file:///..."> nem sempre funciona no browser por sandbox.
     # Então mostramos o caminho e deixamos o usuário colocar em static depois.
     return f"<div style='font-weight:700;font-size:18px;'>AURION BIM</div><div style='opacity:.7;font-size:12px;'>Logo: {logo_path}</div>"
 
@@ -1004,7 +1004,7 @@ def main():
 
     print("\nPRÓXIMOS PASSOS (CMD):")
     print("1) (Terminal A) subir Vesta:")
-    print('   set "BLENDER_EXE=C:\\aurion\\blender\\4.5.6\\blender.exe"')
+    print('   set "BLENDER_EXE=<path-to-blender.exe>"')
     print("   python -m uvicorn engines.vesta.app:app --host 127.0.0.1 --port 7011")
     print("\n2) (Terminal B) subir Orquestrador:")
     # detecta módulo app do orquestrador

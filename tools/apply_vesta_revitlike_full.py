@@ -1352,7 +1352,7 @@ def main():
     print(f"- Report JSON: {out_report_json}")
     print(f"- Report TXT : {out_report_txt}\n")
     print("Próximos passos (CMD):")
-    print(f'  1) set "BLENDER_EXE=C:\\\\aurion\\\\blender\\\\4.5.6\\\\blender.exe"')
+    print(f'  1) set "BLENDER_EXE=<path-to-blender.exe>"')
     print(f'  2) Vesta:  python -m uvicorn engines.vesta.app:app --host 127.0.0.1 --port 7011')
     print(f'  3) Orq:    python -m uvicorn apps.backend_orchestrator.app:app --host 127.0.0.1 --port 7005')
     print(f'  4) Front:  python apps\\\\frontend\\\\app.py   (http://127.0.0.1:7860)')

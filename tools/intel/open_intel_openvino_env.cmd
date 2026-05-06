@@ -11,7 +11,7 @@ for %%I in ("%ROOT%") do set "ROOT=%%~fI"
 
 echo [INFO] ROOT=%ROOT%
 
-set "SETVARS=C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
+if "%SETVARS%"=="" set "SETVARS=%ProgramFiles(x86)%\Intel\oneAPI\setvars.bat"
 if exist "%SETVARS%" (
   echo [OK] Calling oneAPI setvars...
   call "%SETVARS%" >nul 2>&1

@@ -29,6 +29,7 @@ data/
 out/
 logs/
 artifacts/
+src/engines/*/artifacts
 tmp/
 tmp_*/
 tmp_*.txt
@@ -83,5 +84,6 @@ docs/reports/*
 !docs/reports/github_remote_migration.md
 !docs/reports/github_source_of_truth_signoff.md
 !docs/reports/github_remote_first_validation.md
+!docs/reports/full_github_colab_audit.md
 docs/reports/artifacts/
 docs/reports/screenshots/

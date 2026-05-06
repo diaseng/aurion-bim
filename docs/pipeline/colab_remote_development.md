@@ -1,37 +1,36 @@
 # Colab Remote Development
 
-Colab is an auxiliary remote runtime. It clones GitHub, installs dependencies, executes repo scripts, and writes reports back under `docs/reports`.
+Colab is the temporary remote runner while GitHub Actions is blocked by billing or spending-limit constraints. GitHub remains the source of truth.
+
+Canonical guide: `docs/pipeline/colab_first_development.md`.
 
 ## Notebook Flow
 
 Use these notebooks:
 
-- `notebooks/aurion_remote_setup.ipynb`
-- `notebooks/aurion_qa_remote.ipynb`
-- `notebooks/aurion_blender_headless.ipynb`
+- `notebooks/aurion_colab_bootstrap.ipynb`
+- `notebooks/aurion_colab_validation.ipynb`
+- `notebooks/aurion_colab_hf_package.ipynb`
+- `notebooks/aurion_colab_blender_headless.ipynb`
+- `notebooks/aurion_colab_sprint121.ipynb`
 
-Each notebook starts with:
+They clone:
 
-```python
-GITHUB_REPO_URL = "https://github.com/<org>/aurion_bim.git"
+```text
+https://github.com/engcleber10-del/aurion-bim.git
 ```
 
-Replace the placeholder with the real repository URL, then run the cells.
+Tokens are requested with `getpass` and are not printed.
 
 ## Commands Used
 
 ```bash
-git clone <repo>
-cd aurion_bim
-npm install
-bash scripts/ci/build.sh
-bash scripts/ci/test.sh
-bash scripts/ci/package_hf.sh
+bash scripts/colab/setup_colab.sh
+bash scripts/colab/run_full_validation.sh
+bash scripts/colab/package_hf.sh
 ```
 
-Generated evidence goes to:
+Generated evidence goes to ignored runtime folders:
 
-- `docs/reports/`
-- `artifacts/`
-
-`artifacts/` is intentionally ignored by Git.
+- `docs/reports/` for intentionally versioned reports only
+- `artifacts/colab/`

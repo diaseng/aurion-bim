@@ -12,13 +12,6 @@ def find_blender() -> str:
     if env and Path(env).exists(): return env
     w = shutil.which("blender") or shutil.which("blender.exe")
     if w: return w
-    common = [
-        r"C:\Program Files\Blender Foundation\Blender\blender.exe",
-        r"C:\Program Files\Blender Foundation\Blender 4.0\blender.exe",
-        r"C:\Program Files\Blender Foundation\Blender 4.1\blender.exe",
-    ]
-    for p in common:
-        if Path(p).exists(): return p
     raise SystemExit("Nao encontrei blender.exe. Defina BLENDER_EXE ou instale Blender e coloque no PATH.")
 
 def main():

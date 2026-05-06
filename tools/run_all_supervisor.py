@@ -48,7 +48,7 @@ def main():
 
     # tenta inferir o prefixo do env pelo padrão que você usa
     # (Miniforge3\envs\aurion-intel)
-    userprofile = Path(os.environ.get("USERPROFILE", "C:/Users"))
+    userprofile = Path(os.environ.get("USERPROFILE") or Path.home())
     env_prefix = userprofile / "Miniforge3" / "envs" / "aurion-intel"
     if env_prefix.exists():
         r = ensure_opencl_temp(env_prefix)

@@ -23,7 +23,7 @@ Why
 - Once SceneSpec is stable, every module can adopt it (Vulcano/Netuno/Júpiter/Saturno etc.)
 
 Usage (Windows PowerShell / CMD)
-  set AURION_DATA_DIR=C:\path\to\aurion_data
+  set AURION_DATA_DIR=aurion_data
   python tools\vesta_scene_spec_v1.py
 
 Optional env:

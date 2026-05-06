@@ -30,6 +30,7 @@ import sys
 import time
 import subprocess
 import argparse
+import shutil
 from pathlib import Path
 from datetime import datetime
 
@@ -238,13 +239,11 @@ def process_job(job_id: str, blender_exec: str, runner_script: str):
 
 def main():
     # Determine default Blender path
-    blender_default = os.getenv("BLENDER_EXE")
-    if not blender_default:
-        blender_default = "C:\\Program Files\\Blender Foundation\\Blender 4.5\\blender.exe"
+    blender_default = os.getenv("BLENDER_EXE") or shutil.which("blender") or shutil.which("blender.exe") or ""
     
     parser = argparse.ArgumentParser(description="Blender Vesta Job Worker")
     parser.add_argument("--blender", default=blender_default,
-                        help="Path to Blender executable (default: BLENDER_EXE env var if set, else Windows default path)")
+                        help="Path to Blender executable (default: BLENDER_EXE env var or blender on PATH)")
     parser.add_argument("--interval", type=int, default=2,
                         help="Polling interval in seconds (default: 2)")
     parser.add_argument("--once", action="store_true",
@@ -262,7 +261,6 @@ def main():
     if not os.path.exists(blender_path):
         print(f"ERROR: Blender executable not found at: {blender_path}")
         print(f"       Set BLENDER_EXE environment variable or use --blender option")
-        print(f"       Example: set BLENDER_EXE=C:\\Program Files\\Blender Foundation\\Blender 4.5\\blender.exe")
         sys.exit(2)
     
     # Verify Blender is callable

@@ -8,8 +8,12 @@ REM ============================
 set "ROOT=%~dp0"
 cd /d "%ROOT%"
 
-REM --- Ajuste aqui se mudar o blender ---
-if "%BLENDER_EXE%"=="" set "BLENDER_EXE=C:\aurion\blender\4.5.6\blender.exe"
+REM --- Blender: use BLENDER_EXE or blender.exe on PATH ---
+if "%BLENDER_EXE%"=="" (
+  for /f "delims=" %%I in ('where blender.exe 2^>nul') do (
+    if "%BLENDER_EXE%"=="" set "BLENDER_EXE=%%I"
+  )
+)
 
 REM --- Porta/host ---
 set "ORCH_HOST=127.0.0.1"

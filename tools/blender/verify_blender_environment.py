@@ -16,12 +16,6 @@ REPORT_PATH = ROOT / "docs" / "reports" / "blender_environment_report.md"
 JSON_PATH = ROOT / "docs" / "reports" / "blender_environment_report.json"
 VERIFY_OUTPUT = ROOT / "catalog" / "generated_assets" / "_verification"
 
-BLENDER_EXECUTABLE_CANDIDATES = (
-    r"C:\aurion\blender\4.5.6\blender.exe",
-    r"C:\Program Files\Blender Foundation\Blender 4.5\blender.exe",
-    r"C:\Program Files\Blender Foundation\Blender\blender.exe",
-)
-
 PLUGIN_PATTERNS = {
     "bonsai": ("bonsai",),
     "ifcopenshell": ("ifcopenshell",),
@@ -40,7 +34,6 @@ def _find_blender() -> Path | None:
         env_candidate,
         shutil.which("blender") or "",
         shutil.which("blender.exe") or "",
-        *BLENDER_EXECUTABLE_CANDIDATES,
     ]
     for candidate in candidates:
         if candidate and Path(candidate).exists():

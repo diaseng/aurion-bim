@@ -778,7 +778,7 @@ Examples:
   python tools/sinapi_ingest.py --month 2026-01
   python tools/sinapi_ingest.py --month auto
   python tools/sinapi_ingest.py --sample
-  python tools/sinapi_ingest.py --root "C:/path/to/sinapi" --period 2026-01
+  python tools/sinapi_ingest.py --root "./sinapi" --period 2026-01
   python tools/sinapi_ingest.py --dry-run
         """
     )
