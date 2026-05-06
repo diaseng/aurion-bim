@@ -10,8 +10,9 @@ Branch: `main`
 
 - Branch: `main`
 - Working tree after remediation: clean
-- HEAD after pipeline commit: `fd5b564`
-- Latest local status: `Your branch is up to date with 'origin/main'.`
+- Pipeline commit validated by clean clone: `fd5b564`
+- The audit report was committed after validation as documentation-only.
+- Final local status after pushes: clean and up to date with `origin/main`.
 
 ## 2. Remote Status
 
@@ -28,7 +29,8 @@ Evidence:
 - `HEAD -> main`
 - `origin/main`
 - `origin/HEAD`
-- All point to `fd5b564` after push.
+- Code/pipeline validation targeted `fd5b564`.
+- The final report commit is documentation-only and does not change the build/test surface.
 
 ## 4. Arquivos Nao Versionados
 
