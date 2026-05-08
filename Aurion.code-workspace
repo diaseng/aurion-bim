@@ -1,0 +1,74 @@
+{
+  "folders": [
+    {
+      "name": "frontend",
+      "path": "frontend"
+    },
+    {
+      "name": "backend",
+      "path": "backend"
+    },
+    {
+      "name": "docs",
+      "path": "docs"
+    },
+    {
+      "name": "tests",
+      "path": "tests"
+    },
+    {
+      "name": "deploy",
+      "path": "deploy"
+    },
+    {
+      "name": "notebooks",
+      "path": "notebooks"
+    },
+    {
+      "name": "scripts",
+      "path": "scripts"
+    },
+    {
+      "name": "contexts",
+      "path": "contexts"
+    },
+    {
+      "name": "prompts",
+      "path": "prompts"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "files.eol": "\n",
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "eslint.workingDirectories": [
+      {
+        "mode": "auto"
+      }
+    ],
+    "python.defaultInterpreterPath": "/usr/bin/python3",
+    "jupyter.askForKernelRestart": false,
+    "git.autofetch": true,
+    "git.confirmSync": false,
+    "playwright.reuseBrowser": true
+  },
+  "extensions": {
+    "recommendations": [
+      "github.copilot",
+      "github.copilot-chat",
+      "eamodio.gitlens",
+      "dbaeumer.vscode-eslint",
+      "esbenp.prettier-vscode",
+      "ms-python.python",
+      "ms-toolsai.jupyter",
+      "ms-playwright.playwright",
+      "ms-azuretools.vscode-docker",
+      "yzhang.markdown-all-in-one",
+      "eriklynd.json-tools",
+      "redhat.vscode-yaml",
+      "humao.rest-client",
+      "continue.continue"
+    ]
+  }
+}

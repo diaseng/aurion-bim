@@ -99,6 +99,8 @@ docs/reports/*
 !docs/reports/colab_blender_gpu_report.md
 !docs/reports/colab_bim_validation_report.md
 !docs/reports/hf_colab_publish_report.md
+!docs/reports/persistent_workspace_setup.md
+!docs/reports/persistent_workspace_validation.md
 !docs/reports/templates/
 !docs/reports/templates/*.md
 docs/reports/artifacts/
