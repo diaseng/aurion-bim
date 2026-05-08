@@ -1,75 +1,40 @@
-# Aurion Master Roadmap
+# Aurion BIM — Master Roadmap
 
-## Phase 1 - Core BIM / Vesta
+## Phase 1 — Demo hardening
+- Vesta stability
+- Lares operational catalog
+- Naiade terrain integration
+- Saturno quantities and SINAPI differentiator
+- HF validation
 
-- Vesta workspace maturity
-- ProjectStore persistence and sync
-- Levels
-- Views
-- Sheets
-- ABNT drawing conventions
-- PDF and print preparation
-
-## Phase 2 - Technical Delivery
-
+## Phase 2 — Commercial proof
+- sheets
 - PDF export
-- persistent sheets
+- print workflows
+- persistence
 - title blocks
-- technical quantities
+- ABNT conventions
 
-## Phase 3 - Saturno
+## Phase 3 — BIM maturity
+- levels
+- views
+- families
+- parametric types
+- IFC hardening
 
-- real quantities
-- SINAPI mock to SINAPI real
-- compositions
-- cost by Type
+## Phase 4 — Brazil challenger
+- Revit/AltoQi parity by module
+- engineering modules
+- consultant pilot users
 
-## Phase 4 - BIM Families / Element Creator
-
-- Family and Type creation
-- parametric editor
-- templates
-- Aurion-owned library
-
-## Phase 5 - 3D Assets / 3D Warehouse
-
-- SketchUp and 3D Warehouse import strategy
-- conversion
-- optimization
-- proxies
-- thumbnails
-- catalog integration
-
-## Phase 6 - Minerva AI
-
-- internal assistant training plan
+## Phase 5 — AI-native platform
+- Minerva
 - RAG
-- project analysis
-- prompt generation
-- documentation generation
-- BIM family assistance
+- assisted BIM modeling
+- QA assistant
+- documentation assistant
 
-## Phase 7 - Mercurio IFC
-
-- IFC export
-- IFC import
-- IFC validation
-
-## Phase 8 - Topos / Lares / Naiade
-
-- terrain
-- interiors
-- exterior water and landscape contexts
-- full integration with Vesta
-
-## Phase 9 - Engineering
-
-- Jupiter
-- Netuno
-- Vulcano
-
-## Phase 10 - Expansion
-
-- Flora
-- Stadium
-- Apolo
+## Phase 6 — global platform
+- multilingual support
+- integrations
+- asset marketplace
