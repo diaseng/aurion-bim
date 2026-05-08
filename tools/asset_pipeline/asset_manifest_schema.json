@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aurion Asset Manifest",
+  "type": "object",
+  "required": ["assetId", "source", "license", "files", "pipeline"],
+  "properties": {
+    "assetId": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["owned", "permissive", "restricted", "unknown"]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "files": {
+      "type": "object"
+    },
+    "pipeline": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

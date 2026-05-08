@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated": null,
+  "sources": [
+    {
+      "path": "contexts/aurion_master_context.md",
+      "type": "context",
+      "sensitivity": "internal"
+    },
+    {
+      "path": "contexts/aurion_rules.json",
+      "type": "rules",
+      "sensitivity": "internal"
+    },
+    {
+      "path": "docs/roadmap",
+      "type": "roadmap",
+      "sensitivity": "internal"
+    },
+    {
+      "path": "docs/pipeline",
+      "type": "pipeline",
+      "sensitivity": "internal"
+    },
+    {
+      "path": "docs/reports",
+      "type": "reports",
+      "sensitivity": "internal"
+    },
+    {
+      "path": "prompts",
+      "type": "prompts",
+      "sensitivity": "internal"
+    }
+  ]
+}
