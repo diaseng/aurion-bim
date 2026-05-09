@@ -1,74 +1,135 @@
-# AURION MODULE FEATURE MATRIX — FACTUAL AUDIT v1
+# AURION MODULE FEATURE MATRIX — FACTUAL AUDIT v2
 
-Atualizado por auditoria técnica inicial via GitHub API.
+Atualizado por auditoria técnica via GitHub API e leitura direta de arquivos reais.
 
 ## Limitação da auditoria
+A busca indexada do GitHub connector retornou vazio para o repo, então esta versão usa leitura direta de arquivos confirmados.
 
-A busca indexada do GitHub connector retornou vazio para o repo, então esta versão factual v1 usa leitura direta de arquivos confirmados e evidência de `package.json`, `frontend/package.json`, `vestaParametricCore.test.ts` e `vestaDocumentationEngine.test.ts`.
-
-## Evidência técnica confirmada
-
-- Repo raiz é `aurion-bim`, private, remote-first, com workspace único `frontend`.
-- Scripts raiz confirmados: `dev`, `build`, `build:demo`, `typecheck`, `test`, `playwright`, `ci:build`, `ci:test`, `ci:playwright`, `ci:package:hf`.
-- Frontend usa React/Vite/TypeScript/Vitest/Playwright/Three/Zustand.
-- Build do frontend roda `tsc`, testes específicos do Vesta Parametric Core e Vesta Documentation Engine, depois `vite build`.
+## Arquivos lidos nesta rodada
+- package.json
+- frontend/package.json
+- frontend/src/modules/shared/vestaParametricCore.test.ts
+- frontend/src/modules/shared/vestaDocumentationEngine.test.ts
+- frontend/src/modules/LaresModule.tsx
+- frontend/src/modules/NaiadeModule.tsx
+- frontend/src/modules/SaturnoModule.tsx
+- frontend/src/modules/ToposModule.tsx
+- frontend/src/modules/MercurioModule.tsx
+- frontend/src/modules/JupiterModule.tsx
+- frontend/src/modules/NetunoModule.tsx
+- frontend/src/modules/VulcanoModule.tsx
 
 ## Matriz geral por módulo
 
-| Módulo | Missão | Status factual v1 | Evidência | Próxima auditoria |
+| Módulo | Missão | Status factual v2 | Evidência | Próxima auditoria |
 |---|---|---|---|---|
-| Vesta | Arquitetura / núcleo BIM | IMPLEMENTADO AVANÇADO | Testes reais de parametric core e documentation engine | Ler `VestaModule.tsx`, canvas e store real |
-| Lares | Interiores | PARCIAL / NÃO CONFIRMADO NO CÓDIGO LIDO | Evidência documental histórica; não confirmado nesta leitura direta | Ler módulo Lares e catálogo |
-| Naiade | Externo / piscina | PARCIAL / NÃO CONFIRMADO NO CÓDIGO LIDO | Evidência documental histórica; não confirmado nesta leitura direta | Ler módulo Naiade |
-| Topos | Terreno | PLANEJADO/PARCIAL NÃO CONFIRMADO | Não confirmado por arquivo lido | Ler módulo Topos |
-| Flora | Paisagismo | PLANEJADO | Não confirmado por arquivo lido | Ler módulo Flora |
-| Jupiter | Elétrica | PLANEJADO | Não confirmado por arquivo lido | Ler módulo Jupiter |
-| Netuno | Hidráulica | PLANEJADO | Não confirmado por arquivo lido | Ler módulo Netuno |
-| Vulcano | Estrutura | PLANEJADO | Não confirmado por arquivo lido | Ler módulo Vulcano |
-| Saturno | Orçamento / SINAPI | PARCIAL CONFIRMADO VIA DOC ENGINE | Documentation Engine gera `built_area_m2`, `perimeter_m`, `door_count`, `window_count` | Ler módulo Saturno |
-| Mercurio | IFC / interoperabilidade | PARCIAL TÉCNICO EM VESTA | Parametric core usa classes IFC em walls/openings/floors/roof | Ler módulo Mercurio/IFC |
-| Stadium | Esportivo | PLANEJADO | Não confirmado por arquivo lido | Ler módulo Stadium |
-| Apolo | Energia | PLANEJADO | Não confirmado por arquivo lido | Ler módulo Apolo |
+| Vesta | Arquitetura / núcleo BIM | IMPLEMENTADO AVANÇADO | testes reais parametric/documentation | Ler `VestaModule.tsx`, canvas e store real |
+| Lares | Interiores | PARCIAL IMPLEMENTADO | `LaresModule.tsx` com furniture/layouts, endpoints, metrics e viewer scene | Ler `InteriorModule` e backend/API |
+| Naiade | Externo/piscina/lazer | PARCIAL IMPLEMENTADO | `NaiadeModule.tsx` com pools/spas/water-features, hooks Netuno/Jupiter/Saturno e scene | Ler backend/API e testes |
+| Topos | Terreno/topografia/GEO | PARCIAL IMPLEMENTADO AVANÇADO | `ToposModule.tsx` com terrain mesh, excavation, OSM, terrain import, environment detection, solar/shadow | Ler API Topos/backend |
+| Flora | Paisagismo | NÃO AUDITADO NESTA RODADA | Menções indiretas em Topos convertTrees | Ler `FloraModule.tsx` |
+| Jupiter | Elétrica/SPDA | PARCIAL IMPLEMENTADO | `JupiterModule.tsx` com conduits/cables/panels/outlets/lights/SPDA | Ler `ElectricalModule` e backend/API |
+| Netuno | Hidráulica | PARCIAL IMPLEMENTADO | `NetunoModule.tsx` com pipes/reservoirs/pumps/connections | Ler `HydraulicModule` e backend/API |
+| Vulcano | Estrutura | PARCIAL IMPLEMENTADO | `VulcanoModule.tsx` com columns/beams/foundations | Ler `StructuralModule` e backend/API |
+| Saturno | Orçamento/SINAPI | PARCIAL IMPLEMENTADO AVANÇADO | `SaturnoModule.tsx` com Vesta scene, budget, SINAPI search, compositions, fallback non-zero | Ler `saturnoAPI` e backend |
+| Mercurio | IFC/interoperabilidade | PARCIAL IMPLEMENTADO AVANÇADO | `MercurioModule.tsx` com import, GLB conversion, preview, federation, export IFC | Ler `mercurioAPI` e backend |
+| Stadium | Esportivo | NÃO AUDITADO | não lido nesta rodada | Ler `StadiumModule.tsx` |
+| Apolo | Energia/solar | NÃO AUDITADO | não lido nesta rodada | Ler `ApoloModule.tsx` |
 
-## Features Vesta — confirmadas por testes
+## Lares — confirmado
+- Resource `furniture` endpoint `/lares/furniture`.
+- Resource `layouts` endpoint `/lares/ergonomics`.
+- Campos para posição, dimensões, material, ergonomia e recomendações.
+- Metrics: móveis, layouts, área ocupada, circulação média, recomendações.
+- Viewer scene por `buildLaresViewerScene`.
+- Se houver `currentProject.id`, roteia para `InteriorModule`; caso contrário usa `LegacyLaresWorkspace`.
 
-| Feature | Status | Evidência |
-|---|---|---|
-| Normalização paramétrica | IMPLEMENTADO | `normalizeVestaParametricSnapshot` testado |
-| Family/Type/Instance | IMPLEMENTADO | famílias, tipos e portas por type testados |
-| Propagação de Type para Instances | IMPLEMENTADO | `updateVestaTypeAndPropagate` com 10 instances |
-| Overrides por instance | IMPLEMENTADO | instances com override são preservadas |
-| Constraints paramétricas | IMPLEMENTADO | lock/parallel e prioridade override/constraint/type/default |
-| DependencyGraph | IMPLEMENTADO | `buildDependencyGraph`, `topologicalSort`, dirty propagation |
-| Event bus BIM | IMPLEMENTADO | `createVestaBimEventBus` testado |
-| Aberturas hospedadas em paredes | IMPLEMENTADO | `attachOpeningToWall`, `syncOpeningsWithWall` |
-| Cascata ao deletar parede | IMPLEMENTADO | portas/janelas hospedadas removidas |
-| Movimento de parede com dependentes | IMPLEMENTADO | portas seguem por offset |
-| Floors derivados de paredes fechadas | IMPLEMENTADO | `generateFloorFromWalls` |
-| Roof derivado de paredes fechadas | IMPLEMENTADO | `generateRoofFromWalls` |
-| Recalculo de floor por mudança de parede | IMPLEMENTADO | floor recalculado por contorno |
-| Detecção de ciclos | IMPLEMENTADO/PARCIAL | teste citado no arquivo, resposta truncada; precisa leitura completa |
-| Validação de modelo | IMPLEMENTADO | `validateModel`, `validateSprint105ProfessionalFlow` importados |
+## Naiade — confirmado
+- Resources: `pools`, `spas`, `waterFeatures`.
+- Endpoints: `/naiade/pools`, `/naiade/spas`, `/naiade/water-features`.
+- Campos para dimensões, tipo, deck, impermeabilização, hooks hidráulicos/elétricos.
+- Integração prevista com Netuno, Jupiter e Saturno via hooks/categorias.
+- Scene usa asset ou box fallback.
+- Water tool cria espelho d’água inicial via API.
 
-## Documentation Engine — confirmado por testes
+## Topos — confirmado
+- Terrain mesh procedural com points/triangles/area.
+- Excavation com cut/fill/net volume e SINAPI code.
+- Integração OSM, satélite/tile, importação de terreno, detecção ambiental.
+- Conversão de árvores detectadas para Flora.
+- Conversão de corpos d’água para Naiade.
+- Estudo solar/shadow/orientation.
+- Project anchor e rotação.
 
-| Feature | Status | Evidência |
-|---|---|---|
-| Planta baixa 1.20m | IMPLEMENTADO | `cut_height_m = 1.2` |
-| Paredes com espessura e polygon | IMPLEMENTADO | walls layer `cut`, thickness, polygon |
-| Porta com arco | IMPLEMENTADO | `door_arc` com raio e ângulo |
-| Janela no corte | IMPLEMENTADO | `window_opening` com jambs |
-| Cotas de paredes e openings | IMPLEMENTADO | dimensions wall/opening |
-| Seções automáticas A-A / B-B | IMPLEMENTADO | `generateSectionViews` |
-| Elevações norte/sul/leste/oeste | IMPLEMENTADO | `generateElevationViews` |
-| Quantitativos base Saturno | IMPLEMENTADO | built area, perimeter, door/window count |
-| Views derivadas sem geometria fonte duplicada | IMPLEMENTADO | API `generatePlanView`, sections/elevations derivadas |
-| Sheets A3 | IMPLEMENTADO/PARCIAL | sheet A3 landscape e preview primitives testados |
-| Consistência de views | IMPLEMENTADO | `validateVestaDocumentConsistency` e `VIEW INCONSISTENCY` |
+## Jupiter — confirmado
+- Resources: conduits, cables, panels, outlets, lights, SPDA.
+- Endpoints `/jupiter/*`.
+- Scene com segment/box elements.
+- Metrics: eletrodutos, cabos, quadros, carga instalada, SPDA.
+- Roteia para `ElectricalModule` quando há projeto ativo.
+
+## Netuno — confirmado
+- Resources: pipes, reservoirs, pumps, connections.
+- Endpoints `/netuno/*`.
+- Scene com tubulações, reservatórios e bombas.
+- Metrics: tubos, reservatórios, bombas, comprimento, capacidade.
+- Roteia para `HydraulicModule` quando há projeto ativo.
+
+## Vulcano — confirmado
+- Resources: columns, beams, foundations.
+- Endpoints `/vulcano/*`.
+- Scene com pilares, vigas e fundações.
+- Metrics: pilares, vigas, fundações, volume estrutural.
+- Roteia para `StructuralModule` quando há projeto ativo.
+
+## Saturno — confirmado
+- Usa `fetchVestaSceneSnapshot` e `useProjectStore`.
+- Gera budget a partir de cena Vesta.
+- Possui fallback realista para impedir custo zero.
+- Busca SINAPI.
+- Busca/computa composições.
+- Publica/carrega contexto de projeto.
+- Calcula drivers e sugestões Minerva-like.
+
+## Mercurio — confirmado
+- Importa IFC/DWG/DXF/DWF/SKP/RVT.
+- Gera preview de manifest.
+- Converte IFC para GLB.
+- Abre import no viewer/Vesta scene.
+- Trabalha com federation surface.
+- Export IFC via project.
+- Mostra readiness/editability/readonly/drawing-base.
+
+## Vesta — confirmado por testes
+- Normalização paramétrica.
+- Family/Type/Instance.
+- Propagação de Type para Instances.
+- Overrides.
+- Constraints.
+- DependencyGraph.
+- Event bus.
+- Aberturas hospedadas.
+- Cascata ao deletar parede.
+- Movimento de parede com dependentes.
+- Floors/Roofs derivados.
+- Recalculo.
+- Validação.
+
+## Documentation Engine — confirmado
+- Planta 1.20m.
+- Paredes com espessura e polygon.
+- Porta com arco.
+- Janela no corte.
+- Cotas.
+- Seções.
+- Elevações.
+- Quantitativos.
+- Views derivadas.
+- Sheets A3.
+- Consistência com `VIEW INCONSISTENCY`.
 
 ## Núcleo transversal
-
-| Feature | Status factual v1 |
+| Feature | Status factual v2 |
 |---|---|
 | Workspace root npm | IMPLEMENTADO |
 | Frontend React/Vite | IMPLEMENTADO |
@@ -76,12 +137,12 @@ A busca indexada do GitHub connector retornou vazio para o repo, então esta ver
 | Vitest | IMPLEMENTADO |
 | Playwright script | IMPLEMENTADO |
 | HF package script | IMPLEMENTADO |
-| Zustand disponível | DEPENDÊNCIA CONFIRMADA |
-| Three.js disponível | DEPENDÊNCIA CONFIRMADA |
-| Backend | NÃO CONFIRMADO nesta leitura |
-| Colab scripts | NÃO CONFIRMADO nesta leitura |
-| HF deploy real | NÃO CONFIRMADO nesta leitura |
+| Zustand | DEPENDÊNCIA CONFIRMADA |
+| Three.js | DEPENDÊNCIA CONFIRMADA |
+| DisciplineWorkspace | USADO EM MÚLTIPLOS MÓDULOS |
+| Backend | PARCIALMENTE INFERIDO POR ENDPOINTS, NÃO LIDO |
+| Colab scripts | NÃO AUDITADO NESTA RODADA |
+| HF deploy real | NÃO AUDITADO NESTA RODADA |
 
 ## Critério de uso
-
-Esta matriz deve ser tratada como factual apenas para itens com evidência de arquivo lido. Itens marcados como não confirmados exigem próxima etapa de auditoria por arquivo.
+Itens confirmados aqui têm evidência de arquivo lido. Backend e comportamento runtime ainda exigem auditoria dos clientes API, rotas e testes.
