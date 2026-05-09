@@ -1,24 +1,77 @@
-# AURION REPO FULL AUDIT REPORT
+# AURION REPO FULL AUDIT REPORT — FACTUAL v1
 
-## Status
-Auditoria inicial consolidada.
+## Método
+Auditoria técnica via GitHub API com leitura direta de arquivos confirmados.
 
-## Achados estratégicos
-- Pipeline cloud-first consolidado.
-- GitHub como source of truth documentado.
-- HF como build derivado documentado.
-- Módulos canônicos definidos.
-- UX canon definida.
-- Necessidade de auditoria técnica linha a linha ainda recomendada para separar com precisão implementado vs planejado em cada módulo.
+## Limitação
+A busca indexada do connector GitHub não retornou resultados úteis para code search do repo, então a auditoria factual v1 foi feita por leitura direta.
 
-## Riscos
-1. Drift entre docs antigos e estado real do código.
-2. Claims aspiracionais sem validação recente.
-3. Módulos documentados antes de implementação completa.
-4. Dependência excessiva de prompts históricos.
+## Arquivos auditados
+- package.json
+- frontend/package.json
+- frontend/src/modules/shared/vestaParametricCore.test.ts
+- frontend/src/modules/shared/vestaDocumentationEngine.test.ts
+- documentos canônicos criados
 
-## Ações recomendadas
-- auditar frontend módulo por módulo;
-- auditar backend/engines;
-- mapear testes cobrindo features reais;
-- consolidar matriz automática de implementação.
+## Achados confirmados
+
+### Infra
+CONFIRMADO:
+- monorepo root `aurion-bim`
+- workspace principal `frontend`
+- React/Vite/TypeScript
+- Vitest
+- Playwright
+- build demo
+- HF package script
+
+### Vesta Core BIM
+FORTEMENTE CONFIRMADO:
+- family/type/instance
+- dependency graph
+- propagation engine
+- hosted openings
+- walls with relations
+- floor generation
+- roof generation
+- constraints
+- type batching/debounce
+- model validation
+- IFC semantics
+
+### Documentation Engine
+CONFIRMADO:
+- planta corte 1.20m
+- seções
+- elevações
+- cotas
+- quantitativos
+- sheet preview
+- validation with VIEW INCONSISTENCY
+
+### Saturno
+PARCIALMENTE CONFIRMADO:
+- quantities derivadas
+- SINAPI real não confirmado
+
+### Mercurio
+PARCIALMENTE CONFIRMADO:
+- IFC semantics no core
+- import/export não confirmado
+
+## Não confirmados ainda
+- Lares
+- Naiade
+- Topos
+- Flora
+- Jupiter
+- Netuno
+- Vulcano
+- Stadium
+- Apolo
+- backend
+- deploy HF runtime
+- Colab runtime scripts
+
+## Conclusão
+Aurion possui evidência técnica forte de núcleo BIM real no Vesta. A auditoria factual deve continuar módulo por módulo.
