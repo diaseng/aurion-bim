@@ -1,4 +1,4 @@
-# AURION REPO FULL AUDIT REPORT — FACTUAL v5
+# AURION REPO FULL AUDIT REPORT — FACTUAL v6
 
 ## Método
 Auditoria técnica via GitHub API com leitura direta de arquivos confirmados.
@@ -18,6 +18,13 @@ A busca indexada do connector GitHub não retornou resultados úteis para code s
 - scripts/ci/package_hf.sh
 - scripts/deploy/publish_hf.sh
 - scripts/colab/bootstrap_workspace.sh
+
+### Backend/camada runtime
+- backend/main.py — não encontrado por caminho esperado
+- backend/app/main.py — não encontrado por caminho esperado
+- apps/api/main.py — não encontrado por caminho esperado
+- frontend/src/api/demoBackend.ts
+- frontend/src/api/base.ts
 
 ### Core BIM
 - frontend/src/modules/shared/vestaParametricCore.test.ts
@@ -78,6 +85,29 @@ CONFIRMADO:
 - restrições de endpoint em demo.
 - sessão pública via header `X-Aurion-Demo-Session`.
 - sanitização de erros para superfície de produto.
+- fallback local runtime em `localhost/127.0.0.1:8000` fora do modo demo.
+
+### Browser demo backend
+CONFIRMADO:
+- `frontend/src/api/demoBackend.ts` implementa backend mockado no navegador.
+- Estado por sessão via `stateBySession`.
+- Catálogo demo reduzido com Vesta, Lares e Naiade.
+- Usa Vesta Parametric Core real no browser.
+- Implementa rotas de saúde/licenciamento/catálogo.
+- Implementa várias rotas Vesta: scene summary, views, solver, grips, transform, split e CRUD de entidades.
+- Implementa budget demo com quantidades reais e preços mockados.
+
+CLASSIFICAÇÃO:
+- Demo pública é uma aplicação frontend com browser-backend robusto.
+- Isso permite fluxo de demonstração sem servidor.
+- Não substitui backend servidor real para produção.
+
+### Backend servidor
+NÃO CONFIRMADO:
+- `backend/main.py` não localizado.
+- `backend/app/main.py` não localizado.
+- `apps/api/main.py` não localizado.
+- Pode existir em outro caminho não localizado pela ausência de listagem/índice, mas não há evidência factual nesta auditoria.
 
 ### Vesta Core BIM
 FORTEMENTE CONFIRMADO:
@@ -132,19 +162,19 @@ CONFIRMADO:
 
 ## Não confirmado ainda
 Ainda precisa de auditoria direta:
-- backend real / rotas implementadas.
+- backend servidor real / rotas implementadas em outro caminho.
 - arquivos API para Lares/Naiade/Jupiter/Netuno/Vulcano/Flora/Stadium, se existirem separados.
 - E2E specs concretas.
 - deploy HF repository contents.
 - notebooks Colab.
 - execução real no runtime.
 
-## Diagnóstico
-Aurion tem superfície frontend ampla, contratos API formais, core BIM Vesta real, scripts HF, scripts Colab e workflows CI/HF. O risco atual não é ausência de produto, mas confirmar execução end-to-end do backend, existência dos specs E2E e deploy real publicado.
+## Diagnóstico atualizado
+Aurion tem produto frontend amplo, contratos API formais, core BIM Vesta real, demo browser-backend robusta, scripts HF, scripts Colab e workflows CI/HF. A demo pública pode rodar sem backend servidor. Para produção completa, o maior gap factual é localizar/confirmar backend servidor real e specs E2E concretas.
 
 ## Próxima auditoria recomendada
-1. Localizar backend por caminhos prováveis.
-2. Localizar specs E2E por nomes reais ou índice.
+1. Localizar backend por índice/listagem local no Colab.
+2. Localizar specs E2E por listagem real.
 3. Ler deploy/hf_demo ou deploy/hf_space_publish.
 4. Ler notebooks.
-5. Rodar validações no Colab/runtime quando disponível.
+5. Rodar `npm run build`, `npm test`, `npx playwright test` no runtime.
