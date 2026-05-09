@@ -1,10 +1,52 @@
 {
+  "canonical_status": "RULES_SCOPE_SYNCED_SPRINT_123",
   "source_of_truth": "github",
   "runtime": "colab",
+  "ide": "vscode_web",
   "demo": "huggingface_build_from_real_product",
   "no_parallel_demo": true,
+  "no_parallel_colab_codebase": true,
   "edit_mode": "2d",
   "view_mode_3d": "visualization_only",
+  "documentation_mode": "derived_from_central_model",
+  "central_model": "ProjectStore_BimModel",
+  "family_type_instance": true,
   "primary_module": "Vesta",
-  "next_sprint": "121_view_sheet_system"
+  "ai_layers": {
+    "chatgpt": "strategy_audit",
+    "codex": "implementation",
+    "minerva": "product_assistant",
+    "local_ai": "support_token_optimization"
+  },
+  "hf_rules": {
+    "update_every_relevant_sprint": true,
+    "user_test_flow_target": true,
+    "feedback_metrics_target": true
+  },
+  "auxiliary_spaces": {
+    "freelancer_ai_allowed": true,
+    "must_not_fork_private_core": true
+  },
+  "minerva": {
+    "municipal_docs": true,
+    "abnt_support": true,
+    "housing_information_support": true,
+    "sketch_interpretation_target": true,
+    "not_final_authority": true
+  },
+  "pipeline": {
+    "codex_requires_local_ai_block": true,
+    "relative_paths_only": true,
+    "no_c_users_dependency": true
+  },
+  "current_sprint": "123_documentation_lock",
+  "next_roadmap": [
+    "124_hf_user_testing",
+    "125_minerva_architecture",
+    "126_render_ai",
+    "127_benchmark_deep_research",
+    "128_module_expansion",
+    "129_maps_flora_topos_apolo",
+    "130_interoperability"
+  ]
 }
