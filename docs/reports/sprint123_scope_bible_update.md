@@ -2,7 +2,7 @@
 
 ## Classification
 
-`CANONICAL_SCOPE_LOCK_COMPLETE_PARTIAL`
+`DOCUMENTATION_LOCK_COMPLETE`
 
 ## Objective
 
@@ -20,6 +20,15 @@ Freeze the expanded canonical scope of Aurion BIM after strategic product consol
 ### Integrations
 - docs/integrations/3d_warehouse_strategy.md
 
+### Context / orchestration
+- contexts/aurion_master_context.md
+- contexts/aurion_context_for_llm.md
+- contexts/aurion_rules.json
+
+### Roadmaps / pipeline
+- docs/roadmap/aurion_master_roadmap.md
+- docs/pipeline/aurion_pipeline_roadmap.md
+
 ## Canonical decisions locked
 
 ### Product architecture
@@ -33,11 +42,13 @@ no parallel demo
 ### Platform strategy
 
 ```text
-GitHub = memory/source of truth
+GitHub = source of truth
 Colab = execution runtime
 VSCode Web = official IDE
+Cloudflare Tunnel = official access
 Codex = implementation agent
 ChatGPT = strategy/audit
+Minerva = product assistant
 local/heavy AI = support layer
 ```
 
@@ -73,25 +84,29 @@ local/heavy AI = support layer
 - Minerva Habitação
 - municipal/normative assistance
 - sketch interpretation
-- freelancer AI auxiliary space
+- Freelancer AI auxiliary Space
 - maps layer
 - asset ingestion strategy
+- Render AI
+- user-test-driven HF demo evolution
 
-## Remaining canonical lock items
+## Sprint sequence locked
 
-Still recommended:
+- 123 Documentation Lock
+- 124 HF User Testing
+- 125 Minerva Architecture
+- 126 Render AI
+- 127 Deep Benchmark
+- 128 Module Expansion
+- 129 Maps / Flora / Topos / Apolo
+- 130 Interoperability
 
-- contexts/aurion_master_context.md refresh
-- contexts/aurion_context_for_llm.md refresh
-- contexts/aurion_rules.json refresh
-- roadmap synchronization audit
-
-## Status
+## Final status
 
 Current state:
 
 ```text
-CANONICAL_SCOPE_LOCK_IN_PROGRESS
+DOCUMENTATION_LOCK_COMPLETE
 ```
 
-Core architecture is now materially frozen.
+Aurion canonical architecture, scope, pipeline and strategic roadmap are now materially frozen for execution.
