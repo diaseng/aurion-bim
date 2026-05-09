@@ -1,4 +1,4 @@
-# AURION REPO FULL AUDIT REPORT — FACTUAL v6
+# AURION REPO FULL AUDIT REPORT — FACTUAL v7
 
 ## Método
 Auditoria técnica via GitHub API com leitura direta de arquivos confirmados.
@@ -18,6 +18,12 @@ A busca indexada do connector GitHub não retornou resultados úteis para code s
 - scripts/ci/package_hf.sh
 - scripts/deploy/publish_hf.sh
 - scripts/colab/bootstrap_workspace.sh
+- notebooks/aurion_oneclick_workspace.ipynb
+
+### Deploy HF demo
+- deploy/hf_demo/README.md
+- deploy/hf_demo/Dockerfile
+- deploy/hf_demo/app.py
 
 ### Backend/camada runtime
 - backend/main.py — não encontrado por caminho esperado
@@ -98,11 +104,24 @@ CONFIRMADO:
 - Implementa budget demo com quantidades reais e preços mockados.
 
 CLASSIFICAÇÃO:
-- Demo pública é uma aplicação frontend com browser-backend robusto.
-- Isso permite fluxo de demonstração sem servidor.
+- Demo pública pode funcionar como aplicação frontend com browser-backend robusto.
+- Isso permite fluxo de demonstração sem backend de produção.
 - Não substitui backend servidor real para produção.
 
-### Backend servidor
+### HF demo server
+CONFIRMADO:
+- `deploy/hf_demo` é um Hugging Face Space Docker.
+- `Dockerfile` usa `python:3.11-slim`, instala `requirements.txt`, expõe porta 7860 e roda `uvicorn app:app`.
+- `app.py` usa FastAPI, CORS, static files, runtime config e estado por sessão.
+- Implementa endpoints demo para health, reset, catalog, licensing, Vesta walls, Lares furniture, Naiade pools/spas/water-features, Topos terrain/excavation e feedback.
+- README declara explicitamente que é uma demo pública reduzida, sem engines privadas, APIs de produção, credenciais ou fonte completa.
+
+CLASSIFICAÇÃO:
+- Existe backend servidor FastAPI para a demo HF.
+- Ele é deliberadamente reduzido e público.
+- Ainda não é backend de produção do Aurion completo.
+
+### Backend servidor de produção
 NÃO CONFIRMADO:
 - `backend/main.py` não localizado.
 - `backend/app/main.py` não localizado.
@@ -159,22 +178,20 @@ CONFIRMADO:
 - inicia code-server.
 - imprime links Colab.
 - salva/restaura estado.
+- notebook `aurion_oneclick_workspace.ipynb` monta Drive, configura `AURION_CLOUD_ROOT` e chama `scripts/colab/bootstrap_workspace.sh` local ou baixado do GitHub.
 
 ## Não confirmado ainda
 Ainda precisa de auditoria direta:
-- backend servidor real / rotas implementadas em outro caminho.
+- backend servidor real de produção / rotas completas.
 - arquivos API para Lares/Naiade/Jupiter/Netuno/Vulcano/Flora/Stadium, se existirem separados.
 - E2E specs concretas.
-- deploy HF repository contents.
-- notebooks Colab.
 - execução real no runtime.
 
 ## Diagnóstico atualizado
-Aurion tem produto frontend amplo, contratos API formais, core BIM Vesta real, demo browser-backend robusta, scripts HF, scripts Colab e workflows CI/HF. A demo pública pode rodar sem backend servidor. Para produção completa, o maior gap factual é localizar/confirmar backend servidor real e specs E2E concretas.
+Aurion tem produto frontend amplo, contratos API formais, core BIM Vesta real, demo browser-backend robusta, backend FastAPI reduzido para HF demo, scripts HF, scripts Colab, notebook one-click e workflows CI/HF. A demo pública pode rodar sem backend de produção. Para produção completa, o maior gap factual é localizar/confirmar backend servidor real e specs E2E concretas.
 
 ## Próxima auditoria recomendada
-1. Localizar backend por índice/listagem local no Colab.
-2. Localizar specs E2E por listagem real.
-3. Ler deploy/hf_demo ou deploy/hf_space_publish.
-4. Ler notebooks.
-5. Rodar `npm run build`, `npm test`, `npx playwright test` no runtime.
+1. Rodar auditoria local no Colab com `find . -maxdepth 4` para localizar backend/specs.
+2. Rodar `npm run build`, `npm test`, `npx playwright test`.
+3. Validar Space HF publicado.
+4. Criar uma issue/roadmap para backend produção, se não existir.
