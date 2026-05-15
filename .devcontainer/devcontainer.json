@@ -1,0 +1,50 @@
+{
+  "name": "Aurion BIM — Mobile Codespaces Stack",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "editor.wordWrap": "on",
+        "workbench.editor.enablePreview": false,
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 3000
+      },
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-python.python",
+        "ms-playwright.playwright",
+        "github.vscode-github-actions",
+        "github.copilot",
+        "github.copilot-chat"
+      ]
+    }
+  },
+  "forwardPorts": [5173, 5180, 7860, 8000],
+  "portsAttributes": {
+    "5173": {
+      "label": "Vite / Frontend",
+      "onAutoForward": "notify"
+    },
+    "5180": {
+      "label": "Aurion Frontend",
+      "onAutoForward": "notify"
+    },
+    "7860": {
+      "label": "HF Demo / FastAPI",
+      "onAutoForward": "notify"
+    },
+    "8000": {
+      "label": "Backend API",
+      "onAutoForward": "notify"
+    }
+  },
+  "remoteUser": "node"
+}
