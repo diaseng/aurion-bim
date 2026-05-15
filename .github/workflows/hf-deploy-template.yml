@@ -1,0 +1,16 @@
+name: Hugging Face Deploy Template
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hf-deploy-template:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Explain required secrets
+        run: |
+          echo "Configure HF_TOKEN and HF_SPACE_REPO before enabling real deploy."
+          echo "This template intentionally does not deploy without secrets."
+      - name: Build demo if script exists
+        run: npm run build:demo --if-present
