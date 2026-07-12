@@ -5,14 +5,16 @@ Implements the ProjectStore: persistence for the central BIM model
 Saturno quantities/budget endpoints.
 """
 
-from fastapi import FastAPI, APIRouter, HTTPException
+from fastapi import FastAPI, APIRouter, HTTPException, Request
+from fastapi.responses import JSONResponse
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
+import re
 from pathlib import Path
-from pydantic import BaseModel, Field, ConfigDict
+from pydantic import BaseModel, Field, ConfigDict, conlist
 from typing import List, Optional, Dict, Any
 import uuid
 from datetime import datetime, timezone
@@ -44,16 +46,21 @@ class ProjectCreate(BaseModel):
     description: str = ""
 
 
+# SEC-002 mitigation: cap arrays to prevent DoS via unbounded payloads.
+MAX_ELEMENTS = 5000
+MAX_LEVELS = 50
+
+
 class ProjectData(BaseModel):
     """Full BIM document — Family/Type/Instance model."""
-    walls: List[Dict[str, Any]] = []
-    doors: List[Dict[str, Any]] = []
-    windows: List[Dict[str, Any]] = []
-    furniture: List[Dict[str, Any]] = []
-    pools: List[Dict[str, Any]] = []
-    decks: List[Dict[str, Any]] = []
-    outdoor: List[Dict[str, Any]] = []
-    levels: List[Dict[str, Any]] = [{"id": "level-0", "name": "Térreo", "elevation": 0}]
+    walls:     conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    doors:     conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    windows:   conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    furniture: conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    pools:     conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    decks:     conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    outdoor:   conlist(Dict[str, Any], max_length=MAX_ELEMENTS) = []  # type: ignore
+    levels:    conlist(Dict[str, Any], max_length=MAX_LEVELS) = [{"id": "level-0", "name": "Térreo", "elevation": 0}]  # type: ignore
     settings: Dict[str, Any] = {"unit": "m", "gridSize": 50, "snapEnabled": True}
 
 
@@ -113,6 +120,7 @@ async def list_projects():
 
 @api_router.get("/projects/{project_id}", response_model=Project)
 async def get_project(project_id: str):
+    _validate_id(project_id)
     doc = await db.projects.find_one({"id": project_id}, {"_id": 0})
     if not doc:
         raise HTTPException(status_code=404, detail="Projeto não encontrado")
@@ -121,6 +129,7 @@ async def get_project(project_id: str):
 
 @api_router.put("/projects/{project_id}", response_model=Project)
 async def save_project(project_id: str, payload: ProjectSavePayload):
+    _validate_id(project_id)
     existing = await db.projects.find_one({"id": project_id}, {"_id": 0})
     if not existing:
         raise HTTPException(status_code=404, detail="Projeto não encontrado")
@@ -141,6 +150,7 @@ async def save_project(project_id: str, payload: ProjectSavePayload):
 
 @api_router.delete("/projects/{project_id}")
 async def delete_project(project_id: str):
+    _validate_id(project_id)
     res = await db.projects.delete_one({"id": project_id})
     if res.deleted_count == 0:
         raise HTTPException(status_code=404, detail="Projeto não encontrado")
@@ -207,24 +217,54 @@ PRICES = {
 }
 
 
+def _pt(p: Any) -> Optional[Dict[str, float]]:
+    """Safely coerce {x,y} point. Returns None on any malformation (HARD-02 mitigation)."""
+    if not isinstance(p, dict):
+        return None
+    try:
+        return {"x": float(p["x"]), "y": float(p["y"])}
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
 def _distance(a: Dict[str, Any], b: Dict[str, Any]) -> float:
     return ((a["x"] - b["x"]) ** 2 + (a["y"] - b["y"]) ** 2) ** 0.5
 
 
+UUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.IGNORECASE)
+
+
+def _validate_id(project_id: str) -> None:
+    """Reject anything that is not a plain UUID string. Defense-in-depth."""
+    if not UUID_RE.match(project_id or ""):
+        raise HTTPException(status_code=400, detail="ID de projeto inválido")
+
+
 @api_router.get("/projects/{project_id}/saturno")
 async def saturno_report(project_id: str):
+    _validate_id(project_id)
     doc = await db.projects.find_one({"id": project_id}, {"_id": 0})
     if not doc:
         raise HTTPException(status_code=404, detail="Projeto não encontrado")
 
     data = doc.get("data", {}) or {}
-    walls = data.get("walls", [])
-    doors = data.get("doors", [])
-    windows = data.get("windows", [])
-    furniture = data.get("furniture", [])
-    pools = data.get("pools", [])
-    decks = data.get("decks", [])
-    outdoor = data.get("outdoor", [])
+    walls_raw = data.get("walls", []) or []
+    doors = data.get("doors", []) or []
+    windows = data.get("windows", []) or []
+    furniture = data.get("furniture", []) or []
+    pools = data.get("pools", []) or []
+    decks = data.get("decks", []) or []
+    outdoor = data.get("outdoor", []) or []
+
+    # HARD-02 mitigation: validate wall geometry, silently skip malformed
+    walls = []
+    for w in walls_raw:
+        if not isinstance(w, dict):
+            continue
+        a, b = _pt(w.get("a")), _pt(w.get("b"))
+        if a is None or b is None:
+            continue
+        walls.append({"a": a, "b": b})
 
     # 1 unidade canvas = 1 cm (100 = 1m)
     total_wall_length_m = 0.0
