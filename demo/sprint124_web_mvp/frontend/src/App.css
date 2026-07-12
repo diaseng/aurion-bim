@@ -1,0 +1,108 @@
+/* AURION BIM — global app styles */
+
+html, body, #root, .App {
+  height: 100%;
+  min-height: 100vh;
+  background: #09090b;
+  color: #f8fafc;
+}
+
+body {
+  overflow: hidden;
+  font-family: "IBM Plex Sans", -apple-system, sans-serif;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fonts */
+.font-heading { font-family: "Chivo", sans-serif; letter-spacing: -0.02em; }
+.font-body    { font-family: "IBM Plex Sans", sans-serif; }
+.font-mono    { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+/* Canvas cursors */
+.cursor-crosshair { cursor: crosshair; }
+.cursor-grab      { cursor: grab; }
+.cursor-grabbing  { cursor: grabbing; }
+
+/* Toolbar button */
+.tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  color: #a1a1aa;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: background-color 150ms ease-in-out, color 150ms ease-in-out, border-color 150ms ease-in-out;
+}
+.tool-btn:hover { background: #1f1f23; color: #f8fafc; }
+.tool-btn.active {
+  background: #1e3a8a33;
+  color: #60a5fa;
+  border-color: #3b82f6;
+}
+.tool-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Module row (left sidebar) */
+.module-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-left: 2px solid transparent;
+  color: #a1a1aa;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms, border-color 150ms;
+}
+.module-row:hover { background: #131316; color: #f8fafc; }
+.module-row.active {
+  border-left-color: #3b82f6;
+  color: #f8fafc;
+  background: #131316;
+}
+.module-row.planned {
+  color: #52525b;
+  cursor: not-allowed;
+}
+.module-row.planned:hover { background: transparent; color: #52525b; }
+
+/* Chip PLANNED */
+.chip-planned {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #27272a;
+  color: #a1a1aa;
+  font-family: "JetBrains Mono", monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Property row */
+.prop-row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: 12px;
+}
+.prop-row .label { color: #a1a1aa; font-family: "JetBrains Mono", monospace; }
+
+/* Prevent selection on the canvas UI */
+.no-select { user-select: none; -webkit-user-select: none; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #27272a; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Selection color on canvas */
+::selection { background: #3b82f680; color: #f8fafc; }
