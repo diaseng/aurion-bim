@@ -107,6 +107,7 @@ def test_catalog_to_viewer_flow_with_analysis_and_frontend_contract(monkeypatch,
     catalog_api_text = (project_root / "frontend" / "src" / "api" / "catalog.ts").read_text(encoding="utf-8")
     discipline_api_text = (project_root / "frontend" / "src" / "api" / "disciplineEngines.ts").read_text(encoding="utf-8")
     catalog_panel_text = (project_root / "frontend" / "src" / "modules" / "catalog" / "CatalogPanel.tsx").read_text(encoding="utf-8")
+    catalog_card_text = (project_root / "frontend" / "src" / "modules" / "catalog" / "CatalogItemCard.tsx").read_text(encoding="utf-8")
     collaboration_api_text = (project_root / "frontend" / "src" / "api" / "collaboration.ts").read_text(encoding="utf-8")
     inspector_text = (project_root / "frontend" / "src" / "modules" / "viewer" / "ElementInspectorPanel.tsx").read_text(encoding="utf-8")
     workspace_text = (project_root / "frontend" / "src" / "modules" / "shared" / "DisciplineWorkspace.tsx").read_text(encoding="utf-8")
@@ -119,7 +120,8 @@ def test_catalog_to_viewer_flow_with_analysis_and_frontend_contract(monkeypatch,
     assert "/projects/${projectId}/revisions/${revisionId}/analysis/electrical" in discipline_api_text
     assert "/projects/${projectId}/revisions/${revisionId}/analysis/interior" in discipline_api_text
     assert "/projects/${projectId}/collaboration/lock" in collaboration_api_text
-    assert "draggable" in catalog_panel_text
+    # draggable lives on the extracted card component rendered by the panel
+    assert "draggable" in catalog_card_text
     assert "marketplace pronto" in catalog_panel_text
     assert "Update Element" in inspector_text
     assert "Catalog" in workspace_text
