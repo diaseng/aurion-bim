@@ -1,0 +1,124 @@
+import { chromium } from "/home/hatch/workspace/tools/omniroute/node_modules/playwright-core/index.mjs";
+import path from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+const BASE = path.dirname(fileURLToPath(import.meta.url));
+const url = pathToFileURL(path.join(BASE, "index.html")).href;
+const browser = await chromium.launch();
+try {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const page = await ctx.newPage();
+  const erros = [], rede = [];
+  page.on("pageerror", e => erros.push("" + e));
+  page.on("console", m => { if (m.type() === "error") erros.push(m.text()); });
+  page.on("request", r => { if (!r.url().startsWith("file://")) rede.push(r.url()); });
+  await page.goto(url);
+
+  // selecionar a escada na planta troca a ficha de propriedades
+  await page.locator('g[data-sel="escada-declive"]').click({ force: true });
+  const tituloEscada = await page.locator("#prop-titulo").innerText();
+  // arvore geo: ficha com posicao/distancia do modelo e copa do caso
+  await page.locator('g[data-sel="arvore"]').click({ force: true });
+  const fichaArvore = await page.locator("#prop-corpo").innerText();
+  const arvoreOk = fichaArvore.includes("x 8,9 m") &&
+    fichaArvore.includes("0,90 m") && fichaArvore.includes("ausente");
+  await page.locator('g[data-sel="arbusto"]').click({ force: true });
+  const tituloArbusto = await page.locator("#prop-titulo").innerText();
+  // editar a cota da cobertura recalcula altura e area da parede
+  await page.locator('g[data-sel="parede-cozinha"]').click({ force: true });
+  await page.fill("#cota-cobertura", "3.00");
+  const corpoEditado = await page.locator("#prop-corpo").innerText();
+  const propagou = corpoEditado.includes("3,00 m") && corpoEditado.includes("10,80 m²");
+  // abas de disciplina no mesmo modelo: cota editada propaga
+  await page.locator('[data-aba="orcamento"]').click();
+  const tituloOrc = await page.locator("#prop-titulo").innerText();
+  const fichaOrc = await page.locator("#prop-corpo").innerText();
+  const orcOk = tituloOrc === "Orçamento — Saturno" &&
+    fichaOrc.includes("10,80 m²") && fichaOrc.includes("ausente");
+  await page.locator('[data-aba="instalacoes"]').click();
+  const fichaIns = await page.locator("#prop-corpo").innerText();
+  const insOk = fichaIns.includes("Tomada") && fichaIns.includes("ausente");
+  await page.locator('[data-aba="terreno"]').click();
+  const fichaTer = await page.locator("#prop-corpo").innerText();
+  const terOk = fichaTer.includes("300 m² / 12 m");
+  await page.locator('[data-aba="arquitetura"]').click();
+  await page.fill("#cota-cobertura", "2.80");
+  await page.locator('[data-aba="estrutura"]').click();
+  const tituloEst = await page.locator("#prop-titulo").innerText();
+  const fichaEst = await page.locator("#prop-corpo").innerText();
+  const estOk = tituloEst === "Estrutura — Vulcano" &&
+    fichaEst.includes("2,80 m") && fichaEst.includes("10,08 m²") &&
+    fichaEst.includes("ausente");
+
+  // modulos par a par rodada 24: Naiade/Flora/MEP/Apolo mesmo modelo
+  await page.locator('[data-aba="naiade"]').click();
+  const fichaNai = await page.locator("#prop-corpo").innerText();
+  const naiOk = fichaNai.includes("8,40 m³") && fichaNai.includes("ausente");
+  await page.locator('[data-aba="flora"]').click();
+  const fichaFlo = await page.locator("#prop-corpo").innerText();
+  const floOk = fichaFlo.includes("7,07 m²") && fichaFlo.includes("ausente");
+  await page.locator('[data-aba="mep"]').click();
+  const fichaMep = await page.locator("#prop-corpo").innerText();
+  const mepOk = fichaMep.includes("Luminária") && fichaMep.includes("ausente");
+  await page.locator('[data-aba="apolo"]').click();
+  const tituloApo = await page.locator("#prop-titulo").innerText();
+  const fichaApo = await page.locator("#prop-corpo").innerText();
+  const apoOk = tituloApo === "Solar — Apolo" &&
+    fichaApo.includes("2,00 m²") && fichaApo.includes("ausente");
+
+  // acabamentos rodada 25: mesma parede, quantitativo na ficha
+  await page.locator('[data-aba="acabamentos"]').click();
+  const tituloAca = await page.locator("#prop-titulo").innerText();
+  const fichaAca = await page.locator("#prop-corpo").innerText();
+  const acaOk = tituloAca === "Acabamentos — parede" &&
+    fichaAca.includes("5,40 m²") && fichaAca.includes("30 peças") &&
+    fichaAca.includes("3,36 m²") && fichaAca.includes("ausente");
+  // piso e teto rodada 26: mesmo ambiente, quantitativo na ficha
+  await page.locator('[data-aba="piso-teto"]').click();
+  const tituloPiso = await page.locator("#prop-titulo").innerText();
+  const fichaPiso = await page.locator("#prop-corpo").innerText();
+  const pisoOk = tituloPiso === "Piso e teto — cozinha" &&
+    fichaPiso.includes("8,64 m²") && fichaPiso.includes("24 peças") &&
+    fichaPiso.includes("2,65 m") && fichaPiso.includes("ausente");
+  // esquadrias rodada 27: mesma parede, vaos na ficha
+  await page.locator('[data-aba="esquadrias"]').click();
+  const tituloEsq = await page.locator("#prop-titulo").innerText();
+  const fichaEsq = await page.locator("#prop-corpo").innerText();
+  const esqOk = tituloEsq === "Esquadrias — parede" &&
+    fichaEsq.includes("1,89 m²") && fichaEsq.includes("1,80 m²") &&
+    fichaEsq.includes("6,39 m²") && fichaEsq.includes("ausente");
+  // cobertura rodada 28: telhado sobre o nivel cobertura
+  await page.locator('[data-aba="cobertura"]').click();
+  const tituloCob = await page.locator("#prop-titulo").innerText();
+  const fichaCob = await page.locator("#prop-corpo").innerText();
+  const cobOk = tituloCob === "Cobertura — telhado" &&
+    fichaCob.includes("16,33 m²") && fichaCob.includes("3,31 m") &&
+    fichaCob.includes("15,64 m²") && fichaCob.includes("ausente");
+  // fundacao rodada 29: sapatas/baldrame sob o mesmo ambiente
+  await page.locator('[data-aba="fundacao"]').click();
+  const tituloFun = await page.locator("#prop-titulo").innerText();
+  const fichaFun = await page.locator("#prop-corpo").innerText();
+  const funOk = tituloFun === "Fundação — estrutura" &&
+    fichaFun.includes("2,56 m²") && fichaFun.includes("12,00 m") &&
+    fichaFun.includes("-1,00 m") && fichaFun.includes("ausente");
+  const corpo = await page.locator("body").innerText();
+  const deveTer = ["Aurion BIM", "NAVEGADOR DO PROJETO", "PROPRIEDADES",
+    "Planta — Térreo", "Minerva", "ART ou RRT",
+    "OpenStreetMap", "Arbusto", "Banco",
+    "copa do caso sobrepõe a casa", "Fundação — estrutura",
+    "sapatas e baldrame sob a cozinha"];
+  const ausentes = deveTer.filter(t => !corpo.includes(t));
+  const bastidor = ["GUID", "SINAPI", "Clash", "Colab", "proxy", "render",
+    "rodada", "Cartografia", "Instagram"];
+  const vazou = bastidor.filter(t => corpo.toLowerCase().includes(t.toLowerCase()));
+  const overflow = await page.evaluate(() =>
+    document.documentElement.scrollWidth > window.innerWidth + 1 ||
+    document.documentElement.scrollHeight > window.innerHeight + 1);
+  const caixa = await page.locator("svg.planta").boundingBox();
+  const plantaInteira = caixa && caixa.x >= 0 && caixa.y >= 0 &&
+    caixa.x + caixa.width <= 1440 && caixa.y + caixa.height <= 900;
+  await page.screenshot({ path: path.join(BASE, "screenshots", "desktop.png") });
+  console.log(`erros=${erros.length} rede=${rede.length} ausentes=${ausentes.length}(${ausentes.join("|")}) bastidor=${vazou.length} overflow=${overflow} plantaInteira=${plantaInteira} svg=${Math.round(caixa.width)}x${Math.round(caixa.height)} tituloEscada="${tituloEscada}" arvoreOk=${arvoreOk} tituloArbusto="${tituloArbusto}" propagou=${propagou} orcOk=${orcOk} insOk=${insOk} terOk=${terOk} estOk=${estOk} naiOk=${naiOk} floOk=${floOk} mepOk=${mepOk} apoOk=${apoOk} acaOk=${acaOk} pisoOk=${pisoOk} esqOk=${esqOk} cobOk=${cobOk} funOk=${funOk}`);
+  if (erros.length || rede.length || ausentes.length || vazou.length || overflow ||
+      !plantaInteira || tituloEscada !== "Escada do declive" || !arvoreOk || tituloArbusto !== "Arbusto — quintal" || !propagou || !orcOk || !insOk || !terOk || !estOk || !naiOk || !floOk || !mepOk || !apoOk || !acaOk || !pisoOk || !esqOk || !cobOk || !funOk) process.exit(1);
+  console.log("E2E desktop OK: viewport inteira, selecao troca propriedades, abas Estrutura/Instalacoes/Terreno/Orcamento/Solar/Piscina/Flora/MEP/Acabamentos/Piso-e-teto/Esquadrias/Cobertura/Fundacao no mesmo modelo, cota propaga parede->orcamento, zero bastidor, zero rede.");
+} finally { await browser.close(); }

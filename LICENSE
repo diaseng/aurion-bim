@@ -1,0 +1,75 @@
+Aurion BIM
+Copyright (c) 2026 Cleber Antônio Dias. Todos os direitos reservados.
+
+LICENÇA PROPRIETÁRIA
+
+1. Titularidade
+O Aurion BIM, incluindo seu código-fonte, documentação, interfaces,
+modelos, arquivos de dados e demais materiais deste repositório, é
+propriedade de Cleber Antônio Dias, salvo os componentes de terceiros,
+que permanecem sob as licenças de seus respectivos titulares.
+
+2. Ausência de concessão automática
+Nenhuma licença de uso, cópia, modificação, distribuição, sublicenciamento
+ou exploração comercial é concedida por este arquivo, pelo acesso ao
+repositório ou pela disponibilização de qualquer demonstração. Qualquer
+uso depende de autorização expressa e por escrito do titular ou de
+contrato/licença comercial vigente firmado com o titular.
+
+3. Uso autorizado
+Quando houver contrato ou licença comercial vigente, o uso é não
+exclusivo, intransferível e limitado ao escopo, prazo, usuários, projetos
+e demais condições definidos nesse instrumento. Encerrado ou descumprido
+o instrumento, cessa a autorização de uso, ressalvados os direitos já
+adquiridos expressamente por escrito.
+
+4. Restrições
+Salvo autorização expressa e por escrito do titular, ou permissão
+inequívoca da legislação aplicável, é vedado:
+a) copiar, redistribuir, sublicenciar, vender, alugar ou disponibilizar o
+   software ou seus materiais a terceiros;
+b) modificar, adaptar, traduzir ou criar obras derivadas para exploração
+   por terceiros;
+c) realizar engenharia reversa, descompilação ou desmontagem com a
+   finalidade de reproduzir o software ou desenvolver produto concorrente;
+d) remover ou alterar avisos de copyright, titularidade ou marca;
+e) usar o nome Aurion BIM, logotipos ou identidade visual do titular de
+   forma a sugerir endosso, sociedade ou autorização inexistente.
+
+5. Saídas geradas
+Projetos, modelos, memoriais, relatórios e demais saídas gerados pelo
+cliente a partir de seus próprios dados pertencem ao cliente, nos termos
+do contrato aplicável. Esta cláusula não transfere a propriedade do
+software, de seus motores, bibliotecas, modelos-base ou materiais do
+titular.
+
+6. Natureza técnica e responsabilidade profissional
+O Aurion BIM é uma ferramenta de apoio a estudo, anteprojeto e
+pré-dimensionamento assistido. Suas saídas não substituem projeto
+executivo, cálculo, conferência técnica, aprovação em órgão público nem
+assinatura de responsável técnico habilitado, com ART/RRT quando exigida.
+A responsabilidade pelo uso profissional das saídas é do profissional ou
+da empresa que as adota, revisa e assina.
+
+7. Garantias
+Salvo garantia expressa em contrato escrito, o software é fornecido
+"como está", sem garantia de adequação a finalidade específica,
+aprovabilidade, ausência de erros ou compatibilidade com normas,
+fluxos ou sistemas de terceiros. Nenhuma promessa de resultado
+comercial, aprovação ou economia decorre deste arquivo.
+
+8. Componentes de terceiros
+Dependências, bibliotecas, fontes, ícones, modelos e demais componentes
+de terceiros são regidos por suas próprias licenças e avisos. Em caso de
+conflito entre esta licença e a licença de um componente de terceiro,
+prevalece, quanto àquele componente, a licença do respectivo titular.
+
+9. Marca
+"Aurion BIM" e seus logotipos não são licenciados por este instrumento,
+salvo autorização expressa e por escrito do titular.
+
+10. Lei aplicável
+Esta licença é regida pela legislação brasileira. Condições comerciais,
+suporte, nível de serviço, foro e demais termos de uma licença paga, se
+houver, constam do contrato ou instrumento específico firmado com o
+titular.

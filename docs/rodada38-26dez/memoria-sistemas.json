@@ -1,0 +1,210 @@
+{
+ "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, ambiente 3,60x2,40 m, parede ancorada terreo->cobertura",
+ "guids": {
+  "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+  "ponto-agua-pia": "9c4fec4b-f6d8-5c35-953d-3bb0baff007f",
+  "tomada-cozinha": "38161c04-dafb-5cb4-9881-550310665cd9",
+  "laje-cozinha": "032e9e24-70d0-5756-91a6-c70c13ef6816",
+  "viga-estrutura-cozinha": "b8a56c26-8ff4-529d-b218-bf9fd2fd9829"
+ },
+ "premissas_declaradas": {
+  "vazao_pia_l_s": 0.25,
+  "velocidade_alvo_m_s": 1.0,
+  "hazen_williams_c": 140.0,
+  "comprimento_ramal_m": 5.1,
+  "cota_ponto_agua_m": 1.1,
+  "fator_retorno_esgoto": 0.8,
+  "manning_n": 0.013,
+  "declividade_esgoto": 0.02,
+  "consumo_l_pessoa_dia": 150.0,
+  "moradores": 4.0,
+  "autonomia_dias": 2.0,
+  "carga_tomada_w": 2000.0,
+  "tensao_v": 127.0,
+  "fator_potencia": 0.95,
+  "comprimento_planta_circuito_m": 2.25,
+  "resistividade_ohm_mm2_m": 0.0175,
+  "queda_alvo_frac": 0.03,
+  "densidade_corrente_a_mm2": 6.0,
+  "teto_secao_circuito_mm2": 25.0,
+  "uso_h_dia": 2.0,
+  "dias_mes": 30.0
+ },
+ "premissas_fonte": "declaradas do caso ficticio para conferir a aritmetica; nao sao tabela de norma",
+ "normas_citadas": [
+  "ABNT NBR 5626 (sistemas prediais de agua fria e agua quente)",
+  "ABNT NBR 8160 (sistemas prediais de esgoto sanitario)",
+  "ABNT NBR 5410 (instalacoes eletricas de baixa tensao)",
+  "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+ ],
+ "passos": [
+  {
+   "passo": "vazao de projeto da pia",
+   "formula": "Q = vazao declarada",
+   "substituicao": "0.25 L/s",
+   "valor": 0.0003,
+   "unidade": "m3/s"
+  },
+  {
+   "passo": "area requerida do ramal (velocidade alvo)",
+   "formula": "A = Q/v",
+   "substituicao": "0.00025/1.0",
+   "valor": 0.0003,
+   "unidade": "m2"
+  },
+  {
+   "passo": "diametro interno requerido continuo",
+   "formula": "D = raiz(4*A/pi)",
+   "substituicao": "raiz(4*0.00025/pi)",
+   "valor": 0.0178,
+   "unidade": "m"
+  },
+  {
+   "passo": "perda de carga do ramal (Hazen-Williams declarado)",
+   "formula": "hf = 10,67*L*Q^1,852/(C^1,852*D^4,87)",
+   "substituicao": "10,67*5.1*0.00025^1,852/(140.0^1,852*0.01784^4,87)",
+   "valor": 0.4033,
+   "unidade": "mca"
+  },
+  {
+   "passo": "carga por gravidade (cobertura - ponto)",
+   "formula": "H = cota_cobertura - cota_ponto",
+   "substituicao": "2.8 - 1.1",
+   "valor": 1.7,
+   "unidade": "mca"
+  },
+  {
+   "passo": "pressao residual no ponto",
+   "formula": "p_res = H - hf",
+   "substituicao": "1.6999999999999997 - 0.4033",
+   "valor": 1.2967,
+   "unidade": "mca"
+  },
+  {
+   "passo": "vazao de retorno do esgoto",
+   "formula": "Qe = retorno*Q",
+   "substituicao": "0.8*0.00025",
+   "valor": 0.0002,
+   "unidade": "m3/s"
+  },
+  {
+   "passo": "diametro requerido do esgoto (Manning, secao plena)",
+   "formula": "D = [Qe*n/((pi/4)*(1/4)^(2/3)*raiz(S))]^(3/8)",
+   "substituicao": "n=0.013, S=0.02",
+   "valor": 0.0259,
+   "unidade": "m"
+  },
+  {
+   "passo": "volume requerido do reservatorio",
+   "formula": "V = moradores*consumo*autonomia",
+   "substituicao": "4.0*150.0*2.0",
+   "valor": 1200.0,
+   "unidade": "L"
+  },
+  {
+   "passo": "corrente de projeto da tomada",
+   "formula": "I = P/(V*fp)",
+   "substituicao": "2000.0/(127.0*0.95)",
+   "valor": 16.5769,
+   "unidade": "A"
+  },
+  {
+   "passo": "comprimento do circuito (planta + parede ancorada)",
+   "formula": "L = L_planta + altura_parede",
+   "substituicao": "2.25 + 2.8",
+   "valor": 5.05,
+   "unidade": "m"
+  },
+  {
+   "passo": "secao requerida pela queda alvo",
+   "formula": "S = 2*rho*L*I/(queda_alvo*V)",
+   "substituicao": "2*0.0175*5.05*16.577/(0.03*127.0)",
+   "valor": 0.769,
+   "unidade": "mm2"
+  },
+  {
+   "passo": "secao requerida pela densidade declarada",
+   "formula": "S = I/J",
+   "substituicao": "16.577/6.0",
+   "valor": 2.7628,
+   "unidade": "mm2"
+  },
+  {
+   "passo": "secao requerida continua (maior criterio declarado)",
+   "formula": "S_req = max(S_queda, S_densidade)",
+   "substituicao": "max(0.769, 2.763)",
+   "valor": 2.7628,
+   "unidade": "mm2"
+  },
+  {
+   "passo": "queda de tensao com a secao requerida",
+   "formula": "dV = 2*rho*L*I/S_req",
+   "substituicao": "2*0.0175*5.05*16.577/2.763",
+   "valor": 1.0605,
+   "unidade": "V"
+  },
+  {
+   "passo": "energia mensal do uso declarado",
+   "formula": "E = P*uso*dias/1000",
+   "substituicao": "2000.0*2.0*30.0/1000",
+   "valor": 120.0,
+   "unidade": "kWh/mes"
+  }
+ ],
+ "resultados": {
+  "vazao_pia_l_s": 0.25,
+  "diametro_ramal_requerido_mm": 17.84,
+  "diametro_comercial_ramal": "ausencia_declarada",
+  "perda_carga_ramal_mca": 0.403,
+  "carga_gravidade_mca": 1.7,
+  "pressao_residual_mca": 1.297,
+  "vazao_esgoto_l_s": 0.2,
+  "diametro_esgoto_requerido_mm": 25.94,
+  "diametro_comercial_esgoto": "ausencia_declarada",
+  "volume_reservatorio_requerido_l": 1200.0,
+  "volume_comercial_reservatorio": "ausencia_declarada",
+  "corrente_tomada_a": 16.577,
+  "comprimento_circuito_m": 5.05,
+  "secao_por_queda_mm2": 0.769,
+  "secao_por_densidade_mm2": 2.763,
+  "secao_requerida_mm2": 2.763,
+  "secao_comercial": "ausencia_declarada",
+  "protecao_quadro": "ausencia_declarada",
+  "queda_tensao_v": 1.06,
+  "queda_tensao_frac": 0.0084,
+  "energia_mensal_kwh": 120.0
+ },
+ "comparacoes_rt": {
+  "pressao_residual": {
+   "valor": 1.2967,
+   "limite": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "pressao residual: limite e campo do RT, sem veredito do software"
+  },
+  "velocidade": {
+   "valor": 1.0,
+   "limite": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "velocidade: limite e campo do RT, sem veredito do software"
+  },
+  "queda": {
+   "valor": 0.0084,
+   "limite": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "queda de tensao: limite e campo do RT, sem veredito do software"
+  }
+ },
+ "ausencias_declaradas": [
+  "vazao real, simultaneidade e pressao da rede (RT/concessionaria)",
+  "diametro comercial, material e fabricante do ramal (RT/fabricante)",
+  "agua quente, ventilacao do esgoto e caixa de inspecao (RT)",
+  "volume comercial e estrutura do reservatorio (RT/fabricante)",
+  "carga real, demanda e fator de potencia medidos (RT)",
+  "secao comercial, protecao/disjuntor e quadro (RT/fabricante)",
+  "aterramento, SPDA e equipotencializacao (RT)",
+  "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+  "preco, tarifa e BDI com fonte e data (Saturno/RT)"
+ ],
+ "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+ "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+}

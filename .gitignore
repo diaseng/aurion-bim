@@ -48,6 +48,7 @@ pesquisa gerar vesta/
 *.dmg
 *.exe
 *.ifc
+*.glb
 *.xlsx
 *.zip
 sinapi/**/*.pdf

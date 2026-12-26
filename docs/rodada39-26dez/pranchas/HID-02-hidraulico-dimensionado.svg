@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm"
+ viewBox="0 0 420 297" role="img" aria-label="Planta hidraulica dimensionada — agua fria, esgoto e reservatorio">
+<style>
+ .titulo{font:600 7.5px sans-serif;fill:#23282e}
+ .rot{font:4.4px sans-serif;fill:#333b44}
+ .nota{font:3.9px sans-serif;fill:#46525f}
+ .mini{font:2.9px monospace;fill:#5b6572}
+ .cota{font:4.4px sans-serif;fill:#46525f}
+</style>
+<rect x="0" y="0" width="420" height="297" fill="#ffffff"/>
+<rect x="10" y="10" width="400" height="277" fill="none"
+ stroke="#23282e" stroke-width="0.7"/>
+<text x="18" y="26" class="titulo">Planta hidraulica dimensionada — agua fria, esgoto e reservatorio</text>
+<text x="18" y="34" class="rot">Casa unifamiliar ficticia — lote-base 10x20 m, Lavras · ambiente 3,60x2,40 m</text>
+<text x="18" y="39" class="rot">Parede ancorada terreo 0,00 / cobertura 2,80 · mesmo modelo federado</text>
+<text x="18" y="45" class="nota">Normas citadas: ABNT NBR 6492, NBR 5626 (agua fria), NBR 8160 (esgoto) —
+ edicao vigente e tabelas na copia licenciada do RT.</text>
+<!-- eixos -->
+<g stroke="#9aa6b2" stroke-width="0.3" stroke-dasharray="4 2">
+ <line x1="70.0" y1="64.0" x2="70.0" y2="208.0"/>
+ <line x1="250.0" y1="64.0" x2="250.0" y2="208.0"/>
+ <line x1="56.0" y1="74.0" x2="264.0" y2="74.0"/>
+ <line x1="56.0" y1="194.0" x2="264.0" y2="194.0"/>
+</g>
+<g class="rot" text-anchor="middle">
+ <circle cx="70.0" cy="62.0" r="4" fill="#fff" stroke="#46525f"/><text x="70.0" y="64.0">1</text>
+ <circle cx="250.0" cy="62.0" r="4" fill="#fff" stroke="#46525f"/><text x="250.0" y="64.0">2</text>
+ <circle cx="54.0" cy="74.0" r="4" fill="#fff" stroke="#46525f"/><text x="54.0" y="76.0">A</text>
+ <circle cx="54.0" cy="194.0" r="4" fill="#fff" stroke="#46525f"/><text x="54.0" y="196.0">B</text>
+</g>
+<!-- ambiente -->
+<rect x="70.0" y="74.0" width="180.0" height="120.0"
+ fill="#f7f8f9" stroke="#23282e" stroke-width="0.9"/>
+<!-- cotas -->
+<g stroke="#7c8794" stroke-width="0.35">
+ <line x1="70.0" y1="204.0" x2="250.0" y2="204.0"/>
+ <line x1="260.0" y1="74.0" x2="260.0" y2="194.0"/>
+</g>
+<text x="160.0" y="211.0" text-anchor="middle" class="cota">3,60</text>
+<text x="265.0" y="134.0" class="cota"
+ transform="rotate(-90 265.0 134.0)" text-anchor="middle">2,40</text>
+
+<circle cx="100.0" cy="89.0" r="6" fill="#fff" stroke="#2e6f73" stroke-width="1.2"/>
+<text x="100.0" y="91.0" text-anchor="middle" class="rot">AF</text>
+<text x="107.5" y="89.0" class="rot">ponto de agua da pia · Q 0.25 L/s declarado</text>
+<path d="M100.0 89.0 L100.0 194.0 L250.0 194.0"
+ fill="none" stroke="#2e6f73" stroke-width="1.4"/>
+<text x="127.5" y="188.0" class="nota">ramal 5,10 m · D requerido continuo 17.8 mm · bitola comercial ausencia declarada (RT/fabricante)</text>
+<text x="107.5" y="105.0" class="nota">perda 0.40 mca · gravidade 1.70 mca · residual 1.30 mca (limite ausencia declarada)</text>
+<rect x="212.5" y="161.5" width="30" height="20" fill="#eef4f4"
+ stroke="#2e6f73" stroke-width="1"/>
+<text x="167.5" y="157.0" class="nota">reservatorio: volume requerido 1200 L</text>
+<text x="167.5" y="163.0" class="nota">comercial/estrutura ausencia declarada</text>
+<path d="M100.0 96.5 L100.0 134.0 L70.0 134.0"
+ fill="none" stroke="#7c8794" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="106.0" y="131.5" class="nota">esgoto Qe 0.20 L/s · D requerido 25.9 mm · ventilacao ausencia declarada</text>
+<text x="18" y="238" class="nota">Premissas declaradas do caso na memoria de sistemas (Q, velocidade,</text><text x="18" y="244" class="nota">C de Hazen-Williams, retorno, Manning, consumo): nao sao tabela de</text><text x="18" y="250" class="nota">norma. Vazao real, rede, bitola comercial, agua quente e ventilacao:</text><text x="18" y="256" class="nota">ausencia declarada, campo do RT/fabricante. Sem veredito do software.</text>
+<!-- carimbo -->
+<g>
+ <rect x="288" y="188" width="114" height="91" fill="#fff"
+  stroke="#23282e" stroke-width="0.7"/>
+ <line x1="288" y1="232" x2="402" y2="232" stroke="#46525f" stroke-width="0.4"/>
+ <text x="292" y="196" class="rot" font-weight="600">Aurion BIM — Hidraulico</text>
+<text x="292" y="203.0" class="mini">parede-cozinha: 3bf6ea24-a63f-5683-86f2-08c48c174cf8</text><text x="292" y="208.2" class="mini">ponto-agua-pia: 9c4fec4b-f6d8-5c35-953d-3bb0baff007f</text>
+ <text x="292" y="240" class="rot">Folha HID-02 · Rev. R34 · Escala 1:20 declarada</text>
+ <text x="292" y="247" class="rot">Anteprojeto — executivo so com RT + ART/RRT</text>
+ <text x="292" y="254" class="nota">Cleber Dias, projetista · software e ferramenta,</text>
+ <text x="292" y="260" class="nota">veredito e do profissional habilitado</text>
+ <line x1="292" y1="272" x2="360" y2="272" stroke="#46525f" stroke-width="0.4"/>
+ <text x="292" y="277" class="nota">Assinatura do RT / ART-RRT: ______________</text>
+</g>
+</svg>
