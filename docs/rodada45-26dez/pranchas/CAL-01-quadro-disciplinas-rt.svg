@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm"
+ viewBox="0 0 420 297" role="img" aria-label="Quadro geral de calculo — disciplinas RT">
+<style>
+ .titulo{font:600 7.5px sans-serif;fill:#23282e}
+ .rot{font:4.4px sans-serif;fill:#333b44}
+ .nota{font:3.9px sans-serif;fill:#46525f}
+ .mini{font:2.9px monospace;fill:#5b6572}
+ .cota{font:4.4px sans-serif;fill:#46525f}
+</style>
+<rect x="0" y="0" width="420" height="297" fill="#ffffff"/>
+<rect x="10" y="10" width="400" height="277" fill="none"
+ stroke="#23282e" stroke-width="0.7"/>
+<text x="18" y="26" class="titulo">Quadro geral de calculo — disciplinas RT</text>
+<text x="18" y="34" class="rot">Casa unifamiliar ficticia — lote-base 10x20 m, Lavras · ambiente 3,60x2,40 m</text>
+<text x="18" y="39" class="rot">Parede ancorada terreo 0,00 / cobertura 2,80 · mesmo modelo federado</text>
+<text x="18" y="45" class="nota">Normas citadas: ABNT NBR 6118, NBR 5626, NBR 8160, NBR 5410, NBR 6492 —
+ edicao vigente e tabelas na copia licenciada do RT.</text>
+<!-- eixos -->
+<g stroke="#9aa6b2" stroke-width="0.3" stroke-dasharray="4 2">
+ <line x1="70.0" y1="64.0" x2="70.0" y2="208.0"/>
+ <line x1="250.0" y1="64.0" x2="250.0" y2="208.0"/>
+ <line x1="56.0" y1="74.0" x2="264.0" y2="74.0"/>
+ <line x1="56.0" y1="194.0" x2="264.0" y2="194.0"/>
+</g>
+<g class="rot" text-anchor="middle">
+ <circle cx="70.0" cy="62.0" r="4" fill="#fff" stroke="#46525f"/><text x="70.0" y="64.0">1</text>
+ <circle cx="250.0" cy="62.0" r="4" fill="#fff" stroke="#46525f"/><text x="250.0" y="64.0">2</text>
+ <circle cx="54.0" cy="74.0" r="4" fill="#fff" stroke="#46525f"/><text x="54.0" y="76.0">A</text>
+ <circle cx="54.0" cy="194.0" r="4" fill="#fff" stroke="#46525f"/><text x="54.0" y="196.0">B</text>
+</g>
+<!-- ambiente -->
+<rect x="70.0" y="74.0" width="180.0" height="120.0"
+ fill="#f7f8f9" stroke="#23282e" stroke-width="0.9"/>
+<!-- cotas -->
+<g stroke="#7c8794" stroke-width="0.35">
+ <line x1="70.0" y1="204.0" x2="250.0" y2="204.0"/>
+ <line x1="260.0" y1="74.0" x2="260.0" y2="194.0"/>
+</g>
+<text x="160.0" y="211.0" text-anchor="middle" class="cota">3,60</text>
+<text x="265.0" y="134.0" class="cota"
+ transform="rotate(-90 265.0 134.0)" text-anchor="middle">2,40</text>
+
+<rect x="62" y="62" width="220" height="140" fill="#f7f8f9"
+ stroke="#46525f" stroke-width="0.6"/>
+<text x="70" y="74" class="rot">Quadro geral — demanda do modelo por disciplina x declaracao do RT</text>
+<text x="70" y="88.0" class="nota">EST momento da viga: 18.144 kN.m (modelo) -> EST-01</text><text x="70" y="95.5" class="nota">EST momento da faixa de laje: 5.040 kN.m/m (modelo) -> EST-01</text><text x="70" y="103.0" class="nota">EST normal de calculo do pilar: 24.080 kN (modelo) -> EST-01</text><text x="70" y="110.5" class="nota">EST pressao de contato da sapata: 36.870 kPa (modelo) -> EST-08</text><text x="70" y="118.0" class="nota">EST P1 escada, momento: 10.915 kN.m (modelo) -> EST-10</text><text x="70" y="125.5" class="nota">EST P2 rampa, momento: 10.547 kN.m (modelo) -> EST-10</text><text x="70" y="133.0" class="nota">EST P3 fundacao, reacao total: 93.322 kN (modelo) -> EST-10</text><text x="70" y="140.5" class="nota">HID diametro requerido do ramal: 17.840 mm (modelo) -> HID-03</text><text x="70" y="148.0" class="nota">HID pressao residual no ponto: 1.297 mca (modelo) -> HID-03</text><text x="70" y="155.5" class="nota">HID diametro requerido do esgoto: 25.940 mm (modelo) -> HID-03</text><text x="70" y="163.0" class="nota">HID volume requerido do reservatorio: 1200.000 L (modelo) -> HID-03</text><text x="70" y="170.5" class="nota">ELE corrente de projeto da tomada: 16.577 A (modelo) -> ELE-03</text><text x="70" y="178.0" class="nota">ELE secao requerida do circuito: 2.763 mm2 (modelo) -> ELE-03</text><text x="70" y="185.5" class="nota">ELE queda de tensao na secao requerida: 1.060 V (modelo) -> ELE-03</text><text x="70" y="193.0" class="nota">ARQ fachada frontal, area: 10.080 m2 (modelo) -> ARQ-01</text><text x="70" y="200.5" class="nota">ARQ fachadas, area total: 16.800 m2 (modelo) -> ARQ-01</text>
+<text x="70" y="214" class="nota">comercial/real declarado: nenhum · ausencia declarada: diametros, volume, secao e protecao</text>
+<text x="70" y="222" class="nota">indice R43: 20 folhas · preco: ausencia declarada</text>
+<text x="18" y="238" class="nota">Demanda calculada no modelo, disciplina a disciplina;</text><text x="18" y="244" class="nota">dimensionamento comercial/real so com declaracao do</text><text x="18" y="250" class="nota">RT com fonte, item a item. Diferenca aritmetica do</text><text x="18" y="256" class="nota">declarado, sem suficiencia nem veredito. Executivo</text><text x="18" y="262" class="nota">so com RT/ART-RRT assinando cada folha.</text>
+<!-- carimbo -->
+<g>
+ <rect x="288" y="188" width="114" height="91" fill="#fff"
+  stroke="#23282e" stroke-width="0.7"/>
+ <line x1="288" y1="232" x2="402" y2="232" stroke="#46525f" stroke-width="0.4"/>
+ <text x="292" y="196" class="rot" font-weight="600">Aurion BIM — Calculo</text>
+<text x="292" y="203.0" class="mini">calculo-rt-consolidado: 0662ce99-54b3-59ad-8903-b43d289af745</text><text x="292" y="208.2" class="mini">pranchas-executivas-rt: e62718fb-95ee-5462-b8ec-68b1b8b325a5</text><text x="292" y="213.4" class="mini">calculo-disciplinas-rt: dde1c015-609b-5627-a5ac-c8ca41537b93</text>
+ <text x="292" y="240" class="rot">Folha CAL-01 · Rev. R43 · Escala 1:20 declarada</text>
+ <text x="292" y="247" class="rot">Anteprojeto — executivo so com RT + ART/RRT</text>
+ <text x="292" y="254" class="nota">Cleber Dias, projetista · software e ferramenta,</text>
+ <text x="292" y="260" class="nota">veredito e do profissional habilitado</text>
+ <line x1="292" y1="272" x2="360" y2="272" stroke="#46525f" stroke-width="0.4"/>
+ <text x="292" y="277" class="nota">Assinatura do RT / ART-RRT: ______________</text>
+</g>
+</svg>

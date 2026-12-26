@@ -9,7 +9,5 @@ cd "$ROOT_DIR"
 npm install
 npm test
 
-if [ "${AURION_RUN_PYTEST:-0}" = "1" ]; then
-  python -m pip install -r requirements.txt
-  python -m pytest tests
-fi
+python -m pip install -r requirements.txt
+python -m pytest tests -q

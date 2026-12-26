@@ -1,0 +1,236 @@
+{
+ "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, ambiente 3,60x2,40 m, parede ancorada terreo->cobertura",
+ "guids": {
+  "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+  "laje-cozinha": "032e9e24-70d0-5756-91a6-c70c13ef6816",
+  "viga-estrutura-cozinha": "b8a56c26-8ff4-529d-b218-bf9fd2fd9829",
+  "pilar-estrutura-cozinha": "6526c81e-2244-5096-a340-68ddbfcb7be6",
+  "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884",
+  "ponto-agua-pia": "9c4fec4b-f6d8-5c35-953d-3bb0baff007f",
+  "tomada-cozinha": "38161c04-dafb-5cb4-9881-550310665cd9"
+ },
+ "premissas_declaradas": {
+  "g_kn_m2": 3.0,
+  "q_kn_m2": 2.0,
+  "gama_g": 1.4,
+  "gama_q": 1.4,
+  "peso_concreto_kn_m3": 25.0,
+  "fck_mpa": 25.0,
+  "fyk_mpa": 500.0,
+  "gama_c": 1.4,
+  "gama_s": 1.15,
+  "alfa_bloco": 0.85,
+  "lambda_bloco": 0.8,
+  "e_mpa": 25000.0,
+  "d_viga_m": 0.36,
+  "d_laje_m": 0.09
+ },
+ "premissas_fonte": "declaradas do caso ficticio para conferir a aritmetica; nao sao tabela de norma",
+ "normas_citadas": [
+  "ABNT NBR 6118 (projeto de estruturas de concreto)",
+  "ABNT NBR 6120 (acoes para o calculo de estruturas)",
+  "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+  "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+  "ABNT NBR 6123 (forcas devidas ao vento)",
+  "ABNT NBR 15575 (desempenho de edificacoes habitacionais)",
+  "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+ ],
+ "passos": [
+  {
+   "passo": "carga caracteristica na laje",
+   "formula": "pk = g + q",
+   "substituicao": "3.0 + 2.0",
+   "valor": 5.0,
+   "unidade": "kN/m2"
+  },
+  {
+   "passo": "carga de calculo na laje",
+   "formula": "pd = gama_g*g + gama_q*q",
+   "substituicao": "1.4*3.0 + 1.4*2.0",
+   "valor": 7.0,
+   "unidade": "kN/m2"
+  },
+  {
+   "passo": "carga total caracteristica da laje",
+   "formula": "Pk = pk*A",
+   "substituicao": "5.0*8.64",
+   "valor": 43.2,
+   "unidade": "kN"
+  },
+  {
+   "passo": "carga total de calculo da laje",
+   "formula": "Pd = pd*A",
+   "substituicao": "7*8.64",
+   "valor": 60.48,
+   "unidade": "kN"
+  },
+  {
+   "passo": "momento da faixa de laje (1 m, menor vao)",
+   "formula": "Md = w*L^2/8",
+   "substituicao": "7*2.4^2/8",
+   "valor": 5.04,
+   "unidade": "kN.m/m"
+  },
+  {
+   "passo": "aco requerido da laje (braco declarado 0,9d)",
+   "formula": "As = Md/(fyd*0,9*d)",
+   "substituicao": "5.040/(434783*0,9*0.09)",
+   "valor": 1.4311,
+   "unidade": "cm2/m"
+  },
+  {
+   "passo": "carga linear caracteristica da viga",
+   "formula": "wk = pk*(menor/2) + b*h*peso_concreto",
+   "substituicao": "5.0*1.2 + 2",
+   "valor": 8.0,
+   "unidade": "kN/m"
+  },
+  {
+   "passo": "carga linear de calculo da viga",
+   "formula": "wd = pd*(menor/2) + gama_g*b*h*peso_concreto",
+   "substituicao": "7*1.2 + 1.4*2",
+   "valor": 11.2,
+   "unidade": "kN/m"
+  },
+  {
+   "passo": "reacao de apoio da viga biapoiada",
+   "formula": "R = wd*L/2",
+   "substituicao": "11.2*3.6/2",
+   "valor": 20.16,
+   "unidade": "kN"
+  },
+  {
+   "passo": "momento maximo da viga",
+   "formula": "Md = wd*L^2/8",
+   "substituicao": "11.2*3.6^2/8",
+   "valor": 18.144,
+   "unidade": "kN.m"
+  },
+  {
+   "passo": "linha neutra da viga (bloco simplificado declarado)",
+   "formula": "Md = alfa*fcd*b*lambda*x*(d-lambda*x/2)",
+   "substituicao": "fcd=17857 kN/m2, b=0.2, d=0.36",
+   "valor": 0.0213,
+   "unidade": "m"
+  },
+  {
+   "passo": "relacao x/d da viga",
+   "formula": "x/d",
+   "substituicao": "0.0213/0.36",
+   "valor": 0.059,
+   "unidade": "-"
+  },
+  {
+   "passo": "aco longitudinal requerido da viga",
+   "formula": "As = Md/(fyd*(d-lambda*x/2))",
+   "substituicao": "18.144/(434783*(0.36-0.8*0.0213/2))",
+   "valor": 1.1872,
+   "unidade": "cm2"
+  },
+  {
+   "passo": "estribo requerido (trelica 45 graus, braco 0,9d)",
+   "formula": "Asw/s = Vd/(0,9*d*fyd)",
+   "substituicao": "20.16/(0,9*0.36*434783)",
+   "valor": 1.4311,
+   "unidade": "cm2/m"
+  },
+  {
+   "passo": "flecha elastica da viga (secao bruta declarada)",
+   "formula": "delta = 5*wk*L^4/(384*E*I)",
+   "substituicao": "5*8.0*3.6^4/(384*25000000*0.001067)",
+   "valor": 0.6561,
+   "unidade": "mm"
+  },
+  {
+   "passo": "normal de calculo do pilar",
+   "formula": "Nd = R_viga + gama_g*b*h*altura*peso_concreto",
+   "substituicao": "20.16 + 1.4*2.80",
+   "valor": 24.08,
+   "unidade": "kN"
+  },
+  {
+   "passo": "tensao media de calculo no pilar",
+   "formula": "sigma = Nd/Ac",
+   "substituicao": "24.08/0.04",
+   "valor": 0.602,
+   "unidade": "MPa"
+  },
+  {
+   "passo": "esbeltez do pilar (le = altura, declarado)",
+   "formula": "lambda = le/i, i = h/raiz(12)",
+   "substituicao": "2.8/0.0577",
+   "valor": 48.4974,
+   "unidade": "-"
+  },
+  {
+   "passo": "parcela de concreto alfa*fcd*Ac (sem aco, nao e veredito)",
+   "formula": "Nc = alfa*fcd*Ac",
+   "substituicao": "0.85*17857*0.04",
+   "valor": 607.1429,
+   "unidade": "kN"
+  },
+  {
+   "passo": "pressao de contato caracteristica da sapata",
+   "formula": "qk = (Nk_pilar + peso_sapata)/A_sapata",
+   "substituicao": "(17.20 + 6.40)/0.64",
+   "valor": 36.875,
+   "unidade": "kPa"
+  }
+ ],
+ "resultados": {
+  "pk_kn_m2": 5.0,
+  "pd_kn_m2": 7.0,
+  "carga_total_k_kn": 43.2,
+  "carga_total_d_kn": 60.48,
+  "momento_laje_knm_m": 5.04,
+  "as_laje_cm2_m": 1.431,
+  "w_viga_k_kn_m": 8.0,
+  "w_viga_d_kn_m": 11.2,
+  "reacao_viga_kn": 20.16,
+  "momento_viga_knm": 18.144,
+  "x_viga_m": 0.0213,
+  "xd_viga": 0.059,
+  "as_viga_cm2": 1.187,
+  "asw_viga_cm2_m": 1.431,
+  "flecha_viga_mm": 0.656,
+  "nd_pilar_kn": 24.08,
+  "nk_pilar_kn": 17.2,
+  "sigma_pilar_mpa": 0.602,
+  "esbeltez_pilar": 48.5,
+  "qk_sapata_kpa": 36.87,
+  "sapata_requerida": "ausencia_declarada"
+ },
+ "comparacoes_rt": {
+  "flecha": {
+   "valor": 0.6561,
+   "limite": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "flecha: limite e campo do RT, sem veredito do software"
+  },
+  "xd": {
+   "valor": 0.059,
+   "limite": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "x/d: limite e campo do RT, sem veredito do software"
+  },
+  "solo": {
+   "valor": 36.875,
+   "limite": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "pressao no solo: limite e campo do RT, sem veredito do software"
+  }
+ },
+ "ausencias_declaradas": [
+  "carga de uso real e combinacoes de acoes (RT)",
+  "vento, sismo e acoes horizontais (RT)",
+  "parede, cobertura, escada e rampa neste caminho de carga (RT)",
+  "armadura minima, bitola, espacamento e ancoragem (RT)",
+  "cobrimento, fissuracao e limite de flecha (RT)",
+  "excentricidade, 2a ordem e armadura do pilar (RT)",
+  "sondagem, tensao admissivel do solo e recalque (RT/geotecnia)",
+  "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+  "preco e BDI com fonte e data (Saturno/RT)"
+ ],
+ "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+ "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+}

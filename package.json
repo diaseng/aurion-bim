@@ -8,15 +8,16 @@
   ],
   "scripts": {
     "dev": "npm --workspace aurion-bim-frontend run dev -- --host 127.0.0.1",
-    "build": "npm --workspace aurion-bim-frontend run build",
+    "build": "node scripts/ci/run_and_annotate.mjs -- npm --workspace aurion-bim-frontend run build",
     "build:demo": "npm --workspace aurion-bim-frontend run build:demo",
     "typecheck": "tsc --noEmit",
-    "test": "npm --workspace aurion-bim-frontend run test -- --run",
+    "test": "node scripts/ci/run_and_annotate.mjs -- npm --workspace aurion-bim-frontend run test -- --run",
     "playwright": "playwright test",
     "ci:build": "bash scripts/ci/build.sh",
     "ci:test": "bash scripts/ci/test.sh",
     "ci:playwright": "bash scripts/ci/playwright.sh",
-    "ci:package:hf": "bash scripts/ci/package_hf.sh"
+    "ci:package:hf": "bash scripts/ci/package_hf.sh",
+    "postinstall": "node scripts/ci/check_playwright_cli.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.59.1",

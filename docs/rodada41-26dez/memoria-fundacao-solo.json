@@ -1,0 +1,157 @@
+{
+ "fundacao_solo": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, fundacao/solo com RT declarado",
+  "guids": {
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "armadura-detalhamento-rt": "3a4ad777-c66a-57bf-9533-259a6c455e11",
+   "fundacao-solo-rt": "de2bbbf2-f93d-5678-9b51-1e6964c9ea50"
+  },
+  "declaracao_rt": {},
+  "declarado": false,
+  "demanda_fonte": "rodada 37 (carga vertical) via rodadas 38-39, mesmo federado; demanda arredondada a 3 casas da memoria",
+  "normas_citadas": [
+   "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 6484 (sondagem de simples reconhecimento)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [],
+  "resultado": {
+   "demanda": {
+    "reacao_total_kn": 93.322,
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884"
+   },
+   "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "tipo": "ausencia_declarada",
+   "dimensoes": "ausencia_declarada",
+   "tensao_admissivel": "ausencia_declarada",
+   "pressao_contato": "ausencia_declarada",
+   "razao_q_qadm": "ausencia_declarada",
+   "volume_concreto": "ausencia_declarada",
+   "volume_escavacao": "ausencia_declarada",
+   "estado": "ausencia_declarada",
+   "aviso": "fundacao/solo e declaracao do RT com sondagem e fonte; demanda pronta, campo vazio"
+  },
+  "triangulos_modelo_leve": 160,
+  "triangulos_render": 10000,
+  "ausencias_declaradas": [
+   "tipo, dimensoes, profundidade e tensao admissivel reais da fundacao (declaracao do RT/geotecnia com fonte)",
+   "sondagem real, perfil do solo e nivel d'agua (RT/geotecnia)",
+   "capacidade de carga, recalque total/diferencial e coeficientes (RT, copia licenciada)",
+   "puncao, cisalhamento e armadura da sapata (RT; quadro P3 da rodada 39 segue campo do RT)",
+   "distribuicao real da reacao entre sapatas e vigas baldrame (RT)",
+   "impermeabilizacao, lastro e protecao da fundacao (RT)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "exemplo_ficticio": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, fundacao/solo com RT declarado",
+  "guids": {
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "armadura-detalhamento-rt": "3a4ad777-c66a-57bf-9533-259a6c455e11",
+   "fundacao-solo-rt": "de2bbbf2-f93d-5678-9b51-1e6964c9ea50"
+  },
+  "declaracao_rt": {
+   "tipo": "sapata ficticia do exemplo",
+   "largura_m": 1.2,
+   "comprimento_m": 1.2,
+   "altura_m": 0.4,
+   "profundidade_assentamento_m": 1.0,
+   "tensao_admissivel_kpa": 150.0,
+   "material": "ficticio do exemplo",
+   "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e sondagem nem tabela de norma"
+  },
+  "declarado": true,
+  "demanda_fonte": "rodada 37 (carga vertical) via rodadas 38-39, mesmo federado; demanda arredondada a 3 casas da memoria",
+  "normas_citadas": [
+   "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 6484 (sondagem de simples reconhecimento)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [
+   {
+    "passo": "area de contato declarada",
+    "formula": "A = B*L",
+    "substituicao": "1.20*1.20",
+    "valor": 1.44,
+    "unidade": "m2"
+   },
+   {
+    "passo": "pressao de contato",
+    "formula": "q = N/A",
+    "substituicao": "93.322/1.44",
+    "valor": 64.8069,
+    "unidade": "kPa"
+   },
+   {
+    "passo": "razao q/q_adm declarada (sem veredito)",
+    "formula": "r = q/q_adm_declarada",
+    "substituicao": "64.807/150.0",
+    "valor": 0.432,
+    "unidade": "-"
+   },
+   {
+    "passo": "volume de concreto declarado",
+    "formula": "V = A*h",
+    "substituicao": "1.44*0.40",
+    "valor": 0.576,
+    "unidade": "m3"
+   },
+   {
+    "passo": "volume de escavacao declarado",
+    "formula": "V_esc = A*profundidade_declarada",
+    "substituicao": "1.44*1.00",
+    "valor": 1.44,
+    "unidade": "m3"
+   }
+  ],
+  "resultado": {
+   "demanda": {
+    "reacao_total_kn": 93.322,
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884"
+   },
+   "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "tipo_declarado": "sapata ficticia do exemplo",
+   "largura_declarada_m": 1.2,
+   "comprimento_declarado_m": 1.2,
+   "altura_declarada_m": 0.4,
+   "profundidade_declarada_m": 1.0,
+   "tensao_admissivel_declarada_kpa": 150.0,
+   "material_declarado": "ficticio do exemplo",
+   "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e sondagem nem tabela de norma",
+   "area_contato_m2": 1.44,
+   "pressao_contato_kpa": 64.807,
+   "razao_q_qadm": 0.432046,
+   "volume_concreto_m3": 0.576,
+   "volume_escavacao_m3": 1.44,
+   "recalque": "ausencia_declarada",
+   "puncao": "ausencia_declarada",
+   "capacidade_carga": "ausencia_declarada",
+   "estado": "declarado_rt_sem_veredito",
+   "aviso": "aritmetica do declarado apenas; razao q/q_adm nao e veredito; capacidade, recalque e puncao sao do RT com ART/RRT"
+  },
+  "triangulos_modelo_leve": 160,
+  "triangulos_render": 10000,
+  "ausencias_declaradas": [
+   "tipo, dimensoes, profundidade e tensao admissivel reais da fundacao (declaracao do RT/geotecnia com fonte)",
+   "sondagem real, perfil do solo e nivel d'agua (RT/geotecnia)",
+   "capacidade de carga, recalque total/diferencial e coeficientes (RT, copia licenciada)",
+   "puncao, cisalhamento e armadura da sapata (RT; quadro P3 da rodada 39 segue campo do RT)",
+   "distribuicao real da reacao entre sapatas e vigas baldrame (RT)",
+   "impermeabilizacao, lastro e protecao da fundacao (RT)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado",
+  "exemplo": "FICTICIO, so para conferir a aritmetica; nao aplicado ao modelo, nao e sondagem, tabela de norma nem recomendacao de dimensao/tensao admissivel"
+ }
+}

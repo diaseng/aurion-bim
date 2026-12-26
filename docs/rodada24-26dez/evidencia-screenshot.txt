@@ -1,0 +1,2 @@
+erros=0 rede=0 ausentes=0() bastidor=0 overflow=false plantaInteira=true svg=766x696 tituloEscada="Escada do declive" arvoreOk=true tituloArbusto="Arbusto — quintal" propagou=true orcOk=true insOk=true terOk=true estOk=true naiOk=true floOk=true mepOk=true apoOk=true
+E2E desktop OK: viewport inteira, selecao troca propriedades, abas Estrutura/Instalacoes/Terreno/Orcamento/Solar/Piscina/Flora/MEP no mesmo modelo, cota propaga parede->orcamento, zero bastidor, zero rede.

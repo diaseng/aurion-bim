@@ -1,0 +1,516 @@
+{
+ "resistencia_secoes": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, verificacao de secoes com RT declarado",
+  "guids": {
+   "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+   "telhado-cozinha": "7ee41186-2db2-57fc-b678-13cc6568efce",
+   "escada-interna-casa": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+   "rampa-acesso-casa": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+   "caminho-carga-vertical": "f0cb5c96-692c-58a5-a2fd-077362a4e3b7",
+   "verificacao-secoes-rt": "53b0f3c5-9386-5402-908b-def5e33bc19c",
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884"
+  },
+  "declaracao_rt": {},
+  "elementos_declarados": [],
+  "elementos_ausencia_declarada": [
+   "caibro",
+   "escada",
+   "rampa",
+   "diagonal",
+   "fundacao"
+  ],
+  "demandas_fonte": "rodada 37 (carga vertical) e rodada 36 (axial da diagonal), mesmo federado; demanda arredondada a 3 casas da memoria",
+  "normas_citadas": [
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 7190 (estruturas de madeira, conforme aplicavel)",
+   "ABNT NBR 8800 (estruturas de aco, conforme aplicavel)",
+   "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 9050 (acessibilidade a edificacoes)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [],
+  "resultados": {
+   "caibro": {
+    "demanda": {
+     "momento_knm": 0.196,
+     "w_kn_m": 0.5435,
+     "vao_m": 1.7,
+     "guid": "7ee41186-2db2-57fc-b678-13cc6568efce"
+    },
+    "guid": "7ee41186-2db2-57fc-b678-13cc6568efce",
+    "secao": "ausencia_declarada",
+    "resistencia": "ausencia_declarada",
+    "tensao_mpa": "ausencia_declarada",
+    "utilizacao": "ausencia_declarada",
+    "flecha_mm": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "secao/resistencia sao declaracao do RT com fonte; demanda pronta, campo vazio"
+   },
+   "escada": {
+    "demanda": {
+     "momento_knm": 10.915,
+     "w_kn_m": 4.95,
+     "vao_m": 4.2,
+     "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938"
+    },
+    "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+    "secao": "ausencia_declarada",
+    "resistencia": "ausencia_declarada",
+    "tensao_mpa": "ausencia_declarada",
+    "utilizacao": "ausencia_declarada",
+    "flecha_mm": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "secao/resistencia sao declaracao do RT com fonte; demanda pronta, campo vazio"
+   },
+   "rampa": {
+    "demanda": {
+     "momento_knm": 10.547,
+     "w_kn_m": 6.0,
+     "vao_m": 3.75,
+     "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad"
+    },
+    "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+    "secao": "ausencia_declarada",
+    "resistencia": "ausencia_declarada",
+    "tensao_mpa": "ausencia_declarada",
+    "utilizacao": "ausencia_declarada",
+    "flecha_mm": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "secao/resistencia sao declaracao do RT com fonte; demanda pronta, campo vazio"
+   },
+   "diagonal": {
+    "demanda": {
+     "axial_kn": 4.227,
+     "guid": "3bf6ea24-a63f-5683-86f2-08c48c174cf8"
+    },
+    "guid": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+    "secao": "ausencia_declarada",
+    "resistencia": "ausencia_declarada",
+    "tensao_mpa": "ausencia_declarada",
+    "utilizacao": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "secao/resistencia da diagonal sao declaracao do RT com fonte; flambagem ausencia (RT)"
+   },
+   "fundacao": {
+    "demanda": {
+     "reacao_total_kn": 93.322,
+     "guid": "9ccab371-103a-5cc8-8472-bb22461d5884"
+    },
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+    "area_apoio": "ausencia_declarada",
+    "solo": "ausencia_declarada",
+    "pressao_media_kpa": "ausencia_declarada",
+    "utilizacao": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "area de apoio e tensao admissivel do solo sao declaracao do RT/geotecnia com fonte"
+   }
+  },
+  "triangulos_modelo_leve": 240,
+  "triangulos_render": 15000,
+  "ausencias_declaradas": [
+   "secao, material e resistencia admissivel reais de caibro, escada, rampa e diagonal (declaracao do RT com fonte)",
+   "armadura, bitola, espacamento, cobrimento e ancoragem (RT)",
+   "cisalhamento, puncao e torcao (RT)",
+   "flambagem/esbeltez da diagonal e ligacoes/apoios reais (RT)",
+   "combinacoes de acoes e coeficientes de ponderacao (RT)",
+   "fissuracao e conforto/vibracao (RT, copia licenciada)",
+   "distribuicao real da reacao entre sapatas, sondagem, tensao admissivel real do solo e recalque (RT/geotecnia)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "exemplo_ficticio": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, verificacao de secoes com RT declarado",
+  "guids": {
+   "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+   "telhado-cozinha": "7ee41186-2db2-57fc-b678-13cc6568efce",
+   "escada-interna-casa": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+   "rampa-acesso-casa": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+   "caminho-carga-vertical": "f0cb5c96-692c-58a5-a2fd-077362a4e3b7",
+   "verificacao-secoes-rt": "53b0f3c5-9386-5402-908b-def5e33bc19c",
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884"
+  },
+  "declaracao_rt": {
+   "caibro": {
+    "b_m": 0.05,
+    "h_m": 0.1,
+    "sigma_adm_mpa": 10.0,
+    "e_mpa": 10000.0,
+    "flecha_limite_mm": 10.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma"
+   },
+   "escada": {
+    "b_m": 0.9,
+    "h_m": 0.12,
+    "sigma_adm_mpa": 12.0,
+    "e_mpa": 25000.0,
+    "flecha_limite_mm": 20.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma"
+   },
+   "rampa": {
+    "b_m": 1.2,
+    "h_m": 0.12,
+    "sigma_adm_mpa": 12.0,
+    "e_mpa": 25000.0,
+    "flecha_limite_mm": 20.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma"
+   },
+   "diagonal": {
+    "b_m": 0.05,
+    "h_m": 0.1,
+    "sigma_adm_mpa": 10.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma"
+   },
+   "fundacao": {
+    "area_apoio_total_m2": 2.56,
+    "sigma_adm_solo_kpa": 100.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma"
+   }
+  },
+  "elementos_declarados": [
+   "caibro",
+   "diagonal",
+   "escada",
+   "fundacao",
+   "rampa"
+  ],
+  "elementos_ausencia_declarada": [],
+  "demandas_fonte": "rodada 37 (carga vertical) e rodada 36 (axial da diagonal), mesmo federado; demanda arredondada a 3 casas da memoria",
+  "normas_citadas": [
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 7190 (estruturas de madeira, conforme aplicavel)",
+   "ABNT NBR 8800 (estruturas de aco, conforme aplicavel)",
+   "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 9050 (acessibilidade a edificacoes)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [
+   {
+    "passo": "area da secao declarada (caibro)",
+    "formula": "A = b*h",
+    "substituicao": "0.05*0.10",
+    "valor": 0.005,
+    "unidade": "m2"
+   },
+   {
+    "passo": "inercia da secao declarada (caibro)",
+    "formula": "I = b*h^3/12",
+    "substituicao": "0.05*0.10^3/12",
+    "valor": 4.17e-06,
+    "unidade": "m4"
+   },
+   {
+    "passo": "modulo resistente declarado (caibro)",
+    "formula": "W = b*h^2/6",
+    "substituicao": "0.05*0.10^2/6",
+    "valor": 8.333e-05,
+    "unidade": "m3"
+   },
+   {
+    "passo": "tensao de flexao (caibro)",
+    "formula": "sigma = M/W",
+    "substituicao": "0.196/0.000083/1000",
+    "valor": 2.352,
+    "unidade": "MPa"
+   },
+   {
+    "passo": "utilizacao (caibro)",
+    "formula": "sigma/sigma_adm_declarado",
+    "substituicao": "2.352/10.00",
+    "valor": 0.2352,
+    "unidade": "-"
+   },
+   {
+    "passo": "W requerido (caibro)",
+    "formula": "W_req = M/sigma_adm_declarado",
+    "substituicao": "0.196/10000",
+    "valor": 1.96e-05,
+    "unidade": "m3"
+   },
+   {
+    "passo": "flecha elastica biapoiada (caibro)",
+    "formula": "delta = 5*w*L^4/(384*E*I)",
+    "substituicao": "5*0.543*1.70^4/(384*10000000*0.000004)*1000",
+    "valor": 1.4186,
+    "unidade": "mm"
+   },
+   {
+    "passo": "area da secao declarada (escada)",
+    "formula": "A = b*h",
+    "substituicao": "0.90*0.12",
+    "valor": 0.108,
+    "unidade": "m2"
+   },
+   {
+    "passo": "inercia da secao declarada (escada)",
+    "formula": "I = b*h^3/12",
+    "substituicao": "0.90*0.12^3/12",
+    "valor": 0.0001296,
+    "unidade": "m4"
+   },
+   {
+    "passo": "modulo resistente declarado (escada)",
+    "formula": "W = b*h^2/6",
+    "substituicao": "0.90*0.12^2/6",
+    "valor": 0.00216,
+    "unidade": "m3"
+   },
+   {
+    "passo": "tensao de flexao (escada)",
+    "formula": "sigma = M/W",
+    "substituicao": "10.915/0.002160/1000",
+    "valor": 5.0532,
+    "unidade": "MPa"
+   },
+   {
+    "passo": "utilizacao (escada)",
+    "formula": "sigma/sigma_adm_declarado",
+    "substituicao": "5.053/12.00",
+    "valor": 0.4211,
+    "unidade": "-"
+   },
+   {
+    "passo": "W requerido (escada)",
+    "formula": "W_req = M/sigma_adm_declarado",
+    "substituicao": "10.915/12000",
+    "valor": 0.00090958,
+    "unidade": "m3"
+   },
+   {
+    "passo": "flecha elastica biapoiada (escada)",
+    "formula": "delta = 5*w*L^4/(384*E*I)",
+    "substituicao": "5*4.950*4.20^4/(384*25000000*0.000130)*1000",
+    "valor": 6.1901,
+    "unidade": "mm"
+   },
+   {
+    "passo": "area da secao declarada (rampa)",
+    "formula": "A = b*h",
+    "substituicao": "1.20*0.12",
+    "valor": 0.144,
+    "unidade": "m2"
+   },
+   {
+    "passo": "inercia da secao declarada (rampa)",
+    "formula": "I = b*h^3/12",
+    "substituicao": "1.20*0.12^3/12",
+    "valor": 0.0001728,
+    "unidade": "m4"
+   },
+   {
+    "passo": "modulo resistente declarado (rampa)",
+    "formula": "W = b*h^2/6",
+    "substituicao": "1.20*0.12^2/6",
+    "valor": 0.00288,
+    "unidade": "m3"
+   },
+   {
+    "passo": "tensao de flexao (rampa)",
+    "formula": "sigma = M/W",
+    "substituicao": "10.547/0.002880/1000",
+    "valor": 3.6622,
+    "unidade": "MPa"
+   },
+   {
+    "passo": "utilizacao (rampa)",
+    "formula": "sigma/sigma_adm_declarado",
+    "substituicao": "3.662/12.00",
+    "valor": 0.3052,
+    "unidade": "-"
+   },
+   {
+    "passo": "W requerido (rampa)",
+    "formula": "W_req = M/sigma_adm_declarado",
+    "substituicao": "10.547/12000",
+    "valor": 0.00087892,
+    "unidade": "m3"
+   },
+   {
+    "passo": "flecha elastica biapoiada (rampa)",
+    "formula": "delta = 5*w*L^4/(384*E*I)",
+    "substituicao": "5*6.000*3.75^4/(384*25000000*0.000173)*1000",
+    "valor": 3.5763,
+    "unidade": "mm"
+   },
+   {
+    "passo": "area da secao declarada (diagonal)",
+    "formula": "A = b*h",
+    "substituicao": "0.05*0.10",
+    "valor": 0.005,
+    "unidade": "m2"
+   },
+   {
+    "passo": "tensao axial media (diagonal)",
+    "formula": "sigma = N/A",
+    "substituicao": "4.227/0.0050/1000",
+    "valor": 0.8454,
+    "unidade": "MPa"
+   },
+   {
+    "passo": "utilizacao (diagonal)",
+    "formula": "sigma/sigma_adm_declarado",
+    "substituicao": "0.845/10.00",
+    "valor": 0.0845,
+    "unidade": "-"
+   },
+   {
+    "passo": "pressao media na area declarada (fundacao)",
+    "formula": "p = N/A_apoio_total",
+    "substituicao": "93.322/2.56",
+    "valor": 36.4539,
+    "unidade": "kPa"
+   },
+   {
+    "passo": "utilizacao (fundacao)",
+    "formula": "p/sigma_adm_solo_declarado",
+    "substituicao": "36.454/100.00",
+    "valor": 0.3645,
+    "unidade": "-"
+   }
+  ],
+  "resultados": {
+   "caibro": {
+    "demanda": {
+     "momento_knm": 0.196,
+     "w_kn_m": 0.5435,
+     "vao_m": 1.7,
+     "guid": "7ee41186-2db2-57fc-b678-13cc6568efce"
+    },
+    "guid": "7ee41186-2db2-57fc-b678-13cc6568efce",
+    "secao_declarada_m": [
+     0.05,
+     0.1
+    ],
+    "material_declarado": "ficticio do exemplo",
+    "sigma_adm_declarado_mpa": 10.0,
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_m2": 0.005,
+    "inercia_m4": 4.17e-06,
+    "modulo_resistente_m3": 8.333e-05,
+    "tensao_mpa": 2.352,
+    "utilizacao": 0.235,
+    "w_requerido_m3": 1.96e-05,
+    "flecha_mm": 1.419,
+    "flecha_limite_declarado_mm": 10.0,
+    "estado": "dentro_do_limite_rt",
+    "aviso": "comparacao com o limite declarado pelo RT; veredito e do RT com ART/RRT"
+   },
+   "escada": {
+    "demanda": {
+     "momento_knm": 10.915,
+     "w_kn_m": 4.95,
+     "vao_m": 4.2,
+     "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938"
+    },
+    "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+    "secao_declarada_m": [
+     0.9,
+     0.12
+    ],
+    "material_declarado": "ficticio do exemplo",
+    "sigma_adm_declarado_mpa": 12.0,
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_m2": 0.108,
+    "inercia_m4": 0.0001296,
+    "modulo_resistente_m3": 0.00216,
+    "tensao_mpa": 5.053,
+    "utilizacao": 0.421,
+    "w_requerido_m3": 0.00090958,
+    "flecha_mm": 6.19,
+    "flecha_limite_declarado_mm": 20.0,
+    "estado": "dentro_do_limite_rt",
+    "aviso": "comparacao com o limite declarado pelo RT; veredito e do RT com ART/RRT"
+   },
+   "rampa": {
+    "demanda": {
+     "momento_knm": 10.547,
+     "w_kn_m": 6.0,
+     "vao_m": 3.75,
+     "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad"
+    },
+    "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+    "secao_declarada_m": [
+     1.2,
+     0.12
+    ],
+    "material_declarado": "ficticio do exemplo",
+    "sigma_adm_declarado_mpa": 12.0,
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_m2": 0.144,
+    "inercia_m4": 0.0001728,
+    "modulo_resistente_m3": 0.00288,
+    "tensao_mpa": 3.662,
+    "utilizacao": 0.305,
+    "w_requerido_m3": 0.00087892,
+    "flecha_mm": 3.576,
+    "flecha_limite_declarado_mm": 20.0,
+    "estado": "dentro_do_limite_rt",
+    "aviso": "comparacao com o limite declarado pelo RT; veredito e do RT com ART/RRT"
+   },
+   "diagonal": {
+    "demanda": {
+     "axial_kn": 4.227,
+     "guid": "3bf6ea24-a63f-5683-86f2-08c48c174cf8"
+    },
+    "guid": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+    "secao_declarada_m": [
+     0.05,
+     0.1
+    ],
+    "material_declarado": "ficticio do exemplo",
+    "sigma_adm_declarado_mpa": 10.0,
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_m2": 0.005,
+    "tensao_mpa": 0.845,
+    "utilizacao": 0.085,
+    "a_requerida_m2": 0.0004227,
+    "flambagem": "ausencia_declarada",
+    "estado": "dentro_do_limite_rt",
+    "aviso": "tensao media apenas; flambagem/ligacoes ausencia (RT); veredito e do RT"
+   },
+   "fundacao": {
+    "demanda": {
+     "reacao_total_kn": 93.322,
+     "guid": "9ccab371-103a-5cc8-8472-bb22461d5884"
+    },
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+    "area_apoio_total_declarada_m2": 2.56,
+    "sigma_adm_solo_declarado_kpa": 100.0,
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "pressao_media_kpa": 36.454,
+    "utilizacao": 0.365,
+    "a_requerida_m2": 0.9332,
+    "distribuicao_entre_sapatas": "ausencia_declarada",
+    "estado": "dentro_do_limite_rt",
+    "aviso": "pressao media na area total declarada; distribuicao real/sondagem ausencia (RT)"
+   }
+  },
+  "triangulos_modelo_leve": 240,
+  "triangulos_render": 15000,
+  "ausencias_declaradas": [
+   "secao, material e resistencia admissivel reais de caibro, escada, rampa e diagonal (declaracao do RT com fonte)",
+   "armadura, bitola, espacamento, cobrimento e ancoragem (RT)",
+   "cisalhamento, puncao e torcao (RT)",
+   "flambagem/esbeltez da diagonal e ligacoes/apoios reais (RT)",
+   "combinacoes de acoes e coeficientes de ponderacao (RT)",
+   "fissuracao e conforto/vibracao (RT, copia licenciada)",
+   "distribuicao real da reacao entre sapatas, sondagem, tensao admissivel real do solo e recalque (RT/geotecnia)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado",
+  "exemplo": "FICTICIO, so para conferir a aritmetica; nao aplicado ao modelo, nao e tabela de norma nem recomendacao de secao"
+ }
+}

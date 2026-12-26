@@ -1,0 +1,2 @@
+E2E desktop OK: erros=0 rede=0 bastidor=0 overflow=false plantaInteira=true svg=736x669 ensOk=true onbOk=true pdfOk=true entOk=true navOk=true
+screenshot screenshots/desktop.png sha256 5fc5cb3ae0c02a6c578c446769af78e3588c0c7f16bf259a4c0a0f4a4e435eb2

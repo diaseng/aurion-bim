@@ -1,0 +1,886 @@
+{
+ "produto": "Aurion BIM",
+ "versao": "0.49.0-anteprojeto",
+ "runtime": "Python >= 3.11, biblioteca padrao apenas",
+ "dependencias_externas": [],
+ "comandos": {
+  "demo": "python3 aurion.py demo --saida <pasta>",
+  "diagnostico": "python3 aurion.py diagnostico",
+  "sbom": "python3 aurion.py sbom",
+  "rt_validar": "python3 aurion.py rt-validar <declaracao.json>"
+ },
+ "rede_necessaria": false,
+ "arquivos": [
+  {
+   "arquivo": "RELATORIO.md",
+   "bytes": 11284,
+   "sha256": "6b8e58c13271c8f3739750f8b52de54086df84c92631762cf64d4c5cd85798bf"
+  },
+  {
+   "arquivo": "acabamentos.py",
+   "bytes": 11003,
+   "sha256": "dc798a9c422cac8c5a423ce1d2d68a85c10219d9eec5f8940d8ad1f52419a62e"
+  },
+  {
+   "arquivo": "armadura.py",
+   "bytes": 15310,
+   "sha256": "1b2d5a8780d590913c903f5bdd45aa1c433e6d10fbe99c3edfbecb8dcf7c9b4d"
+  },
+  {
+   "arquivo": "aurion.py",
+   "bytes": 3018,
+   "sha256": "4ea78cd6874855deedd5503787b8591f0b64aff9ad2bf20bca8e80eb19609557"
+  },
+  {
+   "arquivo": "calculo.py",
+   "bytes": 18033,
+   "sha256": "441a94a332866a8d9f9fde5af7b7f51b58dd4f5a8b707b39b13b80308f57d1e9"
+  },
+  {
+   "arquivo": "calculo_combinacoes.py",
+   "bytes": 14330,
+   "sha256": "6836855863a796297535c1189aecc670bc28d0c25cdfdd1f0bdad8450408bfb4"
+  },
+  {
+   "arquivo": "calculo_completo.py",
+   "bytes": 15644,
+   "sha256": "c63df53536551528814fb72101bcb27bfc24a7c3cf476ce3a825904362157203"
+  },
+  {
+   "arquivo": "calculo_disciplinas.py",
+   "bytes": 15337,
+   "sha256": "45256d866c5ee5eb6a5919f8d1b60996d47f68b6a1cdbd366bafbc232d3cd99e"
+  },
+  {
+   "arquivo": "calculo_rt.py",
+   "bytes": 15706,
+   "sha256": "f7d68e6afe36e5bacb56c9f282685fcc2f3969197dcd8ebc5da8aaf6af9cac81"
+  },
+  {
+   "arquivo": "carga_vertical.py",
+   "bytes": 17311,
+   "sha256": "f62cdc85b2c89b5c471ed6c52434165884743e91454702070256cc8a8d04142d"
+  },
+  {
+   "arquivo": "caso.py",
+   "bytes": 7803,
+   "sha256": "2eed02a907463a94f520e76160c80bb96858d4d8b0b6740fd798018a47602fa9"
+  },
+  {
+   "arquivo": "cobertura.py",
+   "bytes": 14401,
+   "sha256": "c718092a8a7e7a5abcb4e95e8accff5d737bf68769cb3e0a8468bdfeaca76267"
+  },
+  {
+   "arquivo": "comum.py",
+   "bytes": 5035,
+   "sha256": "172c93fff3bac4c7bf35ff77a81b2138c056518f1088bcb71ea0886c595b5d64"
+  },
+  {
+   "arquivo": "contraventamento.py",
+   "bytes": 11994,
+   "sha256": "d1fc63c2733628698705bf48219d48bfd8800ad5c1f3052bcf70b2aa252a3500"
+  },
+  {
+   "arquivo": "cozinha.py",
+   "bytes": 16497,
+   "sha256": "33e5859959af31be1836f6ed324dc24753b44f3391db5cd44d42ddaa1c528427"
+  },
+  {
+   "arquivo": "cozinha_sala.py",
+   "bytes": 16768,
+   "sha256": "edad758eca299df6bfb84dd58b231aed1bc591691554f4867dd7774b8e016654"
+  },
+  {
+   "arquivo": "disciplinas.py",
+   "bytes": 13435,
+   "sha256": "00500f7e680c8f7a9d28d18b5a6d180e790dafc48731aa79757433ae0b6f0f3e"
+  },
+  {
+   "arquivo": "entrega.py",
+   "bytes": 18619,
+   "sha256": "dd6edae824848483afd5499e8ad4ca60fc7c84191bdf6e69f684ce677d29d9c4"
+  },
+  {
+   "arquivo": "escada.py",
+   "bytes": 15152,
+   "sha256": "f33e2f2438d2943032e2e4d2822c9011bd365592c3f749991f785d2bc35a0efb"
+  },
+  {
+   "arquivo": "esquadrias.py",
+   "bytes": 14855,
+   "sha256": "4da3871409d7676fe669db80738da0afe4039a5cb69c4f3caf69aaf3dbfc353e"
+  },
+  {
+   "arquivo": "evidencia-screenshot.txt",
+   "bytes": 1110,
+   "sha256": "eef12eb8db5dcae40d14f8eefb20ecab8f8c48f435b3d10f0a9115f12ed91ffc"
+  },
+  {
+   "arquivo": "evidencia-testes.txt",
+   "bytes": 533,
+   "sha256": "e4322c78e6838170173f0f4de45870c02af467becff71744a882280e1710d4d5"
+  },
+  {
+   "arquivo": "familias.py",
+   "bytes": 13449,
+   "sha256": "ac319b9788cdc6527d59bfae7e98ab02b62ce026247e0e52503ae79f8b261fe1"
+  },
+  {
+   "arquivo": "federado.py",
+   "bytes": 6815,
+   "sha256": "addc3ac2b1e3825ad02ca7f52f7073426a406649ea1904e520cd685549ba086a"
+  },
+  {
+   "arquivo": "fundacao.py",
+   "bytes": 15346,
+   "sha256": "0894f248cb0ca92075693c73d3c2a1852a3d3a4b0df37ec7083ef37992d6cab1"
+  },
+  {
+   "arquivo": "fundacao_solo.py",
+   "bytes": 12348,
+   "sha256": "d688ffaba2a88705a332ee4a7ddea6a4a58f03b1307e2ed86d04068c2b40e5be"
+  },
+  {
+   "arquivo": "geo_familias.py",
+   "bytes": 6032,
+   "sha256": "07aff6c24af152e9febd346171c76cb4cba65709c25c3873757da173dd32923b"
+  },
+  {
+   "arquivo": "gerar_screenshot.mjs",
+   "bytes": 20282,
+   "sha256": "b8762e114bfde319c8a34d57baeeeab2470e6eba827c944ac463bf659cd8578c"
+  },
+  {
+   "arquivo": "gerar_viewport.py",
+   "bytes": 52184,
+   "sha256": "5184092b8a67a8f11de1dc4f9768c86b4de78ab596a52059b53a96488613031c"
+  },
+  {
+   "arquivo": "ifc_viewer.py",
+   "bytes": 21240,
+   "sha256": "2fa2e3d140934ed3125a3ffc1e4a7e9ce28f1ccf8049be9a3f7699a833404436"
+  },
+  {
+   "arquivo": "index.html",
+   "bytes": 73087,
+   "sha256": "9a365dc996c609218350e89a26113e4feaedb490158995e3ca11fb17727751c3"
+  },
+  {
+   "arquivo": "indice-calculo-completo-rt.csv",
+   "bytes": 5988,
+   "sha256": "9075dcfc0bc45221ed43dd56ebbb8d341d9d533341178fc7d3291c0f34c46f8f"
+  },
+  {
+   "arquivo": "indice-calculo-rt.csv",
+   "bytes": 3727,
+   "sha256": "51eac041f6eea58ec4cb3b0598b207ee336eec825ad951fabcb5199d3544d0a1"
+  },
+  {
+   "arquivo": "indice-combinacoes-rt.csv",
+   "bytes": 4856,
+   "sha256": "243a591b61ecf589aa310e4e1a3f17bdbcb5a44663c7101c8f235fbf6275d481"
+  },
+  {
+   "arquivo": "indice-disciplinas-rt.csv",
+   "bytes": 4408,
+   "sha256": "7e22f50a45ef59d283f8a182e6160c854dd5d6d667a3f06e8b570a1e01773586"
+  },
+  {
+   "arquivo": "indice-entrega.csv",
+   "bytes": 7855,
+   "sha256": "9362c5ca65b2f333d6e95b7cf3a311c64aedad86b41a13f418867f4b9e661f57"
+  },
+  {
+   "arquivo": "indice-ifc-viewer.csv",
+   "bytes": 6952,
+   "sha256": "d154463c5658e9b1a1059eba8bfdae32133e0410865cfe9fe82e21f9627d05d2"
+  },
+  {
+   "arquivo": "indice-navegacao.csv",
+   "bytes": 7413,
+   "sha256": "bceb24fe58c365d8eeaaab6b8c55c2634b66eeaf137e90a2a391f0fb2e5186ba"
+  },
+  {
+   "arquivo": "indice-pranchas-executivas.csv",
+   "bytes": 3508,
+   "sha256": "ded828f4ee67143f521b6aaa5bb53731f4152f8da65d84538bd29da4556225f1"
+  },
+  {
+   "arquivo": "indice-sinapi-mensal.csv",
+   "bytes": 6466,
+   "sha256": "c3a5886ad0caa4a691ff295dd3855971c8faa6ca54eef6958c3f7a1cd36fb356"
+  },
+  {
+   "arquivo": "laje.py",
+   "bytes": 14823,
+   "sha256": "1895d5f85eced9ba317b10eaca091d9abdb5c3cb3ec24b27eff09717e84a5116"
+  },
+  {
+   "arquivo": "manifesto-instalacao.json",
+   "bytes": 26184,
+   "sha256": "099587cf6f1bff318a9252163e332c4f1a91537ae271c84e153c0c58ea96391f"
+  },
+  {
+   "arquivo": "memoria-armadura.json",
+   "bytes": 14067,
+   "sha256": "809bd744b6a9a1146a7017ece04627ba85cc999f58bc8f4bd595e4079b0a9a46"
+  },
+  {
+   "arquivo": "memoria-armadura.md",
+   "bytes": 3341,
+   "sha256": "d2275becb1956deac855c169659611b8b79b63aff325a69b69e765e7338b0854"
+  },
+  {
+   "arquivo": "memoria-calculo-completo-rt.json",
+   "bytes": 43686,
+   "sha256": "0e938983488468cabcb9ec9fe0f936cf0151639c6ba61e90a561118efc7af0fe"
+  },
+  {
+   "arquivo": "memoria-calculo-completo-rt.md",
+   "bytes": 5905,
+   "sha256": "e2ca97623df278c43d25776eec0221f2199fc774c8df23552e681a6449471949"
+  },
+  {
+   "arquivo": "memoria-calculo-rt.json",
+   "bytes": 24002,
+   "sha256": "daa695c0b960db5dbf5494e83bf94f76115ce9fbfa8ed03aeb320fa27b8950b8"
+  },
+  {
+   "arquivo": "memoria-calculo-rt.md",
+   "bytes": 3344,
+   "sha256": "f396d0cc231f83d6f20f0c5143239a9721c8372ca4579696cc0608190d5e974c"
+  },
+  {
+   "arquivo": "memoria-calculo.json",
+   "bytes": 6960,
+   "sha256": "3320a8b5e0803a1fe356758cdd1f0488c1441fad0b8a8292460745c79cd344ec"
+  },
+  {
+   "arquivo": "memoria-calculo.md",
+   "bytes": 3631,
+   "sha256": "f223d05bce7b2f9b3aae4d60332a9d0f982eca4be8a586f09b17e9e743634027"
+  },
+  {
+   "arquivo": "memoria-carga-vertical.json",
+   "bytes": 7738,
+   "sha256": "0006566fee5de2b96e8be290a39fb48456251bcf60f6e1e0e94f5e70243037b8"
+  },
+  {
+   "arquivo": "memoria-carga-vertical.md",
+   "bytes": 3559,
+   "sha256": "1536f6662ac3f181a80befd3f63094ad3c9c14938d709ae920a1ab3b3ad7b7cb"
+  },
+  {
+   "arquivo": "memoria-combinacoes-rt.json",
+   "bytes": 32996,
+   "sha256": "06a90c92c5392a1e41c5ea3b170d5fbc5e34436e537cf37e309d3edce9d698af"
+  },
+  {
+   "arquivo": "memoria-combinacoes-rt.md",
+   "bytes": 4593,
+   "sha256": "071f8c10d1ec5f3c62b74906d9e7836860208061f1b12b1f510bfed30886bedd"
+  },
+  {
+   "arquivo": "memoria-contraventamento-sala.json",
+   "bytes": 12609,
+   "sha256": "69faac306622c0e37be9cd3abdd063252461ff17c01d0c03fae9fd6f9dfba643"
+  },
+  {
+   "arquivo": "memoria-contraventamento-sala.md",
+   "bytes": 4790,
+   "sha256": "9ed4cbf1956758db77b77c51d24aa9327223d0939efcf7a6526eb2322fb202e4"
+  },
+  {
+   "arquivo": "memoria-disciplinas-rt.json",
+   "bytes": 30437,
+   "sha256": "896411497b9af3822c1386b63245cc352d9b9538a61dda64ce782204745e8e10"
+  },
+  {
+   "arquivo": "memoria-disciplinas-rt.md",
+   "bytes": 5400,
+   "sha256": "23757c8bf59dbb329cf1b12c403d8e827ebe69d77e628bbe024b30cf14355a57"
+  },
+  {
+   "arquivo": "memoria-entrega.json",
+   "bytes": 44432,
+   "sha256": "356d5bcb477c4912e9b12f18a518c20c9d6ebdfa410c57016a0c0664431ad270"
+  },
+  {
+   "arquivo": "memoria-entrega.md",
+   "bytes": 5337,
+   "sha256": "cd47e28c3b34edda448ed05cabe3978cc9283e6564f4389f8e2ea885be918e2a"
+  },
+  {
+   "arquivo": "memoria-fundacao-solo.json",
+   "bytes": 6697,
+   "sha256": "654db9ee526f637be8462c7fbec678227d8287d4f96e96107d75d8676a3cb50f"
+  },
+  {
+   "arquivo": "memoria-fundacao-solo.md",
+   "bytes": 2158,
+   "sha256": "e2b19fbf106ac55a5eae951af0d100ab5079ec53cdfbbd8d69ebff80a50302d4"
+  },
+  {
+   "arquivo": "memoria-ifc-viewer.json",
+   "bytes": 40601,
+   "sha256": "7d99c2864e8a89652287281f62350d31e1f5d0506d15358cc5ff0155acb309cb"
+  },
+  {
+   "arquivo": "memoria-ifc-viewer.md",
+   "bytes": 4812,
+   "sha256": "cfe4e3b32537a993aacbb18fa0e115d277fbb900a2f78e93f2bdd42fd61c22ad"
+  },
+  {
+   "arquivo": "memoria-navegacao.json",
+   "bytes": 44890,
+   "sha256": "6c912ac02a9c3a8449f98e4019080e32c106cebf458245d9e3c8ea6d002d2aba"
+  },
+  {
+   "arquivo": "memoria-navegacao.md",
+   "bytes": 5139,
+   "sha256": "080151f8c8aba334b9f5f03e42e660f2ebfeee9eca4922a568e4cd7e4cd6a0a1"
+  },
+  {
+   "arquivo": "memoria-pranchas-executivas.json",
+   "bytes": 22730,
+   "sha256": "11493400cff91a9b73dec39e5a7a66f0b3428c513be3e9fcbea78658af48d60e"
+  },
+  {
+   "arquivo": "memoria-pranchas-executivas.md",
+   "bytes": 3102,
+   "sha256": "d8bcb4796903f214974cc13c52536a9687ac61278f5ecde54a901dbe742fb3ad"
+  },
+  {
+   "arquivo": "memoria-resistencia-secoes.json",
+   "bytes": 17210,
+   "sha256": "9683454e0aae9f4e33fa4c37c1c63e22bd0d9d7b27946b9a4bded48a7da1fa1c"
+  },
+  {
+   "arquivo": "memoria-resistencia-secoes.md",
+   "bytes": 4212,
+   "sha256": "69db298d0ef989553d6caa46bc7ed4b5f34431fce1806dad37ef0bcb49beaa6c"
+  },
+  {
+   "arquivo": "memoria-sinapi-mensal.json",
+   "bytes": 38672,
+   "sha256": "467472a4967d7a33fbeba4c23bf2e1e1774d7097a50e0b5e49f04647348aec24"
+  },
+  {
+   "arquivo": "memoria-sinapi-mensal.md",
+   "bytes": 4888,
+   "sha256": "92c1b60625b5dbab0bc31c3b368b834117b150eed426e78802477172144410a3"
+  },
+  {
+   "arquivo": "memoria-sistemas.json",
+   "bytes": 6663,
+   "sha256": "c4bb3d9e8f5eab8dc08c834c3c45398740d928518ab4db94552e13ac6d9809ba"
+  },
+  {
+   "arquivo": "memoria-sistemas.md",
+   "bytes": 3517,
+   "sha256": "8fb4452867daa11be057c672c6bd6c8e21a9d5aeb706a27f0c57e3e851e3b11c"
+  },
+  {
+   "arquivo": "memoria-vento-torre.json",
+   "bytes": 13164,
+   "sha256": "930c1e1ccfca18d2f90c8aabe6c2e419dddbc82e2feb4abefe5beb6dcc9fb3a9"
+  },
+  {
+   "arquivo": "memoria-vento-torre.md",
+   "bytes": 4692,
+   "sha256": "9d30de5e0da5765069fc34243e7bfd77d004fe4a93cb1e4b7f5b1b3fef5d4a06"
+  },
+  {
+   "arquivo": "modelo-anteprojeto.ifc",
+   "bytes": 12801,
+   "sha256": "770210bacaf346feac1f26a10651145f02b4bc3d0ba3d783fc8978b6122ba974"
+  },
+  {
+   "arquivo": "modulos_par_a_par.py",
+   "bytes": 9481,
+   "sha256": "21b254e317fff7dcbba6737cadd7360124c56b9e905fa1a4f0d7d041424be756"
+  },
+  {
+   "arquivo": "navegacao.py",
+   "bytes": 12624,
+   "sha256": "9da104110a7270946932b617ec88d0c9c727bc07dd890a02b334e8a40823e4c0"
+  },
+  {
+   "arquivo": "piso_teto.py",
+   "bytes": 12368,
+   "sha256": "a1dcf4edd5d47287a65a15e0ed332d128896b222e8b53eb9ba7dacb73c79e678"
+  },
+  {
+   "arquivo": "pranchas/ARQ-01-fachadas.svg",
+   "bytes": 4907,
+   "sha256": "0fafcdca53e6c03b539b08f63327171b01ee137f99f04ff157a0c0229b9592ff"
+  },
+  {
+   "arquivo": "pranchas/ARQ-02-calculo-completo-rt.svg",
+   "bytes": 4359,
+   "sha256": "0510a2e458371e87d55c423aacd0fa2ea2e768cf8a67c844301f3f7c1d8bb586"
+  },
+  {
+   "arquivo": "pranchas/CAL-01-quadro-disciplinas-rt.svg",
+   "bytes": 5914,
+   "sha256": "363ed4a2fd29ae7464481f93947491eb06a75b4cf2ebfa8a27bd36c42a3d5b19"
+  },
+  {
+   "arquivo": "pranchas/CAL-02-quadro-combinacoes-rt.svg",
+   "bytes": 5792,
+   "sha256": "e45218110afb331c299e70f25d6749af328012936ac37382d7e803ddaec2d7e9"
+  },
+  {
+   "arquivo": "pranchas/CAL-03-consolidado-completo-rt.svg",
+   "bytes": 4734,
+   "sha256": "8e63f1fec907289370f1743f2749fad7544a5115511b623acb20cb2d73445190"
+  },
+  {
+   "arquivo": "pranchas/ELE-01-eletrico.svg",
+   "bytes": 4355,
+   "sha256": "2e40c555f6b1cdc6264dda941244d928d31fce4c41310d2a7baa6cda7f7598f0"
+  },
+  {
+   "arquivo": "pranchas/ELE-02-eletrico-dimensionado.svg",
+   "bytes": 4845,
+   "sha256": "afe2731142f68b96d8b8a4818980b656465c898f418cf55998adf349d03f20df"
+  },
+  {
+   "arquivo": "pranchas/ELE-03-calculo-eletrico-rt.svg",
+   "bytes": 4481,
+   "sha256": "26437a474739699cf975239955fffdeb1b4d058fbabe005e657a21f2e311408d"
+  },
+  {
+   "arquivo": "pranchas/ELE-04-calculo-completo-rt.svg",
+   "bytes": 4537,
+   "sha256": "486cce158fe530c06c979f44460b1f68c202a8e62cc7f34c3caa5deb19b73047"
+  },
+  {
+   "arquivo": "pranchas/ENT-01-sbom-instalacao.svg",
+   "bytes": 4581,
+   "sha256": "1c68c374dc29378dfc6894701656f953879d431091a87d7152a03ae03dd04c70"
+  },
+  {
+   "arquivo": "pranchas/ENT-02-intake-rt-ifc.svg",
+   "bytes": 4622,
+   "sha256": "bd9ac9faf87c12e040c43f5d51e1062eb05a306b7918bde958a186969e2d9536"
+  },
+  {
+   "arquivo": "pranchas/EST-01-estrutural.svg",
+   "bytes": 6393,
+   "sha256": "02139f4ae7be0f1009973c40fb5aeb9f696dd10737dca4c757d57c6c2bf488df"
+  },
+  {
+   "arquivo": "pranchas/EST-02-corte-estrutural.svg",
+   "bytes": 5588,
+   "sha256": "5173061bc077ad858aa874dcfbb720216f911124c6a4b61f1ef10b18e9c9a0f9"
+  },
+  {
+   "arquivo": "pranchas/EST-03-vento-fachada.svg",
+   "bytes": 5013,
+   "sha256": "9e4bd2863b405d12462d33683b037dc2a768de09b91f6c548d6118624aefa4d8"
+  },
+  {
+   "arquivo": "pranchas/EST-04-contraventamento.svg",
+   "bytes": 4639,
+   "sha256": "b6a4c57e702c5a00fe4b216a5a7fe2387fea5e2c07ab9d31819bc5fde348e649"
+  },
+  {
+   "arquivo": "pranchas/EST-05-carga-cobertura-escada-rampa.svg",
+   "bytes": 6516,
+   "sha256": "6e45b29264ca3eac0fcc0d71032607c686d71294fc01c6ce8eb6e3eb2a42ff6a"
+  },
+  {
+   "arquivo": "pranchas/EST-06-secoes-rt-declarado.svg",
+   "bytes": 5769,
+   "sha256": "a2177f18f9a40c597742a5a9af98afac74a53cb017d7f87f971629bc2c78a36e"
+  },
+  {
+   "arquivo": "pranchas/EST-07-armadura-rt-declarado.svg",
+   "bytes": 5410,
+   "sha256": "b9b785b0c3a2f59946a29fd7f5782be96d3a3502a1072ddc22e5a392198a5395"
+  },
+  {
+   "arquivo": "pranchas/EST-08-fundacao-solo-rt-declarado.svg",
+   "bytes": 4892,
+   "sha256": "903742887d37cf7a0d295ff893da68d7b8fcabe24baec7cc9623d2e2a209fef7"
+  },
+  {
+   "arquivo": "pranchas/EST-09-detalhes-dobra-rt.svg",
+   "bytes": 4663,
+   "sha256": "15cb7194448adb2838c487acb1f74423bc004f9cecec76c9245eb9faf5e9a637"
+  },
+  {
+   "arquivo": "pranchas/EST-10-calculo-rt.svg",
+   "bytes": 4975,
+   "sha256": "0fb168f688523a3860729103c023d92decb25dd3fb761cff8dfe50fc9b3da225"
+  },
+  {
+   "arquivo": "pranchas/EST-11-combinacoes-vaos-rt.svg",
+   "bytes": 4951,
+   "sha256": "5cc75756e366cd74dfd459db52579c82cd1c0b8f5df0fb7cc633487befb2f393"
+  },
+  {
+   "arquivo": "pranchas/EST-12-limites-servico-rt.svg",
+   "bytes": 4750,
+   "sha256": "2fd361c145218d1037cb2b7dec01c8fbc7db714e01cf56c631cd3bb5f8901451"
+  },
+  {
+   "arquivo": "pranchas/HID-01-hidraulico.svg",
+   "bytes": 4329,
+   "sha256": "97e92cda146118984ca3a44322b39a6a5b37b156ca09993ec6adadce1f27d979"
+  },
+  {
+   "arquivo": "pranchas/HID-02-hidraulico-dimensionado.svg",
+   "bytes": 4896,
+   "sha256": "e29e2f2884f020d66a17111640a302398b3f3551871ef46bb96091db59973426"
+  },
+  {
+   "arquivo": "pranchas/HID-03-calculo-hidraulico-rt.svg",
+   "bytes": 4693,
+   "sha256": "3633258fed1c0dec50d0bd10d1dfa0851327e6783ab8eb5ab2916c61db726881"
+  },
+  {
+   "arquivo": "pranchas/HID-04-calculo-completo-rt.svg",
+   "bytes": 4724,
+   "sha256": "27f5f087b9ba9bfd66852abda9d454e1027a0963dd9fc3a0017d95dbf76dbaca"
+  },
+  {
+   "arquivo": "pranchas/IFC-01-exportacao-validacao.svg",
+   "bytes": 4754,
+   "sha256": "d74cd654a9de6bf78cbdc5285df17b68994329b02f389fbe84d829e938e99394"
+  },
+  {
+   "arquivo": "pranchas/IFC-02-viewer-arvore-espacial.svg",
+   "bytes": 4691,
+   "sha256": "31a0efb06e6c4ba6f3ddd9fea28fad986cf1ea31e59cd32d41385fbf6c77dfe3"
+  },
+  {
+   "arquivo": "pranchas/INT-01-agrupamento-disciplinas.svg",
+   "bytes": 4536,
+   "sha256": "77eb15825d702c22b68b3554057229a3ed0ab17433934e0af8738eaec834325d"
+  },
+  {
+   "arquivo": "pranchas/INT-02-mapa-navegacao-contraste.svg",
+   "bytes": 4748,
+   "sha256": "9f26b5f044e72e5ad8f814201a8692b099ee94d3e06c08d2ceec4562293c15ab"
+  },
+  {
+   "arquivo": "pranchas/MAR-01-torre-quente.svg",
+   "bytes": 5334,
+   "sha256": "c5559bb6bf25e243fac07308463c1f72fc8ea6a5108995f8337098af766d455f"
+  },
+  {
+   "arquivo": "pranchas/MAR-02-cozinha-sala-inteira.svg",
+   "bytes": 5103,
+   "sha256": "8c685774e0891524bba94cf7649b47bb5384972857e17420b6949fdc54df50f3"
+  },
+  {
+   "arquivo": "pranchas/ORC-01-base-mensal-importada.svg",
+   "bytes": 4525,
+   "sha256": "076772d02eaf54e72e46c806e265fe6542304a0d888a1cc3b80d8bc7d568f368"
+  },
+  {
+   "arquivo": "pranchas/ORC-02-quantitativo-precificado-parcial.svg",
+   "bytes": 4689,
+   "sha256": "d16be8f3a3f128fbbd5474fab7f0f475d74eb7b9270dc1ce8f3a3932e1ad1474"
+  },
+  {
+   "arquivo": "pranchas.py",
+   "bytes": 12608,
+   "sha256": "ad68d2eba1699d806f9217a2f49585394b723f47e7d2811357bf73459e588464"
+  },
+  {
+   "arquivo": "pranchas_executivas.py",
+   "bytes": 15158,
+   "sha256": "8bddbf17e8b3f360df7fe626c7dbf1d323e26e82571f74de61715b3cd8b496a5"
+  },
+  {
+   "arquivo": "pranchas_rodada35.py",
+   "bytes": 8681,
+   "sha256": "4bcc860734863884ddc046be3b9c4b0f81f9c1e61583d82e5d4b427bcad7cd3c"
+  },
+  {
+   "arquivo": "pranchas_rodada36.py",
+   "bytes": 7964,
+   "sha256": "ccf1cbe93557531e5a1e3882c76a5315f40ce7a1bfcb79bdc9b0dfeb9d991f9f"
+  },
+  {
+   "arquivo": "pranchas_rodada37.py",
+   "bytes": 6097,
+   "sha256": "4f9dacaa2e410dbb792e3e9cf38ffb8ef9e72245ae4da88ccd37122b756e4649"
+  },
+  {
+   "arquivo": "pranchas_rodada38.py",
+   "bytes": 6182,
+   "sha256": "a6874e4a47f38afa9eefdd8de13bdbcc63e4c9c9c5bbd01355542a4890f52fc5"
+  },
+  {
+   "arquivo": "pranchas_rodada39.py",
+   "bytes": 6545,
+   "sha256": "e872dafbe4f76f8cb94f32240a04d76d7e5c34486915ec26e66caff6bbee6c1c"
+  },
+  {
+   "arquivo": "pranchas_rodada40.py",
+   "bytes": 5983,
+   "sha256": "c4287ca01ea2fb4e76c2ba2923a9f73c029ca09beb05bc85c38b392ba4e4793c"
+  },
+  {
+   "arquivo": "pranchas_rodada41.py",
+   "bytes": 9402,
+   "sha256": "3597aa8cbb254b4f562b9dae582f2069f80e09aeea532c99ad6d65707920d486"
+  },
+  {
+   "arquivo": "pranchas_rodada42.py",
+   "bytes": 7228,
+   "sha256": "cb2a3c4a5ff9f322611803ff72cf90611e7258076c21f908d7ef2751754d543a"
+  },
+  {
+   "arquivo": "pranchas_rodada43.py",
+   "bytes": 9091,
+   "sha256": "2946d41892bd4a734601443d65497c8c7a59b1e641c6d98ff78a202412ac60b9"
+  },
+  {
+   "arquivo": "pranchas_rodada44.py",
+   "bytes": 9235,
+   "sha256": "97d726475ff7ffde2ee3fb5089ecc56500e026ef04aeeb16bff1184634ef8076"
+  },
+  {
+   "arquivo": "pranchas_rodada45.py",
+   "bytes": 13010,
+   "sha256": "e434d850a170537b3e31085daaf6d82ac6949962cdb850bc0d79e7ce3606e048"
+  },
+  {
+   "arquivo": "pranchas_rodada46.py",
+   "bytes": 9224,
+   "sha256": "5b6e28c6bda4a2d6f7c1b6c7345ef11a80183230deaf18f2287970c700802f23"
+  },
+  {
+   "arquivo": "pranchas_rodada47.py",
+   "bytes": 8365,
+   "sha256": "9458656b4c4af8f71187bd156cac9500c9714a9140b48993968604fe1c1fa1c5"
+  },
+  {
+   "arquivo": "pranchas_rodada48.py",
+   "bytes": 7752,
+   "sha256": "11d2377b43083d756b9cc672e08c5a602f6650064ecaf7851ff86cb8bf3622b2"
+  },
+  {
+   "arquivo": "pranchas_rodada49.py",
+   "bytes": 8610,
+   "sha256": "254a4fd84c0ddce135b67cb2d6c1295caa6d0f074da23ebf0c2d7e2dacddee30"
+  },
+  {
+   "arquivo": "pranchas_sistemas.py",
+   "bytes": 10566,
+   "sha256": "8c3ad36ada27799183722316ca791232b16869631dbdca1935e489c28d2f2f46"
+  },
+  {
+   "arquivo": "propriedades.py",
+   "bytes": 48803,
+   "sha256": "78355636be5690acd7d684a42512bf4bebbc5e4b5012076936ae1f23806e9c4e"
+  },
+  {
+   "arquivo": "rampa.py",
+   "bytes": 16807,
+   "sha256": "2b5608fc8b0bb677670bc147d62adc7acfe32a88ec927921a7fb13735d9901e5"
+  },
+  {
+   "arquivo": "resistencia_secoes.py",
+   "bytes": 20166,
+   "sha256": "0680a223c5746d1a7d95fff6c5d26f326025799371ffa0b9e3bdc44b6250410e"
+  },
+  {
+   "arquivo": "rt-formulario.json",
+   "bytes": 3358,
+   "sha256": "0ff2ad8537185a13c2f8374aa391a5f612e9063013d33b8dab1a972f61e385b2"
+  },
+  {
+   "arquivo": "sbom.cdx.json",
+   "bytes": 20667,
+   "sha256": "1e314a56bb072860f6e810d98ebf5b2bfd87ee2e51a6ec847a36d295fcabb772"
+  },
+  {
+   "arquivo": "sinapi_mensal.py",
+   "bytes": 17056,
+   "sha256": "acd30df8873418003a60109a3a903d9ea300c12c29561d1782a406ce6c9aa44f"
+  },
+  {
+   "arquivo": "sistemas.py",
+   "bytes": 15991,
+   "sha256": "5da2887abe45ab5ea5488019a10c8f47fff1866f93d9424f53db2a7a18d6c53d"
+  },
+  {
+   "arquivo": "tests/test_rodada20.py",
+   "bytes": 11144,
+   "sha256": "6a3c7fca96f8b0c1c19f225ebe29848728c1d75b892e540c66b5c8398a2d5f7e"
+  },
+  {
+   "arquivo": "tests/test_rodada21.py",
+   "bytes": 3671,
+   "sha256": "a05d6c2828b3877c0ebd076f1d11ca9f0330b7273f14b8cc447502e2af3eaa2f"
+  },
+  {
+   "arquivo": "tests/test_rodada22.py",
+   "bytes": 7543,
+   "sha256": "6896da9d228f1a02cd14d6ff2a2b68da37c0ae97aed10f6aa85a6255734bf8ff"
+  },
+  {
+   "arquivo": "tests/test_rodada23.py",
+   "bytes": 8220,
+   "sha256": "5597a109f624b3f582eef6f077e21f50d913ff5b90574c437fcb1b29cd0c7d30"
+  },
+  {
+   "arquivo": "tests/test_rodada24.py",
+   "bytes": 3566,
+   "sha256": "d53ea490fbbf2a85d0cac210faad3319c3c8e0c11a7035197bb8ba1a63f8dec2"
+  },
+  {
+   "arquivo": "tests/test_rodada25.py",
+   "bytes": 6344,
+   "sha256": "eeab797847e2c6789004c62cccb66e82548c4b54670a47d59bdb4cd8a2500d08"
+  },
+  {
+   "arquivo": "tests/test_rodada26.py",
+   "bytes": 6302,
+   "sha256": "521e24e93b5bae6d1be95d4370c391b3735b11d59654ac7e32549ddaa3c5fd04"
+  },
+  {
+   "arquivo": "tests/test_rodada27.py",
+   "bytes": 7908,
+   "sha256": "c8e9f942a6ab77c2f098596a4c79387d446bcaf4ad64ad44271ade7b964fe735"
+  },
+  {
+   "arquivo": "tests/test_rodada28.py",
+   "bytes": 10036,
+   "sha256": "66479de781de65e34a3f6f49ecfba5fc8bfe4e3336f710a012126250de16c64d"
+  },
+  {
+   "arquivo": "tests/test_rodada29.py",
+   "bytes": 10275,
+   "sha256": "be45260eef5743e68782806e552a975f67c16bc9de1f3a105dce7a892e1fcf23"
+  },
+  {
+   "arquivo": "tests/test_rodada30.py",
+   "bytes": 11055,
+   "sha256": "ce2a557998eeb9a5491be71dcae890e649373968cc9d80e1e92ad0b468db3d86"
+  },
+  {
+   "arquivo": "tests/test_rodada31.py",
+   "bytes": 9748,
+   "sha256": "f2cdce524919fb07dfef4d1ef337a143cad1892705693d94dfc63d157bf42d5a"
+  },
+  {
+   "arquivo": "tests/test_rodada32.py",
+   "bytes": 9127,
+   "sha256": "a64077efa4fb6dca5fce1c373c9171e432a8690b8bdd63edd25198e65bba52db"
+  },
+  {
+   "arquivo": "tests/test_rodada33.py",
+   "bytes": 9289,
+   "sha256": "7ea00769bb7340abb4c9dedd1f828bf78a10260744411f29eb826daa4cd30b91"
+  },
+  {
+   "arquivo": "tests/test_rodada34.py",
+   "bytes": 8869,
+   "sha256": "cba5003aad6aa8e8f4dd2f68db7ad320a2f6f6a0c6c0dcac449f991f128dd12b"
+  },
+  {
+   "arquivo": "tests/test_rodada35.py",
+   "bytes": 9413,
+   "sha256": "a94fbd0c953412a11740179d1f23b6a6d4c548c6c638bc1fb610d3b463906f12"
+  },
+  {
+   "arquivo": "tests/test_rodada36.py",
+   "bytes": 8990,
+   "sha256": "93c0b661083f24445c877cf23e7c137c13ce15db7b551b6b63d9e88ec579b855"
+  },
+  {
+   "arquivo": "tests/test_rodada37.py",
+   "bytes": 7481,
+   "sha256": "524843a3680efc2d6146ac088ccd4e8315e84e16b2c1fd363f009c15dbb6d9af"
+  },
+  {
+   "arquivo": "tests/test_rodada38.py",
+   "bytes": 8500,
+   "sha256": "a94e25fb954051fb9dab2e1f6d7a03b689228ba59113320d450052b2e32ef1c5"
+  },
+  {
+   "arquivo": "tests/test_rodada39.py",
+   "bytes": 7970,
+   "sha256": "0a25143e2d9e9ef360cde2d216ab04f47e9a3e057d3cbc07fe78e0612b03695f"
+  },
+  {
+   "arquivo": "tests/test_rodada40.py",
+   "bytes": 5363,
+   "sha256": "a93526c271643aee990beae9abdcb980737944bac96c27f85d3f907fd258e93c"
+  },
+  {
+   "arquivo": "tests/test_rodada41.py",
+   "bytes": 6588,
+   "sha256": "aaeda01b3dbd61109b944eb4399de369c5e800ae9ded8f039a76a97f08067c7b"
+  },
+  {
+   "arquivo": "tests/test_rodada42.py",
+   "bytes": 6892,
+   "sha256": "bef0e5e5c0aa81f3c515f5850a3cc55265d41dc0ec6bd6dc8bd20677b78bc3ab"
+  },
+  {
+   "arquivo": "tests/test_rodada43.py",
+   "bytes": 8265,
+   "sha256": "f78608062029ee6b085a7a84f23abc002bdc4c1dd007c903950a4af08255226f"
+  },
+  {
+   "arquivo": "tests/test_rodada44.py",
+   "bytes": 8608,
+   "sha256": "d137bfac9ba3410d8c92f17c19996fac8f37d4a7a36d4ddade8295da762d16a8"
+  },
+  {
+   "arquivo": "tests/test_rodada45.py",
+   "bytes": 9345,
+   "sha256": "e833de18565e1befc98a05c80d3eee01d8893552521cbefc535168a1b591f0e3"
+  },
+  {
+   "arquivo": "tests/test_rodada46.py",
+   "bytes": 10552,
+   "sha256": "48462ea22495fc8586707c05dcdf9a0573393383838085bec820d8584cb70637"
+  },
+  {
+   "arquivo": "tests/test_rodada47.py",
+   "bytes": 7250,
+   "sha256": "49b30b32cf6613444498f435d0e4b0a68d6c72f7863f85e833e256af7410f1c7"
+  },
+  {
+   "arquivo": "tests/test_rodada48.py",
+   "bytes": 8191,
+   "sha256": "99ec911a618531cb8e077dc23c8308da11eb6e869220d92a215fe1a4dc023fb1"
+  },
+  {
+   "arquivo": "tests/test_rodada49.py",
+   "bytes": 10364,
+   "sha256": "4acbfb8cfd88d13dfd32deba4735856727f707cd54163f1d271d8d626c0c15c2"
+  },
+  {
+   "arquivo": "topos.py",
+   "bytes": 19531,
+   "sha256": "0243ac09f832659776e91b600d5363299b9d470ecaa280acd0c47dc00d17ab88"
+  },
+  {
+   "arquivo": "torre_quente.py",
+   "bytes": 18027,
+   "sha256": "d385c8dd0af13678f636f2229219eaf8572c0137b37f44eadb32dbed851e3a46"
+  },
+  {
+   "arquivo": "vento.py",
+   "bytes": 10855,
+   "sha256": "947f5ee467eb442d9228aafa9f3da537e9e1cf8f13e576980c40de6d8a102bfc"
+  }
+ ],
+ "total_arquivos": 173,
+ "ausencias_declaradas": [
+  "instalador assinado e canal de cobranca: dono",
+  "licenca de distribuicao: dono"
+ ],
+ "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+}

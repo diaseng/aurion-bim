@@ -1,0 +1,17 @@
+folha,disciplina,arquivo,escala_declarada,revisao_pacote,estado,executivo,pendencia_rt,sha256
+EST-01,Estrutural,pranchas/EST-01-estrutural.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,limites e solo do RT,02139f4ae7be0f1009973c40fb5aeb9f696dd10737dca4c757d57c6c2bf488df
+EST-02,Estrutural,pranchas/EST-02-corte-estrutural.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,limites e solo do RT,5173061bc077ad858aa874dcfbb720216f911124c6a4b61f1ef10b18e9c9a0f9
+HID-01,Hidraulica,pranchas/HID-01-hidraulico.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,diametro real e pressao do RT,97e92cda146118984ca3a44322b39a6a5b37b156ca09993ec6adadce1f27d979
+HID-02,Hidraulica,pranchas/HID-02-hidraulico-dimensionado.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,diametro real e pressao do RT,e29e2f2884f020d66a17111640a302398b3f3551871ef46bb96091db59973426
+ELE-01,Eletrica,pranchas/ELE-01-eletrico.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"circuito, quadro e protecao do RT",2e40c555f6b1cdc6264dda941244d928d31fce4c41310d2a7baa6cda7f7598f0
+ELE-02,Eletrica,pranchas/ELE-02-eletrico-dimensionado.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"circuito, quadro e protecao do RT",afe2731142f68b96d8b8a4818980b656465c898f418cf55998adf349d03f20df
+EST-03,Estrutural,pranchas/EST-03-vento-fachada.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,velocidade do local do RT,9e4bd2863b405d12462d33683b037dc2a768de09b91f6c548d6118624aefa4d8
+MAR-01,Marcenaria,pranchas/MAR-01-torre-quente.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,aparelho e manual reais,c5559bb6bf25e243fac07308463c1f72fc8ea6a5108995f8337098af766d455f
+EST-04,Estrutural,pranchas/EST-04-contraventamento.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,ligacoes e flambagem do RT,b6a4c57e702c5a00fe4b216a5a7fe2387fea5e2c07ab9d31819bc5fde348e649
+MAR-02,Marcenaria,pranchas/MAR-02-cozinha-sala-inteira.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,vao de 700 mm e medida de campo,8c685774e0891524bba94cf7649b47bb5384972857e17420b6949fdc54df50f3
+EST-05,Estrutural,pranchas/EST-05-carga-cobertura-escada-rampa.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,combinacoes e deslocamento admissivel do RT,6e45b29264ca3eac0fcc0d71032607c686d71294fc01c6ce8eb6e3eb2a42ff6a
+EST-06,Estrutural,pranchas/EST-06-secoes-rt-declarado.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"secao, material e resistencia declarados do RT",a2177f18f9a40c597742a5a9af98afac74a53cb017d7f87f971629bc2c78a36e
+EST-07,Estrutural,pranchas/EST-07-armadura-rt-declarado.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"bitola, quantidade e cobrimento declarados do RT",b9b785b0c3a2f59946a29fd7f5782be96d3a3502a1072ddc22e5a392198a5395
+EST-08,Estrutural,pranchas/EST-08-fundacao-solo-rt-declarado.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"tipo, dimensoes e sondagem do RT/geotecnia",903742887d37cf7a0d295ff893da68d7b8fcabe24baec7cc9623d2e2a209fef7
+ARQ-01,Arquitetura,pranchas/ARQ-01-fachadas.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"aberturas, revestimento e soleira do projeto/RT",0fafcdca53e6c03b539b08f63327171b01ee137f99f04ff157a0c0229b9592ff
+EST-09,Estrutural,pranchas/EST-09-detalhes-dobra-rt.svg,1:20,R41,anteprojeto,bloqueado_sem_assinatura_rt_art_rrt,"dobra, raio, gancho e ancoragem declarados do RT",15cb7194448adb2838c487acb1f74423bc004f9cecec76c9245eb9faf5e9a637

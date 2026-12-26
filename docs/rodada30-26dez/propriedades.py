@@ -1,0 +1,502 @@
+#!/usr/bin/env python3
+"""Fichas de propriedades do elemento selecionado na viewport.
+
+Rodada 21: selecionar um elemento na planta mostra as propriedades
+dele vindas do mesmo caso/modelo federado, e editar a cota do nivel
+de cobertura propaga para a parede ancorada (altura e area) sem
+reeditar a parede e sem trocar a identidade da instancia.
+
+Rodada 22: arvore, arbusto e banco vem das instancias geo da
+biblioteca no lote (geo_familias.py, mesmo modelo federado, um
+GUID por instancia): posicao, distancia a casa e copa calculados;
+especie e fonte do mapa ausentes declarados quando nao ha fonte.
+
+Campo sem fonte/RT sai declarado como ausente, nunca preenchido
+por presuncao. Selo de anteprojeto em tudo: software e ferramenta,
+veredito e do responsavel tecnico habilitado com ART/RRT.
+"""
+from __future__ import annotations
+
+from caso import caso
+from comum import SELO
+from federado import ModeloFederado
+import geo_familias
+
+AUSENTE_RT = "campo do RT — ausente"
+AUSENTE_FONTE = "sem fonte — ausente"
+
+
+def _fmt(v, casas=2):
+    return f"{v:,.{casas}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _ficha_geo(inst, titulo, tipo):
+    """Ficha de instancia geo da biblioteca: posicao e distancias
+    do modelo; especie/copa sem fonte ficam ausentes declaradas."""
+    g = inst["geo"]
+    copa = g["raio_copa_m"]
+    campos = [
+        ["Posição no lote",
+         f"x {_fmt(g['x_m'], 1)} m · y {_fmt(g['y_m'], 1)} m"],
+        ["Distância à casa", f"{_fmt(g['distancia_casa_m'])} m"],
+    ]
+    if inst["categoria"] != "flora":
+        campos.append(["Material", AUSENTE_FONTE])
+        return {"titulo": titulo, "tipo": tipo, "campos": campos,
+                "aviso": "Material só entra com fonte do fabricante/RT.",
+                "selo": SELO}
+    campos.append(["Espécie", AUSENTE_FONTE])
+    if isinstance(copa, (int, float)):
+        campos.append(["Copa (caso fictício)",
+                       f"raio {_fmt(copa, 1)} m"])
+        aviso = ("Com a copa do caso fictício ela sobrepõe a casa: "
+                 "mover a árvore ou confirmar espécie/porte com "
+                 "fonte — decisão do RT, nada foi encolhido.")
+    else:
+        campos.append(["Copa", AUSENTE_FONTE])
+        aviso = ("Espécie e copa só entram com fonte; sem fonte, "
+                 "o campo fica ausente e nada conclui sombra.")
+    return {"titulo": titulo, "tipo": tipo, "campos": campos,
+            "aviso": aviso, "selo": SELO}
+
+
+def fichas():
+    """Propriedades por elemento selecionavel da planta do caso."""
+    r = caso()["resultados"]
+    modelo_geo = ModeloFederado("casa ficticia lote 10x20 declive")
+    modelo_geo.definir_nivel("terreo", 0.0)
+    geo = geo_familias.caso_geo(modelo_geo)
+    parede = r["parede_antes"]  # 3,6 m, terreo 0 -> cobertura 2,8
+    return {
+        "parede-cozinha": {
+            "titulo": "Parede — Cozinha",
+            "tipo": "Parede ancorada a níveis",
+            "campos": [
+                ["Nível base", "Térreo · cota 0,00 m"],
+                ["Nível topo", "Cobertura · cota 2,80 m"],
+                ["Comprimento", f"{_fmt(parede['comprimento_m'])} m"],
+                ["Altura (derivada dos níveis)", f"{_fmt(parede['altura_m'])} m"],
+                ["Área", f"{_fmt(parede['area_m2'])} m²"],
+                ["Espessura", AUSENTE_RT],
+                ["Material / acabamento", AUSENTE_FONTE],
+            ],
+            "aviso": ("Cozinha em L: a parede 2 excede 200 mm do espaço. "
+                      "Ajustar módulo ou parede — nada foi encolhido no desenho."),
+            "selo": SELO,
+        },
+        "escada-declive": {
+            "titulo": "Escada do declive",
+            "tipo": "Família — Terreno",
+            "campos": [
+                ["Degraus", f"{r['escada_declive']['valor']} em "
+                             f"{r['escada_declive']['detalhes']['lances']} lances"],
+                ["Patamares", str(r['escada_declive']['detalhes']['patamares'])],
+                ["Comprimento horizontal",
+                 f"{_fmt(r['escada_declive']['detalhes']['comprimento_horizontal_m'])} m"],
+                ["Espelho real",
+                 f"{_fmt(r['escada_declive']['detalhes']['espelho_real_m'], 4)} m"],
+                ["Guarda / piso tátil", AUSENTE_RT],
+            ],
+            "aviso": "Conforto e guarda são conferência do RT (NBR 9050 citada).",
+            "selo": SELO,
+        },
+        "estrada-acesso": {
+            "titulo": "Estrada de acesso",
+            "tipo": "Família — Terreno",
+            "campos": [
+                ["Área", f"{_fmt(r['estrada']['valor'], 1)} m²"],
+                ["Trechos acima do limite",
+                 str(len(r['estrada']['detalhes']['trechos_acima_do_limite']))],
+                ["Inclinação máxima combinada", "15% (caso fictício)"],
+                ["Pavimento / drenagem", AUSENTE_RT],
+            ],
+            "aviso": ("Um trecho passa da inclinação combinada e fica marcado; "
+                      "não é suavizado no desenho."),
+            "selo": SELO,
+        },
+        "lote": {
+            "titulo": "Lote — Lavras",
+            "tipo": "Terreno 10 × 20 m",
+            "campos": [
+                ["Frente × fundo", "10,00 × 20,00 m"],
+                ["Área do programa", "200 m² (unifamiliar)"],
+                ["Multifamiliar neste lote", "não cabe — pede 300 m² / 12 m"],
+                ["Declive", "4 m em 20 m · 20%"],
+                ["Certidão de zoneamento", AUSENTE_RT],
+            ],
+            "aviso": "Régua LC 156/2008, Anexo III (LC 377/2018). Certidão é do RT/prefeitura.",
+            "selo": SELO,
+        },
+        "arvore": _ficha_geo(geo["arvore"], "Árvore — fundo do lote",
+                             "Família — Paisagismo"),
+        "arbusto": _ficha_geo(geo["arbusto"], "Arbusto — quintal",
+                              "Família — Paisagismo"),
+        "banco": _ficha_geo(geo["banco"], "Banco — quintal",
+                            "Família — Mobiliário"),
+        "talude": {
+            "titulo": "Talude em bancadas",
+            "tipo": "Família — Terreno",
+            "campos": [
+                ["Bancadas", str(r['talude_bancadas']['valor'])],
+                ["Projeção horizontal",
+                 f"{_fmt(r['talude_bancadas']['detalhes']['projecao_horizontal_m'], 1)} m"],
+                ["Estabilidade / contenção", AUSENTE_RT],
+            ],
+            "aviso": "Estabilidade é do RT/geotecnia (NBR 11682 citada).",
+            "selo": SELO,
+        },
+    }
+
+
+def editar_cota_cobertura(nova_cota_m):
+    """Escreve de volta: mover o nivel atualiza a parede ancorada.
+
+    Devolve altura/area recalculadas e confirma identidade estavel
+    da instancia (mesma parede, sem reedicao manual)."""
+    if nova_cota_m is None or nova_cota_m <= 0:
+        raise ValueError("cota de cobertura deve ser positiva")
+    modelo = ModeloFederado("casa ficticia lote 10x20 declive")
+    modelo.definir_nivel("terreo", 0.0)
+    modelo.definir_nivel("cobertura", 2.8)
+    parede = modelo.parede_ancorada("parede-cozinha", 3.6, "terreo", "cobertura")
+    antes = dict(parede)
+    modelo.mover_nivel("cobertura", float(nova_cota_m))
+    depois = modelo.paredes[parede["guid"]]
+    return {
+        "identidade_estavel": antes["guid"] == depois["guid"],
+        "altura_m": depois["altura_m"],
+        "area_m2": depois["area_m2"],
+        "comprimento_m": depois["comprimento_m"],
+        "selo": SELO,
+    }
+
+
+def fichas_disciplinas():
+    """Fichas das abas de disciplina (rodada 23): mesmo modelo
+    federado de disciplinas.modelo_caso(), um GUID por elemento.
+    {altura}/{area} sao derivados dos niveis e a viewport recalcula
+    ao editar a cota — a mesma propagacao provada em Python."""
+    import disciplinas
+    v = disciplinas.vistas(disciplinas.modelo_caso())
+    est, ins, ter, orc = (v["estrutura"], v["instalacoes"],
+                          v["terreno"], v["orcamento"])
+    return {
+        "estrutura": {
+            "titulo": "Estrutura — Vulcano",
+            "tipo": "Mesma parede e mesmos níveis da Arquitetura",
+            "campos": [
+                ["Parede hospedeira", "Parede — Cozinha"],
+                ["Altura derivada dos níveis", "{altura} m"],
+                ["Área da parede", "{area} m²"],
+                ["Pilar da cozinha", "hospedado na parede"],
+                ["Viga de cobertura", f"vão {_fmt(est['viga']['vao_m'])} m"],
+                ["Seção / material", AUSENTE_RT],
+                ["Carga / fundação", AUSENTE_RT],
+            ],
+            "aviso": ("Posiciona e deriva dos níveis; dimensionamento "
+                      "é do RT com ART/RRT."),
+            "selo": SELO,
+        },
+        "instalacoes": {
+            "titulo": "Instalações — Jupiter e Netuno",
+            "tipo": "Pontos hospedados na parede da cozinha",
+            "campos": [
+                ["Pontos no modelo", str(ins["total_pontos"])],
+                ["Tomada — cozinha", "hospedada na parede"],
+                ["Ponto de água — pia", "hospedado na parede"],
+                ["Carga elétrica", AUSENTE_RT],
+                ["Vazão de água", AUSENTE_RT],
+                ["Quadro de distribuição", AUSENTE_RT],
+            ],
+            "aviso": ("Ponto posicionado não é circuito dimensionado: "
+                      "carga e proteção são do RT/fabricante."),
+            "selo": SELO,
+        },
+        "terreno": {
+            "titulo": "Terreno — Topos e Flora",
+            "tipo": "Lote 10 × 20 m em declive (caso fictício)",
+            "campos": [
+                ["Frente × fundo", "10,00 × 20,00 m"],
+                ["Uso na régua de Lavras", "unifamiliar · 200 m²"],
+                ["Multifamiliar neste lote", "não cabe — pede 300 m² / 12 m"],
+                ["Árvore / arbusto / banco", "instanciados no lote"],
+                ["Certidão de zoneamento", AUSENTE_RT],
+                ["Espécie da árvore", AUSENTE_FONTE],
+            ],
+            "aviso": "Régua LC 156/2008, Anexo III (LC 377/2018). Certidão é do RT/prefeitura.",
+            "selo": SELO,
+        },
+        "orcamento": {
+            "titulo": "Orçamento — Saturno",
+            "tipo": "Quantidades do mesmo modelo, sem preço inventado",
+            "campos": [
+                ["Área da parede", "{area} m²"],
+                ["Chapa da cozinha",
+                 f"{_fmt(orc['area_chapa_cozinha_m2'], 3)} m²"],
+                ["Instâncias contadas", str(orc["total_instancias"])],
+                ["Preço", "sem fonte e data — ausente"],
+                ["Total", AUSENTE_FONTE],
+                ["BDI", AUSENTE_RT],
+            ],
+            "aviso": ("Quantidade vem do modelo; preço só com fonte e "
+                      "data. Total sem fonte fica ausente, nunca zero."),
+            "selo": SELO,
+        },
+    }
+
+
+def fichas_modulos():
+    """Fichas Apolo/Naiade/Flora/MEP (rodada 24): mesmo federado
+    ampliado de modulos_par_a_par, valores derivados do modelo."""
+    import modulos_par_a_par as mp
+    v = mp.vistas_ampliadas(mp.modelo_caso_ampliado())
+    return {
+        "apolo": {
+            "titulo": "Solar — Apolo",
+            "tipo": "Painel na cobertura, hospedado na parede",
+            "campos": [
+                ["Painel — cobertura", "hospedado na parede"],
+                ["Área do painel", f"{_fmt(v['apolo']['painel']['area_m2'])} m²"],
+                ["Potência / geração", AUSENTE_RT],
+                ["Inversor / proteção", AUSENTE_RT],
+            ],
+            "aviso": "Área da dimensão declarada; potência e geração são do RT/fabricante.",
+            "selo": SELO,
+        },
+        "naiade": {
+            "titulo": "Piscina — Naiade",
+            "tipo": "Piscina no lote, nível térreo",
+            "campos": [
+                ["Espelho de água", f"{_fmt(v['naiade']['piscina']['area_espelho_m2'])} m²"],
+                ["Volume derivado", f"{_fmt(v['naiade']['piscina']['volume_m3'])} m³"],
+                ["Bomba / filtro", AUSENTE_RT],
+                ["Estrutura / impermeabilização", AUSENTE_RT],
+            ],
+            "aviso": "Volume da geometria declarada; bomba e estrutura são do RT/fabricante.",
+            "selo": SELO,
+        },
+        "flora": {
+            "titulo": "Flora — plantio e sombra",
+            "tipo": "Canteiro e árvore no mesmo lote",
+            "campos": [
+                ["Área do canteiro", f"{_fmt(v['flora']['canteiro']['area_m2'])} m²"],
+                ["Área de copa derivada", f"{_fmt(v['flora']['canteiro']['area_copa_m2'])} m²"],
+                ["Espécie / porte", AUSENTE_FONTE],
+                ["Irrigação", AUSENTE_RT],
+            ],
+            "aviso": "Copa do raio declarado; espécie e porte são do RT/paisagista.",
+            "selo": SELO,
+        },
+        "mep": {
+            "titulo": "MEP — sistemas prediais",
+            "tipo": "Luminária, caixa-d'água e drenagem no modelo",
+            "campos": [
+                ["Itens no modelo", str(v["mep"]["total_itens"])],
+                ["Luminária — cozinha", "hospedada na parede"],
+                ["Carga elétrica", AUSENTE_RT],
+                ["Vazão / proteção / incêndio", AUSENTE_RT],
+            ],
+            "aviso": "Item posicionado não é sistema dimensionado: carga e proteção são do RT.",
+            "selo": SELO,
+        },
+    }
+
+
+def fichas_acabamentos():
+    """Ficha Acabamentos (rodada 25): mesmo federado, valores
+    derivados do modelo; material/especie/perda ausentes."""
+    import acabamentos as ac
+    m = ac.modelo_caso_acabamentos()
+    v = ac.vista_acabamentos(m)
+    q = {i["item"]: i for i in
+         ac.vista_orcamento_acabamentos(m)["quantitativo"]}
+    cer = q["revestimento-ceramico-parede"]
+    return {"acabamentos": {
+        "titulo": "Acabamentos — parede",
+        "tipo": "Cerâmica, nicho, ripado, rodapé e pintura na parede",
+        "campos": [
+            ["Cerâmica — área da faixa",
+             f"{_fmt(cer['quantidade'])} m² · {cer['pecas_sem_perda']} peças"],
+            ["Ripado — área / ripas",
+             f"{_fmt(q['painel-ripado']['quantidade'])} m² · "
+             f"{q['painel-ripado']['ripas']} ripas"],
+            ["Rodapé — comprimento bruto",
+             f"{_fmt(q['rodape-parede']['quantidade'])} m"],
+            ["Pintura — área restante",
+             f"{_fmt(q['pintura-parede']['quantidade'])} m²"],
+            ["Material / espécie da madeira", AUSENTE_FONTE],
+            ["Perda / recorte / vãos", AUSENTE_RT],
+            ["Preço", AUSENTE_FONTE],
+        ],
+        "aviso": ("Área e peças da medida declarada; material, "
+                  "espécie, perda e preço são do RT/fabricante."),
+        "selo": SELO}}
+
+
+def fichas_piso_teto():
+    """Ficha Piso e teto (rodada 26): mesmo federado, valores
+    derivados do modelo; material/classe/perda ausentes."""
+    import piso_teto as pt
+    m = pt.modelo_caso_piso_teto()
+    v = pt.vista_piso_teto(m)
+    por = {i["nome"]: i["parametros"] for i in v["itens"]}
+    piso, forro = por["piso-cozinha"], por["forro-cozinha"]
+    return {"piso-teto": {
+        "titulo": "Piso e teto — cozinha",
+        "tipo": "Piso, soleira, forro e sanca no ambiente",
+        "campos": [
+            ["Piso — área / peças",
+             f"{_fmt(piso['area_m2'])} m² · "
+             f"{piso['pecas_sem_perda']} peças"],
+            ["Forro — área / placas",
+             f"{_fmt(forro['area_m2'])} m² · "
+             f"{forro['placas_sem_perda']} placas"],
+            ["Pé-direito livre (forro)",
+             f"{_fmt(forro['pe_direito_livre_m'])} m"],
+            ["Sanca — perímetro bruto",
+             f"{_fmt(por['sanca-cozinha']['perimetro_bruto_m'])} m"],
+            ["Material / classe do piso", AUSENTE_FONTE],
+            ["Perda / recorte / estrutura do forro", AUSENTE_RT],
+            ["Preço", AUSENTE_FONTE],
+        ],
+        "aviso": ("Área, peças e placas da medida declarada; "
+                  "material, classe, perda e preço são do "
+                  "RT/fabricante."),
+        "selo": SELO}}
+
+
+def fichas_esquadrias():
+    """Ficha Esquadrias (rodada 27): mesmo federado, valores
+    derivados do modelo; material/vidro/limites ausentes."""
+    import esquadrias as es
+    m = es.modelo_caso_esquadrias()
+    v = es.vista_esquadrias(m)
+    por = {i["nome"]: i["parametros"] for i in v["itens"]}
+    porta, janela = por["porta-cozinha"], por["janela-cozinha"]
+    return {"esquadrias": {
+        "titulo": "Esquadrias — parede",
+        "tipo": "Porta, janela, peitoril e tela na parede",
+        "campos": [
+            ["Porta — vão / área",
+             f"{_fmt(porta['vao_largura_m'])} × "
+             f"{_fmt(porta['vao_altura_m'])} m · "
+             f"{_fmt(porta['area_vao_m2'])} m²"],
+            ["Janela — vão / área",
+             f"{_fmt(janela['vao_largura_m'])} × "
+             f"{_fmt(janela['vao_altura_m'])} m · "
+             f"{_fmt(janela['area_vao_m2'])} m²"],
+            ["Peitoril da janela", f"{_fmt(janela['peitoril_m'])} m"],
+            ["Parede líquida (sem vãos)",
+             f"{_fmt(v['area_parede_liquida_m2'])} m²"],
+            ["Janela / piso do ambiente",
+             f"{_fmt(v['janela_sobre_piso_pct'])}% · limite "
+             + AUSENTE_RT],
+            ["Material / vidro / ferragens", AUSENTE_FONTE],
+            ["Preço", AUSENTE_FONTE],
+        ],
+        "aviso": ("Vão, área líquida e razão janela/piso da medida "
+                  "declarada; material, vidro, desempenho, limites "
+                  "e preço são do RT/fabricante."),
+        "selo": SELO}}
+
+
+def fichas_cobertura():
+    """Ficha Cobertura (rodada 28): mesmo federado, valores
+    derivados do modelo; material/rendimento/estrutura ausentes."""
+    import cobertura as cb
+    m = cb.modelo_caso_cobertura()
+    v = cb.vista_cobertura(m)
+    por = {i["nome"]: i["parametros"] for i in v["itens"]}
+    tel = por["telhado-cozinha"]
+    return {"cobertura": {
+        "titulo": "Cobertura — telhado",
+        "tipo": "Duas águas, cumeeira, calha, condutor e rufo",
+        "campos": [
+            ["Projeção (com beiral)",
+             f"{_fmt(v['projecao_m'][0])} × "
+             f"{_fmt(v['projecao_m'][1])} m · "
+             f"{_fmt(v['area_projecao_m2'])} m²"],
+            ["Área inclinada das telhas",
+             f"{_fmt(v['area_inclinada_m2'])} m² · inclinação "
+             f"{_fmt(tel['inclinacao_pct'], 0)}% declarada"],
+            ["Cota base / cumeeira",
+             f"{_fmt(v['cota_base_m'])} m / "
+             f"{_fmt(v['cota_cumeeira_m'])} m"],
+            ["Calha / rufo",
+             f"{_fmt(por['calha-cozinha']['comprimento_m'])} m / "
+             f"{_fmt(por['rufo-cozinha']['comprimento_m'])} m"],
+            ["Material / rendimento das telhas", AUSENTE_FONTE],
+            ["Estrutura / vento / vazão", AUSENTE_RT],
+            ["Preço", AUSENTE_FONTE],
+        ],
+        "aviso": ("Projeção, área inclinada e cotas da medida "
+                  "declarada; material, rendimento, estrutura, "
+                  "vento, vazão e preço são do RT/fabricante."),
+        "selo": SELO}}
+
+
+def fichas_fundacao():
+    """Ficha Fundacao (rodada 29): mesmo federado, valores
+    derivados do modelo; solo/carga/dimensionamento ausentes."""
+    import fundacao as fd
+    m = fd.modelo_caso_fundacao()
+    v = fd.vista_fundacao(m)
+    por = {i["nome"]: i["parametros"] for i in v["itens"]}
+    sap = por["sapata-cozinha"]
+    return {"fundacao": {
+        "titulo": "Fundação — estrutura",
+        "tipo": "Sapatas, baldrame, pilares e vigas posicionados",
+        "campos": [
+            ["Sapatas — unidades / base",
+             f"{sap['unidades']} un · "
+             f"{_fmt(v['area_base_total_m2'])} m²"],
+            ["Baldrame — perímetro",
+             f"{_fmt(v['perimetro_baldrame_m'])} m"],
+            ["Pilares / viga — altura e vão",
+             f"{_fmt(v['altura_pilar_m'])} m / "
+             f"{_fmt(v['vao_viga_m'])} m"],
+            ["Cota de fundo da sapata",
+             f"{_fmt(v['cota_fundo_sapata_m'])} m · profundidade "
+             "declarada"],
+            ["Solo / carga / dimensionamento", AUSENTE_RT],
+            ["Armadura / concreto / aço", AUSENTE_RT],
+            ["Preço", AUSENTE_FONTE],
+        ],
+        "aviso": ("Posição, perímetro, vãos e cotas da medida "
+                  "declarada; solo, carga, dimensionamento, "
+                  "armadura e preço são do RT/geotecnia."),
+        "selo": SELO}}
+
+
+def fichas_laje():
+    """Ficha Laje (rodada 30): mesmo federado, valores derivados
+    do modelo; carga/dimensionamento/flecha ausentes."""
+    import laje as lj
+    m = lj.modelo_caso_laje()
+    v = lj.vista_laje(m)
+    por = {i["nome"]: i["parametros"] for i in v["itens"]}
+    la = por["laje-cozinha"]
+    return {"laje": {
+        "titulo": "Laje — estrutura",
+        "tipo": "Treliçada, vigotas e escoramento posicionados",
+        "campos": [
+            ["Área / espessura declarada",
+             f"{_fmt(v['area_laje_m2'])} m² · "
+             f"{_fmt(la['espessura_m'])} m"],
+            ["Vigotas — unidades / total",
+             f"{v['vigotas_unidades']} un · "
+             f"{_fmt(v['vigotas_comprimento_total_m'])} m"],
+            ["Cota topo / fundo da laje",
+             f"{_fmt(v['cota_topo_laje_m'])} m / "
+             f"{_fmt(v['cota_fundo_laje_m'])} m"],
+            ["Folga laje–forro / escoras",
+             f"{_fmt(v['folga_laje_forro_m'])} m · "
+             f"{v['escoras_unidades']} un"],
+            ["Carga / dimensionamento / flecha", AUSENTE_RT],
+            ["Armadura / concreto / aço", AUSENTE_RT],
+            ["Preço", AUSENTE_FONTE],
+        ],
+        "aviso": ("Área, vãos, cotas e folga da medida declarada; "
+                  "carga, dimensionamento, armadura, flecha e "
+                  "preço são do RT."),
+        "selo": SELO}}

@@ -1,9 +1,13 @@
 name: Hugging Face Deploy
 
+# Mitigacao 26/12/2026: sem gatilho automatico em push para main/master.
+# Merge ou push nao publica no Hugging Face; deploy somente manual,
+# por workflow_dispatch, com decisao explicita do dono.
 on:
-  push:
-    branches: [main, master]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   package-and-publish:

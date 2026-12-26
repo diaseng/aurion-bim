@@ -1,5 +1,11 @@
 import { defineConfig, devices } from '@playwright/test'
 
+// CI diagnostic (temporary): proves whether this config loads during
+// 'playwright install' and surfaces the runtime in check annotations.
+if (process.env.GITHUB_ACTIONS === 'true') {
+  console.log(`::notice title=playwright config loaded::node ${process.version} platform ${process.platform}/${process.arch}`)
+}
+
 export default defineConfig({
   testDir: './frontend/tests/e2e',
   timeout: 45_000,

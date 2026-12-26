@@ -1,0 +1,69 @@
+{
+ "check_runs_pr1": 0,
+ "causa": "GitHub Actions desligado nas configuracoes do repositorio",
+ "ci_afirmado": false,
+ "passo_dono": "Repo diaseng/aurion-bim -> Settings -> Actions -> General -> Allow all actions and reusable workflows -> Save. Depois: push novo ou Re-run; ler o primeiro check antes de aprovar merge.",
+ "workflows_branch": [
+  {
+   "arquivo": "build.yml",
+   "gatilho": "push main/master + pull_request",
+   "nota": "npm install/build/typecheck/test + playwright"
+  },
+  {
+   "arquivo": "hf-deploy-template.yml",
+   "gatilho": "workflow_dispatch",
+   "nota": "template, nao publica sem secrets"
+  },
+  {
+   "arquivo": "hf_deploy.yml",
+   "gatilho": "push main/master + workflow_dispatch",
+   "nota": "RISCO NO MERGE: publica demo se HF_TOKEN e AURION_HF_REPO_ID definidos"
+  },
+  {
+   "arquivo": "node-build.yml",
+   "gatilho": "push + pull_request",
+   "nota": "npm ci/test/build raiz e frontend"
+  },
+  {
+   "arquivo": "playwright.yml",
+   "gatilho": "pull_request + workflow_dispatch",
+   "nota": "npm install + playwright test"
+  },
+  {
+   "arquivo": "python-validate.yml",
+   "gatilho": "push + pull_request",
+   "nota": "pytest sem mascara na branch (mascara so na main)"
+  },
+  {
+   "arquivo": "test.yml",
+   "gatilho": "pull_request + workflow_dispatch",
+   "nota": "npm install + npm test"
+  }
+ ],
+ "proposta_auditada": [
+  {
+   "arquivo": "python-validate.yml",
+   "sem_mascara": true,
+   "permissions_read": true,
+   "timeout": true,
+   "deploy_automatico_main": false
+  },
+  {
+   "arquivo": "hf_deploy.yml",
+   "sem_mascara": true,
+   "permissions_read": true,
+   "timeout": true,
+   "deploy_automatico_main": false
+  }
+ ],
+ "ordem_merge": [
+  "1. Dono liga Actions (passo acima) e aprova a proposta de workflow (python-validate com cache/timeout/permissions; hf_deploy so manual) ou mantem os atuais sabendo do disparo na main.",
+  "2. Push da proposta na branch draft (permissao de workflows do app pode dar 403: nesse caso o dono cola os dois arquivos de ci-proposto/ pela interface).",
+  "3. Primeiro check run lido: vermelho esperado na primeira rodada; corrigir por blocos na fonte, nunca remascarar (sem || true, sem continue-on-error).",
+  "4. Checks verdes ou vermelhos nomeados e aceitos pelo dono, um a um (build/node/playwright/python/test).",
+  "5. Conferir HF_TOKEN/AURION_HF_REPO_ID: se existirem e hf_deploy seguir automatico, o merge publica a demo.",
+  "6. So entao merge do PR#1 com aprovacao explicita nomeada do dono; sem auto-merge."
+ ],
+ "merge_feito": false,
+ "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+}
