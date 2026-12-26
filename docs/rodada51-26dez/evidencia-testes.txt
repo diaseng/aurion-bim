@@ -1,0 +1,3 @@
+unittest: Ran 214 tests OK
+funcoes: 245 ok, 0 fail
+total: 459 testes (18 novos R51 + 441 regressao R20-R50; 1 assercao R50 atualizada p/ pacote R51 40 paginas, hash exato mantido)

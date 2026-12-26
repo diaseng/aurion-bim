@@ -1,0 +1,1111 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "Aurion BIM",
+   "version": "0.49.0-anteprojeto",
+   "licenses": [
+    {
+     "license": {
+      "name": "ausencia_declarada: licenca de distribuicao a decidir pelo dono"
+     }
+    }
+   ]
+  },
+  "tools": [
+   {
+    "vendor": "Aurion",
+    "name": "entrega.py",
+    "version": "0.49.0-anteprojeto"
+   }
+  ],
+  "properties": [
+   {
+    "name": "aurion:runtime",
+    "value": "Python >= 3.11 (biblioteca padrao; licenca PSF do runtime, nao embutido no pacote)"
+   },
+   {
+    "name": "aurion:dados_mapa",
+    "value": "OpenStreetMap (ODbL), atribuicao em toda saida derivada"
+   },
+   {
+    "name": "aurion:base_orcamento",
+    "value": "nao embutida; importacao do usuario com fonte/mes/UF/hash"
+   },
+   {
+    "name": "aurion:selo",
+    "value": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "file",
+   "name": "acabamentos.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "dc798a9c422cac8c5a423ce1d2d68a85c10219d9eec5f8940d8ad1f52419a62e"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "armadura.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1b2d5a8780d590913c903f5bdd45aa1c433e6d10fbe99c3edfbecb8dcf7c9b4d"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "aurion.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d24c9ba4ce346d82232e76837347bd352d89b05026304155151dab1b9be74977"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "calculo.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "441a94a332866a8d9f9fde5af7b7f51b58dd4f5a8b707b39b13b80308f57d1e9"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "calculo_combinacoes.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "6836855863a796297535c1189aecc670bc28d0c25cdfdd1f0bdad8450408bfb4"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "calculo_completo.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c63df53536551528814fb72101bcb27bfc24a7c3cf476ce3a825904362157203"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "calculo_disciplinas.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "45256d866c5ee5eb6a5919f8d1b60996d47f68b6a1cdbd366bafbc232d3cd99e"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "calculo_rt.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f7d68e6afe36e5bacb56c9f282685fcc2f3969197dcd8ebc5da8aaf6af9cac81"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "carga_vertical.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f62cdc85b2c89b5c471ed6c52434165884743e91454702070256cc8a8d04142d"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "caso.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2eed02a907463a94f520e76160c80bb96858d4d8b0b6740fd798018a47602fa9"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "cobertura.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c718092a8a7e7a5abcb4e95e8accff5d737bf68769cb3e0a8468bdfeaca76267"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "comum.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "172c93fff3bac4c7bf35ff77a81b2138c056518f1088bcb71ea0886c595b5d64"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "contraventamento.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d1fc63c2733628698705bf48219d48bfd8800ad5c1f3052bcf70b2aa252a3500"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "cozinha.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "33e5859959af31be1836f6ed324dc24753b44f3391db5cd44d42ddaa1c528427"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "cozinha_sala.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "edad758eca299df6bfb84dd58b231aed1bc591691554f4867dd7774b8e016654"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "disciplinas.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "00500f7e680c8f7a9d28d18b5a6d180e790dafc48731aa79757433ae0b6f0f3e"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "entrega.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "dd6edae824848483afd5499e8ad4ca60fc7c84191bdf6e69f684ce677d29d9c4"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "escada.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f33e2f2438d2943032e2e4d2822c9011bd365592c3f749991f785d2bc35a0efb"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "esquadrias.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4da3871409d7676fe669db80738da0afe4039a5cb69c4f3caf69aaf3dbfc353e"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "familias.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ac319b9788cdc6527d59bfae7e98ab02b62ce026247e0e52503ae79f8b261fe1"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "federado.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "addc3ac2b1e3825ad02ca7f52f7073426a406649ea1904e520cd685549ba086a"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "fundacao.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0894f248cb0ca92075693c73d3c2a1852a3d3a4b0df37ec7083ef37992d6cab1"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "fundacao_solo.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d688ffaba2a88705a332ee4a7ddea6a4a58f03b1307e2ed86d04068c2b40e5be"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "geo_familias.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "07aff6c24af152e9febd346171c76cb4cba65709c25c3873757da173dd32923b"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "gerar_viewport.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "042a37739c7df51a64c337c0cfd65f9f8ae5d0d2d7a0ed0477130308cb20faa6"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "ifc_viewer.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2fa2e3d140934ed3125a3ffc1e4a7e9ce28f1ccf8049be9a3f7699a833404436"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "laje.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1895d5f85eced9ba317b10eaca091d9abdb5c3cb3ec24b27eff09717e84a5116"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "modulos_par_a_par.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "21b254e317fff7dcbba6737cadd7360124c56b9e905fa1a4f0d7d041424be756"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "navegacao.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9da104110a7270946932b617ec88d0c9c727bc07dd890a02b334e8a40823e4c0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pacote_pdf.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ee325e135a88dcdcae7371066f395c40744caedb485c184e2dfa71522758b8a1"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "piso_teto.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a1dcf4edd5d47287a65a15e0ed332d128896b222e8b53eb9ba7dacb73c79e678"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ad68d2eba1699d806f9217a2f49585394b723f47e7d2811357bf73459e588464"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_executivas.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8bddbf17e8b3f360df7fe626c7dbf1d323e26e82571f74de61715b3cd8b496a5"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada35.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4bcc860734863884ddc046be3b9c4b0f81f9c1e61583d82e5d4b427bcad7cd3c"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada36.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ccf1cbe93557531e5a1e3882c76a5315f40ce7a1bfcb79bdc9b0dfeb9d991f9f"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada37.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4f9dacaa2e410dbb792e3e9cf38ffb8ef9e72245ae4da88ccd37122b756e4649"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada38.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a6874e4a47f38afa9eefdd8de13bdbcc63e4c9c9c5bbd01355542a4890f52fc5"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada39.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e872dafbe4f76f8cb94f32240a04d76d7e5c34486915ec26e66caff6bbee6c1c"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada40.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c4287ca01ea2fb4e76c2ba2923a9f73c029ca09beb05bc85c38b392ba4e4793c"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada41.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "3597aa8cbb254b4f562b9dae582f2069f80e09aeea532c99ad6d65707920d486"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada42.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cb2a3c4a5ff9f322611803ff72cf90611e7258076c21f908d7ef2751754d543a"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada43.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2946d41892bd4a734601443d65497c8c7a59b1e641c6d98ff78a202412ac60b9"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada44.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "97d726475ff7ffde2ee3fb5089ecc56500e026ef04aeeb16bff1184634ef8076"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada45.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e434d850a170537b3e31085daaf6d82ac6949962cdb850bc0d79e7ce3606e048"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada46.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5b6e28c6bda4a2d6f7c1b6c7345ef11a80183230deaf18f2287970c700802f23"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada47.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9458656b4c4af8f71187bd156cac9500c9714a9140b48993968604fe1c1fa1c5"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada48.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "11d2377b43083d756b9cc672e08c5a602f6650064ecaf7851ff86cb8bf3622b2"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada49.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "48f2e1385fe25edc523a0a9c5623fd18d67c733d2d2bda451227cbb6324a2d7c"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_rodada50.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "95af405e7ceb956f28cecdaeab6609802ed0cf0bf8bdbe3ab5589fdd6f8dd41b"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "pranchas_sistemas.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8c3ad36ada27799183722316ca791232b16869631dbdca1935e489c28d2f2f46"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "propriedades.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "22036b81a860ffb79433e453abd7f0b43adf7c2fae60ed34e5445a8ef0637b15"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "rampa.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2b5608fc8b0bb677670bc147d62adc7acfe32a88ec927921a7fb13735d9901e5"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "resistencia_secoes.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0680a223c5746d1a7d95fff6c5d26f326025799371ffa0b9e3bdc44b6250410e"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "sinapi_mensal.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "acd30df8873418003a60109a3a903d9ea300c12c29561d1782a406ce6c9aa44f"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "sistemas.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5da2887abe45ab5ea5488019a10c8f47fff1866f93d9424f53db2a7a18d6c53d"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "topos.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0243ac09f832659776e91b600d5363299b9d470ecaa280acd0c47dc00d17ab88"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "torre_quente.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d385c8dd0af13678f636f2229219eaf8572c0137b37f44eadb32dbed851e3a46"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "vento.py",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "947f5ee467eb442d9228aafa9f3da537e9e1cf8f13e576980c40de6d8a102bfc"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurion:origem",
+     "value": "codigo proprio"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "Aurion BIM",
+   "dependsOn": [
+    "acabamentos.py",
+    "armadura.py",
+    "aurion.py",
+    "calculo.py",
+    "calculo_combinacoes.py",
+    "calculo_completo.py",
+    "calculo_disciplinas.py",
+    "calculo_rt.py",
+    "carga_vertical.py",
+    "caso.py",
+    "cobertura.py",
+    "comum.py",
+    "contraventamento.py",
+    "cozinha.py",
+    "cozinha_sala.py",
+    "disciplinas.py",
+    "entrega.py",
+    "escada.py",
+    "esquadrias.py",
+    "familias.py",
+    "federado.py",
+    "fundacao.py",
+    "fundacao_solo.py",
+    "geo_familias.py",
+    "gerar_viewport.py",
+    "ifc_viewer.py",
+    "laje.py",
+    "modulos_par_a_par.py",
+    "navegacao.py",
+    "pacote_pdf.py",
+    "piso_teto.py",
+    "pranchas.py",
+    "pranchas_executivas.py",
+    "pranchas_rodada35.py",
+    "pranchas_rodada36.py",
+    "pranchas_rodada37.py",
+    "pranchas_rodada38.py",
+    "pranchas_rodada39.py",
+    "pranchas_rodada40.py",
+    "pranchas_rodada41.py",
+    "pranchas_rodada42.py",
+    "pranchas_rodada43.py",
+    "pranchas_rodada44.py",
+    "pranchas_rodada45.py",
+    "pranchas_rodada46.py",
+    "pranchas_rodada47.py",
+    "pranchas_rodada48.py",
+    "pranchas_rodada49.py",
+    "pranchas_rodada50.py",
+    "pranchas_sistemas.py",
+    "propriedades.py",
+    "rampa.py",
+    "resistencia_secoes.py",
+    "sinapi_mensal.py",
+    "sistemas.py",
+    "topos.py",
+    "torre_quente.py",
+    "vento.py"
+   ]
+  }
+ ],
+ "aurion_imports": {
+  "biblioteca_padrao": [
+   "__future__",
+   "argparse",
+   "ast",
+   "copy",
+   "csv",
+   "hashlib",
+   "io",
+   "json",
+   "math",
+   "pathlib",
+   "re",
+   "sys",
+   "unicodedata",
+   "uuid",
+   "xml"
+  ],
+  "modulos_locais": [
+   "acabamentos",
+   "armadura",
+   "calculo",
+   "calculo_combinacoes",
+   "calculo_completo",
+   "calculo_disciplinas",
+   "calculo_rt",
+   "carga_vertical",
+   "caso",
+   "cobertura",
+   "comum",
+   "contraventamento",
+   "cozinha",
+   "cozinha_sala",
+   "disciplinas",
+   "entrega",
+   "escada",
+   "esquadrias",
+   "familias",
+   "federado",
+   "fundacao",
+   "fundacao_solo",
+   "geo_familias",
+   "gerar_viewport",
+   "ifc_viewer",
+   "laje",
+   "modulos_par_a_par",
+   "navegacao",
+   "pacote_pdf",
+   "piso_teto",
+   "pranchas",
+   "pranchas_executivas",
+   "propriedades",
+   "rampa",
+   "resistencia_secoes",
+   "sinapi_mensal",
+   "sistemas",
+   "topos",
+   "torre_quente",
+   "vento"
+  ],
+  "externos": []
+ },
+ "aurion_dependencias_externas": [],
+ "aurion_ausencias": [
+  "licenca de distribuicao do produto decidida pelo dono (SBOM declara a ausencia; nada e presumido)",
+  "assinatura de codigo/instalador e canal de cobranca ligados (dono; instalacao limpa local provada)",
+  "21 campos do RT declarados de verdade (intake pronto, 0/21; exemplo ficticio nao aplicado ao modelo)",
+  "abertura do IFC em visualizador de terceiro registrada (pre-checagem local nao substitui o terceiro)",
+  "arquivo mensal SINAPI real, vinculos e BDI (orcamentista/RT, rodada 46: 0/5 precificados)",
+  "check do PR, merge e validacao com cliente real (dono/cliente; sem isso nao ha venda de prateleira)",
+  "assinatura do RT e ART/RRT em cada folha (sem isso o pacote segue anteprojeto, nao executivo)"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "paginas": 40,
+ "folhas": 39,
+ "formato": "A3 paisagem 420x297 mm",
+ "escala_declarada": "1:20",
+ "revisao": "R51",
+ "bytes": 234432,
+ "sha256": "10f02d61caf2d6b0b7bda69a6fad693bfcf270930918e371000ca347069d4a5a",
+ "estado": "anteprojeto",
+ "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+ "assinatura_digital": "ausencia_declarada",
+ "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+}
