@@ -23,6 +23,8 @@ python-multipart==0.0.6
 # Development and testing
 pytest==7.4.3
 pytest-asyncio==0.21.1
+# Required by fastapi.testclient (starlette TestClient) imported in tests/conftest.py
+httpx==0.25.2
 
 # Optional: For production monitoring
 prometheus-client==0.19.0
