@@ -1,0 +1,142 @@
+{
+ "formulario": "declaracao do RT — Aurion BIM",
+ "total_campos": 21,
+ "campos": [
+  {
+   "id": "diametro_comercial_ramal_mm",
+   "origem": "comercial",
+   "disciplina": "Hidraulica",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "diametro_comercial_esgoto_mm",
+   "origem": "comercial",
+   "disciplina": "Hidraulica",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "volume_comercial_reservatorio_l",
+   "origem": "comercial",
+   "disciplina": "Hidraulica",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "secao_comercial_circuito_mm2",
+   "origem": "comercial",
+   "disciplina": "Eletrica",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "protecao_circuito_a",
+   "origem": "comercial",
+   "disciplina": "Eletrica",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "momento_viga",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "momento_laje",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "normal_pilar",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "pressao_sapata",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "momento_escada_p1",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "momento_rampa_p2",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "reacao_fundacao_p3",
+   "origem": "combinacoes",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_momento_viga_knm",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_momento_laje_knm_m",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_normal_pilar_kn",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_pressao_sapata_kpa",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_momento_escada_p1_knm",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_momento_rampa_p2_knm",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_reacao_fundacao_p3_kn",
+   "origem": "limites",
+   "disciplina": "Estrutural",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_pressao_residual_mca",
+   "origem": "limites",
+   "disciplina": "Hidraulica",
+   "estado": "ausencia_declarada"
+  },
+  {
+   "id": "limite_queda_tensao_v",
+   "origem": "limites",
+   "disciplina": "Eletrica",
+   "estado": "ausencia_declarada"
+  }
+ ],
+ "obrigatorios": [
+  "rt.nome",
+  "rt.registro",
+  "rt.art_rrt",
+  "fonte",
+  "campos.<id> numerico positivo"
+ ],
+ "regra": "campo desconhecido, sem fonte ou valor nao positivo recusa sem clamp; declarar nao e aprovar: veredito e do RT assinando a folha",
+ "declarados_reais": 0,
+ "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+}
