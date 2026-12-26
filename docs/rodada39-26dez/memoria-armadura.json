@@ -1,0 +1,417 @@
+{
+ "armadura": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, armadura/detalhamento com RT declarado",
+  "guids": {
+   "escada-interna-casa": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+   "rampa-acesso-casa": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "verificacao-secoes-rt": "53b0f3c5-9386-5402-908b-def5e33bc19c",
+   "armadura-detalhamento-rt": "3a4ad777-c66a-57bf-9533-259a6c455e11"
+  },
+  "declaracao_rt": {},
+  "elementos_declarados": [],
+  "elementos_ausencia_declarada": [
+   "escada",
+   "rampa",
+   "fundacao"
+  ],
+  "demandas_fonte": "rodada 37 (carga vertical) via rodada 38 (secoes), mesmo federado; demanda arredondada a 3 casas da memoria",
+  "normas_citadas": [
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 7480 (aco destinado a armaduras de concreto)",
+   "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 9050 (acessibilidade a edificacoes)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [],
+  "resultados": {
+   "escada": {
+    "posicao": "P1",
+    "demanda": {
+     "momento_knm": 10.915,
+     "w_kn_m": 4.95,
+     "vao_m": 4.2,
+     "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938"
+    },
+    "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+    "bitola": "ausencia_declarada",
+    "quantidade": "ausencia_declarada",
+    "comprimento": "ausencia_declarada",
+    "cobrimento": "ausencia_declarada",
+    "as_mm2": "ausencia_declarada",
+    "massa_kg": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "armadura e declaracao do RT com fonte; demanda pronta, campo vazio"
+   },
+   "rampa": {
+    "posicao": "P2",
+    "demanda": {
+     "momento_knm": 10.547,
+     "w_kn_m": 6.0,
+     "vao_m": 3.75,
+     "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad"
+    },
+    "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+    "bitola": "ausencia_declarada",
+    "quantidade": "ausencia_declarada",
+    "comprimento": "ausencia_declarada",
+    "cobrimento": "ausencia_declarada",
+    "as_mm2": "ausencia_declarada",
+    "massa_kg": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "armadura e declaracao do RT com fonte; demanda pronta, campo vazio"
+   },
+   "fundacao": {
+    "posicao": "P3",
+    "demanda": {
+     "reacao_total_kn": 93.322,
+     "guid": "9ccab371-103a-5cc8-8472-bb22461d5884"
+    },
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+    "bitola": "ausencia_declarada",
+    "quantidade": "ausencia_declarada",
+    "comprimento": "ausencia_declarada",
+    "cobrimento": "ausencia_declarada",
+    "as_mm2": "ausencia_declarada",
+    "massa_kg": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "armadura e declaracao do RT com fonte; demanda pronta, campo vazio"
+   }
+  },
+  "quadro_barras": [
+   {
+    "posicao": "P1",
+    "elemento": "escada",
+    "estado": "ausencia_declarada"
+   },
+   {
+    "posicao": "P2",
+    "elemento": "rampa",
+    "estado": "ausencia_declarada"
+   },
+   {
+    "posicao": "P3",
+    "elemento": "fundacao",
+    "estado": "ausencia_declarada"
+   }
+  ],
+  "massa_total_kg": "ausencia_declarada",
+  "triangulos_modelo_leve": 180,
+  "triangulos_render": 12000,
+  "ausencias_declaradas": [
+   "bitola, quantidade, comprimento e cobrimento reais de escada, rampa e fundacao (declaracao do RT com fonte)",
+   "As requerido, coeficientes de ponderacao e combinacoes de acoes (RT, copia licenciada)",
+   "ancoragem, emenda, gancho, dobra e raio de dobramento (RT)",
+   "estribos, armadura de cisalhamento/puncao e distribuicao (RT)",
+   "fissuracao, flecha diferida e conforto/vibracao (RT)",
+   "classe de agressividade e cobrimento nominal real (RT)",
+   "distribuicao real da reacao entre sapatas e sondagem (RT)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "exemplo_ficticio": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, armadura/detalhamento com RT declarado",
+  "guids": {
+   "escada-interna-casa": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+   "rampa-acesso-casa": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "verificacao-secoes-rt": "53b0f3c5-9386-5402-908b-def5e33bc19c",
+   "armadura-detalhamento-rt": "3a4ad777-c66a-57bf-9533-259a6c455e11"
+  },
+  "declaracao_rt": {
+   "escada": {
+    "bitola_mm": 10.0,
+    "cobrimento_mm": 25.0,
+    "densidade_kg_m3": 7850.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "quantidade_barras": 10,
+    "comprimento_barra_m": 4.5,
+    "espacamento_mm": 100.0,
+    "b_m": 0.9,
+    "d_util_m": 0.09
+   },
+   "rampa": {
+    "bitola_mm": 10.0,
+    "cobrimento_mm": 25.0,
+    "densidade_kg_m3": 7850.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "quantidade_barras": 12,
+    "comprimento_barra_m": 4.0,
+    "espacamento_mm": 100.0,
+    "b_m": 1.2,
+    "d_util_m": 0.09
+   },
+   "fundacao": {
+    "bitola_mm": 10.0,
+    "cobrimento_mm": 25.0,
+    "densidade_kg_m3": 7850.0,
+    "material": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "quantidade_barras": 8,
+    "comprimento_barra_m": 1.6
+   }
+  },
+  "elementos_declarados": [
+   "escada",
+   "fundacao",
+   "rampa"
+  ],
+  "elementos_ausencia_declarada": [],
+  "demandas_fonte": "rodada 37 (carga vertical) via rodada 38 (secoes), mesmo federado; demanda arredondada a 3 casas da memoria",
+  "normas_citadas": [
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 7480 (aco destinado a armaduras de concreto)",
+   "ABNT NBR 6122 (projeto e execucao de fundacoes)",
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 9050 (acessibilidade a edificacoes)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [
+   {
+    "passo": "area de uma barra declarada (escada)",
+    "formula": "A_barra = pi*d^2/4",
+    "substituicao": "pi*10.0^2/4",
+    "valor": 78.5398,
+    "unidade": "mm2"
+   },
+   {
+    "passo": "area de aco declarada (escada)",
+    "formula": "As = n*A_barra",
+    "substituicao": "10*78.540",
+    "valor": 785.3982,
+    "unidade": "mm2"
+   },
+   {
+    "passo": "comprimento total declarado (escada)",
+    "formula": "L_total = n*L",
+    "substituicao": "10*4.50",
+    "valor": 45.0,
+    "unidade": "m"
+   },
+   {
+    "passo": "massa declarada (escada)",
+    "formula": "m = As*L*densidade_declarada",
+    "substituicao": "785.4e-6*4.50*7850",
+    "valor": 27.7442,
+    "unidade": "kg"
+   },
+   {
+    "passo": "taxa geometrica declarada (escada)",
+    "formula": "rho = As/(b*d_util)",
+    "substituicao": "785.4/(900*90)",
+    "valor": 0.009696,
+    "unidade": "-"
+   },
+   {
+    "passo": "area de uma barra declarada (rampa)",
+    "formula": "A_barra = pi*d^2/4",
+    "substituicao": "pi*10.0^2/4",
+    "valor": 78.5398,
+    "unidade": "mm2"
+   },
+   {
+    "passo": "area de aco declarada (rampa)",
+    "formula": "As = n*A_barra",
+    "substituicao": "12*78.540",
+    "valor": 942.4778,
+    "unidade": "mm2"
+   },
+   {
+    "passo": "comprimento total declarado (rampa)",
+    "formula": "L_total = n*L",
+    "substituicao": "12*4.00",
+    "valor": 48.0,
+    "unidade": "m"
+   },
+   {
+    "passo": "massa declarada (rampa)",
+    "formula": "m = As*L*densidade_declarada",
+    "substituicao": "942.5e-6*4.00*7850",
+    "valor": 29.5938,
+    "unidade": "kg"
+   },
+   {
+    "passo": "taxa geometrica declarada (rampa)",
+    "formula": "rho = As/(b*d_util)",
+    "substituicao": "942.5/(1200*90)",
+    "valor": 0.008727,
+    "unidade": "-"
+   },
+   {
+    "passo": "area de uma barra declarada (fundacao)",
+    "formula": "A_barra = pi*d^2/4",
+    "substituicao": "pi*10.0^2/4",
+    "valor": 78.5398,
+    "unidade": "mm2"
+   },
+   {
+    "passo": "area de aco declarada (fundacao)",
+    "formula": "As = n*A_barra",
+    "substituicao": "8*78.540",
+    "valor": 628.3185,
+    "unidade": "mm2"
+   },
+   {
+    "passo": "comprimento total declarado (fundacao)",
+    "formula": "L_total = n*L",
+    "substituicao": "8*1.60",
+    "valor": 12.8,
+    "unidade": "m"
+   },
+   {
+    "passo": "massa declarada (fundacao)",
+    "formula": "m = As*L*densidade_declarada",
+    "substituicao": "628.3e-6*1.60*7850",
+    "valor": 7.8917,
+    "unidade": "kg"
+   }
+  ],
+  "resultados": {
+   "escada": {
+    "posicao": "P1",
+    "demanda": {
+     "momento_knm": 10.915,
+     "w_kn_m": 4.95,
+     "vao_m": 4.2,
+     "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938"
+    },
+    "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+    "quantidade_barras_declarada": 10,
+    "bitola_declarada_mm": 10.0,
+    "comprimento_barra_declarado_m": 4.5,
+    "cobrimento_declarado_mm": 25.0,
+    "espacamento_declarado_mm": 100.0,
+    "material_declarado": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_barra_mm2": 78.54,
+    "as_mm2": 785.398,
+    "as_cm2": 7.854,
+    "comprimento_total_m": 45.0,
+    "massa_kg": 27.744,
+    "taxa_geometrica": 0.009696,
+    "as_requerido": "ausencia_declarada",
+    "ancoragem_emenda": "ausencia_declarada",
+    "estado": "declarado_rt_sem_veredito",
+    "aviso": "aritmetica do declarado apenas; As requerido, ancoragem e veredito sao do RT com ART/RRT"
+   },
+   "rampa": {
+    "posicao": "P2",
+    "demanda": {
+     "momento_knm": 10.547,
+     "w_kn_m": 6.0,
+     "vao_m": 3.75,
+     "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad"
+    },
+    "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+    "quantidade_barras_declarada": 12,
+    "bitola_declarada_mm": 10.0,
+    "comprimento_barra_declarado_m": 4.0,
+    "cobrimento_declarado_mm": 25.0,
+    "espacamento_declarado_mm": 100.0,
+    "material_declarado": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_barra_mm2": 78.54,
+    "as_mm2": 942.478,
+    "as_cm2": 9.425,
+    "comprimento_total_m": 48.0,
+    "massa_kg": 29.594,
+    "taxa_geometrica": 0.008727,
+    "as_requerido": "ausencia_declarada",
+    "ancoragem_emenda": "ausencia_declarada",
+    "estado": "declarado_rt_sem_veredito",
+    "aviso": "aritmetica do declarado apenas; As requerido, ancoragem e veredito sao do RT com ART/RRT"
+   },
+   "fundacao": {
+    "posicao": "P3",
+    "demanda": {
+     "reacao_total_kn": 93.322,
+     "guid": "9ccab371-103a-5cc8-8472-bb22461d5884"
+    },
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+    "quantidade_barras_declarada": 8,
+    "bitola_declarada_mm": 10.0,
+    "comprimento_barra_declarado_m": 1.6,
+    "cobrimento_declarado_mm": 25.0,
+    "espacamento_declarado_mm": "ausencia_declarada",
+    "material_declarado": "ficticio do exemplo",
+    "fonte": "declaracao ficticia do exemplo, so para conferir a aritmetica; nao e tabela de norma",
+    "area_barra_mm2": 78.54,
+    "as_mm2": 628.319,
+    "as_cm2": 6.283,
+    "comprimento_total_m": 12.8,
+    "massa_kg": 7.892,
+    "taxa_geometrica": "ausencia_declarada",
+    "as_requerido": "ausencia_declarada",
+    "ancoragem_emenda": "ausencia_declarada",
+    "estado": "declarado_rt_sem_veredito",
+    "aviso": "aritmetica do declarado apenas; As requerido, ancoragem e veredito sao do RT com ART/RRT"
+   }
+  },
+  "quadro_barras": [
+   {
+    "posicao": "P1",
+    "elemento": "escada",
+    "quantidade": 10,
+    "bitola_mm": 10.0,
+    "comprimento_m": 4.5,
+    "comprimento_total_m": 45.0,
+    "as_mm2": 785.398,
+    "massa_kg": 27.744,
+    "cobrimento_mm": 25.0,
+    "guid": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+    "estado": "declarado_rt"
+   },
+   {
+    "posicao": "P2",
+    "elemento": "rampa",
+    "quantidade": 12,
+    "bitola_mm": 10.0,
+    "comprimento_m": 4.0,
+    "comprimento_total_m": 48.0,
+    "as_mm2": 942.478,
+    "massa_kg": 29.594,
+    "cobrimento_mm": 25.0,
+    "guid": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+    "estado": "declarado_rt"
+   },
+   {
+    "posicao": "P3",
+    "elemento": "fundacao",
+    "quantidade": 8,
+    "bitola_mm": 10.0,
+    "comprimento_m": 1.6,
+    "comprimento_total_m": 12.8,
+    "as_mm2": 628.319,
+    "massa_kg": 7.892,
+    "cobrimento_mm": 25.0,
+    "guid": "9ccab371-103a-5cc8-8472-bb22461d5884",
+    "estado": "declarado_rt"
+   }
+  ],
+  "massa_total_kg": 65.23,
+  "triangulos_modelo_leve": 180,
+  "triangulos_render": 12000,
+  "ausencias_declaradas": [
+   "bitola, quantidade, comprimento e cobrimento reais de escada, rampa e fundacao (declaracao do RT com fonte)",
+   "As requerido, coeficientes de ponderacao e combinacoes de acoes (RT, copia licenciada)",
+   "ancoragem, emenda, gancho, dobra e raio de dobramento (RT)",
+   "estribos, armadura de cisalhamento/puncao e distribuicao (RT)",
+   "fissuracao, flecha diferida e conforto/vibracao (RT)",
+   "classe de agressividade e cobrimento nominal real (RT)",
+   "distribuicao real da reacao entre sapatas e sondagem (RT)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado",
+  "exemplo": "FICTICIO, so para conferir a aritmetica; nao aplicado ao modelo, nao e tabela de norma nem recomendacao de bitola"
+ }
+}

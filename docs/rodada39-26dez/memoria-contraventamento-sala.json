@@ -1,0 +1,402 @@
+{
+ "contraventamento": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, caminho de carga horizontal do vento declarado",
+  "guids": {
+   "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+   "contraventamento-cozinha": "32836e5a-8a61-5162-bdec-d19e8b2095f3",
+   "pilar-estrutura-cozinha": "6526c81e-2244-5096-a340-68ddbfcb7be6",
+   "laje-cozinha": "032e9e24-70d0-5756-91a6-c70c13ef6816",
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884",
+   "torre-quente-cozinha": "0a404dbe-0b94-54e6-9c45-bfe0b63cdf0b"
+  },
+  "premissas_declaradas": {
+   "linhas_contraventamento": 2,
+   "largura_painel_m": 3.6,
+   "profundidade_diafragma_m": 2.4,
+   "rigidez_linha_kn_m": 5000.0,
+   "diagonais_ativas_por_linha": 1
+  },
+  "premissas_fonte": "declaradas do caso ficticio para conferir a aritmetica; nao sao tabela de norma",
+  "normas_citadas": [
+   "ABNT NBR 6123 (forcas devidas ao vento em edificacoes)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 8800 (estruturas de aco, conforme aplicavel)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [
+   {
+    "passo": "fluxo de cisalhamento no diafragma da cobertura",
+    "formula": "qd = F / profundidade_diafragma",
+    "substituicao": "6.673/2.40",
+    "valor": 2.7804,
+    "unidade": "kN/m"
+   },
+   {
+    "passo": "cortante por linha de contraventamento",
+    "formula": "Vl = F / n_linhas (rigidez igual declarada)",
+    "substituicao": "6.673/2",
+    "valor": 3.3365,
+    "unidade": "kN"
+   },
+   {
+    "passo": "comprimento da diagonal do painel",
+    "formula": "Ld = sqrt(largura^2 + altura^2)",
+    "substituicao": "sqrt(3.60^2+2.80^2)",
+    "valor": 4.5607,
+    "unidade": "m"
+   },
+   {
+    "passo": "angulo da diagonal com a horizontal",
+    "formula": "theta = atan(altura/largura)",
+    "substituicao": "atan(2.80/3.60)",
+    "valor": 37.875,
+    "unidade": "graus"
+   },
+   {
+    "passo": "axial de tracao na diagonal ativa",
+    "formula": "N = Vl / (cos(theta)*diagonais_ativas)",
+    "substituicao": "3.337/(0.789*1)",
+    "valor": 4.2269,
+    "unidade": "kN"
+   },
+   {
+    "passo": "componente vertical da diagonal no montante",
+    "formula": "Nv = N*sin(theta)",
+    "substituicao": "4.227*0.614",
+    "valor": 2.5951,
+    "unidade": "kN"
+   },
+   {
+    "passo": "binario de tombamento na fundacao (tracao/compressao)",
+    "formula": "T = C = M / largura_painel",
+    "substituicao": "9.343/3.60",
+    "valor": 2.5953,
+    "unidade": "kN"
+   },
+   {
+    "passo": "deslocamento estimado no topo (rigidez declarada)",
+    "formula": "delta = Vl / rigidez_linha * 1000",
+    "substituicao": "3.337/5000*1000",
+    "valor": 0.6673,
+    "unidade": "mm"
+   },
+   {
+    "passo": "conferencia: soma dos cortantes das linhas",
+    "formula": "n*Vl = F",
+    "substituicao": "2*3.337",
+    "valor": 6.673,
+    "unidade": "kN"
+   }
+  ],
+  "resultados": {
+   "cortante_base_kn": 6.673,
+   "momento_tombamento_knm": 9.343,
+   "fluxo_diafragma_kn_m": 2.78,
+   "linhas": 2,
+   "cortante_por_linha_kn": 3.337,
+   "painel_m": [
+    3.6,
+    2.8
+   ],
+   "diagonal_m": 4.561,
+   "angulo_diagonal_graus": 37.87,
+   "axial_diagonal_kn": 4.227,
+   "componente_vertical_kn": 2.595,
+   "binario_fundacao_kn": 2.595,
+   "deslocamento_estimado_mm": 0.667,
+   "conferencia_soma_cortantes_kn": 6.673,
+   "resistencia_secao": "ausencia_declarada",
+   "ligacoes_ancoragem": "ausencia_declarada",
+   "triangulos_modelo_leve": 180,
+   "triangulos_render": 12000
+  },
+  "comparacoes_rt": {
+   "axial_diagonal": {
+    "valor": 4.2269,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "axial da diagonal: limite e campo do RT, sem veredito do software"
+   },
+   "deslocamento": {
+    "valor": 0.6673,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "deslocamento no topo: limite e campo do RT, sem veredito do software"
+   },
+   "fluxo_diafragma": {
+    "valor": 2.7804,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "fluxo no diafragma: limite e campo do RT, sem veredito do software"
+   }
+  },
+  "ausencias_declaradas": [
+   "material, secao e resistencia da diagonal e dos montantes (RT)",
+   "ligacoes, chapas, parafusos/solda e ancoragem na fundacao (RT)",
+   "combinacoes de acoes e coeficientes de ponderacao (RT)",
+   "rigidez real do diafragma, coletores e cordas (RT)",
+   "estabilidade global, efeitos de segunda ordem e torcao (RT)",
+   "deslocamento horizontal admissivel (RT, copia licenciada)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "cozinha_sala": {
+  "projeto_tipo": "cozinha inteira do projeto-tipo ficticio, parede ancorada de 3,60 m",
+  "guids": {
+   "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+   "torre-quente-cozinha": "0a404dbe-0b94-54e6-9c45-bfe0b63cdf0b",
+   "nicho-cozinha": "8139f578-dbc7-5b4d-9291-5bf5634fa0cf",
+   "rodape-alvenaria-cozinha": "05225f09-3977-5f19-a0b9-48641101b4eb",
+   "balcao-cozinha-1": "22ff75bf-ed78-5a56-80e5-78603181e2ac",
+   "gaveteiro-cozinha": "73e503b0-5373-59bf-a48f-bd55491cd7da",
+   "tomada-cozinha": "38161c04-dafb-5cb4-9881-550310665cd9"
+  },
+  "premissas_declaradas": {
+   "parede_mm": 3600.0,
+   "balcao_largura_mm": 800.0,
+   "gaveteiro_largura_mm": 500.0,
+   "inferior_altura_mm": 700.0,
+   "inferior_profundidade_mm": 550.0,
+   "superior_largura_mm": 800.0,
+   "superior_altura_mm": 700.0,
+   "superior_profundidade_mm": 350.0,
+   "superior_base_mm": 1500.0,
+   "nicho_largura_mm": 500.0,
+   "nicho_destaque_altura_mm": 30.0,
+   "nicho_destaque_profundidade_mm": 18.0,
+   "nicho_prateleiras": 2,
+   "nicho_individual_confirmado": true,
+   "rodape_alvenaria_altura_mm": 150.0,
+   "rodape_alvenaria_espessura_mm": 100.0,
+   "rodape_alvenaria_recuo_mm": 50.0,
+   "alerta_vao_mm": 300.0,
+   "espessura_mm": 18.0
+  },
+  "premissas_fonte": "declaradas do caso ficticio; medida de campo e do RT/marceneiro",
+  "normas_citadas": [
+   "ABNT NBR 14033 (moveis para cozinha)",
+   "ABNT NBR 15316 (MDF) e NBR 14810 (MDP), conforme aplicavel",
+   "ABNT NBR 5410 (instalacoes eletricas de baixa tensao, aparelho)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [
+   {
+    "passo": "soma inferiores + torre na parede",
+    "formula": "2*balcao + gaveteiro + torre",
+    "substituicao": "2*800 + 500 + 800",
+    "valor": 2900.0,
+    "unidade": "mm"
+   },
+   {
+    "passo": "vao ate a parede (cota viva, inferiores)",
+    "formula": "vao = parede - soma",
+    "substituicao": "3600 - 2900",
+    "valor": 700.0,
+    "unidade": "mm"
+   },
+   {
+    "passo": "vao ate a parede (superiores + nicho)",
+    "formula": "vao = parede - (2*superior + nicho)",
+    "substituicao": "3600 - 2100",
+    "valor": 1500.0,
+    "unidade": "mm"
+   },
+   {
+    "passo": "altura do nicho (destaque sobre vizinhos)",
+    "formula": "superior_altura + destaque",
+    "substituicao": "700 + 30",
+    "valor": 730.0,
+    "unidade": "mm"
+   },
+   {
+    "passo": "profundidade do nicho (destaque a frente)",
+    "formula": "superior_profundidade + destaque",
+    "substituicao": "350 + 18",
+    "valor": 368.0,
+    "unidade": "mm"
+   },
+   {
+    "passo": "volume do rodape de alvenaria",
+    "formula": "comprimento*altura*espessura",
+    "substituicao": "2.90*0.15*0.10",
+    "valor": 0.0435,
+    "unidade": "m3"
+   },
+   {
+    "passo": "total de pecas da sala (3 grupos)",
+    "formula": "inferiores + superiores/nicho + torre",
+    "substituicao": "24 + 21 + 14",
+    "valor": 59,
+    "unidade": "pecas"
+   }
+  ],
+  "resultados": {
+   "parede_mm": 3600.0,
+   "modulos": {
+    "inferiores": 3,
+    "superiores": 2,
+    "nicho": 1,
+    "torre_quente": 1,
+    "total": 7
+   },
+   "soma_inferiores_torre_mm": 2900.0,
+   "vao_inferiores_mm": 700.0,
+   "vao_superiores_mm": 1500.0,
+   "alerta_vao_mm": 300.0,
+   "estado_vao": "alerta_vao_acima_do_declarado: resolver aumentando modulo ou distancia e decisao do dono/marceneiro",
+   "nicho": {
+    "largura_mm": 500.0,
+    "altura_mm": 730.0,
+    "profundidade_mm": 368.0,
+    "prateleiras": 2,
+    "portas": 0,
+    "acabamento_individual": "Pau Ferro Natural (cor declarada de referencia, sem textura)"
+   },
+   "rodape_alvenaria": {
+    "comprimento_m": 2.9,
+    "altura_mm": 150.0,
+    "espessura_mm": 100.0,
+    "recuo_mm": 50.0,
+    "volume_m3": 0.0435,
+    "area_revestimento_m2": 0.435,
+    "impermeabilizacao": "ausencia_declarada"
+   },
+   "grupos": {
+    "inferiores": {
+     "pecas": 24,
+     "chapas": 3,
+     "fita_borda_m": 32.75,
+     "area_chapa_m2": 8.104,
+     "plano_corte": {
+      "por_material": {
+       "Branco TX (cor declarada de referencia) 18.0mm": {
+        "chapas": 2,
+        "pecas": 17,
+        "area_pecas_m2": 6.634,
+        "aproveitamento_pct": 65.91,
+        "sobra_m2": 3.431
+       },
+       "Pau Ferro Natural (cor declarada de referencia, sem textura) 18.0mm": {
+        "chapas": 1,
+        "pecas": 7,
+        "area_pecas_m2": 1.47,
+        "aproveitamento_pct": 29.21,
+        "sobra_m2": 3.563
+       }
+      },
+      "pecas_fora_da_chapa": [],
+      "chapa_mm": [
+       1830,
+       2750
+      ],
+      "kerf_mm": 4,
+      "veio_respeitado": true
+     }
+    },
+    "superiores_com_nicho": {
+     "pecas": 21,
+     "chapas": 2,
+     "fita_borda_m": 29.04,
+     "area_chapa_m2": 6.212,
+     "plano_corte": {
+      "por_material": {
+       "Branco TX (cor declarada de referencia) 18.0mm": {
+        "chapas": 1,
+        "pecas": 12,
+        "area_pecas_m2": 3.568,
+        "aproveitamento_pct": 70.91,
+        "sobra_m2": 1.464
+       },
+       "Pau Ferro Natural (cor declarada de referencia, sem textura) 18.0mm": {
+        "chapas": 1,
+        "pecas": 9,
+        "area_pecas_m2": 2.644,
+        "aproveitamento_pct": 52.53,
+        "sobra_m2": 2.389
+       }
+      },
+      "pecas_fora_da_chapa": [],
+      "chapa_mm": [
+       1830,
+       2750
+      ],
+      "kerf_mm": 4,
+      "veio_respeitado": true
+     }
+    },
+    "torre_quente": {
+     "pecas": 14,
+     "chapas": 4,
+     "fita_borda_m": 31.41,
+     "area_chapa_m2": 7.555,
+     "plano_corte": {
+      "por_material": {
+       "Branco TX (cor declarada de referencia) 15mm": {
+        "chapas": 1,
+        "pecas": 1,
+        "area_pecas_m2": 1.462,
+        "aproveitamento_pct": 29.06,
+        "sobra_m2": 3.57
+       },
+       "Branco TX (cor declarada de referencia) 18.0mm": {
+        "chapas": 2,
+        "pecas": 5,
+        "area_pecas_m2": 3.7,
+        "aproveitamento_pct": 36.76,
+        "sobra_m2": 6.365
+       },
+       "Pau Ferro Natural (cor declarada de referencia, sem textura de fabricante) 18.0mm": {
+        "chapas": 1,
+        "pecas": 8,
+        "area_pecas_m2": 2.393,
+        "aproveitamento_pct": 47.54,
+        "sobra_m2": 2.64
+       }
+      },
+      "pecas_fora_da_chapa": [],
+      "chapa_mm": [
+       1830,
+       2750
+      ],
+      "kerf_mm": 4,
+      "veio_respeitado": true
+     }
+    }
+   },
+   "total_pecas": 59,
+   "total_chapas": 9,
+   "total_fita_borda_m": 93.2,
+   "ferragens": {
+    "dobradicas": 10,
+    "pares_corredica": 6,
+    "puxadores_perfil_gola": 11,
+    "modelo_carga": "ausencia_declarada",
+    "preco": {
+     "preco": null,
+     "fonte": null,
+     "data": null,
+     "estado": "ausencia_declarada",
+     "falta": "preco com fonte e data (quantidade vai ao Saturno)"
+    },
+    "total_itens_contados": 27
+   },
+   "triangulos_modelo_leve": 1200,
+   "triangulos_render": 84000
+  },
+  "ausencias_declaradas": [
+   "medida de campo, parede fora de esquadro e clash janela/tomada (RT)",
+   "impermeabilizacao e execucao do rodape de alvenaria (RT/obra)",
+   "ferragem com marca, modelo e carga (fabricante/marceneiro)",
+   "circuito do forno/micro/coifa e ventilacao dimensionada (RT)",
+   "textura de fabricante sem licenca; cor e declarada, nao amostrada",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco, chapa e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico/marceneiro; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ }
+}
