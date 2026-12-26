@@ -8,10 +8,10 @@
   ],
   "scripts": {
     "dev": "npm --workspace aurion-bim-frontend run dev -- --host 127.0.0.1",
-    "build": "npm --workspace aurion-bim-frontend run build",
+    "build": "node scripts/ci/run_and_annotate.mjs -- npm --workspace aurion-bim-frontend run build",
     "build:demo": "npm --workspace aurion-bim-frontend run build:demo",
     "typecheck": "tsc --noEmit",
-    "test": "npm --workspace aurion-bim-frontend run test -- --run",
+    "test": "node scripts/ci/run_and_annotate.mjs -- npm --workspace aurion-bim-frontend run test -- --run",
     "playwright": "playwright test",
     "ci:build": "bash scripts/ci/build.sh",
     "ci:test": "bash scripts/ci/test.sh",
