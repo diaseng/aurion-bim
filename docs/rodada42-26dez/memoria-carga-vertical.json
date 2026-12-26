@@ -1,0 +1,239 @@
+{
+ "carga_vertical": {
+  "projeto_tipo": "casa unifamiliar ficticia, lote-base 10x20 m, caminho de carga vertical declarado",
+  "guids": {
+   "parede-cozinha": "3bf6ea24-a63f-5683-86f2-08c48c174cf8",
+   "telhado-cozinha": "7ee41186-2db2-57fc-b678-13cc6568efce",
+   "escada-interna-casa": "99c1ee57-c08b-5d71-bc47-b6e6be585938",
+   "rampa-acesso-casa": "e45d8e8e-00ae-5582-93ff-707656e811ad",
+   "patamar-rampa-casa": "b5a5ae31-97e4-5a18-a96e-c21ce47c17ca",
+   "caminho-carga-vertical": "f0cb5c96-692c-58a5-a2fd-077362a4e3b7",
+   "sapata-cozinha": "9ccab371-103a-5cc8-8472-bb22461d5884"
+  },
+  "premissas_declaradas": {
+   "g_cobertura_kn_m2": 0.8,
+   "q_cobertura_kn_m2": 0.5,
+   "espacamento_caibro_m": 0.5,
+   "g_escada_kn_m2": 3.0,
+   "q_escada_kn_m2": 2.5,
+   "g_rampa_kn_m2": 2.0,
+   "q_rampa_kn_m2": 3.0
+  },
+  "premissas_fonte": "declaradas do caso ficticio para conferir a aritmetica; nao sao tabela de norma",
+  "normas_citadas": [
+   "ABNT NBR 6120 (cargas para o calculo de estruturas)",
+   "ABNT NBR 8681 (acoes e seguranca nas estruturas)",
+   "ABNT NBR 6118 (projeto de estruturas de concreto)",
+   "ABNT NBR 7190 (estruturas de madeira, conforme aplicavel)",
+   "ABNT NBR 8800 (estruturas de aco, conforme aplicavel)",
+   "ABNT NBR 9050 (acessibilidade a edificacoes)",
+   "ABNT NBR 9077 (saidas de emergencia, conforme aplicavel)",
+   "ABNT NBR 6492 (representacao de projetos de arquitetura)"
+  ],
+  "passos": [
+   {
+    "passo": "carga vertical total da cobertura",
+    "formula": "(g+q)*area_projecao",
+    "substituicao": "(0.80+0.50)*15.64",
+    "valor": 20.332,
+    "unidade": "kN"
+   },
+   {
+    "passo": "reacao por linha de apoio da cobertura (2 beirais)",
+    "formula": "R = carga_cobertura/2",
+    "substituicao": "20.332/2",
+    "valor": 10.166,
+    "unidade": "kN"
+   },
+   {
+    "passo": "carga linear no apoio da cobertura",
+    "formula": "w = R/comprimento_apoio",
+    "substituicao": "10.166/4.60",
+    "valor": 2.21,
+    "unidade": "kN/m"
+   },
+   {
+    "passo": "carga por caibro de uma agua (contagem declarada)",
+    "formula": "carga_agua/n_caibros",
+    "substituicao": "10.166/11",
+    "valor": 0.9242,
+    "unidade": "kN"
+   },
+   {
+    "passo": "momento do caibro biapoiado (vao horizontal da agua)",
+    "formula": "M = w*L^2/8, w=carga_caibro/corrida",
+    "substituicao": "0.544*1.70^2/8",
+    "valor": 0.1964,
+    "unidade": "kN.m"
+   },
+   {
+    "passo": "carga vertical total do lance da escada",
+    "formula": "(g+q)*area_projecao",
+    "substituicao": "(3.00+2.50)*3.78",
+    "valor": 20.79,
+    "unidade": "kN"
+   },
+   {
+    "passo": "carga linear do lance da escada",
+    "formula": "w = carga/projecao_horizontal",
+    "substituicao": "20.790/4.20",
+    "valor": 4.95,
+    "unidade": "kN/m"
+   },
+   {
+    "passo": "reacao de cada apoio da escada",
+    "formula": "R = w*L/2",
+    "substituicao": "4.950*4.20/2",
+    "valor": 10.395,
+    "unidade": "kN"
+   },
+   {
+    "passo": "momento maximo do lance da escada",
+    "formula": "M = w*L^2/8",
+    "substituicao": "4.950*4.20^2/8",
+    "valor": 10.9147,
+    "unidade": "kN.m"
+   },
+   {
+    "passo": "carga media por degrau",
+    "formula": "carga_escada/degraus",
+    "substituicao": "20.790/15",
+    "valor": 1.386,
+    "unidade": "kN"
+   },
+   {
+    "passo": "carga vertical total da rampa (lances+patamar)",
+    "formula": "(g+q)*(area_lances+area_patamar)",
+    "substituicao": "5.00*(9.00+1.44)",
+    "valor": 52.2,
+    "unidade": "kN"
+   },
+   {
+    "passo": "carga linear de cada lance da rampa",
+    "formula": "w = (g+q)*largura",
+    "substituicao": "5.00*1.20",
+    "valor": 6.0,
+    "unidade": "kN/m"
+   },
+   {
+    "passo": "reacao de cada apoio do lance da rampa",
+    "formula": "R = w*L/2",
+    "substituicao": "6.000*3.75/2",
+    "valor": 11.25,
+    "unidade": "kN"
+   },
+   {
+    "passo": "momento maximo do lance da rampa",
+    "formula": "M = w*L^2/8",
+    "substituicao": "6.000*3.75^2/8",
+    "valor": 10.5469,
+    "unidade": "kN.m"
+   },
+   {
+    "passo": "momento do patamar biapoiado declarado",
+    "formula": "M = w*L^2/8, w=(g+q)*largura",
+    "substituicao": "6.000*1.20^2/8",
+    "valor": 1.08,
+    "unidade": "kN.m"
+   },
+   {
+    "passo": "reacao total nomeada na fundacao (cobertura+escada+rampa)",
+    "formula": "carga_cobertura+carga_escada+carga_rampa",
+    "substituicao": "20.332+20.790+52.200",
+    "valor": 93.322,
+    "unidade": "kN"
+   },
+   {
+    "passo": "conferencia: soma das reacoes de apoio",
+    "formula": "2R_cob+2R_esc+lances*2R_rampa+carga_patamar",
+    "substituicao": "2*10.166+2*10.395+2*2*11.250+7.200",
+    "valor": 93.322,
+    "unidade": "kN"
+   }
+  ],
+  "resultados": {
+   "cobertura": {
+    "area_projecao_m2": 15.64,
+    "area_inclinada_m2": 16.329,
+    "carga_total_kn": 20.332,
+    "reacao_por_linha_kn": 10.166,
+    "carga_linear_apoio_kn_m": 2.21,
+    "caibros_por_agua": 11,
+    "carga_por_caibro_kn": 0.924,
+    "momento_caibro_knm": 0.196,
+    "resistencia_secao": "ausencia_declarada"
+   },
+   "escada": {
+    "area_projecao_m2": 3.78,
+    "vao_horizontal_m": 4.2,
+    "degraus": 15,
+    "carga_total_kn": 20.79,
+    "carga_linear_kn_m": 4.95,
+    "reacao_apoio_kn": 10.395,
+    "momento_maximo_knm": 10.915,
+    "carga_por_degrau_kn": 1.386,
+    "resistencia_secao": "ausencia_declarada"
+   },
+   "rampa": {
+    "area_lances_m2": 9.0,
+    "area_patamar_m2": 1.44,
+    "lances": 2,
+    "vao_lance_m": 3.75,
+    "carga_total_kn": 52.2,
+    "carga_linear_lance_kn_m": 6.0,
+    "reacao_apoio_lance_kn": 11.25,
+    "momento_lance_knm": 10.547,
+    "carga_patamar_kn": 7.2,
+    "momento_patamar_knm": 1.08,
+    "resistencia_secao": "ausencia_declarada"
+   },
+   "total_fundacao_kn": 93.322,
+   "conferencia_soma_reacoes_kn": 93.322,
+   "solo_sapata": "ausencia_declarada",
+   "triangulos_modelo_leve": 240,
+   "triangulos_render": 15000
+  },
+  "comparacoes_rt": {
+   "reacao_cobertura": {
+    "valor": 2.21,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "carga linear no apoio da cobertura: limite e campo do RT, sem veredito do software"
+   },
+   "momento_escada": {
+    "valor": 10.9147,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "momento do lance da escada: limite e campo do RT, sem veredito do software"
+   },
+   "momento_rampa": {
+    "valor": 10.5469,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "momento do lance da rampa: limite e campo do RT, sem veredito do software"
+   },
+   "total_fundacao": {
+    "valor": 93.322,
+    "limite": "ausencia_declarada",
+    "estado": "ausencia_declarada",
+    "aviso": "reacao total na fundacao: limite e campo do RT, sem veredito do software"
+   }
+  },
+  "ausencias_declaradas": [
+   "resistencia, secao e armadura de caibro/terca, lance da escada e laje da rampa (RT)",
+   "material e classe de resistencia (RT/fabricante com fonte)",
+   "ligacoes, apoios reais e ancoragem (RT)",
+   "combinacoes de acoes e coeficientes de ponderacao (RT)",
+   "flecha, vibracao e conforto (RT, copia licenciada)",
+   "puncao, cisalhamento e torcao (RT)",
+   "carga horizontal de corrimao/guarda-corpo (RT)",
+   "succao/levantamento de vento na cobertura (RT)",
+   "peso proprio de parede, laje e fundacao fora desta soma (RT)",
+   "solo, tensao admissivel e dimensao da sapata (RT/geotecnia)",
+   "edicao vigente e tabelas das normas citadas (copia licenciada do RT)",
+   "preco e BDI com fonte e data (Saturno/RT)"
+  ],
+  "veredito": "ausencia_declarada: veredito e do responsavel tecnico habilitado com ART/RRT; software e ferramenta",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ }
+}
