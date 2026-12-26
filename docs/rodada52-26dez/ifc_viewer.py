@@ -268,8 +268,7 @@ def exportar_ifc(modelo):
             "IFCBUILDINGELEMENTPROXY",
             f"'{gid(inst['guid'])}',#{dono},"
             f"{_txt(inst['nome'])},"
-            f"{_txt('tipo ' + str(inst.get('tipo', '')) + '; '
-                    'colocacao: ausencia declarada')},"
+            f"{_txt('tipo ' + str(inst.get('tipo', '')) + '; colocacao: ausencia declarada')},"
             "$,$,$,$,$"))
     lista_elem = ",".join(f"#{i}" for i in elementos)
     terreo = pavimentos.get("terreo") or next(
