@@ -1,0 +1,732 @@
+{
+ "resumo": {
+  "versao": "0.52.0-anteprojeto",
+  "abas": 36,
+  "grupos": [
+   [
+    "projeto",
+    "Projeto",
+    [
+     "arquitetura",
+     "terreno",
+     "pranchas",
+     "pranchas-executivas",
+     "modelo-aberto",
+     "navegacao",
+     "entrega",
+     "pacote-pdf",
+     "primeiro-projeto",
+     "ensaio-ifc"
+    ]
+   ],
+   [
+    "estrutura",
+    "Estrutura",
+    [
+     "estrutura",
+     "fundacao",
+     "laje",
+     "escada",
+     "rampa",
+     "vento-torre",
+     "contraventamento-sala",
+     "carga-vertical",
+     "resistencia-secoes",
+     "armadura-rt",
+     "fundacao-solo-rt"
+    ]
+   ],
+   [
+    "instalacoes",
+    "Instalações",
+    [
+     "instalacoes",
+     "mep",
+     "apolo",
+     "naiade"
+    ]
+   ],
+   [
+    "acabamentos",
+    "Acabamentos",
+    [
+     "acabamentos",
+     "piso-teto",
+     "esquadrias",
+     "cobertura",
+     "flora"
+    ]
+   ],
+   [
+    "calculo-rt",
+    "Cálculo RT",
+    [
+     "calculo-rt",
+     "calculo-disciplinas",
+     "combinacoes-rt",
+     "calculo-completo-rt"
+    ]
+   ],
+   [
+    "orcamento",
+    "Orçamento",
+    [
+     "orcamento",
+     "orcamento-mensal"
+    ]
+   ]
+  ],
+  "folhas": 41,
+  "criterios_passam": "7/10",
+  "pronto_para_terceiro": false,
+  "elementos": 71,
+  "proxies": 70,
+  "representacoes_geometricas": 0,
+  "triangulos_proxy": 220,
+  "triangulos_render": 16000,
+  "normas": [
+   "buildingSMART IFC4 (ISO 16739): citado por nome/assunto; certificado false, ensaio proprio nao e certificacao",
+   "ISO 10303-21 (STEP): moldura e referencias conferidas por parser independente do exportador",
+   "ABNT NBR 6492 (representacao): folhas ENS-01/ENS-02 no indice R52, escala declarada 1:20"
+  ],
+  "ausencias": [
+   "abertura registrada em visualizador de terceiro (visualizador, versao, data e resultado em campo vazio; ensaio local nao substitui)",
+   "representacao geometrica solida dos elementos (IfcShapeRepresentation/IfcExtrudedAreaSolid) e colocacao por elemento: falha nomeada do ensaio",
+   "GitHub Actions ligado e primeiro check lido (check runs 0 apos push da R51; clique do dono em Settings)",
+   "merge do PR#1: bloqueado sem check verde lido e sem revisar hf_deploy (dispara na main e publica a demo se HF_TOKEN e AURION_HF_REPO_ID existirem; push de workflow pelo conector retorna 403)",
+   "licenca, cobranca, assinatura digital, SINAPI real, BDI, certidao e cliente real (dono/terceiros)",
+   "21 campos do RT (0/21), ART/RRT e teste com usuario real"
+  ],
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "ensaio": {
+  "total_entidades": 109,
+  "contagem_por_tipo": {
+   "IFCPERSON": 1,
+   "IFCORGANIZATION": 1,
+   "IFCPERSONANDORGANIZATION": 1,
+   "IFCAPPLICATION": 1,
+   "IFCOWNERHISTORY": 1,
+   "IFCSIUNIT": 4,
+   "IFCUNITASSIGNMENT": 1,
+   "IFCCARTESIANPOINT": 3,
+   "IFCAXIS2PLACEMENT3D": 3,
+   "IFCGEOMETRICREPRESENTATIONCONTEXT": 1,
+   "IFCPROJECT": 1,
+   "IFCLOCALPLACEMENT": 3,
+   "IFCSITE": 1,
+   "IFCBUILDING": 1,
+   "IFCBUILDINGSTOREY": 2,
+   "IFCRELAGGREGATES": 3,
+   "IFCWALL": 1,
+   "IFCBUILDINGELEMENTPROXY": 70,
+   "IFCRELCONTAINEDINSPATIALSTRUCTURE": 1,
+   "IFCPROPERTYSINGLEVALUE": 7,
+   "IFCPROPERTYSET": 1,
+   "IFCRELDEFINESBYPROPERTIES": 1
+  },
+  "elementos": 71,
+  "proxies": 70,
+  "representacoes_geometricas": 0,
+  "criterios": [
+   {
+    "criterio": "moldura_step_e_esquema_ifc4",
+    "estado": "passa",
+    "evidencia": "ISO-10303-21 + FILE_SCHEMA IFC4 conferidos",
+    "falta": ""
+   },
+   {
+    "criterio": "referencias_resolvem",
+    "estado": "passa",
+    "evidencia": "109 entidades, nenhuma referencia quebrada",
+    "falta": ""
+   },
+   {
+    "criterio": "globalid_unico",
+    "estado": "passa",
+    "evidencia": "82 GlobalIds unicos de 22 caracteres",
+    "falta": ""
+   },
+   {
+    "criterio": "arvore_espacial",
+    "estado": "passa",
+    "evidencia": "3 agregacoes; projeto/terreno/edificio/2 pavimentos",
+    "falta": ""
+   },
+   {
+    "criterio": "contencao_espacial",
+    "estado": "passa",
+    "evidencia": "71 elementos contidos de 71",
+    "falta": ""
+   },
+   {
+    "criterio": "unidades_si",
+    "estado": "passa",
+    "evidencia": "4 unidades SI; comprimento em metro",
+    "falta": ""
+   },
+   {
+    "criterio": "conjuntos_de_propriedades",
+    "estado": "passa",
+    "evidencia": "1 conjunto(s) de propriedades",
+    "falta": ""
+   },
+   {
+    "criterio": "representacao_geometrica",
+    "estado": "falha_nomeada",
+    "evidencia": "0 representacoes geometricas para 71 elementos",
+    "falta": "gerar solido/perfil por elemento na fonte; sem isso visualizador externo abre arvore vazia de forma"
+   },
+   {
+    "criterio": "tipos_de_elemento",
+    "estado": "falha_nomeada",
+    "evidencia": "70 de 71 elementos sao proxy generico",
+    "falta": "tipar elementos (parede, laje, esquadria) na fonte"
+   },
+   {
+    "criterio": "abertura_visualizador_terceiro",
+    "estado": "ausencia_declarada",
+    "evidencia": "nenhum registro de abertura externa",
+    "falta": "dono abre o arquivo num visualizador e preenche o registro (visualizador, versao, data, resultado)"
+   }
+  ],
+  "criterios_passam": "7/10",
+  "pronto_para_terceiro": false,
+  "registro_abertura": {
+   "visualizador": "",
+   "versao": "",
+   "data": "",
+   "arquivo_sha256": "",
+   "abriu_sem_erro": "",
+   "arvore_espacial_visivel": "",
+   "elementos_visiveis": "",
+   "observacoes": "",
+   "estado": "ausencia_declarada: nao registrado"
+  },
+  "sha256_arquivo": "45ce4455f58c0bb580fd806c6b050b6219d01af3a4dbc45ed9278483af73736c",
+  "certificado_buildingsmart": false,
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "indice_r52": {
+  "revisao": "R52",
+  "folhas": [
+   {
+    "folha": "EST-01",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-01-estrutural.svg",
+    "pagina_pdf": 2,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limites e solo do RT",
+    "sha256": "02139f4ae7be0f1009973c40fb5aeb9f696dd10737dca4c757d57c6c2bf488df"
+   },
+   {
+    "folha": "EST-02",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-02-corte-estrutural.svg",
+    "pagina_pdf": 3,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limites e solo do RT",
+    "sha256": "5173061bc077ad858aa874dcfbb720216f911124c6a4b61f1ef10b18e9c9a0f9"
+   },
+   {
+    "folha": "HID-01",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-01-hidraulico.svg",
+    "pagina_pdf": 4,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "diametro real e pressao do RT",
+    "sha256": "97e92cda146118984ca3a44322b39a6a5b37b156ca09993ec6adadce1f27d979"
+   },
+   {
+    "folha": "HID-02",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-02-hidraulico-dimensionado.svg",
+    "pagina_pdf": 5,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "diametro real e pressao do RT",
+    "sha256": "e29e2f2884f020d66a17111640a302398b3f3551871ef46bb96091db59973426"
+   },
+   {
+    "folha": "ELE-01",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-01-eletrico.svg",
+    "pagina_pdf": 6,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "circuito, quadro e protecao do RT",
+    "sha256": "2e40c555f6b1cdc6264dda941244d928d31fce4c41310d2a7baa6cda7f7598f0"
+   },
+   {
+    "folha": "ELE-02",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-02-eletrico-dimensionado.svg",
+    "pagina_pdf": 7,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "circuito, quadro e protecao do RT",
+    "sha256": "afe2731142f68b96d8b8a4818980b656465c898f418cf55998adf349d03f20df"
+   },
+   {
+    "folha": "EST-03",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-03-vento-fachada.svg",
+    "pagina_pdf": 8,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "velocidade do local do RT",
+    "sha256": "9e4bd2863b405d12462d33683b037dc2a768de09b91f6c548d6118624aefa4d8"
+   },
+   {
+    "folha": "MAR-01",
+    "disciplina": "Marcenaria",
+    "arquivo": "MAR-01-torre-quente.svg",
+    "pagina_pdf": 9,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "aparelho e manual reais",
+    "sha256": "c5559bb6bf25e243fac07308463c1f72fc8ea6a5108995f8337098af766d455f"
+   },
+   {
+    "folha": "EST-04",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-04-contraventamento.svg",
+    "pagina_pdf": 10,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "ligacoes e flambagem do RT",
+    "sha256": "b6a4c57e702c5a00fe4b216a5a7fe2387fea5e2c07ab9d31819bc5fde348e649"
+   },
+   {
+    "folha": "MAR-02",
+    "disciplina": "Marcenaria",
+    "arquivo": "MAR-02-cozinha-sala-inteira.svg",
+    "pagina_pdf": 11,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "vao de 700 mm e medida de campo",
+    "sha256": "8c685774e0891524bba94cf7649b47bb5384972857e17420b6949fdc54df50f3"
+   },
+   {
+    "folha": "EST-05",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-05-carga-cobertura-escada-rampa.svg",
+    "pagina_pdf": 12,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "combinacoes e deslocamento admissivel do RT",
+    "sha256": "6e45b29264ca3eac0fcc0d71032607c686d71294fc01c6ce8eb6e3eb2a42ff6a"
+   },
+   {
+    "folha": "EST-06",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-06-secoes-rt-declarado.svg",
+    "pagina_pdf": 13,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "secao, material e resistencia declarados do RT",
+    "sha256": "a2177f18f9a40c597742a5a9af98afac74a53cb017d7f87f971629bc2c78a36e"
+   },
+   {
+    "folha": "EST-07",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-07-armadura-rt-declarado.svg",
+    "pagina_pdf": 14,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "bitola, quantidade e cobrimento declarados do RT",
+    "sha256": "b9b785b0c3a2f59946a29fd7f5782be96d3a3502a1072ddc22e5a392198a5395"
+   },
+   {
+    "folha": "EST-08",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-08-fundacao-solo-rt-declarado.svg",
+    "pagina_pdf": 15,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "tipo, dimensoes e sondagem do RT/geotecnia",
+    "sha256": "903742887d37cf7a0d295ff893da68d7b8fcabe24baec7cc9623d2e2a209fef7"
+   },
+   {
+    "folha": "ARQ-01",
+    "disciplina": "Arquitetura",
+    "arquivo": "ARQ-01-fachadas.svg",
+    "pagina_pdf": 16,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "aberturas, revestimento e soleira do projeto/RT",
+    "sha256": "0fafcdca53e6c03b539b08f63327171b01ee137f99f04ff157a0c0229b9592ff"
+   },
+   {
+    "folha": "EST-09",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-09-detalhes-dobra-rt.svg",
+    "pagina_pdf": 17,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "dobra, raio, gancho e ancoragem declarados do RT",
+    "sha256": "15cb7194448adb2838c487acb1f74423bc004f9cecec76c9245eb9faf5e9a637"
+   },
+   {
+    "folha": "EST-10",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-10-calculo-rt.svg",
+    "pagina_pdf": 18,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "ancoragem, emenda e estribos declarados do RT",
+    "sha256": "0fb168f688523a3860729103c023d92decb25dd3fb761cff8dfe50fc9b3da225"
+   },
+   {
+    "folha": "CAL-01",
+    "disciplina": "Calculo",
+    "arquivo": "CAL-01-quadro-disciplinas-rt.svg",
+    "pagina_pdf": 19,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "declaracao comercial/real de cada disciplina do RT",
+    "sha256": "363ed4a2fd29ae7464481f93947491eb06a75b4cf2ebfa8a27bd36c42a3d5b19"
+   },
+   {
+    "folha": "HID-03",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-03-calculo-hidraulico-rt.svg",
+    "pagina_pdf": 20,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "diametros e volume comerciais declarados do RT",
+    "sha256": "3633258fed1c0dec50d0bd10d1dfa0851327e6783ab8eb5ab2916c61db726881"
+   },
+   {
+    "folha": "ELE-03",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-03-calculo-eletrico-rt.svg",
+    "pagina_pdf": 21,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "secao comercial e protecao declaradas do RT",
+    "sha256": "26437a474739699cf975239955fffdeb1b4d058fbabe005e657a21f2e311408d"
+   },
+   {
+    "folha": "EST-11",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-11-combinacoes-vaos-rt.svg",
+    "pagina_pdf": 22,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "coeficientes e vaos declarados do RT com fonte",
+    "sha256": "5cc75756e366cd74dfd459db52579c82cd1c0b8f5df0fb7cc633487befb2f393"
+   },
+   {
+    "folha": "CAL-02",
+    "disciplina": "Calculo",
+    "arquivo": "CAL-02-quadro-combinacoes-rt.svg",
+    "pagina_pdf": 23,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "combinacao declarada por disciplina do RT",
+    "sha256": "e45218110afb331c299e70f25d6749af328012936ac37382d7e803ddaec2d7e9"
+   },
+   {
+    "folha": "EST-12",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-12-limites-servico-rt.svg",
+    "pagina_pdf": 24,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limites de servico declarados do RT com fonte",
+    "sha256": "2fd361c145218d1037cb2b7dec01c8fbc7db714e01cf56c631cd3bb5f8901451"
+   },
+   {
+    "folha": "HID-04",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-04-calculo-completo-rt.svg",
+    "pagina_pdf": 25,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limite de pressao e comercial declarados do RT",
+    "sha256": "27f5f087b9ba9bfd66852abda9d454e1027a0963dd9fc3a0017d95dbf76dbaca"
+   },
+   {
+    "folha": "ELE-04",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-04-calculo-completo-rt.svg",
+    "pagina_pdf": 26,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limite de queda e comercial declarados do RT",
+    "sha256": "486cce158fe530c06c979f44460b1f68c202a8e62cc7f34c3caa5deb19b73047"
+   },
+   {
+    "folha": "ARQ-02",
+    "disciplina": "Arquitetura",
+    "arquivo": "ARQ-02-calculo-completo-rt.svg",
+    "pagina_pdf": 27,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "aberturas e revestimento declarados do projeto/RT",
+    "sha256": "0510a2e458371e87d55c423aacd0fa2ea2e768cf8a67c844301f3f7c1d8bb586"
+   },
+   {
+    "folha": "CAL-03",
+    "disciplina": "Calculo",
+    "arquivo": "CAL-03-consolidado-completo-rt.svg",
+    "pagina_pdf": 28,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "declaracao completa de cada disciplina do RT",
+    "sha256": "8e63f1fec907289370f1743f2749fad7544a5115511b623acb20cb2d73445190"
+   },
+   {
+    "folha": "ORC-01",
+    "disciplina": "Orcamento",
+    "arquivo": "ORC-01-base-mensal-importada.svg",
+    "pagina_pdf": 29,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "arquivo mensal SINAPI real com fonte, mes e UF",
+    "sha256": "076772d02eaf54e72e46c806e265fe6542304a0d888a1cc3b80d8bc7d568f368"
+   },
+   {
+    "folha": "ORC-02",
+    "disciplina": "Orcamento",
+    "arquivo": "ORC-02-quantitativo-precificado-parcial.svg",
+    "pagina_pdf": 30,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "vinculo item-codigo e BDI declarados do orcamentista/RT",
+    "sha256": "d16be8f3a3f128fbbd5474fab7f0f475d74eb7b9270dc1ce8f3a3932e1ad1474"
+   },
+   {
+    "folha": "IFC-01",
+    "disciplina": "Interoperabilidade",
+    "arquivo": "IFC-01-exportacao-validacao.svg",
+    "pagina_pdf": 31,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "abertura em visualizador de terceiro e espessura RT",
+    "sha256": "d74cd654a9de6bf78cbdc5285df17b68994329b02f389fbe84d829e938e99394"
+   },
+   {
+    "folha": "IFC-02",
+    "disciplina": "Interoperabilidade",
+    "arquivo": "IFC-02-viewer-arvore-espacial.svg",
+    "pagina_pdf": 32,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "colocacao real das instancias e assinatura RT/ART-RRT",
+    "sha256": "31a0efb06e6c4ba6f3ddd9fea28fad986cf1ea31e59cd32d41385fbf6c77dfe3"
+   },
+   {
+    "folha": "INT-01",
+    "disciplina": "Interface",
+    "arquivo": "INT-01-agrupamento-disciplinas.svg",
+    "pagina_pdf": 33,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limiar de legibilidade e assinatura RT/ART-RRT",
+    "sha256": "77eb15825d702c22b68b3554057229a3ed0ab17433934e0af8738eaec834325d"
+   },
+   {
+    "folha": "INT-02",
+    "disciplina": "Interface",
+    "arquivo": "INT-02-mapa-navegacao-contraste.svg",
+    "pagina_pdf": 34,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "teste com usuario real e assinatura RT/ART-RRT",
+    "sha256": "9f26b5f044e72e5ad8f814201a8692b099ee94d3e06c08d2ceec4562293c15ab"
+   },
+   {
+    "folha": "ENT-01",
+    "disciplina": "Entrega",
+    "arquivo": "ENT-01-sbom-instalacao.svg",
+    "pagina_pdf": 35,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "licenca do produto (dono) e assinatura RT/ART-RRT",
+    "sha256": "2d4ddcc9b53c0f3ec41947e6906b4a8ff62bd5311d901e001eb3954e3a6c4c06"
+   },
+   {
+    "folha": "ENT-02",
+    "disciplina": "Entrega",
+    "arquivo": "ENT-02-intake-rt-ifc.svg",
+    "pagina_pdf": 36,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "21 campos do RT, viewer de terceiro e ART/RRT",
+    "sha256": "bd9ac9faf87c12e040c43f5d51e1062eb05a306b7918bde958a186969e2d9536"
+   },
+   {
+    "folha": "PDF-01",
+    "disciplina": "Pacote PDF",
+    "arquivo": "PDF-01-pacote-pranchas.svg",
+    "pagina_pdf": 37,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "assinatura RT/ART-RRT em cada folha do PDF",
+    "sha256": "d552412c9e0d5faa5e8e07c7258b15635ab1579d5400359a50d81ae62b6bf0ef"
+   },
+   {
+    "folha": "PDF-02",
+    "disciplina": "Pacote PDF",
+    "arquivo": "PDF-02-indice-conferencia.svg",
+    "pagina_pdf": 38,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "conferencia impressa pelo RT e ART/RRT",
+    "sha256": "240e77be599dc5319a8ef602658dff420c524c59c3ae5489b85727f268438f27"
+   },
+   {
+    "folha": "ONB-01",
+    "disciplina": "Primeiro projeto",
+    "arquivo": "ONB-01-primeiro-projeto.svg",
+    "pagina_pdf": 39,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "intake real do cliente e certidao de zoneamento",
+    "sha256": "a32d6b5882e867bd08b4c695c2b608296b2ba2cffb2bb5a1d1edb449a2ff48a1"
+   },
+   {
+    "folha": "ONB-02",
+    "disciplina": "Primeiro projeto",
+    "arquivo": "ONB-02-ci-merge-checklist.svg",
+    "pagina_pdf": 40,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "Actions ligado pelo dono, check lido e merge aprovado",
+    "sha256": "22495a57f08950d808b143386d2dda3c8b57078c11954ec72e73892b42adf2b6"
+   },
+   {
+    "folha": "ENS-01",
+    "disciplina": "Ensaio IFC",
+    "arquivo": "ENS-01-prontidao-viewer.svg",
+    "pagina_pdf": 41,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "abertura registrada em visualizador de terceiro",
+    "sha256": "91fbb2eb737728a17f920a750b4ef9053f7f99a64a9d51961ce143bd57f9d377"
+   },
+   {
+    "folha": "ENS-02",
+    "disciplina": "Ensaio IFC",
+    "arquivo": "ENS-02-registro-abertura.svg",
+    "pagina_pdf": 42,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R52",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "geometria/colocacao dos elementos e registro externo",
+    "sha256": "c5993a1e671a1caeee256f7ff0c92c53cb5c25846927db3cc926d50c6057c2c8"
+   }
+  ],
+  "total": 41,
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "matriz_par_a_par": [
+  {
+   "a": "primeiro-projeto",
+   "b": "ensaio-ifc-viewer",
+   "guid_a": "5dbf6173-4faa-53bc-96da-14f681e35b6c",
+   "guid_b": "fd17c9d6-b3f7-53a6-8649-afc7326482a1",
+   "mesmo_modelo": true
+  },
+  {
+   "a": "ensaio-ifc-viewer",
+   "b": "pacote-pdf-pranchas",
+   "guid_a": "fd17c9d6-b3f7-53a6-8649-afc7326482a1",
+   "guid_b": "1e71b40b-06ad-5082-8760-f0f0ac59568f",
+   "mesmo_modelo": true
+  },
+  {
+   "a": "ensaio-ifc-viewer",
+   "b": "entrega-comercial",
+   "guid_a": "fd17c9d6-b3f7-53a6-8649-afc7326482a1",
+   "guid_b": "4dd6d3b7-1101-5954-98d4-bfff1fcced26",
+   "mesmo_modelo": true
+  }
+ ]
+}

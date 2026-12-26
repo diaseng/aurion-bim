@@ -1,0 +1,3 @@
+unittest: Ran 228 tests OK
+funcoes: 245 ok, 0 fail
+total: 473 testes (14 novos R52 + 459 regressao R20-R51; assercoes de pacote R50/R51 atualizadas p/ 42 paginas R52 e contagem de abas visiveis do grupo Projeto 9->10 no E2E, hash exato mantido)
