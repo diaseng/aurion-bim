@@ -16,7 +16,8 @@
     "ci:build": "bash scripts/ci/build.sh",
     "ci:test": "bash scripts/ci/test.sh",
     "ci:playwright": "bash scripts/ci/playwright.sh",
-    "ci:package:hf": "bash scripts/ci/package_hf.sh"
+    "ci:package:hf": "bash scripts/ci/package_hf.sh",
+    "postinstall": "node scripts/ci/check_playwright_cli.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.59.1",
