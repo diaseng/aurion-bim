@@ -1,0 +1,2109 @@
+{
+ "resumo": {
+  "versao": "0.53.0-anteprojeto",
+  "abas": 37,
+  "grupos": [
+   [
+    "projeto",
+    "Projeto",
+    [
+     "arquitetura",
+     "terreno",
+     "pranchas",
+     "pranchas-executivas",
+     "modelo-aberto",
+     "navegacao",
+     "entrega",
+     "pacote-pdf",
+     "primeiro-projeto",
+     "ensaio-ifc",
+     "ifc-solidos"
+    ]
+   ],
+   [
+    "estrutura",
+    "Estrutura",
+    [
+     "estrutura",
+     "fundacao",
+     "laje",
+     "escada",
+     "rampa",
+     "vento-torre",
+     "contraventamento-sala",
+     "carga-vertical",
+     "resistencia-secoes",
+     "armadura-rt",
+     "fundacao-solo-rt"
+    ]
+   ],
+   [
+    "instalacoes",
+    "Instalações",
+    [
+     "instalacoes",
+     "mep",
+     "apolo",
+     "naiade"
+    ]
+   ],
+   [
+    "acabamentos",
+    "Acabamentos",
+    [
+     "acabamentos",
+     "piso-teto",
+     "esquadrias",
+     "cobertura",
+     "flora"
+    ]
+   ],
+   [
+    "calculo-rt",
+    "Cálculo RT",
+    [
+     "calculo-rt",
+     "calculo-disciplinas",
+     "combinacoes-rt",
+     "calculo-completo-rt"
+    ]
+   ],
+   [
+    "orcamento",
+    "Orçamento",
+    [
+     "orcamento",
+     "orcamento-mensal"
+    ]
+   ]
+  ],
+  "folhas": 43,
+  "criterios_passam": "9/10",
+  "elementos": 72,
+  "elementos_com_solido": 12,
+  "solidos_extrudados": 22,
+  "elementos_tipados": 43,
+  "proxies": 29,
+  "volume_solidos_m3": 26.54484,
+  "triangulos_proxy": 220,
+  "triangulos_render": 16000,
+  "normas": [
+   "ISO 16739-1 (IFC4): classes e solido extrudado citados por numero e assunto, tabela nao copiada",
+   "ISO 10303-21 (STEP Part 21): arquivo relido por parser independente do exportador",
+   "ABNT NBR 6492 (representacao): folhas GEO-01/GEO-02 no indice R53, escala declarada 1:20"
+  ],
+  "ausencias": [
+   "abertura registrada em visualizador de terceiro (registro R52 em campo vazio; ensaio local nao substitui)",
+   "espessura da parede declarada pelo RT: parede tipada IFCWALL sem solido, ausencia nomeada",
+   "secao/espessura nao declarada de vigota, corrimao, guarda-corpo, calha, condutor, rufo, cumeeira, piso, forro, ceramica, ripado, rodape, soleira, peitoril, painel solar e degrau isolado: tipado sem solido",
+   "posicao em planta nao declarada de escada, rampa, piscina e marcenaria: origem do pavimento, nao posicao de obra; altura/especie da flora nao declarada",
+   "material, armadura e ligacao de cada elemento (RT); solido e envelope geometrico do anteprojeto",
+   "licenca, cobranca, assinatura digital, SINAPI real, BDI, certidao e cliente real (dono/terceiros)",
+   "21 campos do RT (0/21), ART/RRT e teste com usuario real"
+  ],
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "ensaio_solidos": {
+  "total_entidades": 1047,
+  "contagem_por_tipo": {
+   "IFCPERSON": 1,
+   "IFCORGANIZATION": 1,
+   "IFCPERSONANDORGANIZATION": 1,
+   "IFCAPPLICATION": 1,
+   "IFCOWNERHISTORY": 1,
+   "IFCSIUNIT": 4,
+   "IFCUNITASSIGNMENT": 1,
+   "IFCCARTESIANPOINT": 160,
+   "IFCAXIS2PLACEMENT3D": 98,
+   "IFCGEOMETRICREPRESENTATIONCONTEXT": 1,
+   "IFCPROJECT": 1,
+   "IFCLOCALPLACEMENT": 75,
+   "IFCSITE": 1,
+   "IFCBUILDING": 1,
+   "IFCBUILDINGSTOREY": 2,
+   "IFCRELAGGREGATES": 3,
+   "IFCWALL": 1,
+   "IFCPROPERTYSINGLEVALUE": 360,
+   "IFCPROPERTYSET": 72,
+   "IFCAXIS2PLACEMENT2D": 19,
+   "IFCRECTANGLEPROFILEDEF": 19,
+   "IFCDIRECTION": 28,
+   "IFCEXTRUDEDAREASOLID": 22,
+   "IFCSHAPEREPRESENTATION": 12,
+   "IFCPRODUCTDEFINITIONSHAPE": 12,
+   "IFCFURNISHINGELEMENT": 7,
+   "IFCGEOGRAPHICELEMENT": 3,
+   "IFCBUILDINGELEMENTPROXY": 29,
+   "IFCBEAM": 3,
+   "IFCTANK": 1,
+   "IFCCOVERING": 9,
+   "IFCMEMBER": 3,
+   "IFCRAILING": 4,
+   "IFCPOLYLINE": 3,
+   "IFCARBITRARYCLOSEDPROFILEDEF": 3,
+   "IFCSTAIR": 1,
+   "IFCWINDOW": 1,
+   "IFCSLAB": 1,
+   "IFCLIGHTFIXTURE": 1,
+   "IFCSOLARDEVICE": 1,
+   "IFCCOLUMN": 2,
+   "IFCDOOR": 1,
+   "IFCRAMP": 1,
+   "IFCFOOTING": 1,
+   "IFCROOF": 1,
+   "IFCOUTLET": 1,
+   "IFCRELCONTAINEDINSPATIALSTRUCTURE": 1,
+   "IFCRELDEFINESBYPROPERTIES": 72
+  },
+  "elementos": 72,
+  "elementos_com_solido": 12,
+  "elementos_tipados": 43,
+  "proxies": 29,
+  "solidos_extrudados": 22,
+  "volume_solidos_m3": 26.54484,
+  "volume_modelo_m3": 26.54484,
+  "volume_confere": true,
+  "criterios": [
+   {
+    "criterio": "moldura_step_e_esquema_ifc4",
+    "estado": "passa",
+    "evidencia": "ISO-10303-21 + FILE_SCHEMA IFC4 conferidos"
+   },
+   {
+    "criterio": "referencias_resolvem",
+    "estado": "passa",
+    "evidencia": "1047 entidades, nenhuma referencia quebrada"
+   },
+   {
+    "criterio": "globalid_unico",
+    "estado": "passa",
+    "evidencia": "72 GlobalIds de elemento unicos, round-trip GUID federado conferido"
+   },
+   {
+    "criterio": "arvore_espacial",
+    "estado": "passa",
+    "evidencia": "projeto/terreno/edificio/2 pavimentos agregados"
+   },
+   {
+    "criterio": "contencao_espacial",
+    "estado": "passa",
+    "evidencia": "72 elementos contidos no terreo"
+   },
+   {
+    "criterio": "unidades_si",
+    "estado": "passa",
+    "evidencia": "comprimento em metro (SI)"
+   },
+   {
+    "criterio": "conjuntos_de_propriedades",
+    "estado": "passa",
+    "evidencia": "72 conjuntos (fonte/ausencia/volume por elemento)"
+   },
+   {
+    "criterio": "representacao_geometrica",
+    "estado": "passa",
+    "evidencia": "22 solidos extrudados em 12 de 72 elementos; volume 26.54484 m3 recalculado do STEP"
+   },
+   {
+    "criterio": "tipos_de_elemento",
+    "estado": "passa",
+    "evidencia": "43 tipados, 29 proxy (registro ou sem classe IFC4 direta) de 72 elementos"
+   },
+   {
+    "criterio": "abertura_visualizador_terceiro",
+    "estado": "ausencia_declarada",
+    "evidencia": "nenhum registro de abertura externa"
+   }
+  ],
+  "criterios_passam": "9/10",
+  "pronto_para_terceiro": false,
+  "certificado_buildingsmart": false,
+  "sha256_arquivo": "aa40f209274e3f1a88be057f03b160e6592e013e60a01a50d1b6f06b9860f997",
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ },
+ "geometria_por_elemento": {
+  "aereo-cozinha": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 0.8,
+     "dy_m": 0.35,
+     "dz_m": 0.7,
+     "desloc_m": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "volume_m3": 0.196
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "largura do modulo e peca lateral declaradas",
+   "ausencia": "posicao/cota de instalacao nao declarada",
+   "volume_solidos_m3": 0.196
+  },
+  "arbusto-quintal": {
+   "classe_ifc": "IFCGEOGRAPHICELEMENT",
+   "predefinido": ".NOTDEFINED.",
+   "solidos": [],
+   "colocacao_m": [
+    3.4,
+    10.0,
+    0.0
+   ],
+   "fonte": "posicao geo declarada no lote 10x20",
+   "ausencia": "altura/forma nao declarada: tipado sem solido",
+   "volume_solidos_m3": 0
+  },
+  "armadura-detalhamento-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "arvore-fundo": {
+   "classe_ifc": "IFCGEOGRAPHICELEMENT",
+   "predefinido": ".NOTDEFINED.",
+   "solidos": [],
+   "colocacao_m": [
+    8.9,
+    18.3,
+    0.0
+   ],
+   "fonte": "posicao geo declarada no lote 10x20",
+   "ausencia": "altura/forma nao declarada: tipado sem solido",
+   "volume_solidos_m3": 0
+  },
+  "balcao-cozinha-1": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "baldrame-cozinha": {
+   "classe_ifc": "IFCBEAM",
+   "predefinido": ".BEAM.",
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 3.6,
+     "dy_m": 0.2,
+     "dz_m": 0.4,
+     "desloc_m": [
+      0.0,
+      -0.1,
+      -0.4
+     ],
+     "volume_m3": 0.288
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 3.6,
+     "dy_m": 0.2,
+     "dz_m": 0.4,
+     "desloc_m": [
+      0.0,
+      2.3,
+      -0.4
+     ],
+     "volume_m3": 0.288
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.2,
+     "dy_m": 2.4,
+     "dz_m": 0.4,
+     "desloc_m": [
+      -0.1,
+      0.0,
+      -0.4
+     ],
+     "volume_m3": 0.192
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.2,
+     "dy_m": 2.4,
+     "dz_m": 0.4,
+     "desloc_m": [
+      3.5,
+      0.0,
+      -0.4
+     ],
+     "volume_m3": 0.192
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "secao e comprimento total 12 m declarados no perimetro do ambiente 3,6x2,4: premissa declarada; cantos sobrepostos nomeados",
+   "ausencia": "",
+   "volume_solidos_m3": 0.96
+  },
+  "banco-quintal": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    5.0,
+    9.0,
+    0.0
+   ],
+   "fonte": "posicao geo declarada no lote 10x20",
+   "ausencia": "altura/forma nao declarada: tipado sem solido",
+   "volume_solidos_m3": 0
+  },
+  "caixa-dagua-cobertura": {
+   "classe_ifc": "IFCTANK",
+   "predefinido": ".STORAGE.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "calculo-completo-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "calculo-disciplinas-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "calculo-rt-consolidado": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "calha-cozinha": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "caminho-carga-vertical": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "canteiro-fundo": {
+   "classe_ifc": "IFCGEOGRAPHICELEMENT",
+   "predefinido": ".NOTDEFINED.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "ceramica-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".CLADDING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "combinacoes-vaos-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "condutor-cozinha": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "contraventamento-cozinha": {
+   "classe_ifc": "IFCMEMBER",
+   "predefinido": ".MEMBER.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "corrimao-escada-casa": {
+   "classe_ifc": "IFCRAILING",
+   "predefinido": ".HANDRAIL.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "corrimao-rampa-casa": {
+   "classe_ifc": "IFCRAILING",
+   "predefinido": ".HANDRAIL.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "cumeeira-cozinha": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "degraus-escada": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "ensaio-ifc-viewer": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "entrega-comercial": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "escada-interna-casa": {
+   "classe_ifc": "IFCSTAIR",
+   "predefinido": ".STRAIGHT_RUN_STAIR.",
+   "solidos": [
+    {
+     "tipo": "perfil_xz",
+     "pontos_m": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.175
+      ],
+      [
+       0.28,
+       0.175
+      ],
+      [
+       0.28,
+       0.35
+      ],
+      [
+       0.56,
+       0.35
+      ],
+      [
+       0.56,
+       0.5249999999999999
+      ],
+      [
+       0.8400000000000001,
+       0.5249999999999999
+      ],
+      [
+       0.8400000000000001,
+       0.7
+      ],
+      [
+       1.12,
+       0.7
+      ],
+      [
+       1.12,
+       0.875
+      ],
+      [
+       1.4000000000000001,
+       0.875
+      ],
+      [
+       1.4000000000000001,
+       1.0499999999999998
+      ],
+      [
+       1.6800000000000002,
+       1.0499999999999998
+      ],
+      [
+       1.6800000000000002,
+       1.2249999999999999
+      ],
+      [
+       1.9600000000000002,
+       1.2249999999999999
+      ],
+      [
+       1.9600000000000002,
+       1.4
+      ],
+      [
+       2.24,
+       1.4
+      ],
+      [
+       2.24,
+       1.575
+      ],
+      [
+       2.5200000000000005,
+       1.575
+      ],
+      [
+       2.5200000000000005,
+       1.75
+      ],
+      [
+       2.8000000000000003,
+       1.75
+      ],
+      [
+       2.8000000000000003,
+       1.9249999999999998
+      ],
+      [
+       3.08,
+       1.9249999999999998
+      ],
+      [
+       3.08,
+       2.0999999999999996
+      ],
+      [
+       3.3600000000000003,
+       2.0999999999999996
+      ],
+      [
+       3.3600000000000003,
+       2.275
+      ],
+      [
+       3.6400000000000006,
+       2.275
+      ],
+      [
+       3.6400000000000006,
+       2.4499999999999997
+      ],
+      [
+       3.9200000000000004,
+       2.4499999999999997
+      ],
+      [
+       3.9200000000000004,
+       2.625
+      ],
+      [
+       4.2,
+       2.625
+      ],
+      [
+       4.2,
+       0.0
+      ]
+     ],
+     "profundidade_m": 0.9,
+     "area_perfil_m2": 5.88,
+     "volume_m3": 5.292
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "15 degraus, espelho, pisada e largura declarados; perfil degrau a degrau",
+   "ausencia": "posicao em planta nao declarada: origem do pavimento",
+   "volume_solidos_m3": 5.292
+  },
+  "escoramento-cozinha": {
+   "classe_ifc": "IFCMEMBER",
+   "predefinido": ".MEMBER.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "forro-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".CEILING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "fundacao-solo-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "gaveteiro-cozinha": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "guarda-corpo-escada-casa": {
+   "classe_ifc": "IFCRAILING",
+   "predefinido": ".GUARDRAIL.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "guarda-corpo-rampa-casa": {
+   "classe_ifc": "IFCRAILING",
+   "predefinido": ".GUARDRAIL.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "ifc-exportacao-viewer": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "ifc-solidos-tipados": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "janela-cozinha": {
+   "classe_ifc": "IFCWINDOW",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    1.8,
+    0.0,
+    1.1
+   ],
+   "fonte": "vao e inicio na parede declarados",
+   "ausencia": "espessura da esquadria nao declarada: tipado com vao, sem solido",
+   "volume_solidos_m3": 0
+  },
+  "laje-cozinha": {
+   "classe_ifc": "IFCSLAB",
+   "predefinido": ".FLOOR.",
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 3.6,
+     "dy_m": 2.4,
+     "dz_m": 0.12,
+     "desloc_m": [
+      0.0,
+      0.0,
+      2.68
+     ],
+     "volume_m3": 1.0368
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "ambiente 3,6x2,4 e espessura declarados",
+   "ausencia": "",
+   "volume_solidos_m3": 1.0368
+  },
+  "luminaria-cozinha": {
+   "classe_ifc": "IFCLIGHTFIXTURE",
+   "predefinido": ".NOTDEFINED.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "navegacao-disciplinas": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "nicho-cozinha": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "orcamento-sinapi-mensal": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "pacote-pdf-pranchas": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "painel-cobertura": {
+   "classe_ifc": "IFCSOLARDEVICE",
+   "predefinido": ".SOLARPANEL.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "patamar-rampa-casa": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "peitoril-cozinha": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "pia-cozinha": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 1.2,
+     "dy_m": 0.56,
+     "dz_m": 0.72,
+     "desloc_m": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "volume_m3": 0.48384
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "largura do modulo e peca lateral declaradas",
+   "ausencia": "posicao/cota de instalacao nao declarada",
+   "volume_solidos_m3": 0.48384
+  },
+  "pilar-cozinha": {
+   "classe_ifc": "IFCCOLUMN",
+   "predefinido": ".COLUMN.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "pilar-estrutura-cozinha": {
+   "classe_ifc": "IFCCOLUMN",
+   "predefinido": ".COLUMN.",
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 0.2,
+     "dy_m": 0.2,
+     "dz_m": 2.8,
+     "desloc_m": [
+      -0.1,
+      -0.1,
+      0.0
+     ],
+     "volume_m3": 0.112
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.2,
+     "dy_m": 0.2,
+     "dz_m": 2.8,
+     "desloc_m": [
+      3.5,
+      -0.1,
+      0.0
+     ],
+     "volume_m3": 0.112
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.2,
+     "dy_m": 0.2,
+     "dz_m": 2.8,
+     "desloc_m": [
+      -0.1,
+      2.3,
+      0.0
+     ],
+     "volume_m3": 0.112
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.2,
+     "dy_m": 0.2,
+     "dz_m": 2.8,
+     "desloc_m": [
+      3.5,
+      2.3,
+      0.0
+     ],
+     "volume_m3": 0.112
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "4 unidades, secao e altura declaradas; cantos do ambiente: premissa declarada",
+   "ausencia": "",
+   "volume_solidos_m3": 0.448
+  },
+  "pintura-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".CLADDING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "piscina-quintal": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 3.0,
+     "dy_m": 2.0,
+     "dz_m": 1.4,
+     "desloc_m": [
+      0.0,
+      0.0,
+      -1.4
+     ],
+     "volume_m3": 8.4
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "comprimento, largura e profundidade declarados; volume confere o espelho",
+   "ausencia": "posicao em planta nao declarada: origem do pavimento",
+   "volume_solidos_m3": 8.4
+  },
+  "piso-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".FLOORING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "piso-tatil-rampa-casa": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "ponto-agua-pia": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "porta-cozinha": {
+   "classe_ifc": "IFCDOOR",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "fonte": "vao e inicio na parede declarados",
+   "ausencia": "espessura da esquadria nao declarada: tipado com vao, sem solido",
+   "volume_solidos_m3": 0
+  },
+  "pranchas-executivas-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "primeiro-projeto": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "rampa-acesso-casa": {
+   "classe_ifc": "IFCRAMP",
+   "predefinido": ".STRAIGHT_RUN_RAMP.",
+   "solidos": [
+    {
+     "tipo": "perfil_xz",
+     "pontos_m": [
+      [
+       0.0,
+       -0.6
+      ],
+      [
+       3.75,
+       -0.3
+      ],
+      [
+       4.95,
+       -0.3
+      ],
+      [
+       8.7,
+       0.0
+      ],
+      [
+       8.7,
+       -0.6
+      ]
+     ],
+     "profundidade_m": 1.2,
+     "area_perfil_m2": 2.61,
+     "volume_m3": 3.132
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "2 lances, patamar, largura e cotas declarados; perfil inclinado",
+   "ausencia": "posicao em planta nao declarada: origem do pavimento",
+   "volume_solidos_m3": 3.132
+  },
+  "ripado-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".CLADDING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "rodape-alvenaria-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".SKIRTINGBOARD.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "rodape-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".SKIRTINGBOARD.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "rufo-cozinha": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "sanca-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".CEILING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "sapata-cozinha": {
+   "classe_ifc": "IFCFOOTING",
+   "predefinido": ".PAD_FOOTING.",
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 0.8,
+     "dy_m": 0.8,
+     "dz_m": 0.4,
+     "desloc_m": [
+      -0.4,
+      -0.4,
+      -1.0
+     ],
+     "volume_m3": 0.256
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.8,
+     "dy_m": 0.8,
+     "dz_m": 0.4,
+     "desloc_m": [
+      3.2,
+      -0.4,
+      -1.0
+     ],
+     "volume_m3": 0.256
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.8,
+     "dy_m": 0.8,
+     "dz_m": 0.4,
+     "desloc_m": [
+      -0.4,
+      2.0,
+      -1.0
+     ],
+     "volume_m3": 0.256
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 0.8,
+     "dy_m": 0.8,
+     "dz_m": 0.4,
+     "desloc_m": [
+      3.2,
+      2.0,
+      -1.0
+     ],
+     "volume_m3": 0.256
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "4 unidades, lado, altura e cota de fundo declarados; cantos: premissa declarada",
+   "ausencia": "",
+   "volume_solidos_m3": 1.024
+  },
+  "soleira-cozinha": {
+   "classe_ifc": "IFCCOVERING",
+   "predefinido": ".FLOORING.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "tela-cozinha": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "telhado-cozinha": {
+   "classe_ifc": "IFCROOF",
+   "predefinido": ".GABLE_ROOF.",
+   "solidos": [
+    {
+     "tipo": "perfil_yz",
+     "pontos_m": [
+      [
+       -0.5,
+       2.8
+      ],
+      [
+       1.2,
+       3.31
+      ],
+      [
+       2.9,
+       2.8
+      ]
+     ],
+     "profundidade_m": 4.6,
+     "area_perfil_m2": 0.867,
+     "volume_m3": 3.9882
+    }
+   ],
+   "colocacao_m": [
+    -0.5,
+    0.0,
+    0.0
+   ],
+   "fonte": "projecao, beiral e cotas declarados; envelope das duas aguas",
+   "ausencia": "espessura da telha/estrutura nao declarada: envelope, nao peca",
+   "volume_solidos_m3": 3.9882
+  },
+  "tomada-cozinha": {
+   "classe_ifc": "IFCOUTLET",
+   "predefinido": ".POWEROUTLET.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "torre-quente-cozinha": {
+   "classe_ifc": "IFCFURNISHINGELEMENT",
+   "predefinido": null,
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 0.8,
+     "dy_m": 0.6,
+     "dz_m": 2.1,
+     "desloc_m": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "volume_m3": 1.008
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "largura, profundidade e altura declaradas",
+   "ausencia": "posicao em planta nao declarada",
+   "volume_solidos_m3": 1.008
+  },
+  "valeta-fundo": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "verificacao-secoes-rt": {
+   "classe_ifc": "IFCBUILDINGELEMENTPROXY",
+   "predefinido": null,
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "registro do processo, nao elemento de obra: proxy nomeado",
+   "ausencia": "sem forma fisica: registro",
+   "volume_solidos_m3": 0.0
+  },
+  "viga-cobertura-cozinha": {
+   "classe_ifc": "IFCBEAM",
+   "predefinido": ".BEAM.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "viga-estrutura-cozinha": {
+   "classe_ifc": "IFCBEAM",
+   "predefinido": ".BEAM.",
+   "solidos": [
+    {
+     "tipo": "caixa",
+     "dx_m": 3.6,
+     "dy_m": 0.2,
+     "dz_m": 0.4,
+     "desloc_m": [
+      0.0,
+      -0.1,
+      2.4
+     ],
+     "volume_m3": 0.288
+    },
+    {
+     "tipo": "caixa",
+     "dx_m": 3.6,
+     "dy_m": 0.2,
+     "dz_m": 0.4,
+     "desloc_m": [
+      0.0,
+      2.3,
+      2.4
+     ],
+     "volume_m3": 0.288
+    }
+   ],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "2 unidades, secao, vao e cota declarados; sobre os pilares: premissa declarada",
+   "ausencia": "",
+   "volume_solidos_m3": 0.576
+  },
+  "vigotas-cozinha": {
+   "classe_ifc": "IFCMEMBER",
+   "predefinido": ".MEMBER.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "tipo e parametros declarados do modelo",
+   "ausencia": "secao/espessura/altura nao declarada no modelo: tipado sem solido, sem presumir",
+   "volume_solidos_m3": 0
+  },
+  "parede-cozinha": {
+   "classe_ifc": "IFCWALL",
+   "predefinido": ".STANDARD.",
+   "solidos": [],
+   "colocacao_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fonte": "comprimento e altura ancorada nos niveis",
+   "ausencia": "espessura declarada pelo RT: parede sem solido",
+   "volume_solidos_m3": 0
+  }
+ },
+ "indice_r53": {
+  "revisao": "R53",
+  "folhas": [
+   {
+    "folha": "EST-01",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-01-estrutural.svg",
+    "pagina_pdf": 2,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limites e solo do RT",
+    "sha256": "02139f4ae7be0f1009973c40fb5aeb9f696dd10737dca4c757d57c6c2bf488df"
+   },
+   {
+    "folha": "EST-02",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-02-corte-estrutural.svg",
+    "pagina_pdf": 3,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limites e solo do RT",
+    "sha256": "5173061bc077ad858aa874dcfbb720216f911124c6a4b61f1ef10b18e9c9a0f9"
+   },
+   {
+    "folha": "HID-01",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-01-hidraulico.svg",
+    "pagina_pdf": 4,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "diametro real e pressao do RT",
+    "sha256": "97e92cda146118984ca3a44322b39a6a5b37b156ca09993ec6adadce1f27d979"
+   },
+   {
+    "folha": "HID-02",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-02-hidraulico-dimensionado.svg",
+    "pagina_pdf": 5,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "diametro real e pressao do RT",
+    "sha256": "e29e2f2884f020d66a17111640a302398b3f3551871ef46bb96091db59973426"
+   },
+   {
+    "folha": "ELE-01",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-01-eletrico.svg",
+    "pagina_pdf": 6,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "circuito, quadro e protecao do RT",
+    "sha256": "2e40c555f6b1cdc6264dda941244d928d31fce4c41310d2a7baa6cda7f7598f0"
+   },
+   {
+    "folha": "ELE-02",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-02-eletrico-dimensionado.svg",
+    "pagina_pdf": 7,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "circuito, quadro e protecao do RT",
+    "sha256": "afe2731142f68b96d8b8a4818980b656465c898f418cf55998adf349d03f20df"
+   },
+   {
+    "folha": "EST-03",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-03-vento-fachada.svg",
+    "pagina_pdf": 8,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "velocidade do local do RT",
+    "sha256": "9e4bd2863b405d12462d33683b037dc2a768de09b91f6c548d6118624aefa4d8"
+   },
+   {
+    "folha": "MAR-01",
+    "disciplina": "Marcenaria",
+    "arquivo": "MAR-01-torre-quente.svg",
+    "pagina_pdf": 9,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "aparelho e manual reais",
+    "sha256": "c5559bb6bf25e243fac07308463c1f72fc8ea6a5108995f8337098af766d455f"
+   },
+   {
+    "folha": "EST-04",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-04-contraventamento.svg",
+    "pagina_pdf": 10,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "ligacoes e flambagem do RT",
+    "sha256": "b6a4c57e702c5a00fe4b216a5a7fe2387fea5e2c07ab9d31819bc5fde348e649"
+   },
+   {
+    "folha": "MAR-02",
+    "disciplina": "Marcenaria",
+    "arquivo": "MAR-02-cozinha-sala-inteira.svg",
+    "pagina_pdf": 11,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "vao de 700 mm e medida de campo",
+    "sha256": "8c685774e0891524bba94cf7649b47bb5384972857e17420b6949fdc54df50f3"
+   },
+   {
+    "folha": "EST-05",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-05-carga-cobertura-escada-rampa.svg",
+    "pagina_pdf": 12,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "combinacoes e deslocamento admissivel do RT",
+    "sha256": "6e45b29264ca3eac0fcc0d71032607c686d71294fc01c6ce8eb6e3eb2a42ff6a"
+   },
+   {
+    "folha": "EST-06",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-06-secoes-rt-declarado.svg",
+    "pagina_pdf": 13,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "secao, material e resistencia declarados do RT",
+    "sha256": "a2177f18f9a40c597742a5a9af98afac74a53cb017d7f87f971629bc2c78a36e"
+   },
+   {
+    "folha": "EST-07",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-07-armadura-rt-declarado.svg",
+    "pagina_pdf": 14,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "bitola, quantidade e cobrimento declarados do RT",
+    "sha256": "b9b785b0c3a2f59946a29fd7f5782be96d3a3502a1072ddc22e5a392198a5395"
+   },
+   {
+    "folha": "EST-08",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-08-fundacao-solo-rt-declarado.svg",
+    "pagina_pdf": 15,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "tipo, dimensoes e sondagem do RT/geotecnia",
+    "sha256": "903742887d37cf7a0d295ff893da68d7b8fcabe24baec7cc9623d2e2a209fef7"
+   },
+   {
+    "folha": "ARQ-01",
+    "disciplina": "Arquitetura",
+    "arquivo": "ARQ-01-fachadas.svg",
+    "pagina_pdf": 16,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "aberturas, revestimento e soleira do projeto/RT",
+    "sha256": "0fafcdca53e6c03b539b08f63327171b01ee137f99f04ff157a0c0229b9592ff"
+   },
+   {
+    "folha": "EST-09",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-09-detalhes-dobra-rt.svg",
+    "pagina_pdf": 17,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "dobra, raio, gancho e ancoragem declarados do RT",
+    "sha256": "15cb7194448adb2838c487acb1f74423bc004f9cecec76c9245eb9faf5e9a637"
+   },
+   {
+    "folha": "EST-10",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-10-calculo-rt.svg",
+    "pagina_pdf": 18,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "ancoragem, emenda e estribos declarados do RT",
+    "sha256": "0fb168f688523a3860729103c023d92decb25dd3fb761cff8dfe50fc9b3da225"
+   },
+   {
+    "folha": "CAL-01",
+    "disciplina": "Calculo",
+    "arquivo": "CAL-01-quadro-disciplinas-rt.svg",
+    "pagina_pdf": 19,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "declaracao comercial/real de cada disciplina do RT",
+    "sha256": "363ed4a2fd29ae7464481f93947491eb06a75b4cf2ebfa8a27bd36c42a3d5b19"
+   },
+   {
+    "folha": "HID-03",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-03-calculo-hidraulico-rt.svg",
+    "pagina_pdf": 20,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "diametros e volume comerciais declarados do RT",
+    "sha256": "3633258fed1c0dec50d0bd10d1dfa0851327e6783ab8eb5ab2916c61db726881"
+   },
+   {
+    "folha": "ELE-03",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-03-calculo-eletrico-rt.svg",
+    "pagina_pdf": 21,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "secao comercial e protecao declaradas do RT",
+    "sha256": "26437a474739699cf975239955fffdeb1b4d058fbabe005e657a21f2e311408d"
+   },
+   {
+    "folha": "EST-11",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-11-combinacoes-vaos-rt.svg",
+    "pagina_pdf": 22,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "coeficientes e vaos declarados do RT com fonte",
+    "sha256": "5cc75756e366cd74dfd459db52579c82cd1c0b8f5df0fb7cc633487befb2f393"
+   },
+   {
+    "folha": "CAL-02",
+    "disciplina": "Calculo",
+    "arquivo": "CAL-02-quadro-combinacoes-rt.svg",
+    "pagina_pdf": 23,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "combinacao declarada por disciplina do RT",
+    "sha256": "e45218110afb331c299e70f25d6749af328012936ac37382d7e803ddaec2d7e9"
+   },
+   {
+    "folha": "EST-12",
+    "disciplina": "Estrutural",
+    "arquivo": "EST-12-limites-servico-rt.svg",
+    "pagina_pdf": 24,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limites de servico declarados do RT com fonte",
+    "sha256": "2fd361c145218d1037cb2b7dec01c8fbc7db714e01cf56c631cd3bb5f8901451"
+   },
+   {
+    "folha": "HID-04",
+    "disciplina": "Hidraulica",
+    "arquivo": "HID-04-calculo-completo-rt.svg",
+    "pagina_pdf": 25,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limite de pressao e comercial declarados do RT",
+    "sha256": "27f5f087b9ba9bfd66852abda9d454e1027a0963dd9fc3a0017d95dbf76dbaca"
+   },
+   {
+    "folha": "ELE-04",
+    "disciplina": "Eletrica",
+    "arquivo": "ELE-04-calculo-completo-rt.svg",
+    "pagina_pdf": 26,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limite de queda e comercial declarados do RT",
+    "sha256": "486cce158fe530c06c979f44460b1f68c202a8e62cc7f34c3caa5deb19b73047"
+   },
+   {
+    "folha": "ARQ-02",
+    "disciplina": "Arquitetura",
+    "arquivo": "ARQ-02-calculo-completo-rt.svg",
+    "pagina_pdf": 27,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "aberturas e revestimento declarados do projeto/RT",
+    "sha256": "0510a2e458371e87d55c423aacd0fa2ea2e768cf8a67c844301f3f7c1d8bb586"
+   },
+   {
+    "folha": "CAL-03",
+    "disciplina": "Calculo",
+    "arquivo": "CAL-03-consolidado-completo-rt.svg",
+    "pagina_pdf": 28,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "declaracao completa de cada disciplina do RT",
+    "sha256": "8e63f1fec907289370f1743f2749fad7544a5115511b623acb20cb2d73445190"
+   },
+   {
+    "folha": "ORC-01",
+    "disciplina": "Orcamento",
+    "arquivo": "ORC-01-base-mensal-importada.svg",
+    "pagina_pdf": 29,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "arquivo mensal SINAPI real com fonte, mes e UF",
+    "sha256": "076772d02eaf54e72e46c806e265fe6542304a0d888a1cc3b80d8bc7d568f368"
+   },
+   {
+    "folha": "ORC-02",
+    "disciplina": "Orcamento",
+    "arquivo": "ORC-02-quantitativo-precificado-parcial.svg",
+    "pagina_pdf": 30,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "vinculo item-codigo e BDI declarados do orcamentista/RT",
+    "sha256": "d16be8f3a3f128fbbd5474fab7f0f475d74eb7b9270dc1ce8f3a3932e1ad1474"
+   },
+   {
+    "folha": "IFC-01",
+    "disciplina": "Interoperabilidade",
+    "arquivo": "IFC-01-exportacao-validacao.svg",
+    "pagina_pdf": 31,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "abertura em visualizador de terceiro e espessura RT",
+    "sha256": "d74cd654a9de6bf78cbdc5285df17b68994329b02f389fbe84d829e938e99394"
+   },
+   {
+    "folha": "IFC-02",
+    "disciplina": "Interoperabilidade",
+    "arquivo": "IFC-02-viewer-arvore-espacial.svg",
+    "pagina_pdf": 32,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "colocacao real das instancias e assinatura RT/ART-RRT",
+    "sha256": "31a0efb06e6c4ba6f3ddd9fea28fad986cf1ea31e59cd32d41385fbf6c77dfe3"
+   },
+   {
+    "folha": "INT-01",
+    "disciplina": "Interface",
+    "arquivo": "INT-01-agrupamento-disciplinas.svg",
+    "pagina_pdf": 33,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "limiar de legibilidade e assinatura RT/ART-RRT",
+    "sha256": "77eb15825d702c22b68b3554057229a3ed0ab17433934e0af8738eaec834325d"
+   },
+   {
+    "folha": "INT-02",
+    "disciplina": "Interface",
+    "arquivo": "INT-02-mapa-navegacao-contraste.svg",
+    "pagina_pdf": 34,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "teste com usuario real e assinatura RT/ART-RRT",
+    "sha256": "9f26b5f044e72e5ad8f814201a8692b099ee94d3e06c08d2ceec4562293c15ab"
+   },
+   {
+    "folha": "ENT-01",
+    "disciplina": "Entrega",
+    "arquivo": "ENT-01-sbom-instalacao.svg",
+    "pagina_pdf": 35,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "licenca do produto (dono) e assinatura RT/ART-RRT",
+    "sha256": "2d4ddcc9b53c0f3ec41947e6906b4a8ff62bd5311d901e001eb3954e3a6c4c06"
+   },
+   {
+    "folha": "ENT-02",
+    "disciplina": "Entrega",
+    "arquivo": "ENT-02-intake-rt-ifc.svg",
+    "pagina_pdf": 36,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "21 campos do RT, viewer de terceiro e ART/RRT",
+    "sha256": "bd9ac9faf87c12e040c43f5d51e1062eb05a306b7918bde958a186969e2d9536"
+   },
+   {
+    "folha": "PDF-01",
+    "disciplina": "Pacote PDF",
+    "arquivo": "PDF-01-pacote-pranchas.svg",
+    "pagina_pdf": 37,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "assinatura RT/ART-RRT em cada folha do PDF",
+    "sha256": "d552412c9e0d5faa5e8e07c7258b15635ab1579d5400359a50d81ae62b6bf0ef"
+   },
+   {
+    "folha": "PDF-02",
+    "disciplina": "Pacote PDF",
+    "arquivo": "PDF-02-indice-conferencia.svg",
+    "pagina_pdf": 38,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "conferencia impressa pelo RT e ART/RRT",
+    "sha256": "240e77be599dc5319a8ef602658dff420c524c59c3ae5489b85727f268438f27"
+   },
+   {
+    "folha": "ONB-01",
+    "disciplina": "Primeiro projeto",
+    "arquivo": "ONB-01-primeiro-projeto.svg",
+    "pagina_pdf": 39,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "intake real do cliente e certidao de zoneamento",
+    "sha256": "a32d6b5882e867bd08b4c695c2b608296b2ba2cffb2bb5a1d1edb449a2ff48a1"
+   },
+   {
+    "folha": "ONB-02",
+    "disciplina": "Primeiro projeto",
+    "arquivo": "ONB-02-ci-merge-checklist.svg",
+    "pagina_pdf": 40,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "Actions ligado pelo dono, check lido e merge aprovado",
+    "sha256": "22495a57f08950d808b143386d2dda3c8b57078c11954ec72e73892b42adf2b6"
+   },
+   {
+    "folha": "ENS-01",
+    "disciplina": "Ensaio IFC",
+    "arquivo": "ENS-01-prontidao-viewer.svg",
+    "pagina_pdf": 41,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "abertura registrada em visualizador de terceiro",
+    "sha256": "91fbb2eb737728a17f920a750b4ef9053f7f99a64a9d51961ce143bd57f9d377"
+   },
+   {
+    "folha": "ENS-02",
+    "disciplina": "Ensaio IFC",
+    "arquivo": "ENS-02-registro-abertura.svg",
+    "pagina_pdf": 42,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "geometria/colocacao dos elementos e registro externo",
+    "sha256": "c5993a1e671a1caeee256f7ff0c92c53cb5c25846927db3cc926d50c6057c2c8"
+   },
+   {
+    "folha": "GEO-01",
+    "disciplina": "Geometria IFC",
+    "arquivo": "GEO-01-solidos-tipados.svg",
+    "pagina_pdf": 43,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "abertura registrada em visualizador de terceiro",
+    "sha256": "613f212be0a708dc8f7613b1a4cb57734c20686b204207de883457ef9707f915"
+   },
+   {
+    "folha": "GEO-02",
+    "disciplina": "Geometria IFC",
+    "arquivo": "GEO-02-ausencias-geometria.svg",
+    "pagina_pdf": 44,
+    "escala_declarada": "1:20",
+    "revisao_pacote": "R53",
+    "estado": "anteprojeto",
+    "executivo": "bloqueado_sem_assinatura_rt_art_rrt",
+    "pendencia_rt": "espessura/secao/posicao declaradas pelo RT",
+    "sha256": "fb5736e10907c1b19d862a6127a69b9e4e0f29ff87cc99a03d65093eb0e3287a"
+   }
+  ],
+  "total": 43,
+  "selo": "anteprojeto; executivo so com responsavel tecnico habilitado + ART/RRT; Cleber e projetista; software e ferramenta, veredito e do profissional habilitado"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "ferramenta": "IfcOpenShell (biblioteca, nao visualizador grafico)",
+ "versao": "0.9.0.post1",
+ "data": "2026-12-26",
+ "schema": "IFC4",
+ "elementos_ifcelement": 72,
+ "proxy": 30,
+ "validate_ocorrencias": 0,
+ "geometrias_tesselladas": "12/12",
+ "volume_tessellado_m3": 26.5448,
+ "visualizador_grafico": "",
+ "estado": "abertura em biblioteca registrada; visualizador grafico ausencia declarada",
+ "arquivo_sha256": "aa40f209274e3f1a88be057f03b160e6592e013e60a01a50d1b6f06b9860f997"
+}
