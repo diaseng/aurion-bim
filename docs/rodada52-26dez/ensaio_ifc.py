@@ -221,7 +221,28 @@ def ensaiar_modelo(modelo):
 
 
 def ensaiar_arquivo(caminho):
-    texto = Path(caminho).read_text(encoding="utf-8")
+    # G38: entrada hostil -- teto de bytes conferido no tamanho
+    # do arquivo e na leitura limitada (teto+1), nunca lendo o
+    # arquivo inteiro sem limite para a memoria. Binario
+    # (GLB/IFCZIP) nao decodifica como UTF-8: recusa nomeada.
+    caminho = Path(caminho)
+    if caminho.stat().st_size > iv.LIMITE_BYTES_IFC:
+        raise ValueError(
+            f"arquivo IFC acima do teto de "
+            f"{iv.LIMITE_BYTES_IFC} bytes: recusado sem clamp")
+    with caminho.open("rb") as fluxo:
+        dados = fluxo.read(iv.LIMITE_BYTES_IFC + 1)
+    if len(dados) > iv.LIMITE_BYTES_IFC:
+        raise ValueError(
+            f"arquivo IFC acima do teto de "
+            f"{iv.LIMITE_BYTES_IFC} bytes: recusado sem clamp")
+    try:
+        texto = dados.decode("utf-8")
+    except UnicodeDecodeError:
+        raise ValueError(
+            "arquivo nao e IFC texto UTF-8 (binario GLB/IFCZIP "
+            "ou codificacao invalida): recusado sem clamp"
+        ) from None
     resultado = ensaiar_texto(texto)
     resultado["arquivo"] = str(caminho)
     return resultado

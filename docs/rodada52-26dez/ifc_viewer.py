@@ -41,6 +41,17 @@ import sinapi_mensal as sm
 
 AUS = cx.AUS
 TRI_LEVE, TRI_RENDER = 220, 16000
+# G38 (gate P0): arquivo IFC e entrada hostil. Tetos duros de
+# tamanho/complexidade do parser, recusa nomeada sem clamp --
+# nunca truncar, amostrar ou corrigir em silencio. Valores
+# declarados aqui para o dono revisar num lugar so; arquivo
+# legitimo acima do teto e recusado inteiro, nao processado
+# em parte. Sandbox/fila isolada seguem necessarios se um dia
+# houver upload/worker remoto (hoje a entrada e arquivo local).
+LIMITE_BYTES_IFC = 50 * 1024 * 1024
+LIMITE_ENTIDADES_IFC = 250_000
+LIMITE_LINHAS_IFC = 400_000
+LIMITE_LINHA_IFC = 1_000_000
 # Carimbo fixo declarado: exportacao deterministica, hash estavel
 # entre rodadas; nao e data de obra nem de aprovacao.
 CARIMBO = "2026-12-26T00:00:00"
@@ -326,7 +337,37 @@ def analisar_ifc(texto):
     clamp (ValueError), nada e corrigido em silencio."""
     if not isinstance(texto, str) or not texto.strip():
         raise ValueError("arquivo IFC vazio: recusado sem clamp")
-    linhas = [l.strip() for l in texto.splitlines() if l.strip()]
+    # G38: teto de bytes antes de qualquer varredura. Caracteres
+    # ja acima do teto recusam sem codificar; na faixa em que
+    # UTF-8 multibyte pode estourar, confere o tamanho real.
+    if len(texto) > LIMITE_BYTES_IFC:
+        raise ValueError(
+            f"arquivo IFC acima do teto de {LIMITE_BYTES_IFC} "
+            "bytes: recusado sem clamp")
+    if len(texto) > LIMITE_BYTES_IFC // 4:
+        try:
+            tamanho = len(texto.encode("utf-8"))
+        except UnicodeEncodeError:
+            raise ValueError(
+                "arquivo IFC nao e texto UTF-8 valido: "
+                "recusado sem clamp") from None
+        if tamanho > LIMITE_BYTES_IFC:
+            raise ValueError(
+                f"arquivo IFC acima do teto de "
+                f"{LIMITE_BYTES_IFC} bytes: recusado sem clamp")
+    linhas = []
+    for bruta in texto.splitlines():
+        if len(linhas) >= LIMITE_LINHAS_IFC:
+            raise ValueError(
+                f"arquivo IFC acima do teto de "
+                f"{LIMITE_LINHAS_IFC} linhas: recusado sem clamp")
+        if len(bruta) > LIMITE_LINHA_IFC:
+            raise ValueError(
+                f"linha IFC acima do teto de {LIMITE_LINHA_IFC} "
+                "caracteres: recusado sem clamp")
+        limpa = bruta.strip()
+        if limpa:
+            linhas.append(limpa)
     if linhas[0] != "ISO-10303-21;" or \
             linhas[-1] != "END-ISO-10303-21;":
         raise ValueError("arquivo truncado ou sem moldura "
@@ -346,6 +387,11 @@ def analisar_ifc(texto):
         if numero in entidades:
             raise ValueError(f"id duplicado #{numero}: "
                              "recusado sem clamp")
+        if len(entidades) >= LIMITE_ENTIDADES_IFC:
+            raise ValueError(
+                f"arquivo IFC acima do teto de "
+                f"{LIMITE_ENTIDADES_IFC} entidades: recusado "
+                "sem clamp")
         entidades[numero] = {"tipo": tipo, "args": args}
     if not entidades:
         raise ValueError("sem entidades IFC: recusado sem clamp")
