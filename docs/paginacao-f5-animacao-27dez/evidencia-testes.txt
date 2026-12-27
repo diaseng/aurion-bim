@@ -1,0 +1,26 @@
+test_camera_seed_fixos_sem_jitter (test_f5.TestF5.test_camera_seed_fixos_sem_jitter) ... ok
+test_contador_final_1274_reconciliado (test_f5.TestF5.test_contador_final_1274_reconciliado) ... ok
+test_frames_monotonicos_passo_16 (test_f5.TestF5.test_frames_monotonicos_passo_16) ... ok
+test_instancing_max_3_draw_calls (test_f5.TestF5.test_instancing_max_3_draw_calls) ... ok
+test_manifesto_adulterado_recusa (test_f5.TestF5.test_manifesto_adulterado_recusa) ... ok
+test_modelo_divergente_recusa_hash (test_f5.TestF5.test_modelo_divergente_recusa_hash) ... ok
+test_ordem_deterministica_fiada_crescente (test_f5.TestF5.test_ordem_deterministica_fiada_crescente) ... ok
+test_render_deterministico_mesmo_frame (test_f5.TestF5.test_render_deterministico_mesmo_frame) ... ok
+test_terreno_fora_da_lei_e_preco_recusam (test_f5.TestF5.test_terreno_fora_da_lei_e_preco_recusam) ... ok
+test_abertura_sem_verga_bloqueia (test_regressao_f1.TestPaginacao.test_abertura_sem_verga_bloqueia) ... ok
+test_comodo_retangular_contagem_a_mao (test_regressao_f1.TestPaginacao.test_comodo_retangular_contagem_a_mao) ... ok
+test_encontro_T (test_regressao_f1.TestPaginacao.test_encontro_T) ... ok
+test_estrutural_sem_rt_recusa (test_regressao_f1.TestPaginacao.test_estrutural_sem_rt_recusa) ... ok
+test_fora_do_modulo_compensador_ou_recusa (test_regressao_f1.TestPaginacao.test_fora_do_modulo_compensador_ou_recusa) ... ok
+test_golden_sem_dado_cliente_e_contagem (test_regressao_f1.TestPaginacao.test_golden_sem_dado_cliente_e_contagem) ... ok
+test_multifamiliar_10x20_recusa_citando_lei (test_regressao_f1.TestPaginacao.test_multifamiliar_10x20_recusa_citando_lei) ... ok
+test_porta_e_janela_mesma_parede (test_regressao_f1.TestPaginacao.test_porta_e_janela_mesma_parede) ... ok
+test_preco_proibido_sinapi_candidato (test_regressao_f1.TestPaginacao.test_preco_proibido_sinapi_candidato) ... ok
+test_reconciliacao_mesmo_guid_hash (test_regressao_f1.TestPaginacao.test_reconciliacao_mesmo_guid_hash) ... ok
+test_regressao_hash (test_regressao_f1.TestPaginacao.test_regressao_hash) ... ok
+test_sem_catalogo_declarado_recusa (test_regressao_f1.TestPaginacao.test_sem_catalogo_declarado_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.008s
+
+OK
