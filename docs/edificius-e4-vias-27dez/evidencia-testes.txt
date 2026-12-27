@@ -1,0 +1,20 @@
+test_camada_sem_fonte_recusa (test_aurion_vias_e4.TestVias.test_camada_sem_fonte_recusa) ... ok
+test_comprimento_declividade (test_aurion_vias_e4.TestVias.test_comprimento_declividade) ... ok
+test_drenagem_racional (test_aurion_vias_e4.TestVias.test_drenagem_racional) ... ok
+test_drenagem_sem_idf_ausencia (test_aurion_vias_e4.TestVias.test_drenagem_sem_idf_ausencia) ... ok
+test_eixo_insuficiente (test_aurion_vias_e4.TestVias.test_eixo_insuficiente) ... ok
+test_largura_sem_fonte_recusa (test_aurion_vias_e4.TestVias.test_largura_sem_fonte_recusa) ... ok
+test_osm_highway (test_aurion_vias_e4.TestVias.test_osm_highway) ... ok
+test_osm_sem_licenca_recusa (test_aurion_vias_e4.TestVias.test_osm_sem_licenca_recusa) ... ok
+test_pavimento_volume (test_aurion_vias_e4.TestVias.test_pavimento_volume) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_vias_e4.TestVias.test_premissa_sem_fonte_recusa) ... ok
+test_quantitativo_hash_rt_vazio (test_aurion_vias_e4.TestVias.test_quantitativo_hash_rt_vazio) ... ok
+test_rampa_patamares (test_aurion_vias_e4.TestVias.test_rampa_patamares) ... ok
+test_rampa_sem_premissa_recusa (test_aurion_vias_e4.TestVias.test_rampa_sem_premissa_recusa) ... ok
+test_sem_premissa_sem_veredito (test_aurion_vias_e4.TestVias.test_sem_premissa_sem_veredito) ... ok
+test_transversal_area (test_aurion_vias_e4.TestVias.test_transversal_area) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK

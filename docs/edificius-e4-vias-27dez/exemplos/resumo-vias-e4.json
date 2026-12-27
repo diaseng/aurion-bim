@@ -1,0 +1,94 @@
+{
+ "via": "VIA-ENSAIO",
+ "itens": {
+  "perfil_longitudinal": {
+   "id": "VIA-ENSAIO",
+   "comprimento_m": 120.8276,
+   "trechos": [
+    {
+     "comprimento_horizontal_m": 60.0,
+     "desnivel_m": 1.2,
+     "declividade_pct": 2.0,
+     "azimute_graus": 90.0
+    },
+    {
+     "comprimento_horizontal_m": 60.8276,
+     "desnivel_m": 0.6,
+     "declividade_pct": 0.9864,
+     "azimute_graus": 80.5377
+    }
+   ],
+   "declividade_max_pct": 2.0,
+   "declividade_media_pct": 1.4897,
+   "cota_inicio_m": 100.0,
+   "cota_fim_m": 101.8,
+   "norte": "verdadeiro",
+   "veredito_declividade": "ATENDE_PREMISSA_DECLARADA",
+   "raios_curva_m": [
+    366.2308
+   ],
+   "veredito_raio": "SEM_VEREDITO_PREMISSA_RT"
+  },
+  "perfil_transversal": {
+   "id": "VIA-ENSAIO",
+   "largura_pista_m": 7.0,
+   "faixas": 2,
+   "acostamento_m_cada_lado": 1.0,
+   "calcada_m_cada_lado": 1.5,
+   "largura_total_secao_m": 12.0,
+   "area_pista_m2": 845.7932,
+   "area_total_secao_m2": 1449.9312,
+   "abaulamento_pct": 2.0,
+   "desnivel_borda_eixo_m": 0.07
+  },
+  "drenagem": {
+   "id": "VIA-ENSAIO",
+   "area_contribuicao_m2": 1449.9312,
+   "sarjeta_m": 241.6552,
+   "vazao_L_s": 41.0814,
+   "metodo": "racional Q=C.i.A; IDF local RT confirma",
+   "bueiros_qtd": 5
+  },
+  "pavimento": {
+   "id": "VIA-ENSAIO",
+   "camadas": [
+    {
+     "nome": "revestimento_ensaio",
+     "espessura_m": 0.05,
+     "area_m2": 845.7932,
+     "volume_m3": 42.2897,
+     "fonte": "premissa ensaio declarada",
+     "data": "2026-12-27"
+    },
+    {
+     "nome": "base_ensaio",
+     "espessura_m": 0.15,
+     "area_m2": 845.7932,
+     "volume_m3": 126.869,
+     "fonte": "premissa ensaio declarada",
+     "data": "2026-12-27"
+    }
+   ],
+   "volume_total_m3": 169.1587,
+   "preco": "FORA_DO_MODULO_SINAPI_POR_ESTADO"
+  },
+  "rampas": [
+   {
+    "id": "R1",
+    "desnivel_m": 1.2,
+    "inclinacao_pct": 8.33,
+    "comprimento_rampa_m": 14.4058,
+    "fonte": "premissa ensaio; RT cita norma vigente",
+    "segmentos": 3,
+    "patamares_qtd": 2,
+    "comprimento_total_m": 16.8058,
+    "largura_m": 1.5,
+    "corrimao_m": 33.6116
+   }
+  ]
+ },
+ "rt": "",
+ "prefeitura": "NAO_APROVADO",
+ "sinapi": "por estado; preco fora do modulo",
+ "hash": "b7c56be344b83b49aed668d3b26305cef3722be44f56d4bbd8a2daeb1d2c1ccd"
+}
