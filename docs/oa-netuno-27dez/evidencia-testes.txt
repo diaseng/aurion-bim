@@ -1,0 +1,26 @@
+test_clash_disciplina_desconhecida_recusa (test_aurion_netuno_oa.TestClashSinapiLavras.test_clash_disciplina_desconhecida_recusa) ... ok
+test_clash_nomeado_estrutura_e_eletrica (test_aurion_netuno_oa.TestClashSinapiLavras.test_clash_nomeado_estrutura_e_eletrica) ... ok
+test_determinismo_json_identico (test_aurion_netuno_oa.TestClashSinapiLavras.test_determinismo_json_identico) ... ok
+test_lavras_12x25_multifamiliar_dentro_da_lei (test_aurion_netuno_oa.TestClashSinapiLavras.test_lavras_12x25_multifamiliar_dentro_da_lei) ... ok
+test_sinapi_candidato_sem_preco_inventado (test_aurion_netuno_oa.TestClashSinapiLavras.test_sinapi_candidato_sem_preco_inventado) ... ok
+test_sinapi_preco_fora_da_base_recusa_e_candidato_com_fonte_ok (test_aurion_netuno_oa.TestClashSinapiLavras.test_sinapi_preco_fora_da_base_recusa_e_candidato_com_fonte_ok) ... ok
+test_dn_sem_candidato_que_atenda_sem_clamp (test_aurion_netuno_oa.TestFailClosed.test_dn_sem_candidato_que_atenda_sem_clamp) ... ok
+test_kit_desconhecido_recusa (test_aurion_netuno_oa.TestFailClosed.test_kit_desconhecido_recusa) ... ok
+test_peso_nao_declarado_recusa (test_aurion_netuno_oa.TestFailClosed.test_peso_nao_declarado_recusa) ... ok
+test_premissa_sem_fonte_data_recusa (test_aurion_netuno_oa.TestFailClosed.test_premissa_sem_fonte_data_recusa) ... ok
+test_quantitativo_adulterado_nao_reconcilia (test_aurion_netuno_oa.TestFailClosed.test_quantitativo_adulterado_nao_reconcilia) ... ok
+test_sem_premissas_recusa_nomeada (test_aurion_netuno_oa.TestFailClosed.test_sem_premissas_recusa_nomeada) ... ok
+test_uhc_sem_tabela_recusa_sem_dn_inventado (test_aurion_netuno_oa.TestFailClosed.test_uhc_sem_tabela_recusa_sem_dn_inventado) ... ok
+test_demo_reconcilia_numero_um_por_vez (test_aurion_netuno_oa.TestFluxoKitnets.test_demo_reconcilia_numero_um_por_vez) ... ok
+test_esgoto_uhc_dn_premissa_declarada (test_aurion_netuno_oa.TestFluxoKitnets.test_esgoto_uhc_dn_premissa_declarada) ... ok
+test_isometrico_prancha_svg_deterministico_com_selo (test_aurion_netuno_oa.TestFluxoKitnets.test_isometrico_prancha_svg_deterministico_com_selo) ... ok
+test_kit_reutilizavel_mesmo_aparelho_toda_unidade (test_aurion_netuno_oa.TestFluxoKitnets.test_kit_reutilizavel_mesmo_aparelho_toda_unidade) ... ok
+test_pluvial_com_idf_declarada_calcula (test_aurion_netuno_oa.TestFluxoKitnets.test_pluvial_com_idf_declarada_calcula) ... ok
+test_pluvial_sem_idf_ausencia_declarada_nao_numero (test_aurion_netuno_oa.TestFluxoKitnets.test_pluvial_sem_idf_ausencia_declarada_nao_numero) ... ok
+test_pressao_residual_e_vazao_a_mao (test_aurion_netuno_oa.TestFluxoKitnets.test_pressao_residual_e_vazao_a_mao) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.022s
+
+OK
+EXIT=0

@@ -1,0 +1,258 @@
+{
+ "selo": {
+  "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+  "estado": "anteprojeto — RT 0/21",
+  "rt": "",
+  "veredito": "profissional habilitado (RT)",
+  "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+ },
+ "quantitativo": {
+  "selo": {
+   "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "veredito": "profissional habilitado (RT)",
+   "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+  },
+  "aparelhos": 40,
+  "pontos_total": 96,
+  "pontos_por_sistema": {
+   "AF": 40,
+   "AQ": 16,
+   "esgoto": 40
+  },
+  "trechos": 160,
+  "ramais": 64,
+  "subramais": 96,
+  "tubos_m_por_sistema_dn": {
+   "AF/DN20": 237.6,
+   "AQ/DN15": 96.8,
+   "esgoto/DN40": 166.4,
+   "esgoto/DN50": 14.8,
+   "esgoto/DN75": 16.4
+  },
+  "tubos_m_total": 532.0,
+  "pecas_unidades": {
+   "AF/joelho_90": 80,
+   "AF/registro": 64,
+   "AF/te": 64,
+   "AQ/joelho_90": 32,
+   "AQ/registro": 32,
+   "AQ/te": 32,
+   "esgoto/inspecao": 24,
+   "esgoto/joelho_90": 80,
+   "esgoto/juncao": 64
+  },
+  "pecas_total": 472,
+  "reconciliado": true,
+  "prova_numero_um_por_vez": "96 pontos AF/AQ/esgoto de 40 aparelhos -> 160 trechos -> 532.0 m de tubo e 472 peças, reconciliado ponto a ponto"
+ },
+ "pluvial": {
+  "estado": "ausência declarada — pluvial não dimensionado",
+  "recusa": "PLUVIAL_SEM_IDF_LOCAL",
+  "motivo": "IDF local ausente: pluvial não dimensionado",
+  "destrave": "equação IDF local (K,a,b,c,T,duração,fonte) do RT",
+  "selo": {
+   "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "veredito": "profissional habilitado (RT)",
+   "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+  }
+ },
+ "clash": {
+  "selo": {
+   "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "veredito": "profissional habilitado (RT)",
+   "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+  },
+  "clashes": [],
+  "total": 0,
+  "por_disciplina": {
+   "estrutura": 0,
+   "eletrica": 0
+  }
+ },
+ "sinapi_candidatos": {
+  "selo": {
+   "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "veredito": "profissional habilitado (RT)",
+   "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+  },
+  "fichas": [
+   {
+    "item": "tubo AF/DN20",
+    "quantidade": 237.6,
+    "unidade": "m",
+    "criterio_selecao_muse": "tubo PVC soldável água fria DN20 (composição AF_ preferida)",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "tubo AQ/DN15",
+    "quantidade": 96.8,
+    "unidade": "m",
+    "criterio_selecao_muse": "tubo água quente DN15 material compatível declarado pelo RT",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "tubo esgoto/DN40",
+    "quantidade": 166.4,
+    "unidade": "m",
+    "criterio_selecao_muse": "tubo PVC esgoto DN40 (composição AF_ preferida)",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "tubo esgoto/DN50",
+    "quantidade": 14.8,
+    "unidade": "m",
+    "criterio_selecao_muse": "tubo PVC esgoto DN50 (composição AF_ preferida)",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "tubo esgoto/DN75",
+    "quantidade": 16.4,
+    "unidade": "m",
+    "criterio_selecao_muse": "tubo PVC esgoto DN75 (composição AF_ preferida)",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça AF/joelho_90",
+    "quantidade": 80,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça AF/joelho_90 compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça AF/registro",
+    "quantidade": 64,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça AF/registro compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça AF/te",
+    "quantidade": 64,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça AF/te compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça AQ/joelho_90",
+    "quantidade": 32,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça AQ/joelho_90 compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça AQ/registro",
+    "quantidade": 32,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça AQ/registro compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça AQ/te",
+    "quantidade": 32,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça AQ/te compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça esgoto/inspecao",
+    "quantidade": 24,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça esgoto/inspecao compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça esgoto/joelho_90",
+    "quantidade": 80,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça esgoto/joelho_90 compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   },
+   {
+    "item": "peça esgoto/juncao",
+    "quantidade": 64,
+    "unidade": "un",
+    "criterio_selecao_muse": "conexão/peça esgoto/juncao compatível com o DN do trecho",
+    "candidato": null,
+    "preco_unitario_rs": null,
+    "estado": "sem candidato declarado — ausência nomeada, sem preço",
+    "rotulo": "seleção Muse registrada; selo RT vazio 0/21; veredito profissional do RT"
+   }
+  ],
+  "itens": 14,
+  "com_candidato_declarado": 0,
+  "com_preco": 0,
+  "nota": "preço nunca inventado; orçamento só no pipeline SINAPI sobre a base oficial ingerida"
+ },
+ "lote_lavras": {
+  "selo": {
+   "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "veredito": "profissional habilitado (RT)",
+   "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+  },
+  "frente_m": 12.0,
+  "profundidade_m": 25.0,
+  "area_m2": 300.0,
+  "uso": "multifamiliar",
+  "minimo_uso": {
+   "area_m2": 300.0,
+   "frente_m": 12.0
+  },
+  "estado": "dentro do mínimo do uso pela premissa registrada; certidão pendente",
+  "fonte": "LC 156/2008 Anexo III (redação LC 377/2018), registrada na memória do projeto em 22/12/2026; certidão do lote e zoneamento conferidos pelo RT antes de compromisso"
+ },
+ "ausencias_declaradas": [
+  "UHC/DN, pesos e IDF: premissa declarada, confirmação RT pendente",
+  "tabela normativa paga não transcrita (NBR 5626/8160/10844 citadas)",
+  "preço SINAPI ausente neste módulo (base oficial no pipeline)",
+  "certidão/zoneamento do lote e veredito: RT"
+ ]
+}
