@@ -1,0 +1,59 @@
+{
+  "deck": {
+    "area_m2": 24.0,
+    "perimetro_m": 20.0,
+    "linear_tabuas_m": 165.5172,
+    "pecas_comerciais": 61,
+    "perda_pct_declarada": 10,
+    "linear_barrotes_m": 60.0,
+    "premissa": {
+      "fonte": "ensaio declarado",
+      "data": "2026-12-27"
+    }
+  },
+  "pergolado": {
+    "area_m2": 24,
+    "vigas": 11,
+    "madeira_vigas_m": 44,
+    "vigas_longitudinais_m": 12,
+    "pilares": 4,
+    "madeira_pilares_m": 10.4,
+    "sombra_pct_premissa": 15.0,
+    "premissa": {
+      "fonte": "ensaio declarado",
+      "data": "2026-12-27"
+    }
+  },
+  "escada_terreno": {
+    "degraus": 14,
+    "espelho_real_m": 0.1686,
+    "piso_m": 0.28,
+    "patamares": 1,
+    "desenvolvimento_m": 3.92,
+    "area_projecao_m2": 4.704,
+    "blondel_2e_p_m": 0.6171,
+    "premissa": {
+      "fonte": "ensaio declarado",
+      "data": "2026-12-27"
+    }
+  },
+  "pedras_borda_lago": {
+    "modo": "borda_lago",
+    "total": 34,
+    "quotas_por_tamanho": [
+      17,
+      10,
+      7
+    ],
+    "tamanhos_m": [
+      0.3,
+      0.6,
+      1.0
+    ],
+    "seed": 42,
+    "hash_arranjo": "9e3584168630fc50",
+    "volume_esfera_equivalente_m3": 5.173,
+    "peso_kg": 13449.82,
+    "integracao": "Naiade borda lago/piscina, hardscape caminho, Topos terreno"
+  }
+}
