@@ -1,0 +1,13 @@
+OK test_citacao_prancha_e_resumo
+OK test_confirmacao_exige_quem_data_e_rascunho
+OK test_confirmado_aplica_com_citacao
+OK test_conflito_nao_escolhe_sozinho
+OK test_extracao_rascunho_com_citacao
+OK test_intake_quarentena
+OK test_lavras_exemplo_dentro_da_lei
+OK test_nao_atende_nomeado
+OK test_prova_completa
+OK test_regra_outro_municipio_recusa
+OK test_revogacao_volta_ausencia
+OK test_sem_confirmacao_sem_veredito
+12/12 testes OK

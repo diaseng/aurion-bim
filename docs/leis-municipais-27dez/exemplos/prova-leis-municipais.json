@@ -1,0 +1,286 @@
+{
+ "regras_extraidas_rascunho": 11,
+ "antes_confirmacao": "PARCIAL_AUSENCIAS_DECLARADAS_RT_CONFIRMA",
+ "depois_confirmacao": {
+  "municipio": "Vale Exemplo",
+  "uf": "MG",
+  "versao_perfil": 12,
+  "area_lote": 300,
+  "uso": "kitnets",
+  "checks": {
+   "LOTE_MINIMO": {
+    "projeto": 300,
+    "limite": 250.0,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "10",
+     "pagina": 1,
+     "trecho": "O DECLARADA - nao e lei real de municipio algum. Art. 10. O lote minimo tera 250 m2 e a frente minima de 10 m. Art. 11. A taxa de ocupacao maxi",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "5736a048dcbd3acab1bbccaa2242751d7648776fc61d79e6864ecacadac19d69"
+    }
+   },
+   "FRENTE_MINIMA": {
+    "projeto": 12,
+    "limite": 10.0,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "10",
+     "pagina": 1,
+     "trecho": "de municipio algum. Art. 10. O lote minimo tera 250 m2 e a frente minima de 10 m. Art. 11. A taxa de ocupacao maxima e de 60% e o coeficient",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "482d038970b36a88c111f96d67331622277320bed47d1a8e42d5f274720ff9bd"
+    }
+   },
+   "TO": {
+    "projeto": 0.5,
+    "limite": 0.6,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "11",
+     "pagina": 1,
+     "trecho": "te minimo tera 250 m2 e a frente minima de 10 m. Art. 11. A taxa de ocupacao maxima e de 60% e o coeficiente de aproveitamento maximo e 1,5. Art. 12. Re",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "d509dabb246add96561dca4e001dfa935ebb548462133eec9fc5b3a73fe0e1ef"
+    }
+   },
+   "CA": {
+    "projeto": 1.2,
+    "limite": 1.5,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "11",
+     "pagina": 1,
+     "trecho": "ma de 10 m. Art. 11. A taxa de ocupacao maxima e de 60% e o coeficiente de aproveitamento maximo e 1,5. Art. 12. Recuo frontal minimo de 3 m, recuo lateral minimo",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "9139531bae131e18ec5fc4124037fda3d00ce92bda8b8568e77fc65007bd56fb"
+    }
+   },
+   "RECUO_FRONTAL": {
+    "projeto": 3,
+    "limite": 3.0,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "12",
+     "pagina": 1,
+     "trecho": "0% e o coeficiente de aproveitamento maximo e 1,5. Art. 12. Recuo frontal minimo de 3 m, recuo lateral minimo de 1,5 m e recuo de fundos minimo de",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "118e858e53030d5605763091e5c621661766c0609c3748fedc78bc6669d1f4bf"
+    }
+   },
+   "RECUO_LATERAL": {
+    "projeto": 1.5,
+    "limite": 1.5,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "12",
+     "pagina": 1,
+     "trecho": "tamento maximo e 1,5. Art. 12. Recuo frontal minimo de 3 m, recuo lateral minimo de 1,5 m e recuo de fundos minimo de 2 m.",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "94a4f7876c250e130a7d4b7572bf0ed24738b1cbf7d463b994192d233114e100"
+    }
+   },
+   "RECUO_FUNDOS": {
+    "projeto": 2,
+    "limite": 2.0,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "12",
+     "pagina": 1,
+     "trecho": "ecuo frontal minimo de 3 m, recuo lateral minimo de 1,5 m e recuo de fundos minimo de 2 m.",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "b2aa10a03187ca0c041011b2d4ddd20b16470f1262b903ca3eddaf1c9d736e99"
+    }
+   },
+   "VAGAS": {
+    "projeto": 4,
+    "limite": 4,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "13",
+     "pagina": 2,
+     "trecho": "Art. 13. Serao exigidas 4 vagas por unidade habitacional coletiva. Art. 14. A area permeavel minima e de 20% d",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "2a9f53a86ac4393a2378ff0322f3bc3a3710e4f845fc069543f97c7c61870b3f"
+    }
+   },
+   "PERMEAVEL": {
+    "projeto": 0.25,
+    "limite": 0.2,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "14",
+     "pagina": 2,
+     "trecho": "gidas 4 vagas por unidade habitacional coletiva. Art. 14. A area permeavel minima e de 20% do lote. Art. 15. A altura maxima da edificacao e de 12 m.",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "df8df863fe506f188d7168cd7e3c1a00ae3450a53018f4698f52612fd9082eb4"
+    }
+   },
+   "ALTURA": {
+    "projeto": 9,
+    "limite": 12.0,
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "15",
+     "pagina": 2,
+     "trecho": "t. 14. A area permeavel minima e de 20% do lote. Art. 15. A altura maxima da edificacao e de 12 m. Art. 16. Usos permitidos: residencial unifamiliar, kitnets",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "858f61556d486dd1845f9cea11dedb135c1bf5585447a8937a2a2113103d2fb1"
+    }
+   },
+   "USO": {
+    "projeto": "kitnets",
+    "limite": [
+     "residencial unifamiliar",
+     "kitnets",
+     "misto"
+    ],
+    "resultado": "ATENDE",
+    "citacao": {
+     "documento": "Lei ficticia de ensaio declarada",
+     "municipio": "Vale Exemplo",
+     "uf": "MG",
+     "fonte_oficial": "fonte_ficticia_declarada",
+     "data_publicacao": "2026-01-01",
+     "artigo": "16",
+     "pagina": 2,
+     "trecho": "Usos permitidos: residencial unifamiliar, kitnets e misto.",
+     "hash_documento": "f3489b529c989e6b4dbe1722bcdb5232a70f1c0f889f94703797a54690f67f35"
+    },
+    "confirmacao": {
+     "quem": "usuario_ensaio_declarado",
+     "data": "2026-12-27",
+     "hash": "cf372c486d69f79d06ba779331172417e5c8692b968db4c5f05a750465379709"
+    }
+   }
+  },
+  "veredito": "ATENDE_LEI_CONFIRMADA_RT_CONFIRMA",
+  "rt": "",
+  "prefeitura": "NÃO APROVADO",
+  "hash": "03f7d358775de4cf7ce550570036fe4570dfa8c682d506f445826e9e8948df2f"
+ },
+ "lavras_kitnets_10x20": {
+  "lote": {
+   "projeto": 200,
+   "limite": 300,
+   "resultado": "NAO_ATENDE",
+   "citacao": {
+    "documento": "LC 156/2008 Anexo III (LC 377/2018)",
+    "municipio": "Lavras",
+    "uf": "MG",
+    "fonte_oficial": "legislacao_municipal_lavras_declarada",
+    "data_publicacao": "2008",
+    "artigo": "Anexo III",
+    "pagina": "",
+    "trecho": "dimensoes minimas de lote por uso",
+    "hash_documento": "perfil_existente_aurion"
+   },
+   "confirmacao": {
+    "quem": "perfil_existente_aurion_regra_petrea_dono",
+    "data": "2026-12-22",
+    "hash": "be848e319e6b9901e25c8790a8f4c4dd4879ef8a284113177e0f2b407789533d"
+   }
+  },
+  "veredito": "NAO_ATENDE_LEI_CONFIRMADA"
+ },
+ "citacao_prancha": {
+  "jurisdicao": "Vale Exemplo/MG",
+  "versao_perfil": 12,
+  "documentos_confirmados": [
+   "Lei ficticia de ensaio declarada (Vale Exemplo/MG, publ. 2026-01-01)"
+  ],
+  "regras_confirmadas": 11,
+  "ausentes": [],
+  "prefeitura": "NÃO APROVADO"
+ }
+}
