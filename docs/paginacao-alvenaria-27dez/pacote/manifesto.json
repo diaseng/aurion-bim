@@ -1,0 +1,23 @@
+{
+ "hash_modelo": "ae46ddf7b98662a36e16dd9868aa3619588161ecaba9c469faa9cbb3f65c1171",
+ "total_blocos": 1274,
+ "quantitativo_por_tipo": {
+  "canaleta": 11,
+  "inteiro": 1193,
+  "meio": 70
+ },
+ "rt": "",
+ "rt_cobertura": "0/21",
+ "sinapi": {
+  "uf": "MG",
+  "estado": "candidato",
+  "cobertura_confirmada": "0/147",
+  "precifica": false
+ },
+ "preco": null,
+ "arquivos": {
+  "elevacoes-paginacao-ensaio-A3.pdf": "efd5ae222927b7c80fd119f89b0654233d5cef99a3a23fc28ba8d915b5e0da55",
+  "quadro-contagem-reconciliada.md": "4b0b594548331ffec77c941b100ed9c361ed02498a7526628531fc2dbfd0cb95",
+  "modelo-paginado.json": "3226709284bdba8ffe004ffe8f34048a9a6b1ddc9c0d475edca3a6434039a181"
+ }
+}

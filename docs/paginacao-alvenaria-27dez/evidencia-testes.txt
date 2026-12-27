@@ -1,0 +1,17 @@
+test_abertura_sem_verga_bloqueia (test_paginacao.TestPaginacao.test_abertura_sem_verga_bloqueia) ... ok
+test_comodo_retangular_contagem_a_mao (test_paginacao.TestPaginacao.test_comodo_retangular_contagem_a_mao) ... ok
+test_encontro_T (test_paginacao.TestPaginacao.test_encontro_T) ... ok
+test_estrutural_sem_rt_recusa (test_paginacao.TestPaginacao.test_estrutural_sem_rt_recusa) ... ok
+test_fora_do_modulo_compensador_ou_recusa (test_paginacao.TestPaginacao.test_fora_do_modulo_compensador_ou_recusa) ... ok
+test_golden_sem_dado_cliente_e_contagem (test_paginacao.TestPaginacao.test_golden_sem_dado_cliente_e_contagem) ... ok
+test_multifamiliar_10x20_recusa_citando_lei (test_paginacao.TestPaginacao.test_multifamiliar_10x20_recusa_citando_lei) ... ok
+test_porta_e_janela_mesma_parede (test_paginacao.TestPaginacao.test_porta_e_janela_mesma_parede) ... ok
+test_preco_proibido_sinapi_candidato (test_paginacao.TestPaginacao.test_preco_proibido_sinapi_candidato) ... ok
+test_reconciliacao_mesmo_guid_hash (test_paginacao.TestPaginacao.test_reconciliacao_mesmo_guid_hash) ... ok
+test_regressao_hash (test_paginacao.TestPaginacao.test_regressao_hash) ... ok
+test_sem_catalogo_declarado_recusa (test_paginacao.TestPaginacao.test_sem_catalogo_declarado_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.878s
+
+OK
