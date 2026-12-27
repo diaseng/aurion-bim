@@ -1,0 +1,11 @@
+OK test_catalogo_modulos
+OK test_dados_todos_modulos
+OK test_desconhecida_recusa
+OK test_fps_nao_prometido
+OK test_guid_deterministico
+OK test_instancing_draw_calls
+OK test_param_muda_guid
+OK test_proibido_viewport
+OK test_proxy_menor_render
+OK test_rt_vazio_sinapi_estado
+10/10 testes OK

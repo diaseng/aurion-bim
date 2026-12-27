@@ -1,0 +1,41 @@
+{
+ "ensaio_declarado": true,
+ "proxy_tris": 22640,
+ "render_tris": 8636440,
+ "draw_calls_proxy": 8,
+ "draw_calls_sem_instancing": 1506,
+ "reducao_tris_pct": 99.74,
+ "tecnicas_viewport": [
+  "proxy leve",
+  "instancing",
+  "draw-call batching",
+  "LOD por distância",
+  "frustum culling",
+  "occlusion culling",
+  "billboard impostor longe",
+  "mesh quantization exibição erro declarado",
+  "trim sheets",
+  "normal map junta",
+  "roughness variação"
+ ],
+ "tecnicas_render": [
+  "modelo detalhado mesma GUID",
+  "PBR procedural",
+  "normal/bump",
+  "HDRI próprio/licenciado",
+  "luzes práticas Jupiter",
+  "sombras suaves",
+  "AO",
+  "refração Naiade/vidro",
+  "SSS Flora",
+  "color grade grafite/âmbar"
+ ],
+ "proibido_viewport": [
+  "DOF",
+  "motion blur",
+  "bloom forte"
+ ],
+ "fps": "não prometido, medir aparelho real",
+ "interface": "congelada, atrás da tela"
+}
+familias catalogo: 25 modulos: 17
