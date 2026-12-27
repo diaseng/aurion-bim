@@ -1,0 +1,19 @@
+Aurion BIM — evidência de testes extras Caixa SINAPI (27/12/2026)
+Novo: tests/test_sinapi_extras.py 10/10 (analítico+expansão, família
+CR por UF/ausência, %MO regime, manutenções, mês divergente recusa,
+extras ausentes declarados, ciclo recusa, HTTP papéis sem preço,
+ZIP oficial real 11/2026).
+Suíte completa do pacote: 56 testes, 55 OK + 1 falha intermitente
+pré-existente (test_fluxo_http_com_papeis: fixture ZIP com timestamp
+cruza o segundo entre ingestões e o no-op vira 201; isolado passa
+neste pacote e no anterior sinapi-diff — flake de fixture, não desta
+rodada; registrado, não escondido).
+Regressões: sinapi-elementos 15/15, sprint100 22/22, sprint100b 20/20.
+Prova real: python3 aplicar.py — ingestão MG 20,64 s, extras 20,8 s
+(10.757 composições analíticas, 57.401 itens, 10.145 AF, 5.038
+insumos/297 famílias, 8.551 %MO/regime, 34.995 manutenções),
+composição 104658 AF_03/2024 expandida a 14 insumos-folha, HTTP
+200 nas 5 rotas / 401 sem token. Cobertura 0/147, RT 0/21.
+Screenshot 1440x900 erros/rede/overflow=0, conferida visualmente;
+index.html SHA-256 843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d
+(idêntico ao congelado). Staging local smoke OK; LetsCloud não tocada.

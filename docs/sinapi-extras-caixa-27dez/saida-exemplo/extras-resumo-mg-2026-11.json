@@ -1,0 +1,37 @@
+{
+  "manifesto": {
+    "arquivo_zip": "SINAPI-2026-11-formato-xlsx.zip",
+    "sha256_zip": "a0cc876c6a202f5fa7d8ab9e0ab4aaaa0b3efe54fc74242ce0389eacaf4969c5",
+    "arquivos": {
+      "SINAPI_Referência_2026_11.xlsx": "2460c93a0948b41af42364b131107a6a8a6a93679c60e09f4af208f9c9928a9e",
+      "SINAPI_familias_e_coeficientes_2026_11.xlsx": "cdc0d59164f2bb5dd9a49409cef55fe3d141f1bc01ddbf9033d07ffe6dfc5aa4",
+      "SINAPI_mao_de_obra_2026_11.xlsx": "e2cdedefcebeb62534774c00f3b3e53ccaa32fabce25be5e13ada5264941fbe5",
+      "SINAPI_Manutenções_2026_11.xlsx": "27b5f1428bb3c58b7ed68253ff65a449a7995c15f2014d1f815159b312c42560"
+    },
+    "ausencias": [],
+    "mes": "2026-11",
+    "meses_por_arquivo": {
+      "analitico": "2026-11",
+      "familias": "2026-11",
+      "mao_de_obra_sem_desoneracao": "2026-11",
+      "mao_de_obra_com_desoneracao": "2026-11",
+      "manutencoes": "2026-11"
+    },
+    "contagens": {
+      "composicoes_analitico": 10757,
+      "itens_analitico": 57401,
+      "com_afericao_af": 10145,
+      "insumos_familias": 5038,
+      "familias": 297,
+      "composicoes_mao_de_obra": {
+        "sem_desoneracao": 8551,
+        "com_desoneracao": 8551
+      },
+      "manutencoes": 34995
+    },
+    "cadernos_tecnicos": "aferição AF_MM/AAAA nomeada por composição a partir da descrição oficial; caderno técnico em si não baixado nem redistribuído — ausência declarada, consulta no canal oficial",
+    "aviso": "referência técnica sem preço: coeficiente, %MO e estrutura não precificam; preço só no orçamento com de-para confirmado do RT",
+    "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+  },
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

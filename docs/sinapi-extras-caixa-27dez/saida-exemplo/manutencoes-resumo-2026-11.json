@@ -1,0 +1,25 @@
+{
+  "mes": "2026-11",
+  "total": 34995,
+  "por_tipo": {
+    "INSUMO": 6322,
+    "COMPOSICAO": 28673
+  },
+  "por_manutencao": {
+    "ALTERAÇÃO DE DESCRIÇÃO": 6835,
+    "DESATIVAÇÃO": 6373,
+    "CRIAÇÃO DE INSUMO SEM PREÇO": 1040,
+    "ALTERAÇÃO DE ITENS/COEFICIENTES": 4626,
+    "CRIAÇÃO DE COMPOSIÇÃO COM CUSTO": 9847,
+    "CRIAÇÃO DE COMPOSIÇÃO SEM CUSTO": 2852,
+    "CRIAÇÃO DE INSUMO COM PREÇO": 169,
+    "INÍCIO DIVULGAÇÃO DE CUSTO": 507,
+    "CRIAÇÃO DE COMPOSIÇÃO AUXILIAR": 497,
+    "INÍCIO DIVULGAÇÃO DA COMPOSIÇÃO": 148,
+    "ALTERAÇÃO DE FAMÍLIA/COEFICIENTE": 1645,
+    "INÍCIO DIVULGAÇÃO DE PREÇO": 305,
+    "COMPOSIÇÃO SUSPENSA": 141,
+    "ALTERAÇÃO DE UNIDADE": 10
+  },
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

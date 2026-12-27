@@ -1,0 +1,140 @@
+{
+  "composicao": {
+    "codigo": "104658",
+    "grupo": "Acessibilidade",
+    "descricao": "PISO PODOTÁTIL DE ALERTA OU DIRECIONAL, DE CONCRETO, ASSENTADO SOBRE ARGAMASSA. AF_03/2024",
+    "unidade": "M2",
+    "situacao": "COM CUSTO",
+    "afericao": "AF_03/2024",
+    "itens": [
+      {
+        "tipo": "COMPOSICAO",
+        "codigo": "88316",
+        "descricao": "SERVENTE COM ENCARGOS COMPLEMENTARES",
+        "unidade": "H",
+        "coeficiente": "1.279",
+        "situacao": "COM CUSTO"
+      },
+      {
+        "tipo": "COMPOSICAO",
+        "codigo": "88309",
+        "descricao": "PEDREIRO COM ENCARGOS COMPLEMENTARES",
+        "unidade": "H",
+        "coeficiente": "0.639",
+        "situacao": "COM CUSTO"
+      },
+      {
+        "tipo": "INSUMO",
+        "codigo": "36178",
+        "descricao": "PISO TATIL / PODOTATIL, LADRILHO HIDRAULICO/CONCRETO, *40 X 40* CM, E= 2,5* CM, PADRAO TATIL ALERTA OU DIRECIONAL, COR NATURAL",
+        "unidade": "UN",
+        "coeficiente": "6.4375",
+        "situacao": "COM PREÇO"
+      },
+      {
+        "tipo": "INSUMO",
+        "codigo": "34357",
+        "descricao": "REJUNTE CIMENTICIO, QUALQUER COR",
+        "unidade": "KG",
+        "coeficiente": "0.24",
+        "situacao": "COM PREÇO"
+      },
+      {
+        "tipo": "INSUMO",
+        "codigo": "34353",
+        "descricao": "ARGAMASSA COLANTE AC II",
+        "unidade": "KG",
+        "coeficiente": "8.619999999999999",
+        "situacao": "COM PREÇO"
+      }
+    ]
+  },
+  "mes": "2026-11",
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado",
+  "expansao_insumos": [
+    {
+      "tipo": "INSUMO",
+      "codigo": "34353",
+      "unidade": "KG",
+      "coeficiente_por_unidade": "8.619999999999999"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "34357",
+      "unidade": "KG",
+      "coeficiente_por_unidade": "0.24"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "36178",
+      "unidade": "UN",
+      "coeficiente_por_unidade": "6.4375"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "37370",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.918"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "37371",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.918"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "37372",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.918"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "37373",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.918"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "43465",
+      "unidade": "H",
+      "coeficiente_por_unidade": "0.639"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "43467",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.279"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "43489",
+      "unidade": "H",
+      "coeficiente_por_unidade": "0.639"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "43491",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.279"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "46844",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.918"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "4750",
+      "unidade": "H",
+      "coeficiente_por_unidade": "0.6525468"
+    },
+    {
+      "tipo": "INSUMO",
+      "codigo": "6111",
+      "unidade": "H",
+      "coeficiente_por_unidade": "1.3061148"
+    }
+  ]
+}
