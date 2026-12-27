@@ -1,0 +1,15 @@
+{
+ "n_paredes": 2,
+ "n_paineis": 5,
+ "n_pecas": 59,
+ "linear_m": 141.3002,
+ "massa_kg": 261.405,
+ "chapas": 14,
+ "area_liquida_m2": 33.0701,
+ "aberturas_cruzam_junta": 0,
+ "perfil": "Ue 90x40 ensaio",
+ "rt": "",
+ "prefeitura": "NÃO APROVADO",
+ "preco": "fora_do_modulo_sinapi_por_estado",
+ "hash": "4ab28a4bbbf420c79a664e1225ca5be241c4aecf37b63809ec34ba4b49a6210d"
+}

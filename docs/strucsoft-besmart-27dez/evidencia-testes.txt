@@ -1,0 +1,17 @@
+test_abertura_fora_parede_recusa (test_aurion_strucsoft.TestStrucsoftBeSmart.test_abertura_fora_parede_recusa) ... ok
+test_abertura_gera_verga_peitoril_ombreiras (test_aurion_strucsoft.TestStrucsoftBeSmart.test_abertura_gera_verga_peitoril_ombreiras) ... ok
+test_guid_estavel_e_unico (test_aurion_strucsoft.TestStrucsoftBeSmart.test_guid_estavel_e_unico) ... ok
+test_ifc_sem_parede_recusa (test_aurion_strucsoft.TestStrucsoftBeSmart.test_ifc_sem_parede_recusa) ... ok
+test_ifc_subconjunto_e_quarentena (test_aurion_strucsoft.TestStrucsoftBeSmart.test_ifc_subconjunto_e_quarentena) ... ok
+test_linear_reconcilia_pecas (test_aurion_strucsoft.TestStrucsoftBeSmart.test_linear_reconcilia_pecas) ... ok
+test_massa_e_chapas (test_aurion_strucsoft.TestStrucsoftBeSmart.test_massa_e_chapas) ... ok
+test_montante_interrompido_vira_curto (test_aurion_strucsoft.TestStrucsoftBeSmart.test_montante_interrompido_vira_curto) ... ok
+test_paineis_respeitam_maximo (test_aurion_strucsoft.TestStrucsoftBeSmart.test_paineis_respeitam_maximo) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_strucsoft.TestStrucsoftBeSmart.test_premissa_sem_fonte_recusa) ... ok
+test_rt_vazio_e_preco_fora (test_aurion_strucsoft.TestStrucsoftBeSmart.test_rt_vazio_e_preco_fora) ... ok
+test_saida_csv_generica (test_aurion_strucsoft.TestStrucsoftBeSmart.test_saida_csv_generica) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.009s
+
+OK
