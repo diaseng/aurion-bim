@@ -1,0 +1,19 @@
+test_cena_leve_medida_no_dado (test_f2f3.TestF2F3.test_cena_leve_medida_no_dado) ... ok
+test_clash_abertura_bloqueia (test_f2f3.TestF2F3.test_clash_abertura_bloqueia) ... ok
+test_clash_canaleta_verga_bloqueia (test_f2f3.TestF2F3.test_clash_canaleta_verga_bloqueia) ... ok
+test_detalhe_nao_declarado_bloqueia (test_f2f3.TestF2F3.test_detalhe_nao_declarado_bloqueia) ... ok
+test_diametro_maior_que_espessura_recusa (test_f2f3.TestF2F3.test_diametro_maior_que_espessura_recusa) ... ok
+test_folha_a1_selo_generico_caixa_vazia (test_f2f3.TestF2F3.test_folha_a1_selo_generico_caixa_vazia) ... ok
+test_folha_recusas (test_f2f3.TestF2F3.test_folha_recusas) ... ok
+test_furo_nao_declarado_bloqueia_nomeando_fiada (test_f2f3.TestF2F3.test_furo_nao_declarado_bloqueia_nomeando_fiada) ... ok
+test_golden_clash_contagem_a_mao (test_f2f3.TestF2F3.test_golden_clash_contagem_a_mao) ... ok
+test_hash_estavel_e_sensivel (test_f2f3.TestF2F3.test_hash_estavel_e_sensivel) ... ok
+test_mep_sem_fonte_ou_fora_da_parede_ou_guid_divergente (test_f2f3.TestF2F3.test_mep_sem_fonte_ou_fora_da_parede_ou_guid_divergente) ... ok
+test_mep_sobre_mep_bloqueia (test_f2f3.TestF2F3.test_mep_sobre_mep_bloqueia) ... ok
+test_quantitativo_inalterado_e_reconciliado (test_f2f3.TestF2F3.test_quantitativo_inalterado_e_reconciliado) ... ok
+test_terreno_e_preco_herdados_da_f1 (test_f2f3.TestF2F3.test_terreno_e_preco_herdados_da_f1) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.786s
+
+OK

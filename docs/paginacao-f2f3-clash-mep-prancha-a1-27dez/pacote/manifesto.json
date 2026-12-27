@@ -1,0 +1,36 @@
+{
+ "hash_modelo_f1": "ae46ddf7b98662a36e16dd9868aa3619588161ecaba9c469faa9cbb3f65c1171",
+ "hash_f2f3": "7e790cd7d17b8ec5ce6462a29b5c79f3756cbf8fb21cf3d493c17c9cdeeb147a",
+ "total_blocos": 1274,
+ "quantitativo_por_tipo": {
+  "canaleta": 11,
+  "inteiro": 1193,
+  "meio": 70
+ },
+ "resumo_clash": {
+  "elementos_mep": 4,
+  "interseccoes_mep_bloco": 11,
+  "bloqueantes": 0,
+  "resolvidos_declarados": 11,
+  "blocos_furados_contados": 10,
+  "quantitativo_inalterado": true
+ },
+ "cena_leve_draw_calls": [
+  1274,
+  3
+ ],
+ "rt": "",
+ "rt_cobertura": "0/21",
+ "sinapi": {
+  "uf": "MG",
+  "estado": "candidato",
+  "cobertura_confirmada": "0/147",
+  "precifica": false
+ },
+ "preco": null,
+ "arquivos": {
+  "prancha-paginacao-clash-A1.pdf": "aa0aa70b1c4f75a1900f5f58bee59a414d10a154de9c3f46e46e19a4cdcad8c7",
+  "quadro-clash-cena-leve.md": "a12b739e0bfe5590969894820aeaf4b7c8866226759c91d0331ad94193db50c5",
+  "modelo-f2f3.json": "0f83c2cac33faa2a4ea236f84c366759a2702011f2a181a7457b4a79584e5758"
+ }
+}
