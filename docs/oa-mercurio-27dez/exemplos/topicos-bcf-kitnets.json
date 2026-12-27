@@ -1,0 +1,437 @@
+{
+ "formato": "topicos-estilo-BCF-2.1-declarado",
+ "selo": {
+  "ferramenta": "Aurion BIM — Mercurio OA compatibilização",
+  "estado": "anteprojeto — RT 0/21",
+  "rt": "",
+  "veredito": "profissional habilitado (RT)",
+  "aviso": "Ferramenta de compatibilização rastreável. Veredito e responsabilidade técnica são do RT."
+ },
+ "topicos": [
+  {
+   "guid": "5383eb4e-bc5e-54d4-9c1a-84303f6beabb",
+   "title": "duplicado: PAREDE-1 × PAREDE-1-copia",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "arquitetura",
+    "arquitetura",
+    "terreo"
+   ],
+   "description": "remover duplicado mantendo GUID mais antigo; aprovação do usuário",
+   "viewpoint_components": [
+    "e99aedf3-f31a-575b-92d3-7bdfb834cfb8",
+    "84443e3a-4882-5b66-8efa-1c39db187a30"
+   ]
+  },
+  {
+   "guid": "52dcc691-fe25-56c3-896d-d3aca04957a7",
+   "title": "hard: P1 × ELET-1",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "33d0c348-20f8-59bf-9074-2cdda94724e1",
+    "a405f7e9-76e0-5d69-8531-857c0c61aa12"
+   ]
+  },
+  {
+   "guid": "75cc2808-859e-52d2-a7b5-bd6b1d0aa7d2",
+   "title": "hard: P7 × ELET-7",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "55dd4ece-05e4-5282-a1fc-bb98516dfa6c",
+    "72e7c88a-b168-5a5f-bb4d-a3131d35b5c0"
+   ]
+  },
+  {
+   "guid": "771cbeb0-4e6b-5686-bfcf-05a19f0dccfc",
+   "title": "hard: P8 × ELET-8",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "8814bf2b-02dc-5eaa-b92d-04fdfea951ff",
+    "656ca718-b4f7-5fad-9494-36e2e470378f"
+   ]
+  },
+  {
+   "guid": "0ca26024-abfb-5bd4-8093-fdc89ab75512",
+   "title": "hard: P3 × ELET-3",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "8ae34bdb-5700-5f0d-9302-18b5c7517e4d",
+    "e5256359-f76e-50c8-88b7-744ccfcfc2fa"
+   ]
+  },
+  {
+   "guid": "1734a3a5-50b2-576f-8746-bf1ccbfed92e",
+   "title": "hard: P4 × ELET-4",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "91082290-76a5-5ceb-950f-aab6cdcea85e",
+    "9fe070d3-6589-5da8-bd79-9c718249f0ec"
+   ]
+  },
+  {
+   "guid": "50d8ef11-7b22-5a40-9fe8-b1d58dca3bd3",
+   "title": "hard: P5 × ELET-5",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "c22a3fe8-c500-5c2d-aa1c-edb958068a84",
+    "c92e77f3-fd39-53c1-8ef6-9685e7307e54"
+   ]
+  },
+  {
+   "guid": "df746d5d-a41b-5b00-8ceb-ad2e77993c52",
+   "title": "hard: P2 × ELET-2",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "c797059c-c375-551c-99a5-3a7e09291b42",
+    "8d822d90-c3eb-57a1-965f-a4ec9491bb85"
+   ]
+  },
+  {
+   "guid": "dd64ada2-1816-5dbc-bb13-e9559bc33fa5",
+   "title": "hard: P6 × ELET-6",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "eletrica",
+    "estrutura",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "cc49d676-6c00-53aa-8f77-fd05764c574f",
+    "4d7c78be-efff-510e-af72-264289447f0d"
+   ]
+  },
+  {
+   "guid": "669f5abd-b92e-55e0-8dbc-34919a7240ee",
+   "title": "soft_clearance: AF-ramal-7 × ELET-7",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "139eb172-199f-5a3c-b1b3-783ba0dd7393",
+    "72e7c88a-b168-5a5f-bb4d-a3131d35b5c0"
+   ]
+  },
+  {
+   "guid": "99ad2ae2-b706-52d0-9df7-7f146972d5d1",
+   "title": "soft_clearance: AF-ramal-5 × ELET-5",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "175c65d1-bf05-504b-9e99-665b7583da78",
+    "c92e77f3-fd39-53c1-8ef6-9685e7307e54"
+   ]
+  },
+  {
+   "guid": "faaabca5-3423-5c62-a7fd-c5a8bf5a273b",
+   "title": "soft_clearance: AF-ramal-2 × ELET-2",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "54a3ea3a-5892-5ce4-b571-d71038f23d3e",
+    "8d822d90-c3eb-57a1-965f-a4ec9491bb85"
+   ]
+  },
+  {
+   "guid": "67defcff-67c1-52ad-bf80-29cbbccd009a",
+   "title": "soft_clearance: AF-ramal-8 × ELET-8",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "5619d33e-e1dc-50aa-a561-6194012d9f26",
+    "656ca718-b4f7-5fad-9494-36e2e470378f"
+   ]
+  },
+  {
+   "guid": "eff440e8-968b-5073-92b4-46ffaa72d9bd",
+   "title": "soft_clearance: AF-ramal-6 × ELET-6",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "562ea1b4-e869-5e5f-8adc-d8d834df9aa6",
+    "4d7c78be-efff-510e-af72-264289447f0d"
+   ]
+  },
+  {
+   "guid": "85d3d31b-0159-56b9-8e6f-7ec7e67253cf",
+   "title": "soft_clearance: AF-ramal-3 × ELET-3",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "6db4b186-c611-58da-b791-bcbbbe4d40d9",
+    "e5256359-f76e-50c8-88b7-744ccfcfc2fa"
+   ]
+  },
+  {
+   "guid": "697e890d-2336-509f-a501-a1c1f6a54923",
+   "title": "soft_clearance: AF-ramal-4 × ELET-4",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "ad040276-d767-5683-afb7-3bea6720fd27",
+    "9fe070d3-6589-5da8-bd79-9c718249f0ec"
+   ]
+  },
+  {
+   "guid": "8c78fa56-d381-5622-a64b-4e1de0c223f2",
+   "title": "soft_clearance: AF-ramal-1 × ELET-1",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "baixa",
+   "labels": [
+    "eletrica",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário",
+   "viewpoint_components": [
+    "b768be21-fd3a-58f1-b78b-2047ea8bf790",
+    "a405f7e9-76e0-5d69-8531-857c0c61aa12"
+   ]
+  },
+  {
+   "guid": "4df94835-9b05-5d44-93fd-e56efa4f5ac3",
+   "title": "hard: P1 × AF-ramal-1",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "33d0c348-20f8-59bf-9074-2cdda94724e1",
+    "b768be21-fd3a-58f1-b78b-2047ea8bf790"
+   ]
+  },
+  {
+   "guid": "74791d93-c4e2-5b61-803d-91bc0974c63a",
+   "title": "hard: P7 × AF-ramal-7",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "55dd4ece-05e4-5282-a1fc-bb98516dfa6c",
+    "139eb172-199f-5a3c-b1b3-783ba0dd7393"
+   ]
+  },
+  {
+   "guid": "175f4c87-074f-5f3e-919a-6928bec172fc",
+   "title": "hard: P8 × AF-ramal-8",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "8814bf2b-02dc-5eaa-b92d-04fdfea951ff",
+    "5619d33e-e1dc-50aa-a561-6194012d9f26"
+   ]
+  },
+  {
+   "guid": "37cd6014-83d3-5883-a58b-e79ccd6aa6b9",
+   "title": "hard: P3 × AF-ramal-3",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "8ae34bdb-5700-5f0d-9302-18b5c7517e4d",
+    "6db4b186-c611-58da-b791-bcbbbe4d40d9"
+   ]
+  },
+  {
+   "guid": "edce611f-d87e-57db-995d-7eb98cd2ec51",
+   "title": "hard: P4 × AF-ramal-4",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "91082290-76a5-5ceb-950f-aab6cdcea85e",
+    "ad040276-d767-5683-afb7-3bea6720fd27"
+   ]
+  },
+  {
+   "guid": "ea8d9503-77b5-52f2-838e-afd9a9677e44",
+   "title": "hard: P5 × AF-ramal-5",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "alta",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "c22a3fe8-c500-5c2d-aa1c-edb958068a84",
+    "175c65d1-bf05-504b-9e99-665b7583da78"
+   ]
+  },
+  {
+   "guid": "cb631e56-4c32-52f1-95e8-aae258945d23",
+   "title": "hard: P2 × AF-ramal-2",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "c797059c-c375-551c-99a5-3a7e09291b42",
+    "54a3ea3a-5892-5ce4-b571-d71038f23d3e"
+   ]
+  },
+  {
+   "guid": "b3536fe2-07d1-5528-8697-ef9803a7ccad",
+   "title": "hard: P6 × AF-ramal-6",
+   "topic_type": "Clash",
+   "topic_status": "Open",
+   "priority": "media",
+   "labels": [
+    "estrutura",
+    "hidraulica",
+    "terreo"
+   ],
+   "description": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático",
+   "viewpoint_components": [
+    "cc49d676-6c00-53aa-8f77-fd05764c574f",
+    "562ea1b4-e869-5e5f-8adc-d8d834df9aa6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "relatorio": {
+  "selo": {
+   "ferramenta": "Aurion BIM — Mercurio OA compatibilização",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "veredito": "profissional habilitado (RT)",
+   "aviso": "Ferramenta de compatibilização rastreável. Veredito e responsabilidade técnica são do RT."
+  },
+  "elementos": 29,
+  "achados": 25,
+  "por_tipo": {
+   "duplicado": 1,
+   "hard": 16,
+   "soft_clearance": 8
+  },
+  "por_par_disciplinas": {
+   "arquitetura×arquitetura": 1,
+   "eletrica×estrutura": 8,
+   "eletrica×hidraulica": 8,
+   "estrutura×hidraulica": 8
+  },
+  "por_severidade": {
+   "alta": 7,
+   "media": 10,
+   "baixa": 8
+  },
+  "reconciliado": true,
+  "sinapi": {
+   "selecao": "Muse registrada por autonomia do dono",
+   "confirmado_rt": "0/147",
+   "preco": null
+  }
+ },
+ "achados": [
+  {
+   "guid": "5383eb4e-bc5e-54d4-9c1a-84303f6beabb",
+   "tipo": "duplicado",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "arquitetura",
+    "arquitetura"
+   ],
+   "elemento_a": "PAREDE-1",
+   "elemento_b": "PAREDE-1-copia",
+   "guid_a": "e99aedf3-f31a-575b-92d3-7bdfb834cfb8",
+   "guid_b": "84443e3a-4882-5b66-8efa-1c39db187a30",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.9,
+   "penetracao_m": 0.15,
+   "mitigacao_sugerida": "remover duplicado mantendo GUID mais antigo; aprovação do usuário"
+  },
+  {
+   "guid": "52dcc691-fe25-56c3-896d-d3aca04957a7",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P1",
+   "elemento_b": "ELET-1",
+   "guid_a": "33d0c348-20f8-59bf-9074-2cdda94724e1",
+   "guid_b": "a405f7e9-76e0-5d69-8531-857c0c61aa12",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "75cc2808-859e-52d2-a7b5-bd6b1d0aa7d2",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P7",
+   "elemento_b": "ELET-7",
+   "guid_a": "55dd4ece-05e4-5282-a1fc-bb98516dfa6c",
+   "guid_b": "72e7c88a-b168-5a5f-bb4d-a3131d35b5c0",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "771cbeb0-4e6b-5686-bfcf-05a19f0dccfc",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P8",
+   "elemento_b": "ELET-8",
+   "guid_a": "8814bf2b-02dc-5eaa-b92d-04fdfea951ff",
+   "guid_b": "656ca718-b4f7-5fad-9494-36e2e470378f",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "0ca26024-abfb-5bd4-8093-fdc89ab75512",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P3",
+   "elemento_b": "ELET-3",
+   "guid_a": "8ae34bdb-5700-5f0d-9302-18b5c7517e4d",
+   "guid_b": "e5256359-f76e-50c8-88b7-744ccfcfc2fa",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "1734a3a5-50b2-576f-8746-bf1ccbfed92e",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P4",
+   "elemento_b": "ELET-4",
+   "guid_a": "91082290-76a5-5ceb-950f-aab6cdcea85e",
+   "guid_b": "9fe070d3-6589-5da8-bd79-9c718249f0ec",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "50d8ef11-7b22-5a40-9fe8-b1d58dca3bd3",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P5",
+   "elemento_b": "ELET-5",
+   "guid_a": "c22a3fe8-c500-5c2d-aa1c-edb958068a84",
+   "guid_b": "c92e77f3-fd39-53c1-8ef6-9685e7307e54",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "df746d5d-a41b-5b00-8ceb-ad2e77993c52",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P2",
+   "elemento_b": "ELET-2",
+   "guid_a": "c797059c-c375-551c-99a5-3a7e09291b42",
+   "guid_b": "8d822d90-c3eb-57a1-965f-a4ec9491bb85",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "dd64ada2-1816-5dbc-bb13-e9559bc33fa5",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "eletrica",
+    "estrutura"
+   ],
+   "elemento_a": "P6",
+   "elemento_b": "ELET-6",
+   "guid_a": "cc49d676-6c00-53aa-8f77-fd05764c574f",
+   "guid_b": "4d7c78be-efff-510e-af72-264289447f0d",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.00018,
+   "penetracao_m": 0.03,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.030 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "669f5abd-b92e-55e0-8dbc-34919a7240ee",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-7",
+   "elemento_b": "ELET-7",
+   "guid_a": "139eb172-199f-5a3c-b1b3-783ba0dd7393",
+   "guid_b": "72e7c88a-b168-5a5f-bb4d-a3131d35b5c0",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "99ad2ae2-b706-52d0-9df7-7f146972d5d1",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-5",
+   "elemento_b": "ELET-5",
+   "guid_a": "175c65d1-bf05-504b-9e99-665b7583da78",
+   "guid_b": "c92e77f3-fd39-53c1-8ef6-9685e7307e54",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "faaabca5-3423-5c62-a7fd-c5a8bf5a273b",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-2",
+   "elemento_b": "ELET-2",
+   "guid_a": "54a3ea3a-5892-5ce4-b571-d71038f23d3e",
+   "guid_b": "8d822d90-c3eb-57a1-965f-a4ec9491bb85",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "67defcff-67c1-52ad-bf80-29cbbccd009a",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-8",
+   "elemento_b": "ELET-8",
+   "guid_a": "5619d33e-e1dc-50aa-a561-6194012d9f26",
+   "guid_b": "656ca718-b4f7-5fad-9494-36e2e470378f",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "eff440e8-968b-5073-92b4-46ffaa72d9bd",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-6",
+   "elemento_b": "ELET-6",
+   "guid_a": "562ea1b4-e869-5e5f-8adc-d8d834df9aa6",
+   "guid_b": "4d7c78be-efff-510e-af72-264289447f0d",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "85d3d31b-0159-56b9-8e6f-7ec7e67253cf",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-3",
+   "elemento_b": "ELET-3",
+   "guid_a": "6db4b186-c611-58da-b791-bcbbbe4d40d9",
+   "guid_b": "e5256359-f76e-50c8-88b7-744ccfcfc2fa",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "697e890d-2336-509f-a501-a1c1f6a54923",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-4",
+   "elemento_b": "ELET-4",
+   "guid_a": "ad040276-d767-5683-afb7-3bea6720fd27",
+   "guid_b": "9fe070d3-6589-5da8-bd79-9c718249f0ec",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "8c78fa56-d381-5622-a64b-4e1de0c223f2",
+   "tipo": "soft_clearance",
+   "severidade": "baixa",
+   "par_disciplinas": [
+    "eletrica",
+    "hidraulica"
+   ],
+   "elemento_a": "AF-ramal-1",
+   "elemento_b": "ELET-1",
+   "guid_a": "b768be21-fd3a-58f1-b78b-2047ea8bf790",
+   "guid_b": "a405f7e9-76e0-5d69-8531-857c0c61aa12",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "folga_m": 0.03,
+   "folga_exigida_m": 0.05,
+   "mitigacao_sugerida": "aumentar afastamento em 0.020 m ou declarar exceção com fonte; aprovação do usuário"
+  },
+  {
+   "guid": "4df94835-9b05-5d44-93fd-e56efa4f5ac3",
+   "tipo": "hard",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P1",
+   "elemento_b": "AF-ramal-1",
+   "guid_a": "33d0c348-20f8-59bf-9074-2cdda94724e1",
+   "guid_b": "b768be21-fd3a-58f1-b78b-2047ea8bf790",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "74791d93-c4e2-5b61-803d-91bc0974c63a",
+   "tipo": "hard",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P7",
+   "elemento_b": "AF-ramal-7",
+   "guid_a": "55dd4ece-05e4-5282-a1fc-bb98516dfa6c",
+   "guid_b": "139eb172-199f-5a3c-b1b3-783ba0dd7393",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "175f4c87-074f-5f3e-919a-6928bec172fc",
+   "tipo": "hard",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P8",
+   "elemento_b": "AF-ramal-8",
+   "guid_a": "8814bf2b-02dc-5eaa-b92d-04fdfea951ff",
+   "guid_b": "5619d33e-e1dc-50aa-a561-6194012d9f26",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "37cd6014-83d3-5883-a58b-e79ccd6aa6b9",
+   "tipo": "hard",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P3",
+   "elemento_b": "AF-ramal-3",
+   "guid_a": "8ae34bdb-5700-5f0d-9302-18b5c7517e4d",
+   "guid_b": "6db4b186-c611-58da-b791-bcbbbe4d40d9",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "edce611f-d87e-57db-995d-7eb98cd2ec51",
+   "tipo": "hard",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P4",
+   "elemento_b": "AF-ramal-4",
+   "guid_a": "91082290-76a5-5ceb-950f-aab6cdcea85e",
+   "guid_b": "ad040276-d767-5683-afb7-3bea6720fd27",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo z (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "ea8d9503-77b5-52f2-838e-afd9a9677e44",
+   "tipo": "hard",
+   "severidade": "alta",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P5",
+   "elemento_b": "AF-ramal-5",
+   "guid_a": "c22a3fe8-c500-5c2d-aa1c-edb958068a84",
+   "guid_b": "175c65d1-bf05-504b-9e99-665b7583da78",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "cb631e56-4c32-52f1-95e8-aae258945d23",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P2",
+   "elemento_b": "AF-ramal-2",
+   "guid_a": "c797059c-c375-551c-99a5-3a7e09291b42",
+   "guid_b": "54a3ea3a-5892-5ce4-b571-d71038f23d3e",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  },
+  {
+   "guid": "b3536fe2-07d1-5528-8697-ef9803a7ccad",
+   "tipo": "hard",
+   "severidade": "media",
+   "par_disciplinas": [
+    "estrutura",
+    "hidraulica"
+   ],
+   "elemento_a": "P6",
+   "elemento_b": "AF-ramal-6",
+   "guid_a": "cc49d676-6c00-53aa-8f77-fd05764c574f",
+   "guid_b": "562ea1b4-e869-5e5f-8adc-d8d834df9aa6",
+   "zona": "terreo",
+   "estado": "aberto",
+   "aprovacao_mitigacao": "pendente_usuario",
+   "volume": 0.0005,
+   "penetracao_m": 0.05,
+   "mitigacao_sugerida": "deslocar elemento de instalação 0.050 m no eixo x (menor penetração) já no lançamento; aprovação do usuário, nunca automático"
+  }
+ ]
+}
