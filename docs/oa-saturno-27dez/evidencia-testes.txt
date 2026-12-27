@@ -1,0 +1,17 @@
+test_abc (test_aurion_saturno_oa.TestSaturno.test_abc) ... ok
+test_bdi_so_declarado (test_aurion_saturno_oa.TestSaturno.test_bdi_so_declarado) ... ok
+test_data_base_divergente (test_aurion_saturno_oa.TestSaturno.test_data_base_divergente) ... ok
+test_linha_carrega_uf (test_aurion_saturno_oa.TestSaturno.test_linha_carrega_uf) ... ok
+test_preco_nao_positivo_sem_clamp (test_aurion_saturno_oa.TestSaturno.test_preco_nao_positivo_sem_clamp) ... ok
+test_prova_reconcilia_lancado (test_aurion_saturno_oa.TestSaturno.test_prova_reconcilia_lancado) ... ok
+test_regime_divergente (test_aurion_saturno_oa.TestSaturno.test_regime_divergente) ... ok
+test_regime_obrigatorio (test_aurion_saturno_oa.TestSaturno.test_regime_obrigatorio) ... ok
+test_sem_preco_fora_total (test_aurion_saturno_oa.TestSaturno.test_sem_preco_fora_total) ... ok
+test_sem_uf_recusa (test_aurion_saturno_oa.TestSaturno.test_sem_uf_recusa) ... ok
+test_uf_divergente_quarentena (test_aurion_saturno_oa.TestSaturno.test_uf_divergente_quarentena) ... ok
+test_uf_projeto_invalida (test_aurion_saturno_oa.TestSaturno.test_uf_projeto_invalida) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

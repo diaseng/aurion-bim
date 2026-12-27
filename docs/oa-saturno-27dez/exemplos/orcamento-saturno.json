@@ -1,0 +1,100 @@
+{
+  "resumo": {
+    "uf_projeto": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "linhas": 3,
+    "quarentena": [
+      {
+        "guid": "parede-uf-errada",
+        "motivo": "UF_DIVERGENTE: preço SP != projeto MG; recusado, sem conversão"
+      }
+    ],
+    "itens_sem_preco": 1,
+    "subtotal_rs": "9484.09",
+    "bdi_percentual_declarado": "",
+    "total_rs": "9484.09",
+    "rotulo_total": "TOTAL PARCIAL (ensaio; 1 sem preço fora; BDI ausente; confirmação RT pendente; SINAPI MG/sem_desoneracao/2026-11)",
+    "rotulo": "seleção Muse por autonomia; selo RT vazio 0/21; veredito do RT"
+  },
+  "linhas": [
+    {
+      "guid": "parede-terreo",
+      "modulo": "Vesta",
+      "item": "Parede vedação 14 cm térreo",
+      "quantidade": "60.00",
+      "unidade": "m2",
+      "codigo_sinapi": "103324",
+      "descricao_sinapi": "ALVENARIA DE VEDAÇÃO DE BLOCOS CERÂMICOS FURADOS NA VERTICAL DE 14X19X39 CM (ESPESSURA 14 CM). AF_08/2026",
+      "preco_unitario_rs": "96.54",
+      "subtotal_rs": "5792.40",
+      "uf": "MG",
+      "regime": "sem_desoneracao",
+      "data_base": "2026-11",
+      "fonte_preco": "SINAPI CAIXA/IBGE 11/2026 MG sem_desoneracao, levantamento Aurion",
+      "estado": "precificado_sinapi_mg",
+      "rotulo": "seleção Muse por autonomia; selo RT vazio 0/21; veredito do RT",
+      "decisao_rt": "",
+      "observacao_rt": "",
+      "assinatura_rt": ""
+    },
+    {
+      "guid": "parede-superior",
+      "modulo": "Vesta",
+      "item": "Parede vedação 14 cm superior",
+      "quantidade": "38.24",
+      "unidade": "m2",
+      "codigo_sinapi": "103324",
+      "descricao_sinapi": "ALVENARIA DE VEDAÇÃO DE BLOCOS CERÂMICOS FURADOS NA VERTICAL DE 14X19X39 CM (ESPESSURA 14 CM). AF_08/2026",
+      "preco_unitario_rs": "96.54",
+      "subtotal_rs": "3691.69",
+      "uf": "MG",
+      "regime": "sem_desoneracao",
+      "data_base": "2026-11",
+      "fonte_preco": "SINAPI CAIXA/IBGE 11/2026 MG sem_desoneracao, levantamento Aurion",
+      "estado": "precificado_sinapi_mg",
+      "rotulo": "seleção Muse por autonomia; selo RT vazio 0/21; veredito do RT",
+      "decisao_rt": "",
+      "observacao_rt": "",
+      "assinatura_rt": ""
+    },
+    {
+      "guid": "canaleta",
+      "modulo": "Vesta",
+      "item": "Canaleta verga/contraverga",
+      "quantidade": "4.40",
+      "unidade": "m",
+      "codigo_sinapi": "",
+      "descricao_sinapi": "",
+      "preco_unitario_rs": "",
+      "subtotal_rs": "",
+      "uf": "MG",
+      "regime": "sem_desoneracao",
+      "data_base": "2026-11",
+      "fonte_preco": "",
+      "estado": "sem_preco_ausencia_nomeada_fora_do_total",
+      "rotulo": "seleção Muse por autonomia; selo RT vazio 0/21; veredito do RT",
+      "decisao_rt": "",
+      "observacao_rt": "",
+      "assinatura_rt": ""
+    }
+  ],
+  "abc": [
+    {
+      "guid": "parede-terreo",
+      "item": "Parede vedação 14 cm térreo",
+      "uf": "MG",
+      "subtotal_rs": "5792.40",
+      "acumulado_pct": "61.07",
+      "classe_abc": "A"
+    },
+    {
+      "guid": "parede-superior",
+      "item": "Parede vedação 14 cm superior",
+      "uf": "MG",
+      "subtotal_rs": "3691.69",
+      "acumulado_pct": "100.00",
+      "classe_abc": "C"
+    }
+  ]
+}
