@@ -1,0 +1,18 @@
+test_abc_fecha_100 (test_aurion_orcamento_e8.TestE8.test_abc_fecha_100) ... ok
+test_bdi_incompleto_recusa (test_aurion_orcamento_e8.TestE8.test_bdi_incompleto_recusa) ... ok
+test_bdi_so_declarado (test_aurion_orcamento_e8.TestE8.test_bdi_so_declarado) ... ok
+test_export_auditoria_rt_vazia (test_aurion_orcamento_e8.TestE8.test_export_auditoria_rt_vazia) ... ok
+test_por_cenario_reconcilia (test_aurion_orcamento_e8.TestE8.test_por_cenario_reconcilia) ... ok
+test_preco_nao_positivo_quarentena (test_aurion_orcamento_e8.TestE8.test_preco_nao_positivo_quarentena) ... ok
+test_prova_total_parcial (test_aurion_orcamento_e8.TestE8.test_prova_total_parcial) ... ok
+test_regime_e_data_divergentes (test_aurion_orcamento_e8.TestE8.test_regime_e_data_divergentes) ... ok
+test_sem_preco_fora_do_total_com_motivo (test_aurion_orcamento_e8.TestE8.test_sem_preco_fora_do_total_com_motivo) ... ok
+test_sinapi_por_estado_todas_linhas (test_aurion_orcamento_e8.TestE8.test_sinapi_por_estado_todas_linhas) ... ok
+test_sobreposicao_e2_e6_nomeada (test_aurion_orcamento_e8.TestE8.test_sobreposicao_e2_e6_nomeada) ... ok
+test_uf_divergente_quarentena (test_aurion_orcamento_e8.TestE8.test_uf_divergente_quarentena) ... ok
+test_uf_invalida_e_regime_obrigatorio (test_aurion_orcamento_e8.TestE8.test_uf_invalida_e_regime_obrigatorio) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.319s
+
+OK
