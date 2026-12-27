@@ -1,0 +1,88 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<title>Aurion BIM — Projeto Lavras 10×20</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:"Instrument Sans",system-ui,sans-serif}
+body{background:#191b1e;color:#e8e6e1;height:100vh;display:flex;flex-direction:column;overflow:hidden}
+header{background:#22252a;border-bottom:1px solid #33373e;padding:8px 14px;display:flex;gap:18px;align-items:center}
+.logo{font-weight:800;letter-spacing:.14em}.logo b{color:#e8a33d}
+nav{display:flex;gap:4px}nav button{background:#2b2f36;color:#cfd2d6;border:1px solid #3a3f47;
+ padding:6px 12px;border-radius:4px;font-size:13px;cursor:pointer}
+nav button.on{background:#e8a33d;color:#191b1e;border-color:#e8a33d;font-weight:700}
+main{flex:1;display:grid;grid-template-columns:210px 1fr 260px;min-height:0}
+aside{background:#202329;border-right:1px solid #33373e;padding:12px;font-size:13px}
+aside h3{font-size:11px;letter-spacing:.12em;color:#9aa0a8;margin:10px 0 6px}
+aside li{list-style:none;padding:5px 8px;border-radius:4px;color:#cfd2d6}
+aside li.on{background:#2e333b;color:#fff;border-left:3px solid #e8a33d}
+.view{background:#141619;position:relative}
+canvas{width:100%;height:100%;display:block}
+.props{border-right:0;border-left:1px solid #33373e}
+.props table{width:100%;border-collapse:collapse;font-size:12.5px}
+.props td{padding:6px 4px;border-bottom:1px solid #2c3037;color:#cfd2d6}
+.props td:last-child{text-align:right;color:#fff;font-family:"DM Mono",monospace}
+footer{background:#22252a;border-top:1px solid #33373e;padding:7px 14px;font-size:12px;
+ color:#9aa0a8;display:flex;justify-content:space-between}
+footer b{color:#e8a33d}
+</style></head><body>
+<header><div class="logo">AURION <b>BIM</b></div>
+<nav><button>Arquivo</button><button class="on">Modelar</button><button>Lares</button>
+<button>Naiade</button><button>Topos</button><button>Acabamentos</button>
+<button>Orçamento SINAPI</button><button>Render</button><button>Pranchas</button></nav>
+<div style="margin-left:auto;font-size:13px;color:#9aa0a8">Minerva ● &nbsp;R$ 299/mês</div></header>
+<main>
+<aside><h3>PROJETO — LAVRAS 10×20</h3><ul>
+<li>Topos · terreno SRTM</li><li>Arquitetura · pavimento térreo</li>
+<li class="on">Lares · cozinha em L</li><li>Naiade · piscina rim</li>
+<li>Acabamentos · piso e pintura</li><li>Estrutura · Vulcano</li>
+<li>Instalações · redes</li><li>Orçamento · SINAPI (aguardando base oficial)</li>
+<li>Render gratuito · path tracing</li></ul>
+<h3>VISTAS</h3><ul><li class="on">Planta — térreo</li><li>Corte AA</li>
+<li>Perspectiva — quintal</li><li>Prancha A3</li></ul></aside>
+<div class="view"><canvas id="c" width="900" height="640"></canvas></div>
+<aside class="props"><h3>PROPRIEDADES — COZINHA LARES</h3><table>
+<tr><td>Layout</td><td>em L</td></tr><tr><td>Frente A</td><td>4,20 m</td></tr>
+<tr><td>Frente B</td><td>3,60 m</td></tr><tr><td>Bancada</td><td>2,35 m²</td></tr>
+<tr><td>Triângulo de trabalho</td><td>dentro da faixa</td></tr>
+<tr><td>Marcenaria</td><td>lista de corte pronta</td></tr>
+<tr><td>Preço</td><td>sem base SINAPI</td></tr></table>
+<h3>NAIADE — RIM 8×4</h3><table>
+<tr><td>Espelho d'água</td><td>15,80 m²</td></tr><tr><td>Volume</td><td>18,18 m³</td></tr>
+<tr><td>Revestimento</td><td>38,04 m²</td></tr><tr><td>Bomba (turnover 6 h)</td><td>3,03 m³/h</td></tr></table>
+<h3>TOPOS</h3><table><tr><td>Lote</td><td>10×20 m</td></tr>
+<tr><td>Zoneamento</td><td>unifamiliar OK</td></tr>
+<tr><td>Multifamiliar</td><td>exige 12×25</td></tr></table></aside>
+</main>
+<footer><span>Software é ferramenta — veredito do profissional habilitado · <b>selo RT vazio</b></span>
+<span>Escala 1:50 · metros · sem dado real de cliente</span></footer>
+<script>
+const x=document.getElementById('c').getContext('2d');
+x.fillStyle='#141619';x.fillRect(0,0,900,640);
+x.strokeStyle='#23262c';for(let i=0;i<900;i+=30){x.beginPath();x.moveTo(i,0);x.lineTo(i,640);x.stroke()}
+for(let i=0;i<640;i+=30){x.beginPath();x.moveTo(0,i);x.lineTo(900,i);x.stroke()}
+// lote 10x20
+x.strokeStyle='#e8e6e1';x.lineWidth=2;x.strokeRect(180,60,300,520);
+x.fillStyle='#9aa0a8';x.font='13px monospace';x.fillText('LOTE 10 × 20 m — Lavras',180,48);
+// casa
+x.strokeStyle='#cfd2d6';x.strokeRect(210,90,240,220);
+x.fillStyle='#2e333b';x.fillRect(210,90,240,220);
+// cozinha em L (bancadas)
+x.fillStyle='#e8a33d';x.fillRect(220,100,220,34);x.fillRect(220,100,34,150);
+x.fillStyle='#191b1e';x.font='bold 12px sans-serif';x.fillText('LARES · cozinha em L',300,122);
+// ambientes
+x.fillStyle='#9aa0a8';x.font='13px sans-serif';
+x.fillText('sala',330,220);x.fillText('quarto',240,290);x.fillText('banho',390,290);
+x.strokeStyle='#3a3f47';x.strokeRect(320,170,130,140);x.strokeRect(210,250,120,60);x.strokeRect(380,250,70,60);
+// piscina rim
+x.beginPath();x.moveTo(250,380);
+x.bezierCurveTo(200,430,260,540,350,545);x.bezierCurveTo(450,550,480,460,420,410);
+x.bezierCurveTo(370,365,300,345,250,380);x.closePath();
+x.fillStyle='#14506e';x.fill();x.strokeStyle='#3d8ab5';x.lineWidth=3;x.stroke();
+x.fillStyle='#cfe8f5';x.font='bold 13px sans-serif';x.fillText('NAIADE · rim 8×4 · prainha',285,465);
+// deck e vegetacao
+x.strokeStyle='#6b5136';x.lineWidth=8;x.strokeRect(215,355,255,215);
+x.fillStyle='#2c5a2e';[[150,120],[520,140],[150,520],[530,520],[520,330]].forEach(([a,b])=>{
+ x.beginPath();x.arc(a,b,26,0,7);x.fill()});
+// norte e escala
+x.fillStyle='#e8a33d';x.font='bold 15px sans-serif';x.fillText('N ↑',820,60);
+x.fillStyle='#9aa0a8';x.font='12px monospace';x.fillText('0    2    4 m',720,610);
+x.strokeStyle='#9aa0a8';x.lineWidth=3;x.beginPath();x.moveTo(720,620);x.lineTo(840,620);x.stroke();
+</script></body></html>

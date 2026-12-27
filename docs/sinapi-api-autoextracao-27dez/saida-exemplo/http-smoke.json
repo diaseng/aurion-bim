@@ -1,0 +1,11 @@
+{
+  "healthz": 200,
+  "status_sem_token": 401,
+  "status_viewer": 200,
+  "ufs_viewer": 200,
+  "atualizacao_viewer": 200,
+  "fila_rt_mg_linhas": 111,
+  "ingestao_viewer_recusada": 403,
+  "ingestao_editor_noop": 200,
+  "rota_inexistente": 404
+}

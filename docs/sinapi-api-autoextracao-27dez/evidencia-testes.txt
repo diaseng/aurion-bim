@@ -1,0 +1,22 @@
+== testes da rodada (API nova + decisao RT + UF/gatilhos) ==
+Ran 37 tests in 97.744s — OK
+(12 novos da API: servico, HTTP com papeis, idempotencia, layout
+mutado 409, retificacao suspende confirmado, inbox, restart do
+disco, ZIP oficial real 27 UFs MG 15.795 registros 0/147;
+25 da rodada anterior copiados e reverdes)
+== regressao sinapi-elementos-27dez == Ran 15 tests — OK
+== regressao sprint100-27dez == Ran 22 tests — OK
+== regressao sprint100b-27dez == Ran 20 tests — OK
+== aplicar.py (ZIP oficial real 11/2026, 27 UFs, 56,08 s) ==
+ingerido 2026-11, reingestao MG no_op_idempotente, fila RT MG 111
+linhas, importacao em branco 111 ignoradas 0 aplicadas cobertura
+0/147, orcamento 0/3 precificados subtotal 0.00, gatilhos [],
+tentativas 10/13/16 jan/2027, cron nao instalado
+== HTTP loopback com papeis (aplicar.py) ==
+healthz 200, status sem token 401, viewer 200 (status/ufs/
+atualizacao/fila 111 linhas), ingestao viewer 403, ingestao editor
+repetida 200 no-op, rota inexistente 404
+== screenshot == erros/rede/overflow = 0 (1440x900, conferida)
+== staging local == healthz/readyz 200, hash UI confere, traversal 404
+== interface congelada sha256 ==
+843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d

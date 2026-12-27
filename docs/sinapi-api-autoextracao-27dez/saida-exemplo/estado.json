@@ -1,0 +1,111 @@
+{
+  "arquivo_oficial": {
+    "nome": "SINAPI-2026-11-formato-xlsx.zip",
+    "sha256": "a0cc876c6a202f5fa7d8ab9e0ab4aaaa0b3efe54fc74242ce0389eacaf4969c5",
+    "procedencia": "ZIP mensal oficial CAIXA em disco desde 25/12/2026; nada baixado nesta sprint"
+  },
+  "ingestao_api": {
+    "resultado": "ingerido",
+    "mes": "2026-11",
+    "ufs": 27,
+    "tempo_s_27_ufs_uma_passagem": 56.08,
+    "mg_registros": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8549,
+        "com_preco_com_desoneracao": 8549,
+        "sem_preco_sem_desoneracao": 2208,
+        "sem_preco_com_desoneracao": 2208
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4532,
+        "com_preco_com_desoneracao": 4532,
+        "sem_preco_sem_desoneracao": 506,
+        "sem_preco_com_desoneracao": 506
+      }
+    },
+    "reingestao_mg": "no_op_idempotente",
+    "vinculo_mg": {
+      "total_elementos": 147,
+      "mapeaveis": 111,
+      "nao_precificaveis": 36,
+      "por_veredito": {
+        "ambiguo_fila_humana": 77,
+        "candidato_alta_confianca": 4,
+        "candidato_baixa_confianca": 15,
+        "candidato_media_confianca": 7,
+        "nao_precificavel": 36,
+        "sem_candidato": 8
+      },
+      "com_candidato": 103,
+      "sem_candidato": 8,
+      "ambiguos": 77,
+      "confianca_top": {
+        "alta": 37,
+        "media": 51,
+        "baixa": 15
+      },
+      "cobertura_confirmada": "0/147 (0/111 mapeáveis) — candidato sugerido não é vínculo confirmado",
+      "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+    },
+    "cobertura_confirmada_mg": "0/147"
+  },
+  "fila_rt_mg": {
+    "linhas": 111,
+    "importacao_em_branco": {
+      "linhas_csv": 111,
+      "em_branco_ignoradas": 111,
+      "aplicadas": 0,
+      "erros": []
+    },
+    "cobertura_apos": "0/147"
+  },
+  "orcamento_sem_confirmacao": {
+    "cobertura_itens": "0/3 itens precificados",
+    "subtotal_precificado": "0.00",
+    "fonte": "SINAPI — CAIXA/IBGE (relatório mensal oficial) · MG · 2026-11 · não desonerado · sha256 a0cc876c6a20…",
+    "uf_obra": "MG",
+    "regime_declarado": "sem_desoneracao"
+  },
+  "atualizacao": {
+    "gatilhos": [],
+    "proximas_tentativas": [
+      {
+        "data": "2027-01-10",
+        "mes_referencia_alvo": "2026-12",
+        "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+      },
+      {
+        "data": "2027-01-13",
+        "mes_referencia_alvo": "2026-12",
+        "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+      },
+      {
+        "data": "2027-01-16",
+        "mes_referencia_alvo": "2026-12",
+        "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+      }
+    ],
+    "cron": "não instalado — proposta dias 10/13/16, ativar só com aprovação do dono"
+  },
+  "http_loopback": {
+    "healthz": 200,
+    "status_sem_token": 401,
+    "status_viewer": 200,
+    "ufs_viewer": 200,
+    "atualizacao_viewer": 200,
+    "fila_rt_mg_linhas": 111,
+    "ingestao_viewer_recusada": 403,
+    "ingestao_editor_noop": 200,
+    "rota_inexistente": 404
+  },
+  "estado_real": {
+    "cobertura_confirmada": "0/147 (0/111 mapeáveis)",
+    "rt": "selo vazio 0/21",
+    "cliente": 0,
+    "asaas": "desligado",
+    "proximo_ato": "RT decide na fila; dono aprova cron/deploy staging"
+  },
+  "interface_congelada_sha256": "843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d"
+}

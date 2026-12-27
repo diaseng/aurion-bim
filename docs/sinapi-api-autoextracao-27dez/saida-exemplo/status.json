@@ -1,0 +1,99 @@
+{
+  "servico": "aurion-sinapi-api-local",
+  "versao_ativa": "2026-11-a0cc876c6a20",
+  "mes_base": "2026-11",
+  "ufs_ingeridas": [
+    "AC",
+    "AL",
+    "AM",
+    "AP",
+    "BA",
+    "CE",
+    "DF",
+    "ES",
+    "GO",
+    "MA",
+    "MG",
+    "MS",
+    "MT",
+    "PA",
+    "PB",
+    "PE",
+    "PI",
+    "PR",
+    "RJ",
+    "RN",
+    "RO",
+    "RR",
+    "RS",
+    "SC",
+    "SE",
+    "SP",
+    "TO"
+  ],
+  "sha256": "a0cc876c6a202f5fa7d8ab9e0ab4aaaa0b3efe54fc74242ce0389eacaf4969c5",
+  "layout_fingerprint": "7072deddf29c7824",
+  "baseline_fingerprint": "7072deddf29c7824",
+  "versoes": [
+    "2026-11-a0cc876c6a20"
+  ],
+  "cobertura_confirmada_por_uf": {
+    "AC": "0/147",
+    "AL": "0/147",
+    "AM": "0/147",
+    "AP": "0/147",
+    "BA": "0/147",
+    "CE": "0/147",
+    "DF": "0/147",
+    "ES": "0/147",
+    "GO": "0/147",
+    "MA": "0/147",
+    "MG": "0/147",
+    "MS": "0/147",
+    "MT": "0/147",
+    "PA": "0/147",
+    "PB": "0/147",
+    "PE": "0/147",
+    "PI": "0/147",
+    "PR": "0/147",
+    "RJ": "0/147",
+    "RN": "0/147",
+    "RO": "0/147",
+    "RR": "0/147",
+    "RS": "0/147",
+    "SC": "0/147",
+    "SE": "0/147",
+    "SP": "0/147",
+    "TO": "0/147"
+  },
+  "rt": "selo vazio 0/21 — decisão é do profissional",
+  "cobranca": "off",
+  "dado_real": false,
+  "atualizacao": {
+    "mes_base": "2026-11",
+    "mes_corrente": "2026-12",
+    "mes_esperado_publicado": "2026-11",
+    "atraso_meses": 1,
+    "gatilhos": [],
+    "proximas_tentativas": [
+      {
+        "data": "2027-01-10",
+        "mes_referencia_alvo": "2026-12",
+        "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+      },
+      {
+        "data": "2027-01-13",
+        "mes_referencia_alvo": "2026-12",
+        "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+      },
+      {
+        "data": "2027-01-16",
+        "mes_referencia_alvo": "2026-12",
+        "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+      }
+    ],
+    "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado",
+    "cron": "não instalado — proposta dias 10/13/16, ativar só com aprovação do dono"
+  },
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

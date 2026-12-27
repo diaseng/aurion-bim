@@ -1,0 +1,9 @@
+# Aurion SINAPI — gatilho mensal PROPOSTO, NÃO instalado.
+# Ativar só com aprovação do dono (job novo). O comando não baixa
+# nada: processa ZIPs oficiais que o dono deixou na inbox e reporta
+# gatilhos. Download é do dono no navegador oficial (sem scraping,
+# sem contorno de robots).
+#
+# Ajustar caminhos/UFs das obras ativas antes de qualquer ativação.
+# 10 6 10,13,16 * *  cd /caminho/aurion && python3 aurion_sinapi_api.py inbox --dados ./dados-sinapi --ufs MG >> sinapi-mensal.log 2>&1
+# 15 6 10,13,16 * *  cd /caminho/aurion && python3 aurion_sinapi_api.py atualizacao --dados ./dados-sinapi >> sinapi-mensal.log 2>&1

@@ -1,0 +1,22 @@
+{
+  "staging": "local loopback 127.0.0.1:18177 (efêmero, encerrado ao fim)",
+  "healthz": [
+    200,
+    {
+      "status": "ok"
+    }
+  ],
+  "readyz": [
+    200,
+    {
+      "ready": true
+    }
+  ],
+  "api_info_cobranca": "off",
+  "interface_sha256": "843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d",
+  "interface_congelada_confere": true,
+  "traversal_status": 404,
+  "letscloud": "não tocada — deploy remoto exige acesso à instância e aprovação do passo; pacote segue pronto",
+  "asaas": "off",
+  "dado_real": false
+}

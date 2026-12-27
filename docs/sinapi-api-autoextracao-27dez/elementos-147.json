@@ -1,0 +1,1183 @@
+{
+ "fonte": "rodada73-27dez/biblioteca_r69.py todos_elementos()",
+ "extraido": "2026-12-27",
+ "total": 147,
+ "elementos": [
+  {
+   "id": "jup-ponto-luz-teto",
+   "nome": "Ponto de luz no teto",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-ponto-luz-parede",
+   "nome": "Ponto de luz na parede (arandela)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-luminaria-linear",
+   "nome": "Luminária linear",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-interruptor-simples",
+   "nome": "Interruptor simples",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-interruptor-paralelo",
+   "nome": "Interruptor paralelo (three-way)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-tomada-baixa",
+   "nome": "Tomada baixa",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-tomada-media",
+   "nome": "Tomada média",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-tomada-alta",
+   "nome": "Tomada alta / uso específico",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-tomada-piso",
+   "nome": "Tomada de piso",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-quadro-distribuicao",
+   "nome": "Quadro de distribuição (QD)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-quadro-geral",
+   "nome": "Quadro geral / medição",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-eletroduto-teto",
+   "nome": "Eletroduto no teto (trecho)",
+   "modulo": "jupiter",
+   "unidade": "m",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-eletroduto-piso",
+   "nome": "Eletroduto no piso (trecho)",
+   "modulo": "jupiter",
+   "unidade": "m",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-caixa-passagem",
+   "nome": "Caixa de passagem / octogonal",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-descida-spda",
+   "nome": "Descida SPDA (ausência: projeto = RT)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-aterramento",
+   "nome": "Aterramento / haste (ausência: RT)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-chuveiro",
+   "nome": "Ponto chuveiro elétrico",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-condutor-retorno",
+   "nome": "Condutores no trecho (fases/neutro/terra)",
+   "modulo": "jupiter",
+   "unidade": "m",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-reservatorio",
+   "nome": "Reservatório superior",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-registro",
+   "nome": "Registro de gaveta/esfera",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-torneira",
+   "nome": "Torneira / ponto de água",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-chuveiro",
+   "nome": "Chuveiro (ponto água fria)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-bacia",
+   "nome": "Bacia sanitária",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-lavatorio",
+   "nome": "Lavatório",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-pia-cozinha",
+   "nome": "Pia de cozinha",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-tanque",
+   "nome": "Tanque de lavar",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-ralo",
+   "nome": "Ralo sifonado",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-caixa-inspecao",
+   "nome": "Caixa de inspeção (esgoto)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-caixa-gordura",
+   "nome": "Caixa de gordura",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-tubo-agua-fria",
+   "nome": "Tubo água fria (trecho)",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-tubo-esgoto",
+   "nome": "Tubo esgoto (trecho, declividade)",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-tubo-pluvial",
+   "nome": "Tubo pluvial / descida",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-prumada",
+   "nome": "Prumada (coluna)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-hidrometro",
+   "nome": "Hidrômetro / entrada de água",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-aquecedor",
+   "nome": "Aquecedor / água quente (ausência parcial)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-ventilacao-esgoto",
+   "nome": "Coluna de ventilação",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-pilar",
+   "nome": "Pilar (seção em planta)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-viga",
+   "nome": "Viga (eixo em planta)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-laje",
+   "nome": "Laje (painel)",
+   "modulo": "vulcano",
+   "unidade": "m2",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-sapata-cena",
+   "nome": "Sapata — cena (tipo sem sondagem = ausência)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-barra-longitudinal",
+   "nome": "Barra longitudinal (seção)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-estribo",
+   "nome": "Estribo (seção conceitual)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-malha-laje",
+   "nome": "Malha da laje (duas direções)",
+   "modulo": "vulcano",
+   "unidade": "m2",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-eixo-malha",
+   "nome": "Eixo de malha estrutural",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-carga-distribuida",
+   "nome": "Carga distribuída (diagrama)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-apoio",
+   "nome": "Apoio / vínculo (diagrama)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-escada-estrutural",
+   "nome": "Escada estrutural (lance)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-muro-arrimo-cena",
+   "nome": "Muro de arrimo — cena (cálculo = RT)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-bomba-recalque",
+   "nome": "Bomba de recalque (cena)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-caixa-agua-inferior",
+   "nome": "Reservatório inferior / cisterna",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-fossa-filtro",
+   "nome": "Fossa séptica + filtro (cena, sem rede = RT)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-aquecedor-solar",
+   "nome": "Aquecedor solar / boiler (cena)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-valvula-retencao",
+   "nome": "Válvula de retenção",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-ponto-maquina-lavar",
+   "nome": "Ponto máquina de lavar (água+esgoto)",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-calha",
+   "nome": "Calha pluvial (trecho)",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "net-extravasor",
+   "nome": "Extravasor / ladrão do reservatório",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-disjuntor",
+   "nome": "Disjuntor do circuito",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-dr",
+   "nome": "Dispositivo DR (premissa declarada)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-dps",
+   "nome": "DPS (ausência: classe/risco = RT)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-poste-entrada",
+   "nome": "Padrão de entrada / poste (concessionária = RT)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-barramento-qd",
+   "nome": "Barramento do QD (fases/neutro/terra)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-inversor-fv",
+   "nome": "Inversor fotovoltaico (cena)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-campainha",
+   "nome": "Campainha / interfone (ponto)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "jup-ponto-rede",
+   "nome": "Ponto de rede / dados (cena)",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-bloco-fundacao",
+   "nome": "Bloco de fundação (cena, sondagem = ausência)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-estaca-cena",
+   "nome": "Estaca (cena, tipo sem sondagem = ausência)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-cinta-amarracao",
+   "nome": "Cinta de amarração (trecho)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-verga",
+   "nome": "Verga / contraverga (vão)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-pilar-metalico",
+   "nome": "Pilar metálico (seção cena)",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-trelica-cobertura",
+   "nome": "Treliça de cobertura (cena)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-telha-cobertura",
+   "nome": "Telhado / pano de cobertura",
+   "modulo": "vulcano",
+   "unidade": "m2",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "vul-junta-dilatacao",
+   "nome": "Junta de dilatação (linha)",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "arq-porta-giro-90",
+   "nome": "Porta de giro 0,90 m (proxy 3D)",
+   "modulo": "vesta",
+   "unidade": "un",
+   "disciplina": "arquitetura/3D",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "arq-janela-correr",
+   "nome": "Janela de correr (proxy 3D)",
+   "modulo": "vesta",
+   "unidade": "un",
+   "disciplina": "arquitetura/3D",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "arq-escada-lance",
+   "nome": "Escada lance reto (proxy 3D)",
+   "modulo": "vesta",
+   "unidade": "un",
+   "disciplina": "arquitetura/3D",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "arq-rampa",
+   "nome": "Rampa de acesso (cena)",
+   "modulo": "vesta",
+   "unidade": "m2",
+   "disciplina": "arquitetura/3D",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "arq-guarda-corpo",
+   "nome": "Guarda-corpo (trecho, proxy 3D)",
+   "modulo": "vesta",
+   "unidade": "m",
+   "disciplina": "arquitetura/3D",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "arq-bancada-cozinha",
+   "nome": "Bancada de cozinha (proxy 3D)",
+   "modulo": "vesta",
+   "unidade": "m",
+   "disciplina": "arquitetura/3D",
+   "origem": "símbolo ABNT (número) + proxy 3D leve"
+  },
+  {
+   "id": "fam64-961927d835",
+   "nome": "Parede vedação 14 cm (tipo)",
+   "modulo": "vesta",
+   "unidade": "m2",
+   "disciplina": "arquitetura/3D",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-362d5a36eb",
+   "nome": "Porta giro 0,90 m acessível",
+   "modulo": "vesta",
+   "unidade": "un",
+   "disciplina": "arquitetura/3D",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-a0c8e93ffa",
+   "nome": "Janela maxim-ar banheiro",
+   "modulo": "vesta",
+   "unidade": "un",
+   "disciplina": "arquitetura/3D",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-84bcbc55fe",
+   "nome": "Guarda-corpo escada",
+   "modulo": "vesta",
+   "unidade": "m",
+   "disciplina": "arquitetura/3D",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-3abdc11375",
+   "nome": "Pilar 20×40 tipo",
+   "modulo": "vulcano",
+   "unidade": "un",
+   "disciplina": "estrutural",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-a840ca1ba1",
+   "nome": "Viga 20×40 tipo",
+   "modulo": "vulcano",
+   "unidade": "m",
+   "disciplina": "estrutural",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-381b05b838",
+   "nome": "Laje maciça 12 cm tipo",
+   "modulo": "vulcano",
+   "unidade": "m2",
+   "disciplina": "estrutural",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-dd5b6e15e3",
+   "nome": "Barra φ16 (conceitual)",
+   "modulo": "vulcano",
+   "unidade": "kg",
+   "disciplina": "estrutural",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-b829bc082f",
+   "nome": "QD unidade 4 circuitos",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-a172b52ff1",
+   "nome": "Circuito iluminação",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-b5e9c156b0",
+   "nome": "Circuito tomadas",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-600fc303c2",
+   "nome": "Circuito chuveiro",
+   "modulo": "jupiter",
+   "unidade": "un",
+   "disciplina": "elétrica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-a856c78744",
+   "nome": "Reservatório 5.000 L conceitual",
+   "modulo": "netuno",
+   "unidade": "un",
+   "disciplina": "hidráulica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-1e9536d673",
+   "nome": "Ramal água fria",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-9c9c28f2a5",
+   "nome": "Prumada esgoto",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-4b159016db",
+   "nome": "Descida pluvial",
+   "modulo": "netuno",
+   "unidade": "m",
+   "disciplina": "hidráulica",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-b8befabb36",
+   "nome": "Extintor (posição cena)",
+   "modulo": "mep",
+   "unidade": "un",
+   "disciplina": "mep",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-aacc51f661",
+   "nome": "Sinalização saída (cena)",
+   "modulo": "mep",
+   "unidade": "un",
+   "disciplina": "mep",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-1a26e76dcf",
+   "nome": "Rota de fuga",
+   "modulo": "mep",
+   "unidade": "m",
+   "disciplina": "mep",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-7e61ffbdbc",
+   "nome": "Hidrante — ausência RT",
+   "modulo": "mep",
+   "unidade": "un",
+   "disciplina": "mep",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-1ab25f71d3",
+   "nome": "Árvore pequeno porte (copa proxy)",
+   "modulo": "flora",
+   "unidade": "un",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-045bb484ed",
+   "nome": "Arbusto maciço",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-a39785bc71",
+   "nome": "Forração",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-2168b5a373",
+   "nome": "Gramado",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-ae082e866f",
+   "nome": "Piso permeável",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-12e71427f1",
+   "nome": "Canteiro irrigado gotejamento",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-fab6bf0b9e",
+   "nome": "Deck madeira (hardscape)",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-008fc9d9e6",
+   "nome": "Pergolado (cena)",
+   "modulo": "flora",
+   "unidade": "m2",
+   "disciplina": "flora",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-b21c6f7598",
+   "nome": "Lago orgânico manta",
+   "modulo": "naiade",
+   "unidade": "m2",
+   "disciplina": "naiade",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-fc533a6c12",
+   "nome": "Piscina natural praia de areia",
+   "modulo": "naiade",
+   "unidade": "m2",
+   "disciplina": "naiade",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-b65f7ef5ef",
+   "nome": "Margem plantada filtrante",
+   "modulo": "naiade",
+   "unidade": "m2",
+   "disciplina": "naiade",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-b58f61cbd7",
+   "nome": "Deck borda lago",
+   "modulo": "naiade",
+   "unidade": "m2",
+   "disciplina": "naiade",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-1a060d30cb",
+   "nome": "Painel FV (cena, dimensionamento = RT)",
+   "modulo": "apolo",
+   "unidade": "un",
+   "disciplina": "apolo",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-d8254e7c2b",
+   "nome": "Área técnica cobertura",
+   "modulo": "apolo",
+   "unidade": "m2",
+   "disciplina": "apolo",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-72c680e00b",
+   "nome": "Lote 12×25 (polígono)",
+   "modulo": "topos",
+   "unidade": "un",
+   "disciplina": "topos",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-3f809ac1cf",
+   "nome": "Curva de nível (ausência levantamento)",
+   "modulo": "topos",
+   "unidade": "m",
+   "disciplina": "topos",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-451f7224f9",
+   "nome": "Quadra poliesportiva (cena)",
+   "modulo": "stadium",
+   "unidade": "m2",
+   "disciplina": "stadium",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-9a3fec3ffa",
+   "nome": "Alambrado (cena)",
+   "modulo": "stadium",
+   "unidade": "m",
+   "disciplina": "stadium",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-4424dc9b0b",
+   "nome": "Item de quantidade sem preço",
+   "modulo": "saturno",
+   "unidade": "un",
+   "disciplina": "saturno",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-990795a94a",
+   "nome": "Curva ABC — ausência SINAPI",
+   "modulo": "saturno",
+   "unidade": "un",
+   "disciplina": "saturno",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-8b7aee2e30",
+   "nome": "Proposta com premissa (aprovação humana)",
+   "modulo": "minerva",
+   "unidade": "un",
+   "disciplina": "minerva",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-9764437358",
+   "nome": "Elemento federado GUID",
+   "modulo": "mercurio",
+   "unidade": "un",
+   "disciplina": "mercurio",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-983e54c014",
+   "nome": "Nota de compatibilização (cena)",
+   "modulo": "mercurio",
+   "unidade": "un",
+   "disciplina": "mercurio",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-72c3d47f43",
+   "nome": "Rascunho de mensagem (nunca envia)",
+   "modulo": "hermes",
+   "unidade": "un",
+   "disciplina": "hermes",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-4d7aaea0c9",
+   "nome": "Unidade habitacional tipo",
+   "modulo": "lares",
+   "unidade": "un",
+   "disciplina": "lares",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-bb2fa285aa",
+   "nome": "Muro fechamento lote",
+   "modulo": "muros",
+   "unidade": "m",
+   "disciplina": "muros",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-40be991b52",
+   "nome": "Portão pedestre",
+   "modulo": "muros",
+   "unidade": "un",
+   "disciplina": "muros",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-da29e69a01",
+   "nome": "Citação de norma por número",
+   "modulo": "normas",
+   "unidade": "un",
+   "disciplina": "normas",
+   "origem": "família R64"
+  },
+  {
+   "id": "fam64-96ceb8d7c6",
+   "nome": "Ausência declarada registrada",
+   "modulo": "normas",
+   "unidade": "un",
+   "disciplina": "normas",
+   "origem": "família R64"
+  },
+  {
+   "id": "veg-arvore-pequena",
+   "nome": "Árvore pequeno porte (copa esférica)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-arvore-media",
+   "nome": "Árvore médio porte (copa elipsoide)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-palmeira",
+   "nome": "Palmeira (tronco + leque proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-arbusto",
+   "nome": "Arbusto maciço (esfera achatada)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-forracao",
+   "nome": "Forração / gramado (plano)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-canteiro",
+   "nome": "Canteiro irrigado (caixa baixa)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-pergolado",
+   "nome": "Pergolado (pilares + vigotas proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "veg-deck",
+   "nome": "Deck de madeira (plano ripado proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-sofa-3lug",
+   "nome": "Sofá 3 lugares (caixas proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-poltrona",
+   "nome": "Poltrona (caixas proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-mesa-jantar-6",
+   "nome": "Mesa de jantar 6 lugares + cadeiras proxy",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-cama-casal",
+   "nome": "Cama casal (caixa + cabeceira proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-guarda-roupa",
+   "nome": "Guarda-roupa (caixa proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-bancada-cozinha",
+   "nome": "Bancada de cozinha (caixa proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-geladeira",
+   "nome": "Geladeira (caixa proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-fogao",
+   "nome": "Fogão 4 bocas (caixa proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-mesa-estudo",
+   "nome": "Mesa de estudo + cadeira proxy",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-tv-painel",
+   "nome": "Painel TV (plano proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-vaso-planta",
+   "nome": "Vaso com planta interna (cilindro+esfera)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  },
+  {
+   "id": "mov-banco-jardim",
+   "nome": "Banco de jardim (caixas proxy)",
+   "modulo": "catalogo",
+   "unidade": null,
+   "disciplina": "3D/proxy",
+   "origem": "proxy R68"
+  }
+ ]
+}

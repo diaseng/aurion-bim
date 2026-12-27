@@ -1,0 +1,48 @@
+{
+  "linhas": [],
+  "ausencias_sem_preco": [
+    {
+      "elemento_id": "arq-porta-giro-90",
+      "motivo": "sem de-para confirmado vigente (fila RT) — ausência declarada"
+    },
+    {
+      "elemento_id": "fam64-961927d835",
+      "motivo": "sem de-para confirmado vigente (fila RT) — ausência declarada"
+    },
+    {
+      "elemento_id": "net-tubo-agua-fria",
+      "motivo": "sem de-para confirmado vigente (fila RT) — ausência declarada"
+    }
+  ],
+  "subtotal_precificado": "0.00",
+  "bdi": {
+    "bdi_pct": "23.93",
+    "componentes": {
+      "AC": "0.04",
+      "DF": "0.01",
+      "R": "0.01",
+      "SG": "0.005",
+      "L": "0.07",
+      "T": "0.08"
+    },
+    "formula": "((1+AC+SG+R)(1+DF)(1+L))/(1-T)-1",
+    "avisos": [],
+    "declaracao": "componentes declarados pelo profissional; software não escolhe BDI"
+  },
+  "total_com_bdi": "0.00",
+  "cobertura_itens": "0/3 itens precificados",
+  "fonte": "SINAPI — CAIXA/IBGE (relatório mensal oficial) · MG · 2026-11 · não desonerado · sha256 a0cc876c6a20…",
+  "modo_base": "oficial",
+  "uso": "demonstracao",
+  "aviso": "total só dos itens com de-para confirmado vigente e preço na base fornecida; ausência nunca entra como zero; orçamento parcial não é preço da obra",
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado",
+  "ausencias_do_modelo": [],
+  "avisos_quantidade": [
+    {
+      "elemento_id": "net-tubo-agua-fria",
+      "conversao": "1250 cm = 12.50 m"
+    }
+  ],
+  "regime_declarado": "sem_desoneracao",
+  "uf_obra": "MG"
+}
