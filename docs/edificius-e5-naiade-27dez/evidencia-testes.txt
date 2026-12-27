@@ -1,0 +1,18 @@
+test_area (test_aurion_naiade_e5.T.test_area) ... ok
+test_contorno_curto (test_aurion_naiade_e5.T.test_contorno_curto) ... ok
+test_osm (test_aurion_naiade_e5.T.test_osm) ... ok
+test_osm_praia (test_aurion_naiade_e5.T.test_osm_praia) ... ok
+test_osm_sem_licenca (test_aurion_naiade_e5.T.test_osm_sem_licenca) ... ok
+test_praia (test_aurion_naiade_e5.T.test_praia) ... ok
+test_praia_sem_premissa (test_aurion_naiade_e5.T.test_praia_sem_premissa) ... ok
+test_prof_negativa (test_aurion_naiade_e5.T.test_prof_negativa) ... ok
+test_prova (test_aurion_naiade_e5.T.test_prova) ... ok
+test_recirculacao (test_aurion_naiade_e5.T.test_recirculacao) ... ok
+test_recirculacao_sem_premissa (test_aurion_naiade_e5.T.test_recirculacao_sem_premissa) ... ok
+test_sem_amostra (test_aurion_naiade_e5.T.test_sem_amostra) ... ok
+test_volume_constante (test_aurion_naiade_e5.T.test_volume_constante) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.007s
+
+OK

@@ -1,0 +1,35 @@
+{
+ "ensaio_declarado": true,
+ "batimetria": {
+  "area_m2": 72.5,
+  "perimetro_m": 33.245,
+  "volume_m3": 63.6432,
+  "prof_max_m": 1.7942,
+  "celulas": 1154,
+  "passo_m": 0.25
+ },
+ "praia": {
+  "area_praia_m2": 18.0,
+  "inclinacao": 0.3,
+  "inclinacao_pct": 30.0,
+  "areia_m3": 2.7,
+  "contencao_m": 6.0,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  }
+ },
+ "recirculacao": {
+  "vazao_bomba_m3h": 10.6072,
+  "vazao_bomba_l_s": 2.9464,
+  "cascata_l_s": 1.5,
+  "filtro_min_m3h": 10.6072,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  }
+ },
+ "rt": "vazio",
+ "prefeitura": "NAO APROVADO",
+ "hash": "6e61204256bf0802"
+}
