@@ -1,0 +1,14 @@
+test_csv (test_aurion_sema.TestSema.test_csv) ... ok
+test_encaixe_peca_inexistente (test_aurion_sema.TestSema.test_encaixe_peca_inexistente) ... ok
+test_encaixe_profundo_recusa_sem_clamp (test_aurion_sema.TestSema.test_encaixe_profundo_recusa_sem_clamp) ... ok
+test_guid_deterministico_e_rt_vazio (test_aurion_sema.TestSema.test_guid_deterministico_e_rt_vazio) ... ok
+test_lista_corte_agrupa (test_aurion_sema.TestSema.test_lista_corte_agrupa) ... ok
+test_operacoes_por_encaixe (test_aurion_sema.TestSema.test_operacoes_por_encaixe) ... ok
+test_peca_invalida_recusa (test_aurion_sema.TestSema.test_peca_invalida_recusa) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_sema.TestSema.test_premissa_sem_fonte_recusa) ... ok
+test_totais_reconciliam (test_aurion_sema.TestSema.test_totais_reconciliam) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

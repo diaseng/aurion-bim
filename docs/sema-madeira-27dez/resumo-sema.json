@@ -1,0 +1,675 @@
+{
+ "pecas": [
+  {
+   "id": "PIL1",
+   "tipo": "pilar",
+   "secao": "0.150x0.150",
+   "comprimento_m": 3.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.0675,
+   "massa_kg": 40.5,
+   "encaixes": [
+    "E1",
+    "E12"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "espiga",
+     "encaixe": "E1",
+     "com": "VIG1"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E1",
+     "com": "VIG1"
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E12",
+     "com": "DIA1"
+    }
+   ],
+   "guid": "7db5ac2769626b46c6cb18"
+  },
+  {
+   "id": "PIL2",
+   "tipo": "pilar",
+   "secao": "0.150x0.150",
+   "comprimento_m": 3.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.0675,
+   "massa_kg": 40.5,
+   "encaixes": [
+    "E2",
+    "E13"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "espiga",
+     "encaixe": "E2",
+     "com": "VIG1"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E2",
+     "com": "VIG1"
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E13",
+     "com": "DIA2"
+    }
+   ],
+   "guid": "24203cae8a92d58baba50d"
+  },
+  {
+   "id": "PIL3",
+   "tipo": "pilar",
+   "secao": "0.150x0.150",
+   "comprimento_m": 3.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.0675,
+   "massa_kg": 40.5,
+   "encaixes": [
+    "E3",
+    "E14"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "espiga",
+     "encaixe": "E3",
+     "com": "VIG2"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E3",
+     "com": "VIG2"
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E14",
+     "com": "DIA3"
+    }
+   ],
+   "guid": "bf1925e766ed1b1265fe3e"
+  },
+  {
+   "id": "PIL4",
+   "tipo": "pilar",
+   "secao": "0.150x0.150",
+   "comprimento_m": 3.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.0675,
+   "massa_kg": 40.5,
+   "encaixes": [
+    "E4",
+    "E15"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "espiga",
+     "encaixe": "E4",
+     "com": "VIG2"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E4",
+     "com": "VIG2"
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E15",
+     "com": "DIA4"
+    }
+   ],
+   "guid": "35735850567d2175295cfd"
+  },
+  {
+   "id": "VIG1",
+   "tipo": "viga",
+   "secao": "0.150x0.250",
+   "comprimento_m": 6.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.225,
+   "massa_kg": 135.0,
+   "encaixes": [
+    "E1",
+    "E2",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "furo_retangular",
+     "encaixe": "E1",
+     "com": "PIL1"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E1",
+     "com": "PIL1"
+    },
+    {
+     "operacao": "furo_retangular",
+     "encaixe": "E2",
+     "com": "PIL2"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E2",
+     "com": "PIL2"
+    }
+   ],
+   "guid": "a24a62720b5c0800f91f8e"
+  },
+  {
+   "id": "VIG2",
+   "tipo": "viga",
+   "secao": "0.150x0.250",
+   "comprimento_m": 6.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.225,
+   "massa_kg": 135.0,
+   "encaixes": [
+    "E3",
+    "E4"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "furo_retangular",
+     "encaixe": "E3",
+     "com": "PIL3"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E3",
+     "com": "PIL3"
+    },
+    {
+     "operacao": "furo_retangular",
+     "encaixe": "E4",
+     "com": "PIL4"
+    },
+    {
+     "operacao": "furo_cavilha",
+     "encaixe": "E4",
+     "com": "PIL4"
+    }
+   ],
+   "guid": "d3c2a6d1c232bacb57f25a"
+  },
+  {
+   "id": "TER1",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E5"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E5",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "d8a1343c5b5de2a4642658"
+  },
+  {
+   "id": "TER2",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E6"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E6",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "20b925e8bf9c31d6892d88"
+  },
+  {
+   "id": "TER3",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E7"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E7",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "fdb4636d6af5a5444dd366"
+  },
+  {
+   "id": "TER4",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E8"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E8",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "1f6e8c94483cd2be899ddd"
+  },
+  {
+   "id": "TER5",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E9"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E9",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "31aa37c53cc4b125dbfa14"
+  },
+  {
+   "id": "TER6",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E10"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E10",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "886876a190a2e6f03dc45b"
+  },
+  {
+   "id": "TER7",
+   "tipo": "terca",
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_corte_graus": 90,
+   "volume_m3": 0.048,
+   "massa_kg": 28.8,
+   "encaixes": [
+    "E11"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_reto",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E11",
+     "com": "VIG1"
+    }
+   ],
+   "guid": "c7d57bc1defea376dfbdf9"
+  },
+  {
+   "id": "DIA1",
+   "tipo": "diagonal",
+   "secao": "0.080x0.120",
+   "comprimento_m": 1.4142,
+   "angulo_corte_graus": 45,
+   "volume_m3": 0.013576,
+   "massa_kg": 8.1458,
+   "encaixes": [
+    "E12"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_angulado",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E12",
+     "com": "PIL1"
+    }
+   ],
+   "guid": "767b31eed6d536b6afece1"
+  },
+  {
+   "id": "DIA2",
+   "tipo": "diagonal",
+   "secao": "0.080x0.120",
+   "comprimento_m": 1.4142,
+   "angulo_corte_graus": 45,
+   "volume_m3": 0.013576,
+   "massa_kg": 8.1458,
+   "encaixes": [
+    "E13"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_angulado",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E13",
+     "com": "PIL2"
+    }
+   ],
+   "guid": "7beed1deb95eecd5242b6e"
+  },
+  {
+   "id": "DIA3",
+   "tipo": "diagonal",
+   "secao": "0.080x0.120",
+   "comprimento_m": 1.4142,
+   "angulo_corte_graus": 45,
+   "volume_m3": 0.013576,
+   "massa_kg": 8.1458,
+   "encaixes": [
+    "E14"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_angulado",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E14",
+     "com": "PIL3"
+    }
+   ],
+   "guid": "8a7f910bdbea314d9c15ef"
+  },
+  {
+   "id": "DIA4",
+   "tipo": "diagonal",
+   "secao": "0.080x0.120",
+   "comprimento_m": 1.4142,
+   "angulo_corte_graus": 45,
+   "volume_m3": 0.013576,
+   "massa_kg": 8.1458,
+   "encaixes": [
+    "E15"
+   ],
+   "operacoes": [
+    {
+     "operacao": "corte_angulado",
+     "extremidades": 2
+    },
+    {
+     "operacao": "entalhe",
+     "encaixe": "E15",
+     "com": "PIL4"
+    }
+   ],
+   "guid": "cbc67ef11531b933c3cdc7"
+  }
+ ],
+ "encaixes": [
+  {
+   "id": "E1",
+   "tipo": "espiga_furo",
+   "peca_a": "PIL1",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.06,
+   "guid": "b535a1a6a4fb50db1f735a"
+  },
+  {
+   "id": "E2",
+   "tipo": "espiga_furo",
+   "peca_a": "PIL2",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.06,
+   "guid": "09a4637d87724d0b9c5dca"
+  },
+  {
+   "id": "E3",
+   "tipo": "espiga_furo",
+   "peca_a": "PIL3",
+   "peca_b": "VIG2",
+   "profundidade_m": 0.06,
+   "guid": "e65ea156413340b9a35d6d"
+  },
+  {
+   "id": "E4",
+   "tipo": "espiga_furo",
+   "peca_a": "PIL4",
+   "peca_b": "VIG2",
+   "profundidade_m": 0.06,
+   "guid": "fddfd532e1ef3bc6a6b6b1"
+  },
+  {
+   "id": "E5",
+   "tipo": "entalhe",
+   "peca_a": "TER1",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "0841ae1dadda230ae922d4"
+  },
+  {
+   "id": "E6",
+   "tipo": "entalhe",
+   "peca_a": "TER2",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "b7cc737a93d32cfe79d343"
+  },
+  {
+   "id": "E7",
+   "tipo": "entalhe",
+   "peca_a": "TER3",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "7dafcb095b114cbef160ed"
+  },
+  {
+   "id": "E8",
+   "tipo": "entalhe",
+   "peca_a": "TER4",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "60b37c5a8109489ce9ce93"
+  },
+  {
+   "id": "E9",
+   "tipo": "entalhe",
+   "peca_a": "TER5",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "664a7989ffa248be66fa45"
+  },
+  {
+   "id": "E10",
+   "tipo": "entalhe",
+   "peca_a": "TER6",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "c3d9bf00279f6a68fb10f4"
+  },
+  {
+   "id": "E11",
+   "tipo": "entalhe",
+   "peca_a": "TER7",
+   "peca_b": "VIG1",
+   "profundidade_m": 0.03,
+   "guid": "024b74f53a362df8e8aeaa"
+  },
+  {
+   "id": "E12",
+   "tipo": "meia_madeira",
+   "peca_a": "DIA1",
+   "peca_b": "PIL1",
+   "profundidade_m": 0.04,
+   "guid": "bc40b71fe51a0481bc1036"
+  },
+  {
+   "id": "E13",
+   "tipo": "meia_madeira",
+   "peca_a": "DIA2",
+   "peca_b": "PIL2",
+   "profundidade_m": 0.04,
+   "guid": "5c8caac97aa1b8db1d58c8"
+  },
+  {
+   "id": "E14",
+   "tipo": "meia_madeira",
+   "peca_a": "DIA3",
+   "peca_b": "PIL3",
+   "profundidade_m": 0.04,
+   "guid": "a801b9872250b0a448c565"
+  },
+  {
+   "id": "E15",
+   "tipo": "meia_madeira",
+   "peca_a": "DIA4",
+   "peca_b": "PIL4",
+   "profundidade_m": 0.04,
+   "guid": "fa0168d9310ec8aef62844"
+  }
+ ],
+ "lista_corte": [
+  {
+   "secao": "0.080x0.120",
+   "comprimento_m": 1.4142,
+   "angulo_graus": 45,
+   "qtd": 4,
+   "comprimento_total_m": 5.6568
+  },
+  {
+   "secao": "0.080x0.150",
+   "comprimento_m": 4.0,
+   "angulo_graus": 90,
+   "qtd": 7,
+   "comprimento_total_m": 28.0
+  },
+  {
+   "secao": "0.150x0.150",
+   "comprimento_m": 3.0,
+   "angulo_graus": 90,
+   "qtd": 4,
+   "comprimento_total_m": 12.0
+  },
+  {
+   "secao": "0.150x0.250",
+   "comprimento_m": 6.0,
+   "angulo_graus": 90,
+   "qtd": 2,
+   "comprimento_total_m": 12.0
+  }
+ ],
+ "operacoes_resumo": {
+  "corte_angulado": 4,
+  "corte_reto": 13,
+  "entalhe": 15,
+  "espiga": 4,
+  "furo_cavilha": 8,
+  "furo_retangular": 4
+ },
+ "totais": {
+  "pecas": 17,
+  "encaixes": 15,
+  "comprimento_total_m": 57.6568,
+  "volume_m3": 1.110305,
+  "volume_com_perda_m3": 1.221336,
+  "massa_kg": 666.1832,
+  "especie_declarada": "ensaio declarado",
+  "densidade_kg_m3": 600,
+  "perda_corte_fracao": 0.1
+ },
+ "normas_citadas": [
+  "NBR 7190:2022",
+  "NBR 16936:2023",
+  "SiNAT 005"
+ ],
+ "veredito": "premissa declarada, RT confirma",
+ "rt": null,
+ "prefeitura": "NÃO APROVADO",
+ "preco": "fora do módulo — SINAPI por estado no Saturno"
+}
