@@ -1,0 +1,177 @@
+{
+ "ensaio_declarado": true,
+ "importacao": {
+  "quarentena": [
+   {
+    "linha": 7,
+    "motivo": "PONTO_DUPLICADO"
+   },
+   {
+    "linha": 8,
+    "motivo": "NUMERO_INVALIDO"
+   }
+  ],
+  "fonte": "levantamento ensaio declarado kitnets 12x25",
+  "data": "2026-12-27",
+  "unidade": "m",
+  "n_pontos": 5,
+  "cota_min_m": 100.0,
+  "cota_max_m": 102.36,
+  "desnivel_m": 2.36,
+  "hash": "370e9d6e7b26d466fb047d9c5c2aac354dbbfa0596253414bccdaa8f3da4d7d6"
+ },
+ "curvas_nivel": {
+  "equidistancia_m": 0.5,
+  "cotas": [
+   {
+    "cota_m": 100.0,
+    "segmentos": 0,
+    "comprimento_m": 0
+   },
+   {
+    "cota_m": 100.5,
+    "segmentos": 24,
+    "comprimento_m": 8.8393
+   },
+   {
+    "cota_m": 101.0,
+    "segmentos": 31,
+    "comprimento_m": 12.6159
+   },
+   {
+    "cota_m": 101.5,
+    "segmentos": 28,
+    "comprimento_m": 12.3586
+   },
+   {
+    "cota_m": 102.0,
+    "segmentos": 20,
+    "comprimento_m": 7.4611
+   }
+  ],
+  "total_segmentos": 103
+ },
+ "crescimento_20anos": {
+  "especie": "especie-a-ensaio",
+  "serie": [
+   {
+    "ano": 0,
+    "altura_m": 0.8,
+    "copa_m": 0.0
+   },
+   {
+    "ano": 1,
+    "altura_m": 1.9502,
+    "copa_m": 0.8848
+   },
+   {
+    "ano": 5,
+    "altura_m": 4.5102,
+    "copa_m": 2.854
+   },
+   {
+    "ano": 10,
+    "altura_m": 5.5732,
+    "copa_m": 3.6717
+   },
+   {
+    "ano": 20,
+    "altura_m": 5.965,
+    "copa_m": 3.973
+   }
+  ],
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  },
+  "natureza": "projecao_premissa_declarada_nao_promessa"
+ },
+ "sombra_copa_ano5": {
+  "ano": 5,
+  "area_copa_total_m2": 268.6873,
+  "detalhe": [
+   {
+    "especie": "especie-a-ensaio",
+    "quantidade": 21,
+    "copa_m": 2.854,
+    "area_copa_m2": 134.3436
+   },
+   {
+    "especie": "especie-b-ensaio",
+    "quantidade": 13,
+    "copa_m": 2.854,
+    "area_copa_m2": 83.1651
+   },
+   {
+    "especie": "especie-c-ensaio",
+    "quantidade": 8,
+    "copa_m": 2.854,
+    "area_copa_m2": 51.1785
+   }
+  ],
+  "limite": "soma_sem_uniao_sobreposicao_nao_descontada"
+ },
+ "legenda": {
+  "legenda": [
+   {
+    "chave": "P01",
+    "especie": "especie-a-ensaio",
+    "nome_botanico": "ausencia_declarada",
+    "quantidade": 21,
+    "recipiente": "saco 5L ensaio"
+   },
+   {
+    "chave": "P02",
+    "especie": "especie-b-ensaio",
+    "nome_botanico": "ausencia_declarada",
+    "quantidade": 13,
+    "recipiente": "ausencia_declarada"
+   },
+   {
+    "chave": "P03",
+    "especie": "especie-c-ensaio",
+    "nome_botanico": "ausencia_declarada",
+    "quantidade": 8,
+    "recipiente": "ausencia_declarada"
+   }
+  ],
+  "quarentena": [],
+  "total_plantas": 42,
+  "hash": "a03096c24b66154f7230b5a2f723413cd80b25a2250ed0dcf14fcdcc80f9a98c"
+ },
+ "lista_materiais": {
+  "linhas": [
+   {
+    "item": "muda especie-a",
+    "unidade": "un",
+    "quantidade": 21.0
+   },
+   {
+    "item": "muda especie-b",
+    "unidade": "un",
+    "quantidade": 13.0
+   },
+   {
+    "item": "muda especie-c",
+    "unidade": "un",
+    "quantidade": 8.0
+   },
+   {
+    "item": "mulch",
+    "unidade": "m3",
+    "quantidade": 1.005
+   },
+   {
+    "item": "solo canteiro",
+    "unidade": "m3",
+    "quantidade": 6.03
+   }
+  ],
+  "n_linhas": 5,
+  "hash": "8601ba14ad233f08d17efa308304b044b996402921587cf5159c9640421c8e98",
+  "preco": "fora_do_modulo_sinapi_por_estado_saturno"
+ },
+ "rt": "vazio",
+ "prefeitura": "NAO APROVADO",
+ "sinapi": "por estado no Saturno"
+}

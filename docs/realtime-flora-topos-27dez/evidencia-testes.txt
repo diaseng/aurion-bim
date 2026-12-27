@@ -1,0 +1,11 @@
+OK test_contorno_entrada_fechado
+OK test_crescimento_sem_premissa_recusa
+OK test_crescimento_serie
+OK test_curvas_nivel
+OK test_importacao_colunas_ausentes
+OK test_importacao_ok_quarentena
+OK test_importacao_sem_fonte_recusa
+OK test_legenda_quarentena_sem_fonte
+OK test_lista_materiais_reconcilia
+OK test_sombra_copa
+10/10 testes OK
