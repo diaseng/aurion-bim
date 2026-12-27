@@ -1,0 +1,123 @@
+{
+ "massa": {
+  "nome": "bloco_conceito",
+  "area_m2": 80.0,
+  "altura_m": 3.0,
+  "volume_m3": 240.0,
+  "area_lateral_m2": 108.0,
+  "sentido": "sobe",
+  "tris_proxy": 8,
+  "tris_render": 960,
+  "conceito": true,
+  "executivo": false
+ },
+ "escavacao": {
+  "nome": "lago_conceito",
+  "area_m2": 24.0,
+  "altura_m": -1.5,
+  "volume_m3": 36.0,
+  "area_lateral_m2": 30.0,
+  "sentido": "escava",
+  "tris_proxy": 8,
+  "tris_render": 960,
+  "conceito": true,
+  "executivo": false
+ },
+ "cenas": [
+  {
+   "nome": "frente",
+   "camera": [
+    20,
+    -15,
+    6
+   ],
+   "alvo": [
+    5,
+    4,
+    1.5
+   ],
+   "distancia_m": 24.622,
+   "estilo": "grafite_aco_ambar",
+   "norte_referencia": "declarar_no_projeto"
+  },
+  {
+   "nome": "aerea",
+   "camera": [
+    5,
+    4,
+    40
+   ],
+   "alvo": [
+    5,
+    4,
+    0
+   ],
+   "distancia_m": 40.0,
+   "estilo": "sombra_suave",
+   "norte_referencia": "declarar_no_projeto"
+  }
+ ],
+ "componente": {
+  "nome": "arvore_propria",
+  "instancias": 12,
+  "draw_calls": 1,
+  "fonte": "biblioteca_aurion",
+  "data": "2026-12-27",
+  "licenca": "propria"
+ },
+ "antes_depois": {
+  "linhas": {
+   "deck_m2": {
+    "antes": 0,
+    "depois": 24,
+    "delta": 24
+   },
+   "gramado_m2": {
+    "antes": 180,
+    "depois": 96,
+    "delta": -84
+   },
+   "lago_m2": {
+    "antes": 0,
+    "depois": 72.5,
+    "delta": 72.5
+   }
+  },
+  "promessa_valorizacao": false,
+  "rotulo": "conceito_visual_ensaio_declarado"
+ },
+ "pacote": {
+  "itens": 2,
+  "finalidade": "apresentacao_early_adopter",
+  "hash": "b45824cfb537d64a5d518ea726e1456725533f1db4d5259cdc609e7457660a16",
+  "enviado": false,
+  "publicado": false
+ },
+ "planta": {
+  "comodos": [
+   {
+    "nome": "sala",
+    "area_m2": 20
+   },
+   {
+    "nome": "cozinha",
+    "area_m2": 10.5
+   },
+   {
+    "nome": "quarto",
+    "area_m2": 10.5
+   }
+  ],
+  "area_total_m2": 41.0,
+  "conceito": true,
+  "executivo": false
+ },
+ "link": {
+  "id_local": "b8c2d127aba0406e",
+  "publicado": false,
+  "requer_consentimento_para_compartilhar": true
+ },
+ "rt": "vazio",
+ "prefeitura": "NAO_APROVADO",
+ "hash": "2c00178c8f044a24361bc0f6d102f178c92f3515f78e1076630d917b184a082e"
+}

@@ -1,0 +1,18 @@
+test_altura_zero_recusa (test_aurion_conceito_venda_web.T.test_altura_zero_recusa) ... ok
+test_antes_depois_sem_promessa (test_aurion_conceito_venda_web.T.test_antes_depois_sem_promessa) ... ok
+test_cena (test_aurion_conceito_venda_web.T.test_cena) ... ok
+test_componente_exige_fonte (test_aurion_conceito_venda_web.T.test_componente_exige_fonte) ... ok
+test_componente_instancing (test_aurion_conceito_venda_web.T.test_componente_instancing) ... ok
+test_escava (test_aurion_conceito_venda_web.T.test_escava) ... ok
+test_estilo_recusa (test_aurion_conceito_venda_web.T.test_estilo_recusa) ... ok
+test_hash_deterministico (test_aurion_conceito_venda_web.T.test_hash_deterministico) ... ok
+test_link_local_nao_publica (test_aurion_conceito_venda_web.T.test_link_local_nao_publica) ... ok
+test_pacote_exige_consentimento (test_aurion_conceito_venda_web.T.test_pacote_exige_consentimento) ... ok
+test_pacote_sem_preco (test_aurion_conceito_venda_web.T.test_pacote_sem_preco) ... ok
+test_planta_areas (test_aurion_conceito_venda_web.T.test_planta_areas) ... ok
+test_push_pull_volume (test_aurion_conceito_venda_web.T.test_push_pull_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
