@@ -1,0 +1,14 @@
+# Fila Edificius E1–E10 (inspiração, eng. reversa limpa)
+Após AltoQi/OA BIM. Sem copiar ACCA tela/texto/dataset/biblioteca.
+| # | Item | Módulo Aurion | Estado |
+|---|---|---|---|
+| E1 | Terreno/movimentação | Topos | executado 27/12 |
+| E2 | Paisagismo/jardim | Flora | próximo |
+| E3 | Esporte/exteriores | Stadium | fila |
+| E4 | Estradas/vias/rampas | Topos/vias | fila |
+| E5 | Espelho d'água | Naiade | fila |
+| E6 | Áreas externas/hardscape | Flora/Topos | fila |
+| E7 | Irrigação externa | Flora/Netuno | fila |
+| E8 | Orçamento terraplenagem SINAPI por estado | Saturno | fila |
+| E9 | Documentação terreno/pranchas | Documentação | fila |
+| E10 | Biblioteca objetos externos própria | Famílias | fila |

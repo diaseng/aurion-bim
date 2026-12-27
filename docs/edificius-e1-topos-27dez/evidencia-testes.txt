@@ -1,0 +1,13 @@
+test_10_solto_maior OK
+test_11_leis OK
+test_12_prova OK
+test_1_grade OK
+test_2_sem_fonte OK
+test_3_curvas OK
+test_4_curva_invalida OK
+test_5_mov_reconcilia OK
+test_6_sem_premissa OK
+test_7_empolamento OK
+test_8_fora_terreno OK
+test_9_arrimo OK
+12/12 testes OK

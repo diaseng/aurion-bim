@@ -1,0 +1,98 @@
+{
+ "pontos": 24,
+ "desnivel_m": 2.36,
+ "curvas": {
+  "intervalo_m": 0.5,
+  "niveis": [
+   100.0,
+   100.5,
+   101.0,
+   101.5,
+   102.0
+  ],
+  "por_nivel": {
+   "100.0": {
+    "segmentos": 0,
+    "comprimento_m": 0.0
+   },
+   "100.5": {
+    "segmentos": 28,
+    "comprimento_m": 14.079
+   },
+   "101.0": {
+    "segmentos": 28,
+    "comprimento_m": 13.061
+   },
+   "101.5": {
+    "segmentos": 28,
+    "comprimento_m": 13.367
+   },
+   "102.0": {
+    "segmentos": 23,
+    "comprimento_m": 10.695
+   }
+  },
+  "segmentos_total": 107
+ },
+ "movimentacao": {
+  "plataformas": [
+   {
+    "plataforma": "platô_edificio",
+    "cota": 101.0,
+    "celulas": 255,
+    "area_m2": 120,
+    "corte_m3": 32.6539,
+    "aterro_m3": 8.7477,
+    "saldo_m3": 23.9062,
+    "corte_solto_m3": 40.8174,
+    "aterro_compactado_m3": 9.7196,
+    "altura_max_m": 0.8366,
+    "largura_talude_m": 1.255,
+    "arrimo_necessario": false,
+    "arrimo": "talude_premissa_declarada"
+   },
+   {
+    "plataforma": "platô_estacionamento",
+    "cota": 102.0,
+    "celulas": 68,
+    "area_m2": 32,
+    "corte_m3": 0.307,
+    "aterro_m3": 5.389,
+    "saldo_m3": -5.082,
+    "corte_solto_m3": 0.3837,
+    "aterro_compactado_m3": 5.9877,
+    "altura_max_m": 0.3549,
+    "largura_talude_m": 0.532,
+    "arrimo_necessario": false,
+    "arrimo": "talude_premissa_declarada"
+   }
+  ],
+  "corte_total_m3": 32.9609,
+  "aterro_total_m3": 14.1367,
+  "saldo_total_m3": 18.8242,
+  "reconciliado": true,
+  "premissas": {
+   "empolamento": 1.25,
+   "compactacao": 0.9,
+   "talude_max_hv": 1.5,
+   "arrimo_acima_m": 1.5,
+   "fonte": "premissa_ensaio_declarada_nao_normativa",
+   "data": "2026-12-27"
+  },
+  "rt": "",
+  "prefeitura": "NÃO APROVADO"
+ },
+ "leis_municipais": {
+  "altura_maxima_m": {
+   "valor": 9.0,
+   "limite": 12,
+   "citacao": "lei_ensaio_art_x",
+   "veredito": "ATENDE"
+  },
+  "permeavel_min_pct": {
+   "valor": 20,
+   "veredito": "AUSENCIA_DECLARADA_SEM_VEREDITO"
+  }
+ },
+ "hash": "6d57bc92a75d44ed3286d42800b44c965555d498a0f6c30b7a72076800183eca"
+}
