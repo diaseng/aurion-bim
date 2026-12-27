@@ -1,0 +1,1082 @@
+{
+  "AC": {
+    "nome": "Acre",
+    "regiao": "Norte",
+    "localidade_coleta": "RIO BRANCO",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1261",
+        "mensalista": "0.6903"
+      },
+      "com_desoneracao": {
+        "horista": "0.9688",
+        "mensalista": "0.5653"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3958,
+        "com_preco_com_desoneracao": 3958,
+        "sem_preco_sem_desoneracao": 1080,
+        "sem_preco_com_desoneracao": 1080
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 3296,
+      "com_desoneracao": 3296
+    },
+    "quarentena_total": 0
+  },
+  "AL": {
+    "nome": "Alagoas",
+    "regiao": "Nordeste",
+    "localidade_coleta": "MACEIO",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1612",
+        "mensalista": "0.7125"
+      },
+      "com_desoneracao": {
+        "horista": "1.0013",
+        "mensalista": "0.5859"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3257,
+        "com_preco_com_desoneracao": 3257,
+        "sem_preco_sem_desoneracao": 1781,
+        "sem_preco_com_desoneracao": 1781
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4945,
+      "com_desoneracao": 4946
+    },
+    "quarentena_total": 0
+  },
+  "AM": {
+    "nome": "Amazonas",
+    "regiao": "Norte",
+    "localidade_coleta": "MANAUS",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1416",
+        "mensalista": "0.708"
+      },
+      "com_desoneracao": {
+        "horista": "0.9835",
+        "mensalista": "0.582"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8551,
+        "com_preco_com_desoneracao": 8551,
+        "sem_preco_sem_desoneracao": 2206,
+        "sem_preco_com_desoneracao": 2206
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3008,
+        "com_preco_com_desoneracao": 3008,
+        "sem_preco_sem_desoneracao": 2030,
+        "sem_preco_com_desoneracao": 2030
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 5180,
+      "com_desoneracao": 5180
+    },
+    "quarentena_total": 0
+  },
+  "AP": {
+    "nome": "Amapá",
+    "regiao": "Norte",
+    "localidade_coleta": "MACAPA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1518",
+        "mensalista": "0.7006"
+      },
+      "com_desoneracao": {
+        "horista": "0.9923",
+        "mensalista": "0.5746"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8549,
+        "com_preco_com_desoneracao": 8549,
+        "sem_preco_sem_desoneracao": 2208,
+        "sem_preco_com_desoneracao": 2208
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3216,
+        "com_preco_com_desoneracao": 3216,
+        "sem_preco_sem_desoneracao": 1822,
+        "sem_preco_com_desoneracao": 1822
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4670,
+      "com_desoneracao": 4670
+    },
+    "quarentena_total": 0
+  },
+  "BA": {
+    "nome": "Bahia",
+    "regiao": "Nordeste",
+    "localidade_coleta": "SALVADOR",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1773",
+        "mensalista": "0.7285"
+      },
+      "com_desoneracao": {
+        "horista": "1.017",
+        "mensalista": "0.6012999999999999"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4716,
+        "com_preco_com_desoneracao": 4716,
+        "sem_preco_sem_desoneracao": 322,
+        "sem_preco_com_desoneracao": 322
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 1276,
+      "com_desoneracao": 1276
+    },
+    "quarentena_total": 0
+  },
+  "CE": {
+    "nome": "Ceará",
+    "regiao": "Nordeste",
+    "localidade_coleta": "FORTALEZA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1561",
+        "mensalista": "0.7246"
+      },
+      "com_desoneracao": {
+        "horista": "0.9971",
+        "mensalista": "0.5974"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8551,
+        "com_preco_com_desoneracao": 8551,
+        "sem_preco_sem_desoneracao": 2206,
+        "sem_preco_com_desoneracao": 2206
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3334,
+        "com_preco_com_desoneracao": 3334,
+        "sem_preco_sem_desoneracao": 1704,
+        "sem_preco_com_desoneracao": 1704
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4657,
+      "com_desoneracao": 4657
+    },
+    "quarentena_total": 0
+  },
+  "DF": {
+    "nome": "Distrito Federal",
+    "regiao": "Centro-Oeste",
+    "localidade_coleta": "BRASILIA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1008",
+        "mensalista": "0.6994"
+      },
+      "com_desoneracao": {
+        "horista": "0.9463",
+        "mensalista": "0.5745"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3478,
+        "com_preco_com_desoneracao": 3478,
+        "sem_preco_sem_desoneracao": 1560,
+        "sem_preco_com_desoneracao": 1560
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4401,
+      "com_desoneracao": 4402
+    },
+    "quarentena_total": 0
+  },
+  "ES": {
+    "nome": "Espírito Santo",
+    "regiao": "Sudeste",
+    "localidade_coleta": "VITORIA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.183",
+        "mensalista": "0.7385"
+      },
+      "com_desoneracao": {
+        "horista": "1.0222",
+        "mensalista": "0.6106"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8549,
+        "com_preco_com_desoneracao": 8549,
+        "sem_preco_sem_desoneracao": 2208,
+        "sem_preco_com_desoneracao": 2208
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4391,
+        "com_preco_com_desoneracao": 4391,
+        "sem_preco_sem_desoneracao": 647,
+        "sem_preco_com_desoneracao": 647
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 2526,
+      "com_desoneracao": 2531
+    },
+    "quarentena_total": 0
+  },
+  "GO": {
+    "nome": "Goiás",
+    "regiao": "Centro-Oeste",
+    "localidade_coleta": "GOIANIA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.0772",
+        "mensalista": "0.6928"
+      },
+      "com_desoneracao": {
+        "horista": "0.9322",
+        "mensalista": "0.5747"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8549,
+        "com_preco_com_desoneracao": 8549,
+        "sem_preco_sem_desoneracao": 2208,
+        "sem_preco_com_desoneracao": 2208
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3765,
+        "com_preco_com_desoneracao": 3765,
+        "sem_preco_sem_desoneracao": 1273,
+        "sem_preco_com_desoneracao": 1273
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 3655,
+      "com_desoneracao": 3655
+    },
+    "quarentena_total": 0
+  },
+  "MA": {
+    "nome": "Maranhão",
+    "regiao": "Nordeste",
+    "localidade_coleta": "SAO LUIS",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1411",
+        "mensalista": "0.713"
+      },
+      "com_desoneracao": {
+        "horista": "0.9831",
+        "mensalista": "0.5866"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8551,
+        "com_preco_com_desoneracao": 8551,
+        "sem_preco_sem_desoneracao": 2206,
+        "sem_preco_com_desoneracao": 2206
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3127,
+        "com_preco_com_desoneracao": 3127,
+        "sem_preco_sem_desoneracao": 1911,
+        "sem_preco_com_desoneracao": 1911
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4834,
+      "com_desoneracao": 4834
+    },
+    "quarentena_total": 0
+  },
+  "MG": {
+    "nome": "Minas Gerais",
+    "regiao": "Sudeste",
+    "localidade_coleta": "BELO HORIZONTE",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1623",
+        "mensalista": "0.7383"
+      },
+      "com_desoneracao": {
+        "horista": "1.0033",
+        "mensalista": "0.6106"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8549,
+        "com_preco_com_desoneracao": 8549,
+        "sem_preco_sem_desoneracao": 2208,
+        "sem_preco_com_desoneracao": 2208
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4532,
+        "com_preco_com_desoneracao": 4532,
+        "sem_preco_sem_desoneracao": 506,
+        "sem_preco_com_desoneracao": 506
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 2077,
+      "com_desoneracao": 2079
+    },
+    "quarentena_total": 0
+  },
+  "MS": {
+    "nome": "Mato Grosso do Sul",
+    "regiao": "Centro-Oeste",
+    "localidade_coleta": "CAMPO GRANDE",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1571",
+        "mensalista": "0.7157"
+      },
+      "com_desoneracao": {
+        "horista": "0.9956",
+        "mensalista": "0.5874"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8551,
+        "com_preco_com_desoneracao": 8551,
+        "sem_preco_sem_desoneracao": 2206,
+        "sem_preco_com_desoneracao": 2206
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3780,
+        "com_preco_com_desoneracao": 3780,
+        "sem_preco_sem_desoneracao": 1258,
+        "sem_preco_com_desoneracao": 1258
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 3616,
+      "com_desoneracao": 3616
+    },
+    "quarentena_total": 0
+  },
+  "MT": {
+    "nome": "Mato Grosso",
+    "regiao": "Centro-Oeste",
+    "localidade_coleta": "CUIABA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.0533",
+        "mensalista": "0.6783"
+      },
+      "com_desoneracao": {
+        "horista": "0.9089",
+        "mensalista": "0.5603"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3566,
+        "com_preco_com_desoneracao": 3566,
+        "sem_preco_sem_desoneracao": 1472,
+        "sem_preco_com_desoneracao": 1472
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4068,
+      "com_desoneracao": 4068
+    },
+    "quarentena_total": 0
+  },
+  "PA": {
+    "nome": "Pará",
+    "regiao": "Norte",
+    "localidade_coleta": "BELEM",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1942",
+        "mensalista": "0.727"
+      },
+      "com_desoneracao": {
+        "horista": "1.0326",
+        "mensalista": "0.5998"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4124,
+        "com_preco_com_desoneracao": 4124,
+        "sem_preco_sem_desoneracao": 914,
+        "sem_preco_com_desoneracao": 914
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 3386,
+      "com_desoneracao": 3386
+    },
+    "quarentena_total": 0
+  },
+  "PB": {
+    "nome": "Paraíba",
+    "regiao": "Nordeste",
+    "localidade_coleta": "JOAO PESSOA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1819",
+        "mensalista": "0.7266"
+      },
+      "com_desoneracao": {
+        "horista": "1.0206",
+        "mensalista": "0.5991"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8551,
+        "com_preco_com_desoneracao": 8551,
+        "sem_preco_sem_desoneracao": 2206,
+        "sem_preco_com_desoneracao": 2206
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 2874,
+        "com_preco_com_desoneracao": 2874,
+        "sem_preco_sem_desoneracao": 2164,
+        "sem_preco_com_desoneracao": 2164
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 5298,
+      "com_desoneracao": 5298
+    },
+    "quarentena_total": 0
+  },
+  "PE": {
+    "nome": "Pernambuco",
+    "regiao": "Nordeste",
+    "localidade_coleta": "RECIFE",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1463",
+        "mensalista": "0.7067"
+      },
+      "com_desoneracao": {
+        "horista": "0.9883",
+        "mensalista": "0.581"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3421,
+        "com_preco_com_desoneracao": 3421,
+        "sem_preco_sem_desoneracao": 1617,
+        "sem_preco_com_desoneracao": 1617
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4241,
+      "com_desoneracao": 4242
+    },
+    "quarentena_total": 0
+  },
+  "PI": {
+    "nome": "Piauí",
+    "regiao": "Nordeste",
+    "localidade_coleta": "TERESINA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1378",
+        "mensalista": "0.7159"
+      },
+      "com_desoneracao": {
+        "horista": "0.9796",
+        "mensalista": "0.5891"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3685,
+        "com_preco_com_desoneracao": 3685,
+        "sem_preco_sem_desoneracao": 1353,
+        "sem_preco_com_desoneracao": 1353
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4363,
+      "com_desoneracao": 4363
+    },
+    "quarentena_total": 0
+  },
+  "PR": {
+    "nome": "Paraná",
+    "regiao": "Sul",
+    "localidade_coleta": "CURITIBA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1628",
+        "mensalista": "0.7242"
+      },
+      "com_desoneracao": {
+        "horista": "1.0025",
+        "mensalista": "0.5965"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3471,
+        "com_preco_com_desoneracao": 3471,
+        "sem_preco_sem_desoneracao": 1567,
+        "sem_preco_com_desoneracao": 1567
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 3448,
+      "com_desoneracao": 3448
+    },
+    "quarentena_total": 0
+  },
+  "RJ": {
+    "nome": "Rio de Janeiro",
+    "regiao": "Sudeste",
+    "localidade_coleta": "RIO DE JANEIRO",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1249",
+        "mensalista": "0.6966"
+      },
+      "com_desoneracao": {
+        "horista": "0.9688",
+        "mensalista": "0.572"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3532,
+        "com_preco_com_desoneracao": 3532,
+        "sem_preco_sem_desoneracao": 1506,
+        "sem_preco_com_desoneracao": 1506
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4103,
+      "com_desoneracao": 4103
+    },
+    "quarentena_total": 0
+  },
+  "RN": {
+    "nome": "Rio Grande do Norte",
+    "regiao": "Nordeste",
+    "localidade_coleta": "NATAL",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1683",
+        "mensalista": "0.7229"
+      },
+      "com_desoneracao": {
+        "horista": "1.0077",
+        "mensalista": "0.5955"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3725,
+        "com_preco_com_desoneracao": 3725,
+        "sem_preco_sem_desoneracao": 1313,
+        "sem_preco_com_desoneracao": 1313
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4086,
+      "com_desoneracao": 4090
+    },
+    "quarentena_total": 0
+  },
+  "RO": {
+    "nome": "Rondônia",
+    "regiao": "Norte",
+    "localidade_coleta": "PORTO VELHO",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1571",
+        "mensalista": "0.7065"
+      },
+      "com_desoneracao": {
+        "horista": "0.9961",
+        "mensalista": "0.5792"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4195,
+        "com_preco_com_desoneracao": 4195,
+        "sem_preco_sem_desoneracao": 843,
+        "sem_preco_com_desoneracao": 843
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 3146,
+      "com_desoneracao": 3146
+    },
+    "quarentena_total": 0
+  },
+  "RR": {
+    "nome": "Roraima",
+    "regiao": "Norte",
+    "localidade_coleta": "BOA VISTA",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1479",
+        "mensalista": "0.7035"
+      },
+      "com_desoneracao": {
+        "horista": "0.9885",
+        "mensalista": "0.5772"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 2884,
+        "com_preco_com_desoneracao": 2884,
+        "sem_preco_sem_desoneracao": 2154,
+        "sem_preco_com_desoneracao": 2154
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4793,
+      "com_desoneracao": 4793
+    },
+    "quarentena_total": 0
+  },
+  "RS": {
+    "nome": "Rio Grande do Sul",
+    "regiao": "Sul",
+    "localidade_coleta": "PORTO ALEGRE",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1195",
+        "mensalista": "0.6929"
+      },
+      "com_desoneracao": {
+        "horista": "0.9612000000000001",
+        "mensalista": "0.5667"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4458,
+        "com_preco_com_desoneracao": 4458,
+        "sem_preco_sem_desoneracao": 580,
+        "sem_preco_com_desoneracao": 580
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 1678,
+      "com_desoneracao": 1678
+    },
+    "quarentena_total": 0
+  },
+  "SC": {
+    "nome": "Santa Catarina",
+    "regiao": "Sul",
+    "localidade_coleta": "FLORIANOPOLIS",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1447",
+        "mensalista": "0.7103"
+      },
+      "com_desoneracao": {
+        "horista": "0.9838",
+        "mensalista": "0.5822000000000001"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8549,
+        "com_preco_com_desoneracao": 8549,
+        "sem_preco_sem_desoneracao": 2208,
+        "sem_preco_com_desoneracao": 2208
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 4242,
+        "com_preco_com_desoneracao": 4242,
+        "sem_preco_sem_desoneracao": 796,
+        "sem_preco_com_desoneracao": 796
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 2154,
+      "com_desoneracao": 2159
+    },
+    "quarentena_total": 0
+  },
+  "SE": {
+    "nome": "Sergipe",
+    "regiao": "Nordeste",
+    "localidade_coleta": "ARACAJU",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1151",
+        "mensalista": "0.6972"
+      },
+      "com_desoneracao": {
+        "horista": "0.9588",
+        "mensalista": "0.5718"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3094,
+        "com_preco_com_desoneracao": 3094,
+        "sem_preco_sem_desoneracao": 1944,
+        "sem_preco_com_desoneracao": 1944
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 5375,
+      "com_desoneracao": 5378
+    },
+    "quarentena_total": 0
+  },
+  "SP": {
+    "nome": "São Paulo",
+    "regiao": "Sudeste",
+    "localidade_coleta": "SAO PAULO",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1501",
+        "mensalista": "0.7118"
+      },
+      "com_desoneracao": {
+        "horista": "0.9909",
+        "mensalista": "0.5851"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8550,
+        "com_preco_com_desoneracao": 8550,
+        "sem_preco_sem_desoneracao": 2207,
+        "sem_preco_com_desoneracao": 2207
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 5038,
+        "com_preco_com_desoneracao": 5038,
+        "sem_preco_sem_desoneracao": 0,
+        "sem_preco_com_desoneracao": 0
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 0,
+      "com_desoneracao": 0
+    },
+    "quarentena_total": 0
+  },
+  "TO": {
+    "nome": "Tocantins",
+    "regiao": "Norte",
+    "localidade_coleta": "PALMAS",
+    "encargos_sociais": {
+      "sem_desoneracao": {
+        "horista": "1.1523",
+        "mensalista": "0.7198"
+      },
+      "com_desoneracao": {
+        "horista": "0.9923",
+        "mensalista": "0.592"
+      }
+    },
+    "contagens": {
+      "composicao": {
+        "registros": 10757,
+        "com_preco_sem_desoneracao": 8551,
+        "com_preco_com_desoneracao": 8551,
+        "sem_preco_sem_desoneracao": 2206,
+        "sem_preco_com_desoneracao": 2206
+      },
+      "insumo": {
+        "registros": 5038,
+        "com_preco_sem_desoneracao": 3470,
+        "com_preco_com_desoneracao": 3470,
+        "sem_preco_sem_desoneracao": 1568,
+        "sem_preco_com_desoneracao": 1568
+      }
+    },
+    "origem_preco_insumos": {
+      "CR": 4741,
+      "C": 297
+    },
+    "composicoes_pct_as_positivo": {
+      "sem_desoneracao": 4401,
+      "com_desoneracao": 4401
+    },
+    "quarentena_total": 0
+  }
+}

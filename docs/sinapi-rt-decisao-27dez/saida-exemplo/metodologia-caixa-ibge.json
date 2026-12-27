@@ -1,0 +1,27 @@
+{
+  "sistema": "SINAPI — Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil",
+  "parceria": {
+    "caixa": "define e mantém os aspectos de engenharia: insumos, composições de serviços, aferição de coeficientes (sufixo AF_MM/AAAA na descrição), cadernos técnicos e publicação dos relatórios mensais",
+    "ibge": "coleta, apuração e cálculo: pesquisa mensal de preços de materiais/equipamentos e salários de mão de obra nas 27 UFs; preço publicado é mediano",
+    "grau": "oficial (página CAIXA + metadados IBGE, lidos em 25/12/2026; PESQUISA-SINAPI.md)"
+  },
+  "base_legal": "Decreto 7.983/2013 — referência de custos em obras com recursos da União (alteração de 2026 localizada no Planalto; conferir texto vigente antes de citar em parecer)",
+  "periodicidade": "mensal; relatórios 2025+ em ZIP XLSX com todas as UFs + ZIP PDF; até 2024, por UF",
+  "por_uf": {
+    "localidade": "preço/custo da UF refere-se à localidade de coleta declarada na planilha (capital); obra em outra cidade da UF usa a referência da UF com essa ressalva registrada",
+    "preco_em_branco": "sem coleta na UF naquele mês — ausência oficial, nunca preencher com outra UF",
+    "encargos_sociais": "horista e mensalista por UF e regime, declarados no topo de cada aba",
+    "regimes": "sem desoneração (INSS patronal na folha) × com desoneração; misturar regimes é erro de orçamento; regime da obra é decisão do profissional"
+  },
+  "origem_preco_insumo": {
+    "C": "coletado — preço pesquisado diretamente pelo IBGE na UF",
+    "CR": "coeficiente de representatividade — derivado do insumo representante da família homogênea (coleta extensiva periódica gera os coeficientes)",
+    "leitura": "a coleta direta concentra-se nos representativos; CR não é preço inventado, é imputação metodológica declarada — o RT vê a origem antes de confirmar"
+  },
+  "pct_as_composicao": "%AS = porcentagem Atribuído São Paulo: parcela do custo da composição obtida com preços de insumos de SP por falta de coleta na UF. %AS alto = custo menos local; sinalizar ao RT, nunca esconder",
+  "composicao": "custo unitário = Σ coeficiente aferido × preço do insumo na UF/regime; coeficiente muda por aferição (AF_), preço muda todo mês",
+  "bdi": "fora do SINAPI — declarado pelo profissional no orçamento",
+  "api_oficial": "não localizada na página oficial (25/12/2026): a oferta é ZIP mensal + consulta web. A API do Aurion é local, sobre o arquivo oficial ingerido, sem sugerir endosso da CAIXA",
+  "redistribuicao": "licença de redistribuição da base não localizada — não presumir direito de embutir/revender a tabela; uso como referência com atribuição CAIXA/IBGE, mês, UF e regime",
+  "janela_publicacao": "relato secundário de publicação entre os dias 9–13 do mês seguinte ao de referência; não é compromisso oficial — gatilhos usam tentativas espaçadas e idempotentes"
+}

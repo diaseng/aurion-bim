@@ -1,0 +1,25 @@
+{
+  "mes_base": "2026-11",
+  "mes_corrente": "2026-12",
+  "mes_esperado_publicado": "2026-11",
+  "atraso_meses": 1,
+  "gatilhos": [],
+  "proximas_tentativas": [
+    {
+      "data": "2027-01-10",
+      "mes_referencia_alvo": "2026-12",
+      "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+    },
+    {
+      "data": "2027-01-13",
+      "mes_referencia_alvo": "2026-12",
+      "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+    },
+    {
+      "data": "2027-01-16",
+      "mes_referencia_alvo": "2026-12",
+      "ato": "dono baixa ZIP oficial no navegador → conferir layout → ingerir UFs da obra → revalidar fila RT"
+    }
+  ],
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

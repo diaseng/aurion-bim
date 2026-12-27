@@ -1,0 +1,27 @@
+{
+  "rotulo": "DEMONSTRAÇÃO em fixture sintética — não é decisão de RT, preço não é SINAPI, cobertura real segue 0/147",
+  "importacao": {
+    "aplicadas": 1,
+    "erros": [],
+    "cobertura_depois": {
+      "confirmados_vigentes": 1,
+      "cobertura": "1/147",
+      "cobertura_sobre_mapeaveis": "1/111",
+      "mapeaveis": 111,
+      "total": 147,
+      "estados_fila": {
+        "confirmado_vigente": 1,
+        "nao_precificavel": 36,
+        "sem_candidato": 110
+      },
+      "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+    },
+    "auditoria_integra": true
+  },
+  "orcamento_demo": {
+    "cobertura_itens": "1/1 itens precificados",
+    "subtotal_precificado": "500.00",
+    "total_com_bdi": "619.65",
+    "fonte": "TESTE/FIXTURE · MG · 2026-11 · não desonerado · sha256 000000000000…"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "principio": "CAIXA não publica API oficial; a API é do Aurion, local/privada, sobre o ZIP oficial ingerido. Autoextração = pipeline determinístico idempotente, nunca scraping da consulta web nem contorno de robots/anti-bot",
+  "pipeline": [
+    "1. gatilho mensal (estado_atualizacao) ou upload do dono",
+    "2. entrada: ZIP oficial baixado pelo dono no navegador (página CAIXA → Relatórios mensais) ou, só se o dono aprovar e conferir a URL, download direto https caixa.gov.br com robots respeitado, 1 requisição, UA identificável",
+    "3. conferir: hash SHA-256 + fingerprint de layout vs baseline; divergiu = parar (exit 2), relatório de refação, sem ingerir",
+    "4. ingerir: ingerir_zip_ufs nas UFs das obras ativas (cache versionado por mes+sha; retificação vira versão nova ao lado)",
+    "5. vincular: IndiceBase avalia as 147 fichas por UF; fila RT sincroniza sem sobrescrever confirmado vigente",
+    "6. revalidar: de-para cujo código sumiu/sem preço suspende e bloqueia preço; %AS/origem sinalizados",
+    "7. publicar internamente: manifesto + cobertura por UF + progresso da fila; preço só via orçamento confirmado"
+  ],
+  "endpoints_locais": [
+    {
+      "metodo": "GET",
+      "rota": "/v1/sinapi/status",
+      "descricao": "mês/UFs ingeridas, hash, fingerprint, gatilhos"
+    },
+    {
+      "metodo": "GET",
+      "rota": "/v1/sinapi/ufs",
+      "descricao": "27 UFs: localidade, encargos, cobertura com/sem preço, origem C/CR, %AS (sem preço)"
+    },
+    {
+      "metodo": "GET",
+      "rota": "/v1/sinapi/metodologia",
+      "descricao": "METODOLOGIA CAIXA/IBGE com grau de fonte"
+    },
+    {
+      "metodo": "POST",
+      "rota": "/v1/sinapi/ingestoes",
+      "descricao": "upload do ZIP oficial pelo dono (auth, teto, hash, idempotente por mes+sha+ufs)"
+    },
+    {
+      "metodo": "GET",
+      "rota": "/v1/sinapi/fila-rt?uf=MG",
+      "descricao": "fila v2 importável da UF (sem preço)"
+    },
+    {
+      "metodo": "POST",
+      "rota": "/v1/sinapi/decisoes?uf=MG",
+      "descricao": "importar decisões RT: dry-run padrão, aplicar atômico e auditado"
+    },
+    {
+      "metodo": "POST",
+      "rota": "/v1/sinapi/orcamentos",
+      "descricao": "modelo do projeto + UF/regime declarados → orçamento Decimal+BDI+ABC, ausências nomeadas"
+    },
+    {
+      "metodo": "GET",
+      "rota": "/v1/sinapi/atualizacao",
+      "descricao": "gatilhos mensais + próximas tentativas"
+    }
+  ],
+  "contratos": {
+    "auth": "mesma conta/workspace do backend; ingestão e decisão só owner/editor; viewer lê status/cobertura",
+    "idempotencia": "mes+sha256+ufs: reingerir o mesmo arquivo é no-op auditado; decisão repetida é ja_aplicada",
+    "fail_closed": "layout mudou, mês futuro, UF divergente, fonte não-CAIXA, preço zerado: recusa nomeada, nada parcial gravado",
+    "sem_redistribuicao": "respostas levam manifesto/contagens/candidatos sem preço; tabela de preços não sai pela API",
+    "observabilidade": "log por etapa com hash/mês/UF/contagens, sem preço nem dado de cliente; alerta ao dono só em gatilho (layout/defasagem)",
+    "agendamento": "cron dias 10/13/16 proposto, NÃO instalado; ativar exige aprovação do dono (job novo)",
+    "custo": "R$ 0 de licença; CPU local; sem serviço de terceiros"
+  },
+  "aceite": [
+    "ingerir ZIP real nas 27 UFs em uma passagem com contagens conferidas contra a ingestão MG anterior",
+    "reingerir mesmo ZIP = no-op; retificação = versão nova",
+    "layout mutado em fixture = recusa antes de gravar",
+    "fila/decisão/orçamento por UF com gate de UF da obra",
+    "nenhuma resposta da API contém tabela de preços"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "cobertura": {
+    "confirmados_vigentes": 0,
+    "cobertura": "0/147",
+    "cobertura_sobre_mapeaveis": "0/111",
+    "mapeaveis": 111,
+    "total": 147,
+    "estados_fila": {
+      "ambiguo": 77,
+      "nao_precificavel": 36,
+      "pendente": 26,
+      "sem_candidato": 8
+    },
+    "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+  },
+  "por_prioridade": {
+    "1": {
+      "mapeaveis": 33,
+      "ambiguo": 26,
+      "pendente": 6,
+      "sem_candidato": 1
+    },
+    "2": {
+      "mapeaveis": 37,
+      "sem_candidato": 4,
+      "pendente": 8,
+      "ambiguo": 25
+    },
+    "3": {
+      "mapeaveis": 20,
+      "pendente": 5,
+      "ambiguo": 14,
+      "sem_candidato": 1
+    },
+    "4": {
+      "mapeaveis": 21,
+      "ambiguo": 12,
+      "pendente": 7,
+      "sem_candidato": 2
+    }
+  },
+  "por_categoria": {
+    "composicao_direta": {
+      "mapeaveis": 40,
+      "ambiguo": 30,
+      "pendente": 9,
+      "sem_candidato": 1
+    },
+    "condicional_rt": {
+      "mapeaveis": 21,
+      "ambiguo": 12,
+      "pendente": 7,
+      "sem_candidato": 2
+    },
+    "insumo": {
+      "mapeaveis": 20,
+      "pendente": 2,
+      "ambiguo": 17,
+      "sem_candidato": 1
+    },
+    "receita_a_montar": {
+      "mapeaveis": 30,
+      "sem_candidato": 4,
+      "ambiguo": 18,
+      "pendente": 8
+    }
+  },
+  "leitura": "trabalhar P1->P4; cobertura só sobe com decisão confirmar importada e vigente",
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

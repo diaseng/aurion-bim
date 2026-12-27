@@ -1,0 +1,11 @@
+== testes novos (decisao RT + UF/metodologia/gatilhos) ==
+Ran 25 tests in 43.954s — OK
+(17 decisao/modelo/especificacao + 8 multi-UF/gatilhos; inclui
+integracao ZIP oficial real: fila v2 111 linhas, importacao em
+branco mantem 0/147, 27 UFs uma passagem, MG 15.795 registros
+confere ingestao anterior, SP %AS=0)
+== regressao sinapi-elementos-27dez == Ran 15 tests — OK
+== regressao sprint100-27dez == Ran 22 tests — OK
+== regressao sprint100b-27dez == Ran 20 tests — OK
+== screenshot == erros/rede/overflow = 0 (1440x900, conferida)
+== staging local == healthz/readyz 200, hash UI confere, traversal 404

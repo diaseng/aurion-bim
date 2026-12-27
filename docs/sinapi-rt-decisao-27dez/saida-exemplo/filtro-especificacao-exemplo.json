@@ -1,0 +1,186 @@
+{
+  "elemento_id": "net-tubo-agua-fria",
+  "tokens": [
+    "25mm"
+  ],
+  "total_candidatos": 691,
+  "apos_especificacao": 7,
+  "candidatos": [
+    {
+      "chave": "composicao:89356",
+      "codigo": "89356",
+      "tipo": "composicao",
+      "descricao": "TUBO, PVC, SOLDÁVEL, DE 25MM, INSTALADO EM RAMAL OU SUB-RAMAL DE ÁGUA - FORNECIMENTO E INSTALAÇÃO. AF_09/2026",
+      "unidade": "m",
+      "confianca": "alta",
+      "escore": 0.925,
+      "apoio_presente": [
+        "pvc",
+        "soldavel",
+        "agua"
+      ],
+      "apoio_ausente": [
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": true,
+        "com_desoneracao": true
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    },
+    {
+      "chave": "composicao:89402",
+      "codigo": "89402",
+      "tipo": "composicao",
+      "descricao": "TUBO, PVC, SOLDÁVEL, DE 25MM, INSTALADO EM RAMAL DE DISTRIBUIÇÃO DE ÁGUA - FORNECIMENTO E INSTALAÇÃO. AF_09/2026",
+      "unidade": "m",
+      "confianca": "alta",
+      "escore": 0.925,
+      "apoio_presente": [
+        "pvc",
+        "soldavel",
+        "agua"
+      ],
+      "apoio_ausente": [
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": true,
+        "com_desoneracao": true
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    },
+    {
+      "chave": "composicao:89446",
+      "codigo": "89446",
+      "tipo": "composicao",
+      "descricao": "TUBO, PVC, SOLDÁVEL, DE 25MM, INSTALADO EM PRUMADA DE ÁGUA - FORNECIMENTO E INSTALAÇÃO. AF_09/2026",
+      "unidade": "m",
+      "confianca": "alta",
+      "escore": 0.925,
+      "apoio_presente": [
+        "pvc",
+        "soldavel",
+        "agua"
+      ],
+      "apoio_ausente": [
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": true,
+        "com_desoneracao": true
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    },
+    {
+      "chave": "composicao:94648",
+      "codigo": "94648",
+      "tipo": "composicao",
+      "descricao": "TUBO, PVC, SOLDÁVEL, DE 25MM, INSTALADO EM RESERVAÇÃO PREDIAL DE ÁGUA - FORNECIMENTO E INSTALAÇÃO. AF_04/2024",
+      "unidade": "m",
+      "confianca": "alta",
+      "escore": 0.925,
+      "apoio_presente": [
+        "pvc",
+        "soldavel",
+        "agua"
+      ],
+      "apoio_ausente": [
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": true,
+        "com_desoneracao": true
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    },
+    {
+      "chave": "composicao:89865",
+      "codigo": "89865",
+      "tipo": "composicao",
+      "descricao": "TUBO, PVC, SOLDÁVEL, DE 25MM, INSTALADO EM DRENO DE AR-CONDICIONADO - FORNECIMENTO E INSTALAÇÃO. AF_08/2022",
+      "unidade": "m",
+      "confianca": "alta",
+      "escore": 0.85,
+      "apoio_presente": [
+        "pvc",
+        "soldavel"
+      ],
+      "apoio_ausente": [
+        "agua",
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": true,
+        "com_desoneracao": true
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    },
+    {
+      "chave": "composicao:99843",
+      "codigo": "99843",
+      "tipo": "composicao",
+      "descricao": "GUARDA-CORPO DE AÇO GALVANIZADO DE 1,10M, MONTANTES TUBULARES DE 30X30 MM ESPAÇADOS 1,20M, TRAVESSA SUPERIOR DE 1.1/2\", GRADIL DE TUBOS HORIZONTAIS DE 25X25MM E VERTICAIS DE 20X20MM, FIXADO COM ADESIVO ESTRUTURAL EPOXI. AF_10/2025",
+      "unidade": "m",
+      "confianca": "media",
+      "escore": 0.7,
+      "apoio_presente": [],
+      "apoio_ausente": [
+        "pvc",
+        "soldavel",
+        "agua",
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": false,
+        "com_desoneracao": false
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    },
+    {
+      "chave": "composicao:99852",
+      "codigo": "99852",
+      "tipo": "composicao",
+      "descricao": "GUARDA-CORPO DE AÇO GALVANIZADO DE 1,10M, DUPLO CORRIMÃO, MONTANTES TUBULARES DE 30X30 MM ESPAÇADOS DE 1,20M, TRAVESSA SUPERIOR DE 1.1/2\", GRADIL EM TUBOS HORIZONTAIS DE 25X25MM E VERTICAIS DE 20X20MM, FIXADO COM ADESIVO ESTRUTURAL EPOXI. AF_10/2025",
+      "unidade": "m",
+      "confianca": "media",
+      "escore": 0.7,
+      "apoio_presente": [],
+      "apoio_ausente": [
+        "pvc",
+        "soldavel",
+        "agua",
+        "fria"
+      ],
+      "tipo_compativel": true,
+      "unidade_exata": true,
+      "teto_categoria_aplicado": false,
+      "tem_preco_mg": {
+        "sem_desoneracao": false,
+        "com_desoneracao": false
+      },
+      "status": "sugestão — exige confirmação do profissional/RT; não precifica"
+    }
+  ],
+  "veredito": "ainda_ambiguo",
+  "aviso": "filtro por especificação não confirma vínculo nem usa preço; confirmação é decisão registrada do RT",
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}
