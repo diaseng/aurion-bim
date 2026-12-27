@@ -1,0 +1,18 @@
+{
+ "instancias": 141,
+ "familias": 15,
+ "viewport": {
+  "draw_calls_instancing": 15,
+  "tris_proxy": 10928
+ },
+ "render": {
+  "tris_detalhado": 1709600
+ },
+ "reducao_viewport_pct": 99.36,
+ "rt": "",
+ "prefeitura": "NAO_APROVADO",
+ "preco": "fora da biblioteca; SINAPI por estado no orcamento",
+ "hash": "613bbcec171753c71e032fdf6bb5e49d09458601517c61b8405de041dc7af4dd",
+ "ensaio_declarado": true,
+ "potencia_iluminacao_w": 600
+}

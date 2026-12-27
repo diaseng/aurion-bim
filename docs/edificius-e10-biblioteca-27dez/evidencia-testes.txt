@@ -1,0 +1,13 @@
+OK test_catalogo_completo
+OK test_cena_instancing
+OK test_cena_vazia
+OK test_fora_da_faixa_sem_clamp
+OK test_guid_duplicado
+OK test_hash_deterministico
+OK test_instancia_padrao
+OK test_parametro_desconhecido
+OK test_prova_reconcilia
+OK test_proxy_pesado_recusa
+OK test_proxy_sempre_mais_leve
+OK test_sem_licenca_recusa
+12/12 testes OK

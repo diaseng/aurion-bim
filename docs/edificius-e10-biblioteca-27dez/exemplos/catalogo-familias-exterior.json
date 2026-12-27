@@ -1,0 +1,414 @@
+[
+ {
+  "codigo": "EXT-ARV-01",
+  "nome": "Arvore copa esferica",
+  "modulo": "Flora",
+  "parametros": {
+   "altura_m": {
+    "min": 2,
+    "max": 15,
+    "padrao": 6,
+    "unidade": "m"
+   },
+   "copa_m": {
+    "min": 1,
+    "max": 10,
+    "padrao": 4,
+    "unidade": "m"
+   },
+   "tronco_m": {
+    "min": 0.1,
+    "max": 0.8,
+    "padrao": 0.3,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "tronco",
+   "folhagem"
+  ],
+  "proxy_tris": 24,
+  "render_tris": 48000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-ARB-01",
+  "nome": "Arbusto",
+  "modulo": "Flora",
+  "parametros": {
+   "altura_m": {
+    "min": 0.3,
+    "max": 2.5,
+    "padrao": 0.8,
+    "unidade": "m"
+   },
+   "diametro_m": {
+    "min": 0.3,
+    "max": 3,
+    "padrao": 1,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "folhagem"
+  ],
+  "proxy_tris": 80,
+  "render_tris": 9000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-PED-01",
+  "nome": "Pedra decorativa",
+  "modulo": "Flora/Naiade",
+  "parametros": {
+   "diametro_m": {
+    "min": 0.2,
+    "max": 2.5,
+    "padrao": 0.8,
+    "unidade": "m"
+   },
+   "achatamento": {
+    "min": 0.3,
+    "max": 1,
+    "padrao": 0.7,
+    "unidade": "-"
+   }
+  },
+  "materiais": [
+   "pedra natural premissa"
+  ],
+  "proxy_tris": 80,
+  "render_tris": 6000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-BAN-01",
+  "nome": "Banco exterior",
+  "modulo": "Flora",
+  "parametros": {
+   "comprimento_m": {
+    "min": 1.2,
+    "max": 3,
+    "padrao": 1.8,
+    "unidade": "m"
+   },
+   "profundidade_m": {
+    "min": 0.4,
+    "max": 0.8,
+    "padrao": 0.55,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "madeira premissa",
+   "aco premissa"
+  ],
+  "proxy_tris": 60,
+  "render_tris": 8500,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-LUM-01",
+  "nome": "Luminaria poste",
+  "modulo": "Jupiter",
+  "parametros": {
+   "altura_m": {
+    "min": 2.5,
+    "max": 9,
+    "padrao": 4.5,
+    "unidade": "m"
+   },
+   "potencia_w": {
+    "min": 10,
+    "max": 200,
+    "padrao": 60,
+    "unidade": "W"
+   }
+  },
+  "materiais": [
+   "aco premissa",
+   "led premissa"
+  ],
+  "proxy_tris": 96,
+  "render_tris": 5200,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-PER-01",
+  "nome": "Pergolado modulo",
+  "modulo": "Flora",
+  "parametros": {
+   "largura_m": {
+    "min": 2,
+    "max": 8,
+    "padrao": 4,
+    "unidade": "m"
+   },
+   "comprimento_m": {
+    "min": 2,
+    "max": 10,
+    "padrao": 6,
+    "unidade": "m"
+   },
+   "altura_m": {
+    "min": 2.2,
+    "max": 3.5,
+    "padrao": 2.6,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "madeira premissa"
+  ],
+  "proxy_tris": 180,
+  "render_tris": 22000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-DEC-01",
+  "nome": "Deck modulo",
+  "modulo": "Flora",
+  "parametros": {
+   "largura_m": {
+    "min": 1,
+    "max": 10,
+    "padrao": 4,
+    "unidade": "m"
+   },
+   "comprimento_m": {
+    "min": 1,
+    "max": 12,
+    "padrao": 6,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "madeira premissa"
+  ],
+  "proxy_tris": 48,
+  "render_tris": 30000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-GUA-01",
+  "nome": "Guarda-corpo trecho",
+  "modulo": "Vesta",
+  "parametros": {
+   "comprimento_m": {
+    "min": 0.5,
+    "max": 20,
+    "padrao": 3,
+    "unidade": "m"
+   },
+   "altura_m": {
+    "min": 0.9,
+    "max": 1.3,
+    "padrao": 1.1,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "aco premissa",
+   "vidro premissa"
+  ],
+  "proxy_tris": 72,
+  "render_tris": 14000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-LIX-01",
+  "nome": "Lixeira exterior",
+  "modulo": "Flora",
+  "parametros": {
+   "capacidade_l": {
+    "min": 20,
+    "max": 240,
+    "padrao": 80,
+    "unidade": "L"
+   }
+  },
+  "materiais": [
+   "aco premissa"
+  ],
+  "proxy_tris": 64,
+  "render_tris": 4200,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-BIC-01",
+  "nome": "Bicicletario modulo",
+  "modulo": "Topos",
+  "parametros": {
+   "vagas": {
+    "min": 2,
+    "max": 20,
+    "padrao": 6,
+    "unidade": "un"
+   }
+  },
+  "materiais": [
+   "aco premissa"
+  ],
+  "proxy_tris": 96,
+  "render_tris": 6800,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-CER-01",
+  "nome": "Cerca/alambrado trecho",
+  "modulo": "Stadium",
+  "parametros": {
+   "comprimento_m": {
+    "min": 1,
+    "max": 50,
+    "padrao": 10,
+    "unidade": "m"
+   },
+   "altura_m": {
+    "min": 1,
+    "max": 4,
+    "padrao": 2,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "tela premissa",
+   "poste premissa"
+  ],
+  "proxy_tris": 60,
+  "render_tris": 18000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-FON-01",
+  "nome": "Fonte/cascata modulo",
+  "modulo": "Naiade",
+  "parametros": {
+   "largura_m": {
+    "min": 0.6,
+    "max": 6,
+    "padrao": 2,
+    "unidade": "m"
+   },
+   "altura_m": {
+    "min": 0.4,
+    "max": 3,
+    "padrao": 1.2,
+    "unidade": "m"
+   },
+   "vazao_l_s": {
+    "min": 0.2,
+    "max": 10,
+    "padrao": 1.5,
+    "unidade": "L/s"
+   }
+  },
+  "materiais": [
+   "pedra premissa"
+  ],
+  "proxy_tris": 120,
+  "render_tris": 26000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-ESP-01",
+  "nome": "Espreguicadeira",
+  "modulo": "Naiade",
+  "parametros": {
+   "comprimento_m": {
+    "min": 1.6,
+    "max": 2.2,
+    "padrao": 1.9,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "tecido premissa",
+   "aluminio premissa"
+  ],
+  "proxy_tris": 84,
+  "render_tris": 7500,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-SOL-01",
+  "nome": "Guarda-sol",
+  "modulo": "Naiade",
+  "parametros": {
+   "diametro_m": {
+    "min": 1.8,
+    "max": 4,
+    "padrao": 2.7,
+    "unidade": "m"
+   },
+   "altura_m": {
+    "min": 1.8,
+    "max": 3,
+    "padrao": 2.4,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "tecido premissa"
+  ],
+  "proxy_tris": 96,
+  "render_tris": 9800,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ },
+ {
+  "codigo": "EXT-BRI-01",
+  "nome": "Brinquedo playground modulo",
+  "modulo": "Stadium",
+  "parametros": {
+   "largura_m": {
+    "min": 2,
+    "max": 12,
+    "padrao": 5,
+    "unidade": "m"
+   },
+   "comprimento_m": {
+    "min": 2,
+    "max": 15,
+    "padrao": 7,
+    "unidade": "m"
+   }
+  },
+  "materiais": [
+   "aco premissa",
+   "plastico premissa"
+  ],
+  "proxy_tris": 240,
+  "render_tris": 42000,
+  "fonte": "biblioteca propria Aurion, modelagem parametrica original",
+  "data": "2026-12-27",
+  "licenca": "proprietaria Aurion (familia original, sem asset de terceiro)"
+ }
+]
