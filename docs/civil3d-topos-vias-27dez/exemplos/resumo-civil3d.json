@@ -1,0 +1,84 @@
+{
+  "pontos": 11,
+  "triangulos": 14,
+  "breakline_inseridos": 6,
+  "hash": "254baa57facee2155b99abf0e8e15fc80b03899da7f28d93e338d4438ed33261",
+  "volume_cota_100_5": {
+    "cota": 100.5,
+    "area_m2": 100.0,
+    "corte_m3": 31.855,
+    "aterro_m3": 21.855,
+    "saldo_m3": 10.0
+  },
+  "stage_storage": [
+    {
+      "cota": 99.5,
+      "volume_m3": 0.818,
+      "area_m2": 100.0
+    },
+    {
+      "cota": 100,
+      "volume_m3": 6.5441,
+      "area_m2": 100.0
+    },
+    {
+      "cota": 100.5,
+      "volume_m3": 21.855,
+      "area_m2": 100.0
+    },
+    {
+      "cota": 101,
+      "volume_m3": 50.4233,
+      "area_m2": 100.0
+    }
+  ],
+  "grading": {
+    "cota": 100.5,
+    "area_m2": 100.0,
+    "corte_m3": 31.855,
+    "aterro_m3": 21.855,
+    "saldo_m3": 10.0,
+    "talude_h_por_v": 2,
+    "faixa_transicao_media_m": 1.0742,
+    "premissa": {
+      "fonte": "ensaio declarado",
+      "data": "2026-12-27",
+      "altura_secao_m": 0.5
+    },
+    "rt": "",
+    "prefeitura": "NAO APROVADO"
+  },
+  "corredor": {
+    "comprimento_m": 20.0,
+    "volume_prismoidal_m3": 70.0,
+    "estacoes": [
+      {
+        "estacao": 0,
+        "dist_m": 0.0,
+        "cota_eixo": 100,
+        "largura_m": 7,
+        "area_secao_m2": 3.5
+      },
+      {
+        "estacao": 1,
+        "dist_m": 10.0,
+        "cota_eixo": 100.2,
+        "largura_m": 7,
+        "area_secao_m2": 3.5
+      },
+      {
+        "estacao": 2,
+        "dist_m": 20.0,
+        "cota_eixo": 100.4,
+        "largura_m": 7,
+        "area_secao_m2": 3.5
+      }
+    ],
+    "premissa": {
+      "fonte": "ensaio declarado",
+      "data": "2026-12-27",
+      "altura_secao_m": 0.5
+    },
+    "rt": ""
+  }
+}

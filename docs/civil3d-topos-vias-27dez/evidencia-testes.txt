@@ -1,0 +1,17 @@
+test_area (test_aurion_civil3d.T.test_area) ... ok
+test_breakline (test_aurion_civil3d.T.test_breakline) ... ok
+test_corridor (test_aurion_civil3d.T.test_corridor) ... ok
+test_corridor_requires_premise (test_aurion_civil3d.T.test_corridor_requires_premise) ... ok
+test_densify (test_aurion_civil3d.T.test_densify) ... ok
+test_duplicate_refused (test_aurion_civil3d.T.test_duplicate_refused) ... ok
+test_grading_ok (test_aurion_civil3d.T.test_grading_ok) ... ok
+test_grading_requires_premise (test_aurion_civil3d.T.test_grading_requires_premise) ... ok
+test_hash_deterministic (test_aurion_civil3d.T.test_hash_deterministic) ... ok
+test_stage_monotonic (test_aurion_civil3d.T.test_stage_monotonic) ... ok
+test_tin (test_aurion_civil3d.T.test_tin) ... ok
+test_volume_plane_flat (test_aurion_civil3d.T.test_volume_plane_flat) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
