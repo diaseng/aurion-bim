@@ -1,0 +1,2 @@
+screenshots/desktop.png 1440x900 sha256 950251cdc4c0ebe4b0bd5afeb914a29dcbc4e72727b4138f952c1df4ca7b357b
+E2E: erros=0 rede=0 ausentes=0 bastidor=0 overflow=false plantaInteira=true geoOk=true
