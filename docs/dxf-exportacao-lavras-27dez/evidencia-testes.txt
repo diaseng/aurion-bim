@@ -1,0 +1,33 @@
+novos:
+test_geometria_golden_no_dxf (test_dxf_lavras.TestDxfLavras.test_geometria_golden_no_dxf) ... ok
+test_golden_gera_e_rele (test_dxf_lavras.TestDxfLavras.test_golden_gera_e_rele) ... ok
+test_hash_estavel_e_sensivel (test_dxf_lavras.TestDxfLavras.test_hash_estavel_e_sensivel) ... ok
+test_parser_rejeita_dxf_quebrado (test_dxf_lavras.TestDxfLavras.test_parser_rejeita_dxf_quebrado) ... ok
+test_recusa_rt_prefeitura_preco_status_escala (test_dxf_lavras.TestDxfLavras.test_recusa_rt_prefeitura_preco_status_escala) ... ok
+test_recusa_uso_fora_da_lei_no_10x20 (test_dxf_lavras.TestDxfLavras.test_recusa_uso_fora_da_lei_no_10x20) ... ok
+test_recusa_vaga_fora_de_90_e_sem_numero (test_dxf_lavras.TestDxfLavras.test_recusa_vaga_fora_de_90_e_sem_numero) ... ok
+test_textos_obrigatorios_e_sem_preco (test_dxf_lavras.TestDxfLavras.test_textos_obrigatorios_e_sem_preco) ... ok
+test_vaga_que_cabe_sem_conflito (test_dxf_lavras.TestDxfLavras.test_vaga_que_cabe_sem_conflito) ... ok
+test_veredito_declara_dwg_pendente (test_dxf_lavras.TestDxfLavras.test_veredito_declara_dwg_pendente) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.022s
+
+OK
+regressoes:
+== vagas-vias-lavras-27dez
+Ran 12 tests in 0.007s
+
+OK
+== aberturas-luz-ventilacao-lavras-27dez
+Ran 11 tests in 0.008s
+
+OK
+== dap-lavras-checklist-memorial-27dez
+Ran 12 tests in 0.007s
+
+OK
+== pranchas-selo-lavras-27dez
+Ran 8 tests in 0.002s
+
+OK

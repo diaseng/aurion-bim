@@ -1,0 +1,47 @@
+{
+  "modelo_hash_sha256": "65aca7435bcbd07002ef70d3a411b10a852fcb04a7868dfeb6c42f2af055f388",
+  "veredito": {
+    "item_checklist": "FORM-03 cópia digital (LC 425/2021 pede DWG; DXF R12 real gerado, DWG segue pendente)",
+    "veredito": "DXF GERADO E RELIDO (round-trip) — ensaio, NÃO APROVADO; DWG/modelo oficial do selo pendentes",
+    "recusas_modelo": [],
+    "conflitos_desenhados": [
+      {
+        "numero": "V-01",
+        "area_m2": 4.0
+      }
+    ],
+    "dxf": {
+      "versao": "AC1009",
+      "insunits_metros": 6,
+      "camadas": [
+        "LOTE",
+        "EDIFICACAO",
+        "VAGA",
+        "CONFLITO",
+        "ACESSO_REBAIXAMENTO",
+        "COTAS",
+        "SELO_GENERICO",
+        "PREFEITURA_NAO_APROVADO",
+        "TEXTO"
+      ],
+      "n_entidades": 37,
+      "n_polilinhas_fechadas": 6,
+      "sha256": "5701f0eeadc57cdc3252f66c9bfe8012ce5791c9cbedcdfc65ff5cf09b22d21d",
+      "bytes": 5693
+    },
+    "status_prefeitura": "AGUARDANDO PROTOCOLO — NÃO APROVADO",
+    "rt_assinados": "0/21",
+    "sinapi_confirmado": "0/147",
+    "hash_modelo_sha256": "65aca7435bcbd07002ef70d3a411b10a852fcb04a7868dfeb6c42f2af055f388",
+    "nota": "Cotas LINE+TEXT declaradas (sem DIMENSION associativa). Software é ferramenta; veredito é do RT e da autoridade."
+  },
+  "arquivos_sha256": {
+    "aurion-implantacao-lavras-ensaio.dxf": "5701f0eeadc57cdc3252f66c9bfe8012ce5791c9cbedcdfc65ff5cf09b22d21d",
+    "quadro-exportacao-dxf.md": "d9e9006c4242bbf3872430ef7cd62a082162a5c7ebc6e52617644e9fb0ceda07",
+    "dxf-exportacao-ensaio-A4.pdf": "2b7d5f6700eda19398df3d5a64852b2606e55727b0bb795b60614b83ac1c5f85"
+  },
+  "sinapi_confirmado": "0/147",
+  "rt_assinados": "0/21",
+  "preco_no_pacote": null,
+  "dwg_gerado": false
+}
