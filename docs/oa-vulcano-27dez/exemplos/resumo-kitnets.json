@@ -1,0 +1,586 @@
+{
+  "analise": {
+    "carga_total_base_kN": 2268.0,
+    "esperado_kN": 2268.0,
+    "metodo": "area de influencia + coeficientes declarados (premissa); portico 3D linear na frente-a",
+    "pilar_max_kN": 283.5,
+    "selo": {
+      "estado": "anteprojeto — RT 0/21",
+      "ferramenta": "Aurion BIM — Vulcano",
+      "rt": "",
+      "veredito": "profissional habilitado (RT), nao o software"
+    },
+    "viga_momento_max_kNm": 79.7344
+  },
+  "clash": [
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide deslocar abertura ou reforco; ferramenta nao move",
+      "elemento": "viga",
+      "guid": "7d456a1f-16e2-5872-9325-385451f352ec"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide deslocar abertura ou reforco; ferramenta nao move",
+      "elemento": "viga",
+      "guid": "235204e3-5a26-570a-82b3-6dc2a92d3d86"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide",
+      "elemento": "viga",
+      "guid": "e65a0bbc-2722-5d19-917d-b501c96ed8c9"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide",
+      "elemento": "viga",
+      "guid": "b5b5e2da-c382-5f4e-95aa-4606e57527af"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide deslocar abertura ou reforco; ferramenta nao move",
+      "elemento": "viga",
+      "guid": "4814b274-8071-51d1-a272-0b2149c44439"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide deslocar abertura ou reforco; ferramenta nao move",
+      "elemento": "viga",
+      "guid": "fd8d25fb-132b-5523-bb18-4cf1cd078ad7"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide",
+      "elemento": "viga",
+      "guid": "3b915977-f9d3-5e98-bc41-4013c629fb79"
+    },
+    {
+      "abertura": "porta-exemplo",
+      "acao": "RT decide",
+      "elemento": "viga",
+      "guid": "067a4dd3-cece-5512-9cb4-a81780401150"
+    }
+  ],
+  "fundacao": {
+    "destrave": "RT apresenta sondagem fonte/data",
+    "motivo": "sem sondagem declarada",
+    "recusa": "FUNDACAO_SEM_SONDAGEM",
+    "selo": {
+      "estado": "anteprojeto — RT 0/21",
+      "ferramenta": "Aurion BIM — Vulcano",
+      "rt": "",
+      "veredito": "profissional habilitado (RT), nao o software"
+    }
+  },
+  "lote": {
+    "certidao": "pendente",
+    "lote_m2": 300,
+    "minimo": [
+      300,
+      12
+    ],
+    "selo": {
+      "estado": "anteprojeto — RT 0/21",
+      "ferramenta": "Aurion BIM — Vulcano",
+      "rt": "",
+      "veredito": "profissional habilitado (RT), nao o software"
+    },
+    "uso": "multifamiliar"
+  },
+  "modelo_resumo": {
+    "area_pavimento_m2": 135.0,
+    "lajes": 16,
+    "pilares": 30,
+    "projecao_m": [
+      9.0,
+      15.0
+    ],
+    "vigas": 44
+  },
+  "quantitativo": {
+    "aco_lajes_kg": 2160.0,
+    "aco_pilares_kg": 672.0,
+    "aco_total_kg": 8380.851,
+    "aco_vigas_kg": 5548.851,
+    "barras": [
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "d22e6248-e372-5930-b4c4-8df4d5cd8be0",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "856bfe1c-98fe-58a8-acfd-92c1de29d661"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "8d28fed7-66a1-5f28-9e7b-54d273ee84b0",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "8190c265-14cf-58db-a53e-366a83cc7183"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "bdca3256-abfc-5224-96e3-d1ada4aba090",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "7d456a1f-16e2-5872-9325-385451f352ec"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "32cd7845-e835-55af-a058-2316e2405974",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "235204e3-5a26-570a-82b3-6dc2a92d3d86"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "652d0298-3ca7-5e3a-9f92-a8e1f9e60cf5",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "cabb3306-d0eb-5580-af23-4785bac77652"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "65563bfc-4bb1-5789-a276-13891c210cc0",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "8bebdc6e-bc79-5d28-be30-659953a76845"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "5084b5f0-bd77-5af8-bacc-342d2f89ff58",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "635397bb-d1cd-5417-a6c4-c6e242fb2639"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "56a475ad-1fb6-5d31-a614-e34771639c61",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "24b94b9a-023b-50af-80f8-64636441f383"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "b90b3585-25c8-5b72-84f3-de2b874279e5",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "edb54722-255a-55c9-9932-73b79a689ac2"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "eb4900df-bfa1-5fec-86db-2f1957827658",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "13a7c50a-44b3-5eca-a127-441ec2916de9"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "9aea855e-8e64-5863-b93b-eac46b8ebb3d",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "dcca9bb9-9c24-5d87-baf9-dcc99f0101cf"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "92cd3cbe-8e47-5535-bd49-c79dfd0250f1",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "48749f7a-8dfb-5266-83ea-73601386ef75"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "3d9dd10f-c820-519f-8cd8-f834927cffc2",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "71ae8d00-970b-5eac-be6c-fac6f211e007"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "a1a082ff-a4f4-50ff-808b-0365a1733dd8",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "60578eb4-344e-5491-a84d-a0f6f98aecfb"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "60f170ab-60d1-59f4-8dcf-0b3404bba5e8",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "e65a0bbc-2722-5d19-917d-b501c96ed8c9"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "5ccb1493-bada-5579-a254-64fdcc7408e9",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "b5b5e2da-c382-5f4e-95aa-4606e57527af"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "6552c6af-e47e-5518-a07d-eff9d553bbfd",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "b4af1859-43b4-5ca8-ae9f-4526af444214"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "ae2ded86-f512-5c33-ba40-f2580baea346",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "ddfa5685-0689-5678-9115-f875ed7f9988"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "9b4d1af9-01cd-590d-b5d7-bcc8362561d9",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "1e961faa-6eca-5928-b86a-cb387ce9b434"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "2fa781e7-fbbc-5687-81bb-2d8e5660e03e",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "11791ccc-53dd-53fa-be8f-695ccbacbfb8"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "5eb6e0f3-b354-53df-9238-a61300a64f66",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "2929cad9-85f5-5c8f-839e-c7a7c7afd908"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "e8707d94-6537-5b57-8609-30b9d944714a",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "faf50e94-9e7f-5dbe-975d-bb442e689124"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "bc605d6c-a014-53bc-9088-41daae2be705",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "8f1665f2-bc09-5ad7-a443-4ee352abc9b2"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "3f573d86-5235-569f-9633-721e8e2b7f92",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "1f64151f-e801-511d-9bd3-4f2f51954e40"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "a3bb59a5-5276-51dd-85db-f74fbf50c09c",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "4814b274-8071-51d1-a272-0b2149c44439"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "0835596d-05ae-52be-b0d9-273dd4c2383d",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "fd8d25fb-132b-5523-bb18-4cf1cd078ad7"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "9d1c7f6c-b94d-55f2-842e-d363d27638dc",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "78296fab-d942-5a5e-bbfc-4bc563d4a172"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "2a7b3e6c-6091-5432-a62a-44af657c31a4",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "28a14437-83ba-5a3f-ac2b-3ade43f51ac1"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "0c4a61c1-6c20-5c6d-bfb6-3dff7311ab38",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "451f4dab-8738-5b7c-bb49-391f9afd21ad"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "cf772af2-5c69-580b-84e7-49e01c1e92bb",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "0c430847-f0c9-5a08-bf79-c05d9b0fe24f"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "ef258e08-c855-5b5c-8e1f-344986798aeb",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "a3670bea-355c-53aa-9889-d2cf55bbe31b"
+      },
+      {
+        "as_prov_mm2": 628.32,
+        "as_req_mm2": 572.8,
+        "bitola_mm": 10,
+        "comprimento_m": 4.5,
+        "guid": "021c94de-8eb6-5d97-a083-68b7f57abfd8",
+        "kg": 177.563,
+        "quantidade": 8,
+        "viga_guid": "819c2539-99ca-5e39-a796-a0d726b519f8"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "9cefadb8-eff7-538f-95e2-6f1ed3c11af2",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "62d3d156-12c5-50b0-b7b3-b9457b7a9709"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "f032b805-d0b9-5ca0-a4d2-e042704c5c5d",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "10967a62-e472-5942-82a0-6c7f6e7f5128"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "7d41bb64-ab80-5cbb-af58-47d0fdb4c51a",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "e1aef43e-2b1e-5ddd-9d0a-9e5f294ed4ce"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "7c851f16-8ea0-5919-8b3a-1d9a7923465f",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "a68237eb-5891-56b5-ac16-b593e81166d5"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "1cb04ae7-6b78-5180-9754-aec7aeb1614e",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "3b915977-f9d3-5e98-bc41-4013c629fb79"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "fcceb0c7-d4e9-5f09-a245-cd5b97d9bf0b",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "067a4dd3-cece-5512-9cb4-a81780401150"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "d6a563d1-cacd-5b9b-ad92-ec87839a5b44",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "b2bfb030-37c5-53b9-a80a-2f469b9967fb"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "a32ef25f-c169-508d-8119-663fe3dcb67a",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "16ddc61b-2c97-59eb-ba50-3b950d34335a"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "f759ee51-09c5-52fc-9349-b29b2ee7eb30",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "85fa2948-64b4-5b52-9693-7fa8b8d393d9"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "ab2b5c32-aacf-5e9e-8999-392900536e07",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "66445ee9-0a03-5ca0-a528-69bde95858dd"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "ff2fb4b7-0ffd-58a1-a2e9-0e5748022a20",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "57e06b92-a59e-5330-92c4-cfb078f043fb"
+      },
+      {
+        "as_prov_mm2": 471.24,
+        "as_req_mm2": 397.78,
+        "bitola_mm": 10,
+        "comprimento_m": 3.75,
+        "guid": "e0e4950a-fdc9-5ed2-bdcf-af0b5b92b40a",
+        "kg": 83.233,
+        "quantidade": 6,
+        "viga_guid": "2119fa88-ea6b-5469-a278-090dc1e5b202"
+      }
+    ],
+    "concreto_laje_m3": 32.4,
+    "concreto_m3": 53.52,
+    "concreto_pilar_m3": 6.72,
+    "concreto_viga_m3": 14.4,
+    "forma_m2": 450.0
+  },
+  "selo": {
+    "estado": "anteprojeto — RT 0/21",
+    "ferramenta": "Aurion BIM — Vulcano",
+    "rt": "",
+    "veredito": "profissional habilitado (RT), nao o software"
+  },
+  "sinapi": [
+    {
+      "criterio": "selecao Muse registrada por autonomia do dono; base SINAPI completa ingerida; candidato no pipeline SINAPI",
+      "item": "concreto",
+      "preco": null,
+      "quantidade": 53.52,
+      "rotulo": "selo RT vazio 0/21; veredito do RT",
+      "unidade": "m3"
+    },
+    {
+      "criterio": "selecao Muse registrada por autonomia do dono; base SINAPI completa ingerida; candidato no pipeline SINAPI",
+      "item": "aco",
+      "preco": null,
+      "quantidade": 8380.851,
+      "rotulo": "selo RT vazio 0/21; veredito do RT",
+      "unidade": "kg"
+    },
+    {
+      "criterio": "selecao Muse registrada por autonomia do dono; base SINAPI completa ingerida; candidato no pipeline SINAPI",
+      "item": "forma",
+      "preco": null,
+      "quantidade": 450.0,
+      "rotulo": "selo RT vazio 0/21; veredito do RT",
+      "unidade": "m2"
+    }
+  ]
+}

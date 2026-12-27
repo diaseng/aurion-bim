@@ -1,0 +1,20 @@
+test_area (test_aurion_vulcano_oa.T.test_area) ... ok
+test_barras_atendem (test_aurion_vulcano_oa.T.test_barras_atendem) ... ok
+test_carga_reconcilia (test_aurion_vulcano_oa.T.test_carga_reconcilia) ... ok
+test_clash (test_aurion_vulcano_oa.T.test_clash) ... ok
+test_contagens (test_aurion_vulcano_oa.T.test_contagens) ... ok
+test_determinismo (test_aurion_vulcano_oa.T.test_determinismo) ... ok
+test_fundacao_recusa (test_aurion_vulcano_oa.T.test_fundacao_recusa) ... ok
+test_lote_ok (test_aurion_vulcano_oa.T.test_lote_ok) ... ok
+test_lote_recusa (test_aurion_vulcano_oa.T.test_lote_recusa) ... ok
+test_pilar_max (test_aurion_vulcano_oa.T.test_pilar_max) ... ok
+test_quant_soma (test_aurion_vulcano_oa.T.test_quant_soma) ... ok
+test_selo (test_aurion_vulcano_oa.T.test_selo) ... ok
+test_sem_fonte (test_aurion_vulcano_oa.T.test_sem_fonte) ... ok
+test_sinapi_sem_preco (test_aurion_vulcano_oa.T.test_sinapi_sem_preco) ... ok
+test_svg_selo (test_aurion_vulcano_oa.T.test_svg_selo) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.028s
+
+OK
