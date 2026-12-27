@@ -1,0 +1,118 @@
+{
+  "modulo": "Apolo",
+  "referencia_projeto": "projeto",
+  "azimute_placa_declarado": {
+    "graus": 348.0,
+    "referencia": "projeto"
+  },
+  "azimute_placa_verdadeiro_graus": 0.0,
+  "azimute_placa_magnetico_graus": 21.0,
+  "azimute_placa_projeto_graus": 348.0,
+  "azimute_ideal_verdadeiro_graus": 0.0,
+  "desvio_ideal_graus": 0.0,
+  "inclinacao_graus": 21.0,
+  "inclinacao_referencia_latitude_graus": 21.25,
+  "fator_azimute_premissa_cos": 1.0,
+  "kwp": 30.8,
+  "sombreamento": {
+    "dia_do_ano": 355,
+    "horas_amostradas": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "horas_sombreadas": 0,
+    "fracao_sombreada_amostra": 0.0,
+    "detalhe": [
+      {
+        "hora_solar": 9,
+        "altitude_graus": 48.4881,
+        "azimute_verdadeiro_graus": 101.826718,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      },
+      {
+        "hora_solar": 10,
+        "altitude_graus": 62.215,
+        "azimute_verdadeiro_graus": 100.257379,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      },
+      {
+        "hora_solar": 11,
+        "altitude_graus": 75.9594,
+        "azimute_verdadeiro_graus": 101.844861,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      },
+      {
+        "hora_solar": 12,
+        "altitude_graus": 87.7952,
+        "azimute_verdadeiro_graus": 179.999977,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      },
+      {
+        "hora_solar": 13,
+        "altitude_graus": 75.9594,
+        "azimute_verdadeiro_graus": 258.155139,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      },
+      {
+        "hora_solar": 14,
+        "altitude_graus": 62.215,
+        "azimute_verdadeiro_graus": 259.742621,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      },
+      {
+        "hora_solar": 15,
+        "altitude_graus": 48.4881,
+        "azimute_verdadeiro_graus": 258.173282,
+        "declinacao_solar_graus": -23.4498,
+        "premissa": "Cooper+hora solar, sem refracao/equacao do tempo",
+        "sombreado_por": null
+      }
+    ],
+    "premissa": "amostra horaria, obstaculo caixa angular; nao e perda anual"
+  },
+  "rotulo_prancha": {
+    "referencia": "projeto",
+    "rotulo": "NORTE DO PROJETO | declinacao -21.00 graus (ENSAIO DECLARADO - substituir por NOAA/IGRF nas coordenadas, 2026-12-27) | norte do projeto a +12.00 graus do verdadeiro (ENSAIO DECLARADO - levantamento/RT, 2026-12-27) | lat -21.245 lon -45.0 | NAO APROVADO prefeitura, RT vazio",
+    "modulos": [
+      "Topos",
+      "Vesta",
+      "Apolo",
+      "Jupiter",
+      "Flora",
+      "Naiade",
+      "Stadium",
+      "Mercurio",
+      "Documentacao"
+    ],
+    "versao": 1
+  },
+  "rt": "vazio",
+  "prefeitura": "NAO APROVADO",
+  "sinapi": "por estado, preco fora do modulo",
+  "geracao": null,
+  "ausencia_declarada": "GERACAO_SEM_IRRADIACAO_FONTE_DATA: extrair SunData/CRESESB ou Atlas LABREN/INPE nas coordenadas e registrar",
+  "ligacao_jupiter": {
+    "demanda_kw": 46.1,
+    "kwp": 30.8,
+    "cobertura_potencia": 0.6681,
+    "nota": "cobertura de potencia instalada, nao simultaneidade"
+  },
+  "hash": "e9ed380b84403fed5e9c6b14016ed699785c45ec10f5632dbd816adfa9f105c8"
+}

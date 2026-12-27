@@ -1,0 +1,20 @@
+test_desvio_azimute_fator_cos (test_aurion_norte_apolo.TestApolo.test_desvio_azimute_fator_cos) ... ok
+test_geracao_so_com_fonte_data_e_pr (test_aurion_norte_apolo.TestApolo.test_geracao_so_com_fonte_data_e_pr) ... ok
+test_obstaculo_sem_origem_altura_recusa (test_aurion_norte_apolo.TestApolo.test_obstaculo_sem_origem_altura_recusa) ... ok
+test_prova_ensaio_placa_norte_verdadeiro (test_aurion_norte_apolo.TestApolo.test_prova_ensaio_placa_norte_verdadeiro) ... ok
+test_sol_meio_dia_sul_hemisferio_sul (test_aurion_norte_apolo.TestApolo.test_sol_meio_dia_sul_hemisferio_sul) ... ok
+test_sombreamento_predio_norte_inverno (test_aurion_norte_apolo.TestApolo.test_sombreamento_predio_norte_inverno) ... ok
+test_conversao_magnetico_verdadeiro (test_aurion_norte_apolo.TestNorte.test_conversao_magnetico_verdadeiro) ... ok
+test_conversao_projeto_verdadeiro (test_aurion_norte_apolo.TestNorte.test_conversao_projeto_verdadeiro) ... ok
+test_diferenca_com_conversao (test_aurion_norte_apolo.TestNorte.test_diferenca_com_conversao) ... ok
+test_ida_e_volta_tres_referencias (test_aurion_norte_apolo.TestNorte.test_ida_e_volta_tres_referencias) ... ok
+test_mistura_silenciosa_recusada (test_aurion_norte_apolo.TestNorte.test_mistura_silenciosa_recusada) ... ok
+test_rotulo_prancha (test_aurion_norte_apolo.TestNorte.test_rotulo_prancha) ... ok
+test_sem_coordenadas_recusa (test_aurion_norte_apolo.TestNorte.test_sem_coordenadas_recusa) ... ok
+test_sem_fonte_declinacao_recusa (test_aurion_norte_apolo.TestNorte.test_sem_fonte_declinacao_recusa) ... ok
+test_troca_referencia_versiona (test_aurion_norte_apolo.TestNorte.test_troca_referencia_versiona) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK
