@@ -1,0 +1,83 @@
+{
+ "ensaio_declarado": true,
+ "lote": "kitnets 12x25=300m2",
+ "elementos": [
+  {
+   "tipo": "piso",
+   "area_m2": 40.0,
+   "coef_permeavel": 0.6,
+   "area_permeavel_m2": 24.0,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "volume_m3": 3.2,
+   "pecas": 168,
+   "perda_pct": 5
+  },
+  {
+   "tipo": "deck",
+   "area_m2": 24.0,
+   "coef_permeavel": 0.1,
+   "area_permeavel_m2": 2.4,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "volume_m3": 0.72,
+   "pecas": 51,
+   "perda_pct": 5
+  },
+  {
+   "tipo": "pergolado",
+   "area_m2": 18.0,
+   "coef_permeavel": 0.9,
+   "area_permeavel_m2": 16.2,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   }
+  },
+  {
+   "tipo": "mobiliario",
+   "area_m2": 6.0,
+   "coef_permeavel": 0.5,
+   "area_permeavel_m2": 3.0,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "unidades": 6
+  }
+ ],
+ "pergolado_detalhe": {
+  "area_m2": 18.0,
+  "vigas": 11,
+  "madeira_vigas_m": 33.0,
+  "pilares": 4,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  }
+ },
+ "conjunto": {
+  "elementos": 4,
+  "area_hardscape_m2": 88.0,
+  "area_permeavel_m2": 99.6,
+  "permeavel_pct": 33.2,
+  "quantitativo": {
+   "pecas": 219,
+   "volume_m3": 3.92,
+   "unidades_mobiliario": 6
+  },
+  "lei": {
+   "min_permeavel_pct": 20,
+   "citacao": "lei ensaio art. X (declarada)",
+   "veredito": "ATENDE"
+  }
+ },
+ "rt": "vazio",
+ "prefeitura": "NAO APROVADO",
+ "sinapi": "por estado, orcamento E8",
+ "hash": "55bc8ce608e45270"
+}

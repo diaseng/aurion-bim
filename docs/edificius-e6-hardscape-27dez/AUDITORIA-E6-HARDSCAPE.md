@@ -1,0 +1,2 @@
+# Auditoria E6 Hardscape
+Inspiração Edificius áreas externas, engenharia reversa limpa de fluxo: contorno → material/premissa → área/permeável → peças/volume → quantitativo → confronto lei municipal. Nada copiado de tela/texto/dataset/biblioteca ACCA. Coeficiente permeável só com premissa fonte/data; regra de lei só confirmada no perfil de jurisdição, senão SEM_VEREDITO. SINAPI por estado no orçamento E8.

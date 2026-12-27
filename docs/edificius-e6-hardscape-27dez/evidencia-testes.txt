@@ -1,0 +1,20 @@
+test_coef_fora (test_aurion_hardscape_e6.T.test_coef_fora) ... ok
+test_conjunto_atende_lei (test_aurion_hardscape_e6.T.test_conjunto_atende_lei) ... ok
+test_conjunto_nao_atende (test_aurion_hardscape_e6.T.test_conjunto_nao_atende) ... ok
+test_excede_lote (test_aurion_hardscape_e6.T.test_excede_lote) ... ok
+test_mobiliario_sem_unidades (test_aurion_hardscape_e6.T.test_mobiliario_sem_unidades) ... ok
+test_mobiliario_unidades (test_aurion_hardscape_e6.T.test_mobiliario_unidades) ... ok
+test_pecas_com_perda (test_aurion_hardscape_e6.T.test_pecas_com_perda) ... ok
+test_pergolado (test_aurion_hardscape_e6.T.test_pergolado) ... ok
+test_pergolado_sem_premissa (test_aurion_hardscape_e6.T.test_pergolado_sem_premissa) ... ok
+test_piso_area_permeavel (test_aurion_hardscape_e6.T.test_piso_area_permeavel) ... ok
+test_prova (test_aurion_hardscape_e6.T.test_prova) ... ok
+test_sem_premissa (test_aurion_hardscape_e6.T.test_sem_premissa) ... ok
+test_sem_regra_sem_veredito (test_aurion_hardscape_e6.T.test_sem_regra_sem_veredito) ... ok
+test_tipo_desconhecido (test_aurion_hardscape_e6.T.test_tipo_desconhecido) ... ok
+test_volume (test_aurion_hardscape_e6.T.test_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK
