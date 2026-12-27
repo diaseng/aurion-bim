@@ -1,0 +1,13 @@
+test_formatos_lc425 (test_prancha_lavras.TestPranchaLavras.test_formatos_lc425) ... ok
+test_golden_valido_e_areas_fecham (test_prancha_lavras.TestPranchaLavras.test_golden_valido_e_areas_fecham) ... ok
+test_hash_estavel_e_sensivel (test_prancha_lavras.TestPranchaLavras.test_hash_estavel_e_sensivel) ... ok
+test_prefeitura_vazio_nao_aprovado (test_prancha_lavras.TestPranchaLavras.test_prefeitura_vazio_nao_aprovado) ... ok
+test_recusa_multifamiliar_no_10x20 (test_prancha_lavras.TestPranchaLavras.test_recusa_multifamiliar_no_10x20) ... ok
+test_recusa_quadro_que_nao_fecha_e_permeavel_impossivel (test_prancha_lavras.TestPranchaLavras.test_recusa_quadro_que_nao_fecha_e_permeavel_impossivel) ... ok
+test_recusa_rt_e_aprovacao_preenchidos (test_prancha_lavras.TestPranchaLavras.test_recusa_rt_e_aprovacao_preenchidos) ... ok
+test_selo_campos_completos_e_vazios_declarados (test_prancha_lavras.TestPranchaLavras.test_selo_campos_completos_e_vazios_declarados) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

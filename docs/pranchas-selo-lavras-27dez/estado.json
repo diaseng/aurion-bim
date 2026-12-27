@@ -1,0 +1,88 @@
+{
+ "modelo": {
+  "titulo": "Residência unifamiliar — golden case de teste (sem cliente)",
+  "uso": "residencial_unifamiliar",
+  "municipio": "Lavras/MG",
+  "lote": {
+   "frente_m": 10.0,
+   "fundo_m": 20.0
+  },
+  "edificacao": {
+   "largura_m": 8.0,
+   "profundidade_m": 12.0,
+   "pavimentos": 1,
+   "pe_direito_m": 2.8,
+   "recuo_frontal_m": 3.0
+  },
+  "ambientes": [
+   {
+    "nome": "Sala/estar",
+    "area_m2": 18.0
+   },
+   {
+    "nome": "Cozinha",
+    "area_m2": 10.5
+   },
+   {
+    "nome": "Quarto 1",
+    "area_m2": 12.0
+   },
+   {
+    "nome": "Quarto 2",
+    "area_m2": 10.0
+   },
+   {
+    "nome": "Banheiro",
+    "area_m2": 4.5
+   },
+   {
+    "nome": "Circulação",
+    "area_m2": 6.0
+   },
+   {
+    "nome": "Área de serviço",
+    "area_m2": 5.0
+   },
+   {
+    "nome": "Paredes/estrutura",
+    "area_m2": 30.0
+   }
+  ],
+  "area_permeavel_m2": 62.0,
+  "proprietario": "",
+  "endereco": "",
+  "lote_quadra_bairro": "",
+  "inscricao_cadastral": "",
+  "rt": {
+   "nome": "",
+   "registro_crea_cau": "",
+   "art_rrt": "",
+   "assinatura": "",
+   "assinados": "0/21"
+  },
+  "prefeitura": {
+   "protocolo": "",
+   "dap": "",
+   "aprovacao": "",
+   "status": "aguardando protocolo/aprovação — NÃO APROVADO"
+  },
+  "projetista": "Cleber Dias (projetista — não é o RT)",
+  "data": "27/12/2026",
+  "revisao": "R00",
+  "escala": "1:100"
+ },
+ "areas": {
+  "terreno_m2": 200.0,
+  "projecao_m2": 96.0,
+  "construida_m2": 96.0,
+  "soma_ambientes_m2": 96.0,
+  "permeavel_m2": 62.0,
+  "taxa_ocupacao_pct": 48.0,
+  "coef_aproveitamento": 0.48
+ },
+ "erros_validacao": [],
+ "hash_modelo_sha256": "0886ac13d8407977ae72f3d488705bf05075db1c576119fe43c3166b424e9d85",
+ "selo_oficial_localizado": false,
+ "status": "aguardando protocolo/aprovação — NÃO APROVADO",
+ "rt_assinados": "0/21"
+}
