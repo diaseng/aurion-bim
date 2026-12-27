@@ -1,0 +1,19 @@
+test_borda_infinita (test_aurion_naiade_poolstudio.T.test_borda_infinita) ... ok
+test_borda_sem_coef (test_aurion_naiade_poolstudio.T.test_borda_sem_coef) ... ok
+test_borda_sem_premissa (test_aurion_naiade_poolstudio.T.test_borda_sem_premissa) ... ok
+test_cascata (test_aurion_naiade_poolstudio.T.test_cascata) ... ok
+test_cascata_invalida (test_aurion_naiade_poolstudio.T.test_cascata_invalida) ... ok
+test_faixa_invalida (test_aurion_naiade_poolstudio.T.test_faixa_invalida) ... ok
+test_faixas_sem_amostra (test_aurion_naiade_poolstudio.T.test_faixas_sem_amostra) ... ok
+test_faixas_soma (test_aurion_naiade_poolstudio.T.test_faixas_soma) ... ok
+test_perfil (test_aurion_naiade_poolstudio.T.test_perfil) ... ok
+test_perfil_eixo_zero (test_aurion_naiade_poolstudio.T.test_perfil_eixo_zero) ... ok
+test_plano_svg_dxf (test_aurion_naiade_poolstudio.T.test_plano_svg_dxf) ... ok
+test_prova_hash (test_aurion_naiade_poolstudio.T.test_prova_hash) ... ok
+test_quantitativo (test_aurion_naiade_poolstudio.T.test_quantitativo) ... ok
+test_quantitativo_sem_folga (test_aurion_naiade_poolstudio.T.test_quantitativo_sem_folga) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.041s
+
+OK

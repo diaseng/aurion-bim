@@ -1,0 +1,205 @@
+{
+ "ensaio_declarado": true,
+ "faixas": {
+  "area_m2": 72.5,
+  "perimetro_m": 33.245,
+  "volume_m3": 63.6432,
+  "celulas": 1154,
+  "faixas": [
+   {
+    "min_m": 0,
+    "max_m": 0.5,
+    "area_m2": 17.375,
+    "pct": 24.09
+   },
+   {
+    "min_m": 0.5,
+    "max_m": 1.0,
+    "area_m2": 25.375,
+    "pct": 35.18
+   },
+   {
+    "min_m": 1.0,
+    "max_m": 1.5,
+    "area_m2": 21.5625,
+    "pct": 29.9
+   },
+   {
+    "min_m": 1.5,
+    "max_m": 2.5,
+    "area_m2": 7.8125,
+    "pct": 10.83
+   }
+  ],
+  "area_fora_faixas_m2": 0.0
+ },
+ "perfil": {
+  "comprimento_m": 9.2195,
+  "pontos": [
+   {
+    "dist_m": 0.0,
+    "prof_m": 0.1158,
+    "dentro": true
+   },
+   {
+    "dist_m": 0.461,
+    "prof_m": 0.0463,
+    "dentro": true
+   },
+   {
+    "dist_m": 0.922,
+    "prof_m": 0.0092,
+    "dentro": true
+   },
+   {
+    "dist_m": 1.3829,
+    "prof_m": 0.0461,
+    "dentro": true
+   },
+   {
+    "dist_m": 1.8439,
+    "prof_m": 0.1856,
+    "dentro": true
+   },
+   {
+    "dist_m": 2.3049,
+    "prof_m": 0.4063,
+    "dentro": true
+   },
+   {
+    "dist_m": 2.7659,
+    "prof_m": 0.6469,
+    "dentro": true
+   },
+   {
+    "dist_m": 3.2268,
+    "prof_m": 0.8542,
+    "dentro": true
+   },
+   {
+    "dist_m": 3.6878,
+    "prof_m": 1.0018,
+    "dentro": true
+   },
+   {
+    "dist_m": 4.1488,
+    "prof_m": 1.0884,
+    "dentro": true
+   },
+   {
+    "dist_m": 4.6098,
+    "prof_m": 1.1384,
+    "dentro": true
+   },
+   {
+    "dist_m": 5.0707,
+    "prof_m": 1.198,
+    "dentro": true
+   },
+   {
+    "dist_m": 5.5317,
+    "prof_m": 1.3114,
+    "dentro": true
+   },
+   {
+    "dist_m": 5.9927,
+    "prof_m": 1.4802,
+    "dentro": true
+   },
+   {
+    "dist_m": 6.4537,
+    "prof_m": 1.6439,
+    "dentro": true
+   },
+   {
+    "dist_m": 6.9147,
+    "prof_m": 1.7301,
+    "dentro": true
+   },
+   {
+    "dist_m": 7.3756,
+    "prof_m": 1.7243,
+    "dentro": true
+   },
+   {
+    "dist_m": 7.8366,
+    "prof_m": 1.6616,
+    "dentro": true
+   },
+   {
+    "dist_m": 8.2976,
+    "prof_m": 1.5794,
+    "dentro": true
+   },
+   {
+    "dist_m": 8.7586,
+    "prof_m": 1.4986,
+    "dentro": true
+   },
+   {
+    "dist_m": 9.2195,
+    "prof_m": 1.4272,
+    "dentro": true
+   }
+  ],
+  "prof_max_m": 1.7301,
+  "prof_min_m": 0.0092
+ },
+ "borda_infinita": {
+  "comprimento_m": 6.0,
+  "lamina_m": 0.01,
+  "vazao_transbordo_l_s": 11.04,
+  "vazao_transbordo_m3h": 39.744,
+  "tanque_compensacao_m3": 1.2,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27",
+   "coef_vertedouro": 1.84,
+   "folga_escavacao_m": 0.5
+  }
+ },
+ "cascata": {
+  "largura_m": 1.2,
+  "altura_queda_m": 0.8,
+  "vazao_l_s": 6.2452,
+  "vazao_m3h": 22.4826,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27",
+   "coef_vertedouro": 1.84,
+   "folga_escavacao_m": 0.5
+  }
+ },
+ "quantitativo": {
+  "area_agua_m2": 72.5,
+  "perimetro_borda_m": 33.245,
+  "volume_agua_m3": 63.6432,
+  "prof_max_m": 1.7942,
+  "revestimento_m2": 132.1482,
+  "parede_aprox_m2": 59.6482,
+  "escavacao_m3": 93.4673,
+  "preco": "fora do modulo - SINAPI por estado no Saturno",
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27",
+   "coef_vertedouro": 1.84,
+   "folga_escavacao_m": 0.5
+  }
+ },
+ "recirculacao": {
+  "vazao_bomba_m3h": 10.6072,
+  "vazao_bomba_l_s": 2.9464,
+  "cascata_l_s": 6.2452,
+  "filtro_min_m3h": 10.6072,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27",
+   "coef_vertedouro": 1.84,
+   "folga_escavacao_m": 0.5
+  }
+ },
+ "rt": "vazio",
+ "prefeitura": "NAO APROVADO",
+ "sinapi": "por estado, preco fora do modulo",
+ "hash": "3fccdbbd16577a25"
+}
