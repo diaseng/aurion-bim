@@ -1,0 +1,238 @@
+{
+ "ensaio_declarado": true,
+ "material": {
+  "bitola_mm": 18,
+  "cor": "branco ensaio",
+  "fonte": "premissa declarada de ensaio",
+  "data": "2026-12-27"
+ },
+ "modulos": [
+  {
+   "id": "B1-pia",
+   "tipo": "balcao",
+   "guid": "56494370-60e2-efbf-0669-1ce3539cd89d",
+   "dim_m": [
+    1.2,
+    0.86,
+    0.56
+   ],
+   "area_frente_m2": 1.032
+  },
+  {
+   "id": "G1-gaveteiro",
+   "tipo": "gaveteiro",
+   "guid": "23048741-13a3-964c-86cd-7ff369106249",
+   "dim_m": [
+    0.6,
+    0.86,
+    0.56
+   ],
+   "area_frente_m2": 0.516
+  },
+  {
+   "id": "B2-cooktop",
+   "tipo": "balcao",
+   "guid": "6877a1fb-7e11-9e77-5e43-e60f8207bf86",
+   "dim_m": [
+    0.8,
+    0.86,
+    0.56
+   ],
+   "area_frente_m2": 0.688
+  },
+  {
+   "id": "A1-aereo",
+   "tipo": "aereo",
+   "guid": "a3748355-1ea8-f883-1aef-00cb343a3e80",
+   "dim_m": [
+    1.2,
+    0.7,
+    0.35
+   ],
+   "area_frente_m2": 0.84
+  },
+  {
+   "id": "A2-basculante",
+   "tipo": "aereo",
+   "guid": "065293b0-d61b-cc35-f834-d69b19360d42",
+   "dim_m": [
+    0.8,
+    0.45,
+    0.35
+   ],
+   "area_frente_m2": 0.36
+  },
+  {
+   "id": "T1-torre-forno",
+   "tipo": "torre",
+   "guid": "e1fd43e7-828f-b9c2-a393-d44ee73bf520",
+   "dim_m": [
+    0.6,
+    2.1,
+    0.56
+   ],
+   "area_frente_m2": 1.26
+  }
+ ],
+ "n_modulos": 6,
+ "n_pecas_corte": 74,
+ "fita_borda_m": 55.7675,
+ "ferragens": {
+  "dobradicas": 18,
+  "corredicas_pares": 5,
+  "puxadores": 14,
+  "pes_regulaveis": 16,
+  "pistao_basculante": 1
+ },
+ "plano_corte": {
+  "chapa_m": [
+   2.75,
+   1.85
+  ],
+  "kerf_m": 0.004,
+  "n_chapas": 7,
+  "n_pecas": 74,
+  "area_pecas_m2": 22.6179,
+  "area_chapas_m2": 35.6125,
+  "perda_m2": 12.9946,
+  "aproveitamento_pct": 63.51,
+  "por_bitola_mm": {
+   "6": {
+    "n_chapas": 2,
+    "n_pecas": 11,
+    "aproveitamento_pct": 56.81
+   },
+   "15": {
+    "n_chapas": 1,
+    "n_pecas": 15,
+    "aproveitamento_pct": 24.22
+   },
+   "18": {
+    "n_chapas": 4,
+    "n_pecas": 48,
+    "aproveitamento_pct": 76.68
+   }
+  }
+ },
+ "clash_federado": "cozinha dentro do modelo: Jupiter pontos e Netuno pia conferidos no Mercurio, oculto nao apaga",
+ "rt": {
+  "selo": "vazio",
+  "veredito": "RT/marceneiro"
+ },
+ "quantitativo": {
+  "linhas": [
+   {
+    "item": "chapa-mdf-6mm",
+    "qtd": 2,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "chapa-mdf-15mm",
+    "qtd": 1,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "chapa-mdf-18mm",
+    "qtd": 4,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "fita-borda",
+    "qtd": 55.7675,
+    "unidade": "m",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "ferragem-dobradicas",
+    "qtd": 18,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "ferragem-corredicas_pares",
+    "qtd": 5,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "ferragem-puxadores",
+    "qtd": 14,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "ferragem-pes_regulaveis",
+    "qtd": 16,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   },
+   {
+    "item": "ferragem-pistao_basculante",
+    "qtd": 1,
+    "unidade": "un",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "codigo": null,
+    "preco_unit": null,
+    "total": null,
+    "ausencia": "SEM_PRECO_NA_TABELA_UF fora do total"
+   }
+  ],
+  "total_parcial": "0",
+  "rotulo": "TOTAL PARCIAL DE LANCAMENTO, item sem preco fora do total",
+  "bdi": "ausente, so entra declarado no perfil do escritorio",
+  "confirmado_rt": "0, auditoria RT pendente, selo vazio"
+ }
+}

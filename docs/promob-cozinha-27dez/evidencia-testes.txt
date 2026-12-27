@@ -1,0 +1,14 @@
+OK test_basculante_pistao
+OK test_bitola_fora_catalogo
+OK test_colocacoes_dentro_da_chapa
+OK test_dimensao_fora_faixa_sem_clamp
+OK test_explosao_balcao
+OK test_gaveteiro_ferragens
+OK test_guid_deterministico
+OK test_material_sem_fonte_recusa
+OK test_peca_maior_que_chapa
+OK test_plano_corte_reconcilia
+OK test_sinapi_preco_mesma_uf_soma
+OK test_sinapi_sem_preco_fora_total
+OK test_sinapi_uf_divergente_recusa
+13/13 testes OK
