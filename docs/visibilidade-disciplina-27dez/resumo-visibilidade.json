@@ -1,0 +1,498 @@
+{
+ "ensaio_declarado": true,
+ "elementos": 56,
+ "condutos": [
+  "eletroduto",
+  "eletrocalha",
+  "spda-descida",
+  "tubo-agua-fria",
+  "tubo-agua-quente",
+  "tubo-esgoto",
+  "tubo-pluvial",
+  "tubulacao-incendio",
+  "sprinkler",
+  "duto-hvac",
+  "tubulacao-gas",
+  "cascata",
+  "cabo-cc-ca-solar",
+  "via-pavimentada"
+ ],
+ "matriz_resumo": {
+  "Vesta": {
+   "solido": 5,
+   "fantasma": 0,
+   "base2d": 0,
+   "oculto": 51
+  },
+  "Vulcano": {
+   "solido": 6,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 45
+  },
+  "Jupiter": {
+   "solido": 7,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 44
+  },
+  "Netuno": {
+   "solido": 7,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 44
+  },
+  "MEP": {
+   "solido": 6,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 45
+  },
+  "Flora": {
+   "solido": 6,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 45
+  },
+  "Naiade": {
+   "solido": 4,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 47
+  },
+  "Apolo": {
+   "solido": 3,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 48
+  },
+  "Topos": {
+   "solido": 5,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 46
+  },
+  "Stadium": {
+   "solido": 3,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 48
+  },
+  "Saturno": {
+   "solido": 2,
+   "fantasma": 54,
+   "base2d": 0,
+   "oculto": 0
+  },
+  "Mercurio": {
+   "solido": 1,
+   "fantasma": 55,
+   "base2d": 0,
+   "oculto": 0
+  },
+  "Minerva": {
+   "solido": 1,
+   "fantasma": 1,
+   "base2d": 4,
+   "oculto": 50
+  }
+ },
+ "clash": [
+  {
+   "a": "parede-alvenaria",
+   "b": "tubo-esgoto",
+   "disciplinas": [
+    "Vesta",
+    "Netuno"
+   ],
+   "guids": [
+    "7b3be62b-26cb-8877-8e2d-9f227ffdf91b",
+    "9c8641d2-f57d-1bbb-30ee-99e3969476ee"
+   ],
+   "visivel_em": {
+    "Vesta": [
+     "solido",
+     "oculto"
+    ],
+    "Vulcano": [
+     "fantasma",
+     "oculto"
+    ],
+    "Jupiter": [
+     "fantasma",
+     "oculto"
+    ],
+    "Netuno": [
+     "fantasma",
+     "solido"
+    ],
+    "MEP": [
+     "fantasma",
+     "oculto"
+    ],
+    "Flora": [
+     "fantasma",
+     "oculto"
+    ],
+    "Naiade": [
+     "fantasma",
+     "oculto"
+    ],
+    "Apolo": [
+     "fantasma",
+     "oculto"
+    ],
+    "Topos": [
+     "fantasma",
+     "oculto"
+    ],
+    "Stadium": [
+     "fantasma",
+     "oculto"
+    ],
+    "Saturno": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Mercurio": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Minerva": [
+     "fantasma",
+     "oculto"
+    ]
+   }
+  },
+  {
+   "a": "parede-alvenaria",
+   "b": "eletroduto",
+   "disciplinas": [
+    "Vesta",
+    "Jupiter"
+   ],
+   "guids": [
+    "7b3be62b-26cb-8877-8e2d-9f227ffdf91b",
+    "5495d6ac-2e54-fa0b-259e-c67b3d281711"
+   ],
+   "visivel_em": {
+    "Vesta": [
+     "solido",
+     "oculto"
+    ],
+    "Vulcano": [
+     "fantasma",
+     "oculto"
+    ],
+    "Jupiter": [
+     "fantasma",
+     "solido"
+    ],
+    "Netuno": [
+     "fantasma",
+     "oculto"
+    ],
+    "MEP": [
+     "fantasma",
+     "oculto"
+    ],
+    "Flora": [
+     "fantasma",
+     "oculto"
+    ],
+    "Naiade": [
+     "fantasma",
+     "oculto"
+    ],
+    "Apolo": [
+     "fantasma",
+     "oculto"
+    ],
+    "Topos": [
+     "fantasma",
+     "oculto"
+    ],
+    "Stadium": [
+     "fantasma",
+     "oculto"
+    ],
+    "Saturno": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Mercurio": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Minerva": [
+     "fantasma",
+     "oculto"
+    ]
+   }
+  },
+  {
+   "a": "parede-alvenaria",
+   "b": "duto-hvac",
+   "disciplinas": [
+    "Vesta",
+    "MEP"
+   ],
+   "guids": [
+    "7b3be62b-26cb-8877-8e2d-9f227ffdf91b",
+    "cb4031a4-e719-9d8c-03a3-1652a0ca5556"
+   ],
+   "visivel_em": {
+    "Vesta": [
+     "solido",
+     "oculto"
+    ],
+    "Vulcano": [
+     "fantasma",
+     "oculto"
+    ],
+    "Jupiter": [
+     "fantasma",
+     "oculto"
+    ],
+    "Netuno": [
+     "fantasma",
+     "oculto"
+    ],
+    "MEP": [
+     "fantasma",
+     "solido"
+    ],
+    "Flora": [
+     "fantasma",
+     "oculto"
+    ],
+    "Naiade": [
+     "fantasma",
+     "oculto"
+    ],
+    "Apolo": [
+     "fantasma",
+     "oculto"
+    ],
+    "Topos": [
+     "fantasma",
+     "oculto"
+    ],
+    "Stadium": [
+     "fantasma",
+     "oculto"
+    ],
+    "Saturno": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Mercurio": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Minerva": [
+     "fantasma",
+     "oculto"
+    ]
+   }
+  },
+  {
+   "a": "viga",
+   "b": "tubo-esgoto",
+   "disciplinas": [
+    "Vulcano",
+    "Netuno"
+   ],
+   "guids": [
+    "15d388a1-a461-115c-7deb-28d2ac71de0c",
+    "9c8641d2-f57d-1bbb-30ee-99e3969476ee"
+   ],
+   "visivel_em": {
+    "Vesta": [
+     "oculto",
+     "oculto"
+    ],
+    "Vulcano": [
+     "solido",
+     "oculto"
+    ],
+    "Jupiter": [
+     "oculto",
+     "oculto"
+    ],
+    "Netuno": [
+     "oculto",
+     "solido"
+    ],
+    "MEP": [
+     "oculto",
+     "oculto"
+    ],
+    "Flora": [
+     "oculto",
+     "oculto"
+    ],
+    "Naiade": [
+     "oculto",
+     "oculto"
+    ],
+    "Apolo": [
+     "oculto",
+     "oculto"
+    ],
+    "Topos": [
+     "oculto",
+     "oculto"
+    ],
+    "Stadium": [
+     "oculto",
+     "oculto"
+    ],
+    "Saturno": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Mercurio": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Minerva": [
+     "oculto",
+     "oculto"
+    ]
+   }
+  },
+  {
+   "a": "viga",
+   "b": "eletroduto",
+   "disciplinas": [
+    "Vulcano",
+    "Jupiter"
+   ],
+   "guids": [
+    "15d388a1-a461-115c-7deb-28d2ac71de0c",
+    "5495d6ac-2e54-fa0b-259e-c67b3d281711"
+   ],
+   "visivel_em": {
+    "Vesta": [
+     "oculto",
+     "oculto"
+    ],
+    "Vulcano": [
+     "solido",
+     "oculto"
+    ],
+    "Jupiter": [
+     "oculto",
+     "solido"
+    ],
+    "Netuno": [
+     "oculto",
+     "oculto"
+    ],
+    "MEP": [
+     "oculto",
+     "oculto"
+    ],
+    "Flora": [
+     "oculto",
+     "oculto"
+    ],
+    "Naiade": [
+     "oculto",
+     "oculto"
+    ],
+    "Apolo": [
+     "oculto",
+     "oculto"
+    ],
+    "Topos": [
+     "oculto",
+     "oculto"
+    ],
+    "Stadium": [
+     "oculto",
+     "oculto"
+    ],
+    "Saturno": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Mercurio": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Minerva": [
+     "oculto",
+     "oculto"
+    ]
+   }
+  },
+  {
+   "a": "viga",
+   "b": "duto-hvac",
+   "disciplinas": [
+    "Vulcano",
+    "MEP"
+   ],
+   "guids": [
+    "15d388a1-a461-115c-7deb-28d2ac71de0c",
+    "cb4031a4-e719-9d8c-03a3-1652a0ca5556"
+   ],
+   "visivel_em": {
+    "Vesta": [
+     "oculto",
+     "oculto"
+    ],
+    "Vulcano": [
+     "solido",
+     "oculto"
+    ],
+    "Jupiter": [
+     "oculto",
+     "oculto"
+    ],
+    "Netuno": [
+     "oculto",
+     "oculto"
+    ],
+    "MEP": [
+     "oculto",
+     "solido"
+    ],
+    "Flora": [
+     "oculto",
+     "oculto"
+    ],
+    "Naiade": [
+     "oculto",
+     "oculto"
+    ],
+    "Apolo": [
+     "oculto",
+     "oculto"
+    ],
+    "Topos": [
+     "oculto",
+     "oculto"
+    ],
+    "Stadium": [
+     "oculto",
+     "oculto"
+    ],
+    "Saturno": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Mercurio": [
+     "fantasma",
+     "fantasma"
+    ],
+    "Minerva": [
+     "oculto",
+     "oculto"
+    ]
+   }
+  }
+ ]
+}
