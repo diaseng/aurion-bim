@@ -1,0 +1,61 @@
+{
+  "modelo_hash_sha256": "729099d0710ac25c07b58e211811cf5c2269ba35be4a4fc6167ea6b4f15878d9",
+  "veredito": {
+    "itens_checklist": "PAS-05 vias/rebaixamento cotados + PAS-06 vagas numeradas (LC 425/2021; LC 156/2008 arts. 39-40, Anexos IV/V/VI)",
+    "veredito": "VAGAS/VIAS NÃO FECHAM AINDA — ver bloqueantes",
+    "bloqueantes": [
+      "vaga V-01: invade a projeção declarada da edificação em 4.00 m² (comprimento 5.00 m > recuo frontal-premissa 3.00 m na posição declarada)"
+    ],
+    "recusas_modelo": [],
+    "exigidas": 0,
+    "computaveis": 0,
+    "declaradas": 1,
+    "status_prefeitura": "aguardando protocolo/aprovação — NÃO APROVADO",
+    "rt_assinados": "0/21",
+    "hash_modelo_sha256": "729099d0710ac25c07b58e211811cf5c2269ba35be4a4fc6167ea6b4f15878d9",
+    "nota": "Software é ferramenta; veredito é do RT habilitado e da autoridade competente. Texto da LC 156/2008 consultado em cópia hospedada em fonte secundária — confirmar consolidado e certidão."
+  },
+  "avaliacao": {
+    "exigidas": 0,
+    "declaradas": 1,
+    "computaveis": 0,
+    "linhas": [
+      {
+        "numero": "V-01",
+        "dimensoes_m": "2.50x5.00",
+        "angulo_graus": 90,
+        "computa": false,
+        "problemas": [
+          "invade a projeção declarada da edificação em 4.00 m² (comprimento 5.00 m > recuo frontal-premissa 3.00 m na posição declarada)"
+        ]
+      }
+    ],
+    "notas": [
+      "residencial unifamiliar/popular: art. 39 §1º da LC 156/2008 dispensa as exigências do caput (Anexos IV/V/VI) — vaga declarada é premissa de projeto, não obrigação localizada; Anexo IV traria 1 vaga/unidade se o caput se aplicasse"
+    ],
+    "acessos": [
+      {
+        "rebaixamento_m": 3.0,
+        "rampa_m": 0.5,
+        "posicao_testada_m": 1.75
+      }
+    ],
+    "problemas_acesso": [],
+    "teto_rebaixamento_m": 4.8,
+    "total_rebaixamento_m": 3.0,
+    "area_estacionamento_declarada_m2": 12.5,
+    "faixa_acumulacao_anexo_vi": {
+      "comprimento_m": 5,
+      "n_faixas": 1
+    },
+    "pista_acumulacao_exigida_art39_p2": false
+  },
+  "arquivos_sha256": {
+    "quadro-vagas-vias.md": "1fe2071f60ce8399027821c4f90cfbaef88dc790abafb128e3aa6f0e30e7d6b4",
+    "quadro-vagas-vias.csv": "168d6410d0135f98b4d91db7f17266399707fead6a6589ab4edcd0779f27950f",
+    "vagas-vias-ensaio-A4.pdf": "b03eb5e6248572bd32c2141c23d1a08ec00ced4f09b046d8c0761d54a0683c6b"
+  },
+  "sinapi_confirmado": "0/147",
+  "rt_assinados": "0/21",
+  "preco_no_pacote": null
+}

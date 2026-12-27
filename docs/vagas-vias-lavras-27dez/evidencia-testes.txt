@@ -1,0 +1,36 @@
+== novos
+test_art40_dimensao_rebaixamento_rampa_esquina (test_vagas_vias_lavras.TestVagasVias.test_art40_dimensao_rebaixamento_rampa_esquina) ... ok
+test_dois_acessos_e_angulo_sem_parametro (test_vagas_vias_lavras.TestVagasVias.test_dois_acessos_e_angulo_sem_parametro) ... ok
+test_faixa_acumulacao_e_hash_e_quadro_sem_preco (test_vagas_vias_lavras.TestVagasVias.test_faixa_acumulacao_e_hash_e_quadro_sem_preco) ... ok
+test_golden_isento_mas_geometria_reprova (test_vagas_vias_lavras.TestVagasVias.test_golden_isento_mas_geometria_reprova) ... ok
+test_invasao_aritmetica (test_vagas_vias_lavras.TestVagasVias.test_invasao_aritmetica) ... ok
+test_misto_soma_e_especial_anexo_v (test_vagas_vias_lavras.TestVagasVias.test_misto_soma_e_especial_anexo_v) ... ok
+test_multifamiliar_um_por_unidade_e_lote_recusado (test_vagas_vias_lavras.TestVagasVias.test_multifamiliar_um_por_unidade_e_lote_recusado) ... ok
+test_nao_residencial_por_via_e_sem_via_nao_avalia (test_vagas_vias_lavras.TestVagasVias.test_nao_residencial_por_via_e_sem_via_nao_avalia) ... ok
+test_recusas_uso_rt_prefeitura_preco_numero (test_vagas_vias_lavras.TestVagasVias.test_recusas_uso_rt_prefeitura_preco_numero) ... ok
+test_sobreposicao_entre_vagas (test_vagas_vias_lavras.TestVagasVias.test_sobreposicao_entre_vagas) ... ok
+test_vaga_bloqueada_art40_viii (test_vagas_vias_lavras.TestVagasVias.test_vaga_bloqueada_art40_viii) ... ok
+test_vaga_que_cabe_fecha (test_vagas_vias_lavras.TestVagasVias.test_vaga_que_cabe_fecha) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.007s
+
+OK
+== regressao aberturas-luz-ventilacao-lavras-27dez
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.011s
+
+OK
+== regressao dap-lavras-checklist-memorial-27dez
+............
+----------------------------------------------------------------------
+Ran 12 tests in 0.010s
+
+OK
+== regressao pranchas-selo-lavras-27dez
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
