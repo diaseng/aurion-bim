@@ -1,0 +1,142 @@
+{
+  "projeto": "Kitnets ensaio 12x25",
+  "hash_modelo": "c9979c106e7bd1c89fd0ef688dd9e84228072e4a595c98f02163e9a799908651",
+  "cobertura": {
+    "elementos": 148,
+    "pranchas": 9,
+    "elementos_documentados": 148,
+    "sem_prancha": [],
+    "por_disciplina": {
+      "Apolo": 1,
+      "Flora": 1,
+      "Jupiter": 1,
+      "MEP": 1,
+      "Mercurio": 1,
+      "Netuno": 1,
+      "Topos": 1,
+      "Vesta": 1,
+      "Vulcano": 1
+    },
+    "rotulo": "anteprojeto/ensaio; selo genérico declarado; NÃO APROVADO; RT vazio 0/21"
+  },
+  "pranchas": [
+    {
+      "codigo": "ARQ-01",
+      "modulo": "Vesta",
+      "titulo": "Planta baixa e cortes",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 24,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "CMP-01",
+      "modulo": "Mercurio",
+      "titulo": "Compatibilização federada",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 3,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "ELE-01",
+      "modulo": "Jupiter",
+      "titulo": "Pontos, circuitos e unifilar",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 24,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "EST-01",
+      "modulo": "Vulcano",
+      "titulo": "Forma e armadura conceitual",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 30,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "HID-01",
+      "modulo": "Netuno",
+      "titulo": "Redes AF/AQ/esgoto e isométrico",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 40,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "MEP-01",
+      "modulo": "MEP",
+      "titulo": "Incêndio e rota de fuga",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 12,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "PAI-01",
+      "modulo": "Flora",
+      "titulo": "Permeável e paisagismo",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 8,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "SOL-01",
+      "modulo": "Apolo",
+      "titulo": "Fotovoltaico e ligação",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 6,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "TOP-01",
+      "modulo": "Topos",
+      "titulo": "Terreno, recuos e certidão",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 4,
+      "protocolo_formato_ok": true,
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    }
+  ],
+  "rotulo": "anteprojeto/ensaio; selo genérico declarado; NÃO APROVADO; RT vazio 0/21"
+}

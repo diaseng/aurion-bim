@@ -1,0 +1,17 @@
+test_cobertura_reconcilia (test_aurion_documentacao_oa.TestDocumentacaoOA.test_cobertura_reconcilia) ... ok
+test_hash_deterministico_e_sensivel (test_aurion_documentacao_oa.TestDocumentacaoOA.test_hash_deterministico_e_sensivel) ... ok
+test_mesmo_guid_entre_disciplinas (test_aurion_documentacao_oa.TestDocumentacaoOA.test_mesmo_guid_entre_disciplinas) ... ok
+test_pacote_manifesto (test_aurion_documentacao_oa.TestDocumentacaoOA.test_pacote_manifesto) ... ok
+test_pdf_dxf_lista (test_aurion_documentacao_oa.TestDocumentacaoOA.test_pdf_dxf_lista) ... ok
+test_recusa_formato_escala_codigo (test_aurion_documentacao_oa.TestDocumentacaoOA.test_recusa_formato_escala_codigo) ... ok
+test_recusa_guid_orfao_e_duplicado (test_aurion_documentacao_oa.TestDocumentacaoOA.test_recusa_guid_orfao_e_duplicado) ... ok
+test_recusa_kitnets_10x20 (test_aurion_documentacao_oa.TestDocumentacaoOA.test_recusa_kitnets_10x20) ... ok
+test_recusa_prefeitura_preenchida (test_aurion_documentacao_oa.TestDocumentacaoOA.test_recusa_prefeitura_preenchida) ... ok
+test_recusa_rt_preenchido (test_aurion_documentacao_oa.TestDocumentacaoOA.test_recusa_rt_preenchido) ... ok
+test_recusa_status_sem_nao_aprovado (test_aurion_documentacao_oa.TestDocumentacaoOA.test_recusa_status_sem_nao_aprovado) ... ok
+test_selo_generico_nao_aprovado_rt_vazio (test_aurion_documentacao_oa.TestDocumentacaoOA.test_selo_generico_nao_aprovado_rt_vazio) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.018s
+
+OK

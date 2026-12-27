@@ -1,0 +1,10 @@
+codigo,modulo,titulo,formato,escala,revisao,elementos_guid,protocolo_formato_ok,status,rt,prefeitura
+ARQ-01,Vesta,Planta baixa e cortes,A1,1:100,R00,24,True,NÃO APROVADO,,
+CMP-01,Mercurio,Compatibilização federada,A1,1:100,R00,3,True,NÃO APROVADO,,
+ELE-01,Jupiter,"Pontos, circuitos e unifilar",A1,1:100,R00,24,True,NÃO APROVADO,,
+EST-01,Vulcano,Forma e armadura conceitual,A1,1:100,R00,30,True,NÃO APROVADO,,
+HID-01,Netuno,Redes AF/AQ/esgoto e isométrico,A1,1:100,R00,40,True,NÃO APROVADO,,
+MEP-01,MEP,Incêndio e rota de fuga,A1,1:100,R00,12,True,NÃO APROVADO,,
+PAI-01,Flora,Permeável e paisagismo,A1,1:100,R00,8,True,NÃO APROVADO,,
+SOL-01,Apolo,Fotovoltaico e ligação,A1,1:100,R00,6,True,NÃO APROVADO,,
+TOP-01,Topos,"Terreno, recuos e certidão",A1,1:100,R00,4,True,NÃO APROVADO,,
