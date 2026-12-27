@@ -1,0 +1,20 @@
+{
+ "fatia": "F4 quantitativo das fiadas → candidato SINAPI MG",
+ "hash_modelo_f1": "ae46ddf7b98662a36e16dd9868aa3619588161ecaba9c469faa9cbb3f65c1171",
+ "hash_f4": "a00cbf2cc825f21719d1235ae09bf514b01f6169fa937a66053bd552bd6c0a12",
+ "preco": null,
+ "sinapi": {
+  "uf": "MG",
+  "mes_base": "2026-11",
+  "estado": "candidato",
+  "cobertura_confirmada": "0/147",
+  "precifica": false,
+  "fonte_candidatos": "SINAPI CAIXA/IBGE, base oficial 11/2026, UF MG, candidatos de sinapi-elementos-27dez (27/12/2026); sugestão — exige confirmação do profissional/RT; não precifica"
+ },
+ "rt_cobertura": "0/21",
+ "arquivos": {
+  "quantitativo-sinapi-candidato.csv": "86bf470ed6487f044ca40325468c565a812e3f648fbf0ce89570b24c53ac7885",
+  "quadro-f4-sinapi-candidato.md": "54f0c473e2a940d1ce39ff1eee4402e24d99a29f833f6a9581d88c2cadc92dd7",
+  "modelo-f4.json": "5b0ccf808fccbf72417fc3c74a2076d4470a28c9a3257d56f8c4f1d0051e2a17"
+ }
+}

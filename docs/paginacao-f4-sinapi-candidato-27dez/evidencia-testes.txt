@@ -1,0 +1,31 @@
+{"hash_f4": "a00cbf2cc825f21719d1235ae09bf514b01f6169fa937a66053bd552bd6c0a12", "area_m2": 98.24, "canaleta_m": 4.4, "preco": null}
+test_canaleta_receita_e_dupla_contagem_recusada (test_f4.TestF4.test_canaleta_receita_e_dupla_contagem_recusada) ... ok
+test_candidato_nao_escolhido_sem_especificacao (test_f4.TestF4.test_candidato_nao_escolhido_sem_especificacao) ... ok
+test_especificacao_incompleta_ou_divergente_recusa (test_f4.TestF4.test_especificacao_incompleta_ou_divergente_recusa) ... ok
+test_hash_estavel_e_sensivel (test_f4.TestF4.test_hash_estavel_e_sensivel) ... ok
+test_quantitativo_derivado_a_mao (test_f4.TestF4.test_quantitativo_derivado_a_mao) ... ok
+test_quantitativo_divergente_recusa (test_f4.TestF4.test_quantitativo_divergente_recusa) ... ok
+test_selecao_com_especificacao_continua_candidato (test_f4.TestF4.test_selecao_com_especificacao_continua_candidato) ... ok
+test_terreno_fora_da_lei_recusa_citando (test_f4.TestF4.test_terreno_fora_da_lei_recusa_citando) ... ok
+test_uf_mes_e_preco_recusam (test_f4.TestF4.test_uf_mes_e_preco_recusam) ... ok
+test_abertura_sem_verga_bloqueia (test_regressao_f1.TestPaginacao.test_abertura_sem_verga_bloqueia) ... ok
+test_comodo_retangular_contagem_a_mao (test_regressao_f1.TestPaginacao.test_comodo_retangular_contagem_a_mao) ... ok
+test_encontro_T (test_regressao_f1.TestPaginacao.test_encontro_T) ... ok
+test_estrutural_sem_rt_recusa (test_regressao_f1.TestPaginacao.test_estrutural_sem_rt_recusa) ... ok
+test_fora_do_modulo_compensador_ou_recusa (test_regressao_f1.TestPaginacao.test_fora_do_modulo_compensador_ou_recusa) ... ok
+test_golden_sem_dado_cliente_e_contagem (test_regressao_f1.TestPaginacao.test_golden_sem_dado_cliente_e_contagem) ... ok
+test_multifamiliar_10x20_recusa_citando_lei (test_regressao_f1.TestPaginacao.test_multifamiliar_10x20_recusa_citando_lei) ... ok
+test_porta_e_janela_mesma_parede (test_regressao_f1.TestPaginacao.test_porta_e_janela_mesma_parede) ... ok
+test_preco_proibido_sinapi_candidato (test_regressao_f1.TestPaginacao.test_preco_proibido_sinapi_candidato) ... ok
+test_reconciliacao_mesmo_guid_hash (test_regressao_f1.TestPaginacao.test_reconciliacao_mesmo_guid_hash) ... ok
+test_regressao_hash (test_regressao_f1.TestPaginacao.test_regressao_hash) ... ok
+test_sem_catalogo_declarado_recusa (test_regressao_f1.TestPaginacao.test_sem_catalogo_declarado_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.704s
+
+OK
+screenshot:
+{"erros":[],"rede":[],"overflow":false}
+843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d  index.html
+81d072b2ae27950f7c5637157b6afba6944290224d6f94692ef15502f8563e77  screenshots/01-viewport-congelada.png
