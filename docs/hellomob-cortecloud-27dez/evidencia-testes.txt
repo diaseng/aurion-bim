@@ -1,0 +1,9 @@
+OK test_ajuste_xyz_fora_faixa_recusa
+OK test_ajuste_xyz_recalcula
+OK test_dimensao_sem_clamp
+OK test_explosao_reconcilia
+OK test_forma_construtiva_muda_base
+OK test_material_recusas
+OK test_pedido_consentido_sem_enviar
+OK test_pedido_sem_consentimento_recusa
+8/8 testes OK

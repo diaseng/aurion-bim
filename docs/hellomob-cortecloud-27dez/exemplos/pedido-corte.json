@@ -1,0 +1,259 @@
+{
+ "pedido": {
+  "tipo": "pedido_corte_terceirizado",
+  "enviado": false,
+  "uf": "MG",
+  "material": {
+   "bitola_mm": 18,
+   "cor": "branco premissa"
+  },
+  "fita": {
+   "largura_mm": 22,
+   "cor": "branco premissa",
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  },
+  "consentimento": {
+   "autorizado": true,
+   "finalidade": "cotacao corte terceirizado",
+   "data": "2026-12-27"
+  },
+  "modulos": [
+   "balcao-2p4g",
+   "aereo-2p"
+  ],
+  "linhas": [
+   {
+    "peca": "lateral",
+    "modulo": "balcao-2p4g",
+    "comp_m": 0.842,
+    "larg_m": 0.55,
+    "qtd": 2,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 1.684,
+    "fita_cor": "branco premissa",
+    "veio": "vertical"
+   },
+   {
+    "peca": "base",
+    "modulo": "balcao-2p4g",
+    "comp_m": 1.2,
+    "larg_m": 0.55,
+    "qtd": 1,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 1.2,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "topo",
+    "modulo": "balcao-2p4g",
+    "comp_m": 1.164,
+    "larg_m": 0.55,
+    "qtd": 1,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 1.164,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "fundo",
+    "modulo": "balcao-2p4g",
+    "comp_m": 1.164,
+    "larg_m": 0.824,
+    "qtd": 1,
+    "bitola_mm": 6,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.0,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "prateleira",
+    "modulo": "balcao-2p4g",
+    "comp_m": 1.164,
+    "larg_m": 0.51,
+    "qtd": 1,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 1.164,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "porta",
+    "modulo": "balcao-2p4g",
+    "comp_m": 0.4285,
+    "larg_m": 0.5955,
+    "qtd": 2,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 4.096,
+    "fita_cor": "branco premissa",
+    "veio": "vertical"
+   },
+   {
+    "peca": "frente-gaveta",
+    "modulo": "balcao-2p4g",
+    "comp_m": 0.1041,
+    "larg_m": 1.194,
+    "qtd": 4,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 10.409,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "gaveta-lateral",
+    "modulo": "balcao-2p4g",
+    "comp_m": 0.5,
+    "larg_m": 0.08,
+    "qtd": 8,
+    "bitola_mm": 15,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.0,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "gaveta-frente-interna",
+    "modulo": "balcao-2p4g",
+    "comp_m": 1.138,
+    "larg_m": 0.08,
+    "qtd": 4,
+    "bitola_mm": 15,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.0,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "gaveta-fundo",
+    "modulo": "balcao-2p4g",
+    "comp_m": 1.138,
+    "larg_m": 0.5,
+    "qtd": 4,
+    "bitola_mm": 6,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.0,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "lateral",
+    "modulo": "aereo-2p",
+    "comp_m": 0.7,
+    "larg_m": 0.32,
+    "qtd": 2,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 1.4,
+    "fita_cor": "branco premissa",
+    "veio": "vertical"
+   },
+   {
+    "peca": "base",
+    "modulo": "aereo-2p",
+    "comp_m": 0.764,
+    "larg_m": 0.32,
+    "qtd": 1,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.764,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "topo",
+    "modulo": "aereo-2p",
+    "comp_m": 0.764,
+    "larg_m": 0.32,
+    "qtd": 1,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.764,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "fundo",
+    "modulo": "aereo-2p",
+    "comp_m": 0.764,
+    "larg_m": 0.664,
+    "qtd": 1,
+    "bitola_mm": 6,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.0,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "prateleira",
+    "modulo": "aereo-2p",
+    "comp_m": 0.764,
+    "larg_m": 0.28,
+    "qtd": 1,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 0.764,
+    "fita_cor": "branco premissa",
+    "veio": "livre"
+   },
+   {
+    "peca": "porta",
+    "modulo": "aereo-2p",
+    "comp_m": 0.697,
+    "larg_m": 0.3955,
+    "qtd": 2,
+    "bitola_mm": 18,
+    "cor": "branco premissa",
+    "fita_borda_m": 4.37,
+    "fita_cor": "branco premissa",
+    "veio": "vertical"
+   }
+  ],
+  "total_pecas": 36,
+  "fita_total_m": 27.779,
+  "area_total_m2": 9.9564,
+  "preco": null,
+  "preco_ausencia": "SINAPI_POR_ESTADO_NO_SATURNO",
+  "rt_marceneiro_confirma": true,
+  "selo_rt": "",
+  "hash": "f326af7f5414865b06c6e56df2bdc1f2ca2ad4989d63e341e4a56280cfc39485"
+ },
+ "ajuste_xyz": {
+  "modulo_antes": {
+   "id": "balcao-2p4g",
+   "largura_m": 1.2,
+   "altura_m": 0.86,
+   "profundidade_m": 0.55,
+   "portas": 2,
+   "gavetas": 4,
+   "prateleiras": 1,
+   "forma_construtiva": "base_sobreposta"
+  },
+  "modulo_depois": {
+   "id": "balcao-2p4g",
+   "largura_m": 1.3,
+   "altura_m": 0.86,
+   "profundidade_m": 0.5,
+   "portas": 2,
+   "gavetas": 4,
+   "prateleiras": 1,
+   "forma_construtiva": "base_sobreposta"
+  },
+  "delta": {
+   "dx": 0.1,
+   "dy": 0.0,
+   "dz": -0.05
+  },
+  "area_antes_m2": 7.7469,
+  "area_depois_m2": 7.7516,
+  "fita_antes_m": 19.717,
+  "fita_depois_m": 21.017
+ }
+}

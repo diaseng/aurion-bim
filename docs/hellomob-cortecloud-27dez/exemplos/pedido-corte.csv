@@ -1,0 +1,17 @@
+modulo,peca,comp_m,larg_m,qtd,bitola_mm,cor,fita_borda_m,fita_cor,veio
+balcao-2p4g,lateral,0.842,0.55,2,18,branco premissa,1.684,branco premissa,vertical
+balcao-2p4g,base,1.2,0.55,1,18,branco premissa,1.2,branco premissa,livre
+balcao-2p4g,topo,1.164,0.55,1,18,branco premissa,1.164,branco premissa,livre
+balcao-2p4g,fundo,1.164,0.824,1,6,branco premissa,0.0,branco premissa,livre
+balcao-2p4g,prateleira,1.164,0.51,1,18,branco premissa,1.164,branco premissa,livre
+balcao-2p4g,porta,0.4285,0.5955,2,18,branco premissa,4.096,branco premissa,vertical
+balcao-2p4g,frente-gaveta,0.1041,1.194,4,18,branco premissa,10.409,branco premissa,livre
+balcao-2p4g,gaveta-lateral,0.5,0.08,8,15,branco premissa,0.0,branco premissa,livre
+balcao-2p4g,gaveta-frente-interna,1.138,0.08,4,15,branco premissa,0.0,branco premissa,livre
+balcao-2p4g,gaveta-fundo,1.138,0.5,4,6,branco premissa,0.0,branco premissa,livre
+aereo-2p,lateral,0.7,0.32,2,18,branco premissa,1.4,branco premissa,vertical
+aereo-2p,base,0.764,0.32,1,18,branco premissa,0.764,branco premissa,livre
+aereo-2p,topo,0.764,0.32,1,18,branco premissa,0.764,branco premissa,livre
+aereo-2p,fundo,0.764,0.664,1,6,branco premissa,0.0,branco premissa,livre
+aereo-2p,prateleira,0.764,0.28,1,18,branco premissa,0.764,branco premissa,livre
+aereo-2p,porta,0.697,0.3955,2,18,branco premissa,4.37,branco premissa,vertical
