@@ -1,0 +1,44 @@
+{
+  "linhas": [
+    {
+      "item": "Parede vedação 14 cm — área líquida paginada (F4)",
+      "quantidade": "98.24",
+      "unidade": "m2",
+      "codigo_sinapi": "103324",
+      "descricao_sinapi": "ALVENARIA DE VEDAÇÃO DE BLOCOS CERÂMICOS FURADOS NA VERTICAL DE 14X19X39 CM (ESPESSURA 14 CM) E ARGAMASSA DE ASSENTAMENTO COM PREPARO EM BETONEIRA. AF_08/2026",
+      "preco_unitario_rs": "96.54",
+      "subtotal_rs": "9484.09",
+      "estado": "precificado_no_lancamento",
+      "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+    },
+    {
+      "item": "Canaleta de verga/contraverga (11 x 0,40 m, F4)",
+      "quantidade": "4.40",
+      "unidade": "m",
+      "codigo_sinapi": "",
+      "descricao_sinapi": "",
+      "preco_unitario_rs": "",
+      "subtotal_rs": "",
+      "estado": "sem_preco_ausencia_nomeada_fora_do_total",
+      "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+    }
+  ],
+  "subtotal_rs": "9484.09",
+  "bdi_percentual_declarado": "",
+  "bdi_valor_rs": "",
+  "total_rs": "9484.09",
+  "itens_sem_preco": 1,
+  "rotulo_total": "TOTAL PARCIAL DE LANÇAMENTO (ensaio; 1 item(ns) sem preço fora do total; BDI ausente; confirmação RT pendente)",
+  "fonte_precos": {
+    "fonte": "SINAPI — CAIXA/IBGE (relatório mensal oficial 11/2026), levantamento Aurion",
+    "data_base": "2026-11",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "sha256_arquivo": "770bf8b6135a67c8ca9d80de71de738b999d5374d2be694ef7361cd02f7a2aa4",
+    "fingerprint_layout": "d3934fb55de1aa101133d5836c79405f7b8e7303bcdf22044eb03c9921b5a319",
+    "linhas_validas": 54,
+    "quarentena": 0,
+    "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+  },
+  "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+}

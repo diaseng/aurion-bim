@@ -1,0 +1,78 @@
+{
+  "auditoria_xlsx": {
+    "linhas_auditoria": 54,
+    "arquivo": "/home/hatch/workspace/your_files/aurion-bim/sinapi-xls-auditoria-27dez/pacote/auditoria-rt-sinapi.xlsx",
+    "sha256": "770bf8b6135a67c8ca9d80de71de738b999d5374d2be694ef7361cd02f7a2aa4"
+  },
+  "importacao": {
+    "fonte": "SINAPI — CAIXA/IBGE (relatório mensal oficial 11/2026), levantamento Aurion",
+    "data_base": "2026-11",
+    "uf": "MG",
+    "regime": "sem_desoneracao",
+    "sha256_arquivo": "770bf8b6135a67c8ca9d80de71de738b999d5374d2be694ef7361cd02f7a2aa4",
+    "fingerprint_layout": "d3934fb55de1aa101133d5836c79405f7b8e7303bcdf22044eb03c9921b5a319",
+    "linhas_validas": 54,
+    "quarentena": 0,
+    "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+  },
+  "circuito_rt": {
+    "confirmado_rt": 0,
+    "recusado_rt": 0,
+    "pendente_rt": 54,
+    "selecionado_por_claude": 54,
+    "trilha": [],
+    "quarentena": [],
+    "hash_trilha": "200c69c50788d8a5509cb11d0587d2516db83612df31a4fd7a14e51d4923b1c3",
+    "selo_rt": "vazio 0/21 até dados reais do RT",
+    "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+  },
+  "orcamento": {
+    "linhas": [
+      {
+        "item": "Parede vedação 14 cm — área líquida paginada (F4)",
+        "quantidade": "98.24",
+        "unidade": "m2",
+        "codigo_sinapi": "103324",
+        "descricao_sinapi": "ALVENARIA DE VEDAÇÃO DE BLOCOS CERÂMICOS FURADOS NA VERTICAL DE 14X19X39 CM (ESPESSURA 14 CM) E ARGAMASSA DE ASSENTAMENTO COM PREPARO EM BETONEIRA. AF_08/2026",
+        "preco_unitario_rs": "96.54",
+        "subtotal_rs": "9484.09",
+        "estado": "precificado_no_lancamento",
+        "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+      },
+      {
+        "item": "Canaleta de verga/contraverga (11 x 0,40 m, F4)",
+        "quantidade": "4.40",
+        "unidade": "m",
+        "codigo_sinapi": "",
+        "descricao_sinapi": "",
+        "preco_unitario_rs": "",
+        "subtotal_rs": "",
+        "estado": "sem_preco_ausencia_nomeada_fora_do_total",
+        "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+      }
+    ],
+    "subtotal_rs": "9484.09",
+    "bdi_percentual_declarado": "",
+    "bdi_valor_rs": "",
+    "total_rs": "9484.09",
+    "itens_sem_preco": 1,
+    "rotulo_total": "TOTAL PARCIAL DE LANÇAMENTO (ensaio; 1 item(ns) sem preço fora do total; BDI ausente; confirmação RT pendente)",
+    "fonte_precos": {
+      "fonte": "SINAPI — CAIXA/IBGE (relatório mensal oficial 11/2026), levantamento Aurion",
+      "data_base": "2026-11",
+      "uf": "MG",
+      "regime": "sem_desoneracao",
+      "sha256_arquivo": "770bf8b6135a67c8ca9d80de71de738b999d5374d2be694ef7361cd02f7a2aa4",
+      "fingerprint_layout": "d3934fb55de1aa101133d5836c79405f7b8e7303bcdf22044eb03c9921b5a319",
+      "linhas_validas": 54,
+      "quarentena": 0,
+      "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+    },
+    "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+  },
+  "exports": {
+    "orcamento-lancado.csv": "1a74e758799016c70be39c9bd5d476a070a0d53709ddaad290083206c4472d27",
+    "orcamento-lancado.json": "2b881c08aea542f65e27e761e9804c5d3af62729a33e4cb15e6f2b9939235f06",
+    "orcamento-lancado.xlsx": "0df7ec197c68591a7acf68e839414c3d00226a2ffa8d5305cee92e9d70a961d3"
+  }
+}

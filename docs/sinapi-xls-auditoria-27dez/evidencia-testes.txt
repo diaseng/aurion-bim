@@ -1,0 +1,5 @@
+test_importa_e_quarentena_nomeada OK
+test_declaracao_ausente_recusa OK
+test_auditoria_xlsx_e_circuito_rt OK
+test_orcamento_lancado_mesmo_sem_rt OK
+4/4 testes OK (runner local, pytest ausente no ambiente)
