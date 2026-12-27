@@ -1,0 +1,25 @@
+test_caminho (test_aurion_flora_e2.T.test_caminho) ... ok
+test_caminho_sem_espacamento (test_aurion_flora_e2.T.test_caminho_sem_espacamento) ... ok
+test_coef_ausente (test_aurion_flora_e2.T.test_coef_ausente) ... ok
+test_coef_sem_fonte (test_aurion_flora_e2.T.test_coef_sem_fonte) ... ok
+test_dist_area (test_aurion_flora_e2.T.test_dist_area) ... ok
+test_especie_sem_fonte (test_aurion_flora_e2.T.test_especie_sem_fonte) ... ok
+test_excede_lote (test_aurion_flora_e2.T.test_excede_lote) ... ok
+test_hash_rt (test_aurion_flora_e2.T.test_hash_rt) ... ok
+test_lei_nao_atende (test_aurion_flora_e2.T.test_lei_nao_atende) ... ok
+test_prova (test_aurion_flora_e2.T.test_prova) ... ok
+test_sem_especie_ausencia (test_aurion_flora_e2.T.test_sem_especie_ausencia) ... ok
+test_sem_lei_sem_veredito (test_aurion_flora_e2.T.test_sem_lei_sem_veredito) ... ok
+test_sobreposicao (test_aurion_flora_e2.T.test_sobreposicao) ... ok
+test_altura_ausencia (test_aurion_osm_camadas.T.test_altura_ausencia) ... ok
+test_altura_estimada (test_aurion_osm_camadas.T.test_altura_estimada) ... ok
+test_modulos (test_aurion_osm_camadas.T.test_modulos) ... ok
+test_nao_classificado (test_aurion_osm_camadas.T.test_nao_classificado) ... ok
+test_prova (test_aurion_osm_camadas.T.test_prova) ... ok
+test_sem_atribuicao_recusa (test_aurion_osm_camadas.T.test_sem_atribuicao_recusa) ... ok
+test_sem_licenca_recusa (test_aurion_osm_camadas.T.test_sem_licenca_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.002s
+
+OK

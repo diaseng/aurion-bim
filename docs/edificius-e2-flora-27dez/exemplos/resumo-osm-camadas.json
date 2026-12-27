@@ -1,0 +1,168 @@
+{
+ "total": 10,
+ "por_camada": {
+  "predio": 2,
+  "rua_via": 1,
+  "agua_lago": 1,
+  "rio_corrego": 1,
+  "area_molhada": 1,
+  "praia": 1,
+  "vegetacao_arborea": 1,
+  "gramado_campo": 1,
+  "lazer_esporte": 1
+ },
+ "itens": [
+  {
+   "id": "way/1",
+   "camada": "predio",
+   "modulo_aurion": "Vesta/Topos",
+   "geometria": "Polygon",
+   "tags": {
+    "building": "yes",
+    "building:levels": "3"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.5,
+   "altura_m": 9.0,
+   "altura_origem": "ESTIMADA_niveis_x_3m_nao_levantamento"
+  },
+  {
+   "id": "way/2",
+   "camada": "rua_via",
+   "modulo_aurion": "Topos/vias",
+   "geometria": "LineString",
+   "tags": {
+    "highway": "residential",
+    "name": "Rua ensaio"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.95
+  },
+  {
+   "id": "way/3",
+   "camada": "agua_lago",
+   "modulo_aurion": "Naiade",
+   "geometria": "Polygon",
+   "tags": {
+    "natural": "water",
+    "name": "Lago ensaio"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.95
+  },
+  {
+   "id": "way/4",
+   "camada": "rio_corrego",
+   "modulo_aurion": "Naiade/Topos",
+   "geometria": "LineString",
+   "tags": {
+    "waterway": "river"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.9
+  },
+  {
+   "id": "way/5",
+   "camada": "area_molhada",
+   "modulo_aurion": "Naiade/Flora",
+   "geometria": "Polygon",
+   "tags": {
+    "natural": "wetland"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.9
+  },
+  {
+   "id": "way/6",
+   "camada": "praia",
+   "modulo_aurion": "Naiade/Stadium",
+   "geometria": "Polygon",
+   "tags": {
+    "natural": "beach"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.95
+  },
+  {
+   "id": "way/7",
+   "camada": "vegetacao_arborea",
+   "modulo_aurion": "Flora",
+   "geometria": "Polygon",
+   "tags": {
+    "natural": "wood"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.9
+  },
+  {
+   "id": "way/8",
+   "camada": "gramado_campo",
+   "modulo_aurion": "Flora",
+   "geometria": "Polygon",
+   "tags": {
+    "landuse": "grass"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.85
+  },
+  {
+   "id": "way/9",
+   "camada": "lazer_esporte",
+   "modulo_aurion": "Stadium/Flora",
+   "geometria": "Polygon",
+   "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.9
+  },
+  {
+   "id": "way/10",
+   "camada": "predio",
+   "modulo_aurion": "Vesta/Topos",
+   "geometria": "Polygon",
+   "tags": {
+    "building": "yes"
+   },
+   "fonte": "OpenStreetMap Overpass ensaio declarado",
+   "data_extracao": "2026-12-27",
+   "licenca": "ODbL",
+   "atribuicao": "(c) OpenStreetMap contributors",
+   "confianca": 0.95,
+   "altura_m": null,
+   "altura_origem": "AUSENCIA_DECLARADA_sem_altura_osm"
+  }
+ ],
+ "atribuicao": "(c) OpenStreetMap contributors",
+ "licenca": "ODbL",
+ "aviso": "altura estimada declarada nao e levantamento; conferir em campo/trena",
+ "hash": "0755cc929a60b02be796e1b86da03d98f840a36359b3f1c7efd05eef614be79b"
+}
