@@ -1,0 +1,16 @@
+test_apoios_e_cumeeira (test_aurion_mitek.TestMitekTrelica.test_apoios_e_cumeeira) ... ok
+test_chapa_area_abaixo_minimo_recusa (test_aurion_mitek.TestMitekTrelica.test_chapa_area_abaixo_minimo_recusa) ... ok
+test_folha_com_premissa_contraventamento (test_aurion_mitek.TestMitekTrelica.test_folha_com_premissa_contraventamento) ... ok
+test_folha_montagem_ausencia_contraventamento (test_aurion_mitek.TestMitekTrelica.test_folha_montagem_ausencia_contraventamento) ... ok
+test_geometria_fink_reconcilia (test_aurion_mitek.TestMitekTrelica.test_geometria_fink_reconcilia) ... ok
+test_guid_deterministico (test_aurion_mitek.TestMitekTrelica.test_guid_deterministico) ... ok
+test_lista_corte_reconcilia_repeticoes (test_aurion_mitek.TestMitekTrelica.test_lista_corte_reconcilia_repeticoes) ... ok
+test_paineis_impar_recusa (test_aurion_mitek.TestMitekTrelica.test_paineis_impar_recusa) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_mitek.TestMitekTrelica.test_premissa_sem_fonte_recusa) ... ok
+test_sem_premissa_chapa_recusa (test_aurion_mitek.TestMitekTrelica.test_sem_premissa_chapa_recusa) ... ok
+test_tipos_geram (test_aurion_mitek.TestMitekTrelica.test_tipos_geram) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.005s
+
+OK

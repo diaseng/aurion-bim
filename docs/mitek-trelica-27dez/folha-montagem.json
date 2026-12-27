@@ -1,0 +1,156 @@
+{
+  "trelica_guid": "8b7899220bb893c7",
+  "tipo": "fink",
+  "pontos_gabarito": [
+    {
+      "no": "I0",
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "tipo": "apoio"
+    },
+    {
+      "no": "I1",
+      "x_m": 1.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I2",
+      "x_m": 2.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I3",
+      "x_m": 3.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I4",
+      "x_m": 4.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I5",
+      "x_m": 5.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I6",
+      "x_m": 6.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I7",
+      "x_m": 7.0,
+      "y_m": 0.0,
+      "tipo": "banzo_inferior"
+    },
+    {
+      "no": "I8",
+      "x_m": 8.0,
+      "y_m": 0.0,
+      "tipo": "apoio"
+    },
+    {
+      "no": "S1",
+      "x_m": 1.0,
+      "y_m": 0.5,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "S2",
+      "x_m": 2.0,
+      "y_m": 1.0,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "S3",
+      "x_m": 3.0,
+      "y_m": 1.5,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "S4",
+      "x_m": 4.0,
+      "y_m": 2.0,
+      "tipo": "cumeeira"
+    },
+    {
+      "no": "S5",
+      "x_m": 5.0,
+      "y_m": 1.5,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "S6",
+      "x_m": 6.0,
+      "y_m": 1.0,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "S7",
+      "x_m": 7.0,
+      "y_m": 0.5,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "M0",
+      "x_m": 0.5,
+      "y_m": 0.25,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "M2",
+      "x_m": 2.5,
+      "y_m": 1.25,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "M4",
+      "x_m": 4.5,
+      "y_m": 1.75,
+      "tipo": "banzo_superior"
+    },
+    {
+      "no": "M6",
+      "x_m": 6.5,
+      "y_m": 0.75,
+      "tipo": "banzo_superior"
+    }
+  ],
+  "nos_com_chapa": [
+    "I0",
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6",
+    "I7",
+    "I8",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "passos": [
+    "1. Conferir gabarito pelos pontos de no (x,y) e esquadro do vao",
+    "2. Posicionar banzos inferior e superior, conferir cumeeira/apoios",
+    "3. Posicionar montantes e diagonais pela lista de corte (GUID)",
+    "4. Aplicar chapas conectoras dos dois lados nos nos listados, conforme premissa do RT (fonte/data registradas)",
+    "5. Conferir geometria final contra o resumo e registrar hash"
+  ],
+  "selo_rt": "",
+  "prefeitura": "NAO APROVADO",
+  "espacamento_declarado_m": 0.6,
+  "contraventamento": "AUSENCIA_DECLARADA_SEM_PREMISSA_RT",
+  "hash": "d803c54630df523b"
+}

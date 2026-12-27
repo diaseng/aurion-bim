@@ -1,0 +1,27 @@
+{
+  "tipo": "fink",
+  "vao_m": 8.0,
+  "altura_m": 2.0,
+  "paineis": 8,
+  "nos": 20,
+  "barras": 35,
+  "chapas_nos": 16,
+  "metros_lineares": 42.7132,
+  "volume_m3": 0.255927,
+  "area_chapas_m2": 0.96,
+  "repeticoes": 9,
+  "volume_total_m3": 2.303339,
+  "guid": "8b7899220bb893c7",
+  "normas_citadas": [
+    "NBR 7190:2022",
+    "NBR 16936:2023",
+    "SiNAT 005"
+  ],
+  "selo_rt": "",
+  "prefeitura": "NAO APROVADO",
+  "veredito": "RT — software e ferramenta",
+  "volume_com_perda_m3": 0.281519,
+  "perda_declarada": 0.1,
+  "massa_kg": 153.5559,
+  "densidade_declarada_kg_m3": 600
+}

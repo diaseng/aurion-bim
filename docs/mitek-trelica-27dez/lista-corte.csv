@@ -1,0 +1,15 @@
+papel,secao_m,comprimento_m,angulo_corte_graus,quantidade,barras
+banzo_inferior,0.05x0.15,1.0,0.0,72,B001 B003 B005 B007 B009 B011 B013 B015
+banzo_superior,0.05x0.15,1.118034,26.5651,72,B002 B004 B006 B008 B010 B012 B014 B016
+diagonal,0.05x0.1,2.236068,63.4349,18,B027 B028
+diagonal,0.05x0.1,1.820027,74.0546,9,B034
+diagonal,0.05x0.1,1.802776,56.3099,18,B026 B029
+diagonal,0.05x0.1,1.414214,45.0,18,B025 B030
+diagonal,0.05x0.1,1.346291,68.1986,9,B033
+diagonal,0.05x0.1,1.118034,26.5651,18,B024 B031
+diagonal,0.05x0.1,0.901388,56.3099,9,B035
+diagonal,0.05x0.1,0.559017,26.5651,9,B032
+montante,0.05x0.1,2.0,90.0,9,B020
+montante,0.05x0.1,1.5,90.0,18,B019 B021
+montante,0.05x0.1,1.0,90.0,18,B018 B022
+montante,0.05x0.1,0.5,90.0,18,B017 B023
