@@ -145,7 +145,9 @@ tests && node gerar_screenshots.mjs && python3 staging_smoke.py`
 
 ## Push/commit (regra pétrea)
 
-Branch própria a partir da main, arquivos texto em
-`docs/sinapi-api-autoextracao-27dez/` (sem PNG/SQLite/ZIP da base).
-PR #2 não tocado; nenhum merge feito. Hash do commit registrado na
-entrega ao pai e conferido por leitura de volta.
+Branch `sinapi-api-autoextracao-27dez` a partir da main
+(`dbad9e660379efc01e43cc63061c018d172f107e`), commit
+`35b2beb11c855787b9889a34a032776ea855b4fa` com 30 arquivos texto em
+`docs/sinapi-api-autoextracao-27dez/` (sem PNG/SQLite/ZIP da base),
+lido de volta (commit + RELATORIO.md). PR #2 não tocado; nenhum
+merge feito.
