@@ -146,3 +146,10 @@ publicar/contatar.
 
 Regeneração: `python3 aplicar.py && python3 -m unittest discover -s
 tests && node gerar_screenshots.mjs && python3 staging_smoke.py`
+
+## Push/commit (regra pétrea)
+Branch `sinapi-rt-decisao-27dez` a partir da main
+(`dbad9e660379efc01e43cc63061c018d172f107e`), commit
+`737740da7b1a360a6824e84337f80137c1bc9e6e` com 27 arquivos texto em
+`docs/sinapi-rt-decisao-27dez/` (sem PNG/SQLite/fila CSV com
+descrições da base). PR #2 não tocado; nenhum merge feito.
