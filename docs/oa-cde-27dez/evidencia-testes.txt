@@ -1,0 +1,17 @@
+test_bcf_exige_elemento (test_aurion_cde_oa.TestCDE.test_bcf_exige_elemento) ... ok
+test_cliente_nao_versiona (test_aurion_cde_oa.TestCDE.test_cliente_nao_versiona) ... ok
+test_compartilhar_exige_consentimento (test_aurion_cde_oa.TestCDE.test_compartilhar_exige_consentimento) ... ok
+test_consentimento_versao_antiga (test_aurion_cde_oa.TestCDE.test_consentimento_versao_antiga) ... ok
+test_dado_real_bloqueado (test_aurion_cde_oa.TestCDE.test_dado_real_bloqueado) ... ok
+test_fora_da_disciplina (test_aurion_cde_oa.TestCDE.test_fora_da_disciplina) ... ok
+test_primeiro_usuario_admin (test_aurion_cde_oa.TestCDE.test_primeiro_usuario_admin) ... ok
+test_prova_ensaio (test_aurion_cde_oa.TestCDE.test_prova_ensaio) ... ok
+test_selo_rt_vazio (test_aurion_cde_oa.TestCDE.test_selo_rt_vazio) ... ok
+test_transicao_invalida_e_publicar (test_aurion_cde_oa.TestCDE.test_transicao_invalida_e_publicar) ... ok
+test_trilha_adulterada_detectada (test_aurion_cde_oa.TestCDE.test_trilha_adulterada_detectada) ... ok
+test_versao_encadeada_sem_sobrescrever (test_aurion_cde_oa.TestCDE.test_versao_encadeada_sem_sobrescrever) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

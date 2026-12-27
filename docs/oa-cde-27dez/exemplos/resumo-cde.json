@@ -1,0 +1,45 @@
+{
+  "selo": {
+    "ferramenta": "Aurion BIM — CDE OA colaboração",
+    "estado": "anteprojeto — RT 0/21",
+    "rt": "",
+    "veredito": "profissional habilitado (RT)",
+    "aviso": "Ambiente comum de dados rastreável. Veredito e responsabilidade técnica são do RT."
+  },
+  "escritorio": "Escritório Ensaio (fictício)",
+  "usuarios": {
+    "admin.ensaio": "admin_escritorio",
+    "projetista.ensaio": "projetista",
+    "rt.ensaio": "rt",
+    "cliente.ensaio": "cliente_leitura"
+  },
+  "documentos": {
+    "modelo-kitnets-12x25": {
+      "disciplina": "arquitetura",
+      "estado": "publicado",
+      "versoes": 2,
+      "hash": "f0ddf0ce46a1987e8ea5a91a430044ac24d45aec6681fbcbb8348f8a37b4d0cc"
+    },
+    "prancha-arq-01": {
+      "disciplina": "arquitetura",
+      "estado": "wip",
+      "versoes": 1,
+      "hash": "0df3e6e3743406a1acd553d984dcb80b18c281dedfea0a6b4e265f66013b102f"
+    }
+  },
+  "topicos_bcf": 1,
+  "consentimentos_ativos": 1,
+  "trilha_eventos": 13,
+  "trilha_integra": true,
+  "envio": {
+    "documento": "modelo-kitnets-12x25",
+    "destinatario": "cliente.ensaio",
+    "hash": "f0ddf0ce46a1987e8ea5a91a430044ac24d45aec6681fbcbb8348f8a37b4d0cc",
+    "finalidade": "acompanhamento do anteprojeto"
+  },
+  "topico_bcf": {
+    "guid": "cfe99547-40e9-520e-91f8-5d823e0514de",
+    "status": "aberto",
+    "comentarios": 2
+  }
+}
