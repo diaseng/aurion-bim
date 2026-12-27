@@ -1,0 +1,17 @@
+test_areas_golden (test_dap_lavras.TestDapLavras.test_areas_golden) ... ok
+test_corte_exigido_com_2_pavimentos (test_dap_lavras.TestDapLavras.test_corte_exigido_com_2_pavimentos) ... ok
+test_evidencia_declarada_destrava_so_o_item (test_dap_lavras.TestDapLavras.test_evidencia_declarada_destrava_so_o_item) ... ok
+test_golden_nao_pronto_e_bloqueantes_nomeados (test_dap_lavras.TestDapLavras.test_golden_nao_pronto_e_bloqueantes_nomeados) ... ok
+test_hash_estavel_e_sensivel (test_dap_lavras.TestDapLavras.test_hash_estavel_e_sensivel) ... ok
+test_memorial_declara_ausencias_e_nao_inventa (test_dap_lavras.TestDapLavras.test_memorial_declara_ausencias_e_nao_inventa) ... ok
+test_presentes_so_o_que_o_modelo_prova (test_dap_lavras.TestDapLavras.test_presentes_so_o_que_o_modelo_prova) ... ok
+test_quadro_nao_fecha_e_permeavel_impossivel (test_dap_lavras.TestDapLavras.test_quadro_nao_fecha_e_permeavel_impossivel) ... ok
+test_quadro_parametros_sem_conforme_sem_certidao (test_dap_lavras.TestDapLavras.test_quadro_parametros_sem_conforme_sem_certidao) ... ok
+test_recusa_multifamiliar_e_hotelaria_no_10x20 (test_dap_lavras.TestDapLavras.test_recusa_multifamiliar_e_hotelaria_no_10x20) ... ok
+test_recusas_formato_escala_rt_prefeitura (test_dap_lavras.TestDapLavras.test_recusas_formato_escala_rt_prefeitura) ... ok
+test_tudo_declarado_mas_parciais_do_modelo_seguem_bloqueando (test_dap_lavras.TestDapLavras.test_tudo_declarado_mas_parciais_do_modelo_seguem_bloqueando) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK

@@ -1,0 +1,407 @@
+{
+ "modelo": {
+  "título": "Residência unifamiliar — golden case de teste (sem cliente)",
+  "uso": "residencial_unifamiliar",
+  "município": "Lavras/MG",
+  "lote": {
+   "frente_m": 10.0,
+   "fundo_m": 20.0
+  },
+  "edificação": {
+   "largura_m": 8.0,
+   "profundidade_m": 12.0,
+   "pavimentos": 1,
+   "pe_direito_m": 2.8,
+   "recuo_frontal_m": 3.0
+  },
+  "ambientes": [
+   {
+    "nome": "Sala/estar",
+    "area_m2": 18.0
+   },
+   {
+    "nome": "Cozinha",
+    "area_m2": 10.5
+   },
+   {
+    "nome": "Quarto 1",
+    "area_m2": 12.0
+   },
+   {
+    "nome": "Quarto 2",
+    "area_m2": 10.0
+   },
+   {
+    "nome": "Banheiro",
+    "area_m2": 4.5
+   },
+   {
+    "nome": "Circulação",
+    "area_m2": 6.0
+   },
+   {
+    "nome": "Área de serviço",
+    "area_m2": 5.0
+   },
+   {
+    "nome": "Paredes/estrutura",
+    "area_m2": 30.0
+   }
+  ],
+  "area_permeavel_m2": 62.0,
+  "proprietário": "",
+  "endereço": "",
+  "lote_quadra_bairro": "",
+  "inscricao_cadastral": "",
+  "rt": {
+   "nome": "",
+   "registro_crea_cau": "",
+   "art_rrt": "",
+   "assinatura": "",
+   "assinados": "0/21"
+  },
+  "prefeitura": {
+   "protocolo": "",
+   "dap": "",
+   "aprovação": "",
+   "status": "aguardando protocolo/aprovação — NÃO APROVADO"
+  },
+  "projetista": "Cleber Dias (projetista — não é o RT)",
+  "data": "27/12/2026",
+  "revisão": "R00",
+  "escala": "1:100",
+  "formato_fisico": "A1",
+  "matériais": {}
+ },
+ "áreas": {
+  "terreno_m2": 200.0,
+  "projecao_m2": 96.0,
+  "construida_m2": 96.0,
+  "soma_ambientes_m2": 96.0,
+  "permeavel_m2": 62.0,
+  "permeavel_pct": 31.0,
+  "taxa_ocupacao_pct": 48.0,
+  "coef_aproveitamento": 0.48
+ },
+ "veredito": {
+  "pronto_para_protocolo": false,
+  "veredito": "NÃO PROTOCOLAR AINDA — pacote de ensaio",
+  "status_prefeitura": "aguardando protocolo/aprovação — NÃO APROVADO",
+  "rt_assinados": "0/21",
+  "contagem": {
+   "ausente": 10,
+   "nao_aplicavel": 1,
+   "parcial": 8,
+   "presente": 4
+  },
+  "total_itens": 23,
+  "bloqueantes": [
+   "DAP-01",
+   "DAP-02",
+   "DAP-03",
+   "DAP-04",
+   "DAP-05",
+   "PAS-01",
+   "PAS-02",
+   "PAS-03",
+   "PAS-04",
+   "PAS-05",
+   "PAS-06",
+   "PAS-07",
+   "PAS-09",
+   "PAS-10",
+   "PAS-12",
+   "PAS-13",
+   "FORM-03",
+   "ZONE-02"
+  ],
+  "recusas_modelo": [],
+  "hash_modelo_sha256": "508ddddd705e290fc5ce4c685eb2d4da4e2148768d2d9876521e5bf32084d7af",
+  "nota": "Software é ferramenta; veredito é do RT habilitado e da autoridade competente. Evidência declarada não é verificada pelo software."
+ },
+ "checklist": [
+  {
+   "id": "DAP-01",
+   "título": "Título/matrícula do imóvel (<=365 dias)",
+   "fonte": "LC 425/2021 Cap. III (DAP)",
+   "responsável": "proprietário",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "nenhum documento no pacote (golden case sem cliente)",
+   "ação": "proprietário junta matrícula atualizada"
+  },
+  {
+   "id": "DAP-02",
+   "título": "Peças gráficas no modelo de selo da Administração Municipal",
+   "fonte": "LC 425/2021 Cap. III (DAP)",
+   "responsável": "dono/prefeitura",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "selo genérico declarado gerado (pranchas 27/12); modelo oficial (download/DWG) não localizado na busca pública de 27/12/2026",
+   "ação": "baixar/conferir modelo oficial + decreto do DAP e trocar o selo"
+  },
+  {
+   "id": "DAP-03",
+   "título": "Identificação e assinatura do proprietário",
+   "fonte": "LC 425/2021 Cap. III (DAP)",
+   "responsável": "proprietário",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "campo do selo vazio/declarado",
+   "ação": "proprietário real identifica e assina"
+  },
+  {
+   "id": "DAP-04",
+   "título": "Identificação e assinatura do RT pelo projeto",
+   "fonte": "LC 425/2021 Cap. III (DAP)",
+   "responsável": "RT habilitado (CAU/CREA)",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "RT vazio 0/21; projetista Cleber Dias não é o RT",
+   "ação": "RT habilitado assina e emite ART/RRT"
+  },
+  {
+   "id": "DAP-05",
+   "título": "Informações básicas da Prefeitura / certidão de zoneamento do lote",
+   "fonte": "LC 425/2021 Cap. III (DAP) + Plano Diretor",
+   "responsável": "prefeitura/dono",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "sem certidão: recuos/índices/vagas reais desconhecidos",
+   "ação": "pedir informações básicas/certidão do lote concreto"
+  },
+  {
+   "id": "PAS-01",
+   "título": "Implantação/locação cotada",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/projetista",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "prancha ARQ-01: lote 10x20 m, projeção 96.00 m², recuo frontal premissa 3.00 m (não é certidão)",
+   "ação": "conferir cotas contra levantamento e certidão"
+  },
+  {
+   "id": "PAS-02",
+   "título": "Pavimentos e níveis",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/projetista",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "1 pavimento(s), pé-direito premissa 2.80 m; nível de referência do terreno não declarado no modelo",
+   "ação": "declarar níveis a partir de levantamento"
+  },
+  {
+   "id": "PAS-03",
+   "título": "Areas permeaveis com matériais",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/RT",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "permeável premissa 62.00 m² (31.0% do lote); material não declarado",
+   "ação": "RT declara material/sistema e confere índice exigido na certidão"
+  },
+  {
+   "id": "PAS-04",
+   "título": "Faixas non aedificandi / servidão",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "prefeitura/RT",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "não informado no modelo — ausência não prova inexistencia",
+   "ação": "confirmar na certidão/matrícula e desenhar se houver"
+  },
+  {
+   "id": "PAS-05",
+   "título": "Vias e rebaixamento de guia cotados",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/RT",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "via real não declarada (golden case sem endereço)",
+   "ação": "levantar via/guia do lote concreto e cotar"
+  },
+  {
+   "id": "PAS-06",
+   "título": "Vagas numeradas",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/RT",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "nenhuma vaga declarada; quantidade exigida depende da certidão/uso",
+   "ação": "dimensionar vagas pela certidão e numerar na implantação"
+  },
+  {
+   "id": "PAS-07",
+   "título": "Acessos",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/projetista",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "recuo frontal e premissa; acesso de pedestres/veiculos não cotado",
+   "ação": "cotar acessos no lote concreto"
+  },
+  {
+   "id": "PAS-08",
+   "título": "Edificacoes independentes e usos",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/projetista",
+   "estado": "presente",
+   "bloqueante": false,
+   "evidência": "1 edificação, uso residencial unifamiliar declarado no modelo",
+   "ação": "RT confirma enquadramento do uso na certidão"
+  },
+  {
+   "id": "PAS-09",
+   "título": "Aberturas (vãos/esquadrias)",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/RT",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "modelo golden não declara aberturas — luz/ventilação não avaliadas",
+   "ação": "declarar aberturas e conferir luz/ventilação"
+  },
+  {
+   "id": "PAS-10",
+   "título": "Planta de situação",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/projetista",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "lote-base 10x20 desenhado; rua/vizinhos reais não declarados",
+   "ação": "situar no lote concreto (OSM/levantamento, sem textura sem licença)"
+  },
+  {
+   "id": "PAS-11",
+   "título": "Corte esquemático (2+ pavimentos)",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software/projetista",
+   "estado": "nao_aplicavel",
+   "bloqueante": false,
+   "evidência": "1 pavimento(s): exigência é p/ 2+",
+   "ação": "gerar corte se o projeto ganhar 2o pavimento"
+  },
+  {
+   "id": "PAS-12",
+   "título": "Memória de cálculo de áreas (computáveis/não, projeção, úteis/comuns)",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "software",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "quadro fecha: ambientes 96.00 = construída 96.00 m²; separação computável/não computável depende da certidão/Plano Diretor",
+   "ação": "RT classifica computável/não com a certidão em mãos"
+  },
+  {
+   "id": "PAS-13",
+   "título": "Termo de Responsabilidade (download no site)",
+   "fonte": "LC 425/2021 (PAS)",
+   "responsável": "RT habilitado",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "não baixado/assinado; RT 0/21",
+   "ação": "RT baixa, preenche e assina"
+  },
+  {
+   "id": "FORM-01",
+   "título": "Escala digital 1:1 ou 1:100",
+   "fonte": "LC 425/2021",
+   "responsável": "software",
+   "estado": "presente",
+   "bloqueante": false,
+   "evidência": "escala declarada 1:100",
+   "ação": "manter 1:100 nas peças"
+  },
+  {
+   "id": "FORM-02",
+   "título": "Formato físico A1/A0 (A3 é ensaio)",
+   "fonte": "LC 425/2021",
+   "responsável": "software",
+   "estado": "presente",
+   "bloqueante": false,
+   "evidência": "formato declarado A1 (prancha A1 gerada em 27/12)",
+   "ação": "imprimir/protocolar em A1 ou A0"
+  },
+  {
+   "id": "FORM-03",
+   "título": "Cópia digital DWG anexada ao processo",
+   "fonte": "LC 425/2021",
+   "responsável": "software/dono",
+   "estado": "ausente",
+   "bloqueante": true,
+   "evidência": "DWG não gerado nesta rodada — não fingir exportação",
+   "ação": "exportar DWG real das peças e conferir abertura"
+  },
+  {
+   "id": "ZONE-01",
+   "título": "Lote mínimo do uso (área/frente)",
+   "fonte": "LC 156/2008 Anexo III (LC 377/2018)",
+   "responsável": "software",
+   "estado": "presente",
+   "bloqueante": false,
+   "evidência": "200 m²/frente 10 m p/ residencial unifamiliar (mínimo 200 m²/10 m); multifamiliar/misto/econômico local pediriam 300 m²/12 m, hotelaria 1.000 m²/20 m",
+   "ação": "uso novo = reconferir mínimo antes de desenhar unidade"
+  },
+  {
+   "id": "ZONE-02",
+   "título": "Indices (TO/CA/permeabilidade/recuos/vagas) x exigido",
+   "fonte": "Plano Diretor via certidão",
+   "responsável": "prefeitura/RT",
+   "estado": "parcial",
+   "bloqueante": true,
+   "evidência": "calculado do modelo: TO 48.0%, CA 0.48, permeável 31.0% — exigido aguarda certidão; sem ela não ha 'conforme'",
+   "ação": "comparar calculado x certidão e ajustar o projeto, não a lei"
+  }
+ ],
+ "quadro_parametros": [
+  {
+   "parametro": "Área do lote",
+   "calculado": "200.00 m²",
+   "exigido": "mínimo 200 m² p/ o uso (LC 156/2008 Anexo III)",
+   "fonte": "modelo golden 10x20 (premissa)"
+  },
+  {
+   "parametro": "Frente/testada",
+   "calculado": "10.00 m",
+   "exigido": "mínimo 10 m p/ o uso (LC 156/2008 Anexo III)",
+   "fonte": "modelo golden (premissa)"
+  },
+  {
+   "parametro": "Taxa de ocupacao (projeção/lote)",
+   "calculado": "48.0% (96.00 m²)",
+   "exigido": "aguarda certidão/informações básicas",
+   "fonte": "modelo (premissa)"
+  },
+  {
+   "parametro": "Coeficiente de aproveitamento (construída/lote)",
+   "calculado": "0.48 (96.00 m²)",
+   "exigido": "aguarda certidão/informações básicas",
+   "fonte": "modelo (premissa)"
+  },
+  {
+   "parametro": "Área permeável",
+   "calculado": "62.00 m² (31.0%)",
+   "exigido": "aguarda certidão; material não declarado",
+   "fonte": "premissa declarada"
+  },
+  {
+   "parametro": "Recuo frontal",
+   "calculado": "3.00 m",
+   "exigido": "aguarda certidão",
+   "fonte": "premissa, não certidão"
+  },
+  {
+   "parametro": "Pavimentos / pé-direito",
+   "calculado": "1 / 2.80 m",
+   "exigido": "gabarito aguarda certidão",
+   "fonte": "modelo (premissa)"
+  },
+  {
+   "parametro": "Vagas",
+   "calculado": "não declaradas",
+   "exigido": "aguarda certidão/uso",
+   "fonte": "ausência declarada"
+  }
+ ],
+ "selo_oficial_localizado": false,
+ "sinapi_confirmado": "0/147",
+ "rt_assinados": "0/21"
+}
