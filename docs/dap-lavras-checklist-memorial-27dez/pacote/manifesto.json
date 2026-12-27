@@ -6,23 +6,15 @@
    "bytes": 6102,
    "sha256": "8ffc50e8ef8002922187984e0e18cecdb4541d2db33750ef3d804add45f215b5"
   },
-  "manifesto.json": {
-   "bytes": 994,
-   "sha256": "fd05d7b7519174e8b3d29c14322bb6c940becd46348b863daf4ff1645fab7ab1"
-  },
   "memorial-descritivo.md": {
    "bytes": 3230,
    "sha256": "8206d8458aabd68d5e3ae828f085ebed4659c050d3c5e845c7d52f6dcf8c2394"
   },
   "pacote-dap-lavras-ensaio-A4.pdf": {
    "bytes": 73266,
-   "sha256": "2a8351afc462dbc906084d604fff1546a940fa7509fbe8bc7654e98999c6eb1c"
+   "sha256": "0201dd27584fd4c705fca80a60c4eb12cbe6dee3b112030b32cc428fc98af346"
   },
   "quadro-parametros-urbanisticos.md": {
-   "bytes": 1033,
-   "sha256": "bb3097bccfd9a8cd247db1f133f85d3b284d32583814a363db92d72ac483bca4"
-  },
-  "quadro-parâmetros-urbanísticos.md": {
    "bytes": 1071,
    "sha256": "bcb3b03456d169817b87adc5764218656a2964b15a650a24824f8d97d71bff7c"
   }

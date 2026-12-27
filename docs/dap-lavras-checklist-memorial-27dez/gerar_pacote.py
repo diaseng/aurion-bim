@@ -99,7 +99,7 @@ def main():
     arquivos = {
         "checklist-dap-lavras.md": checklist_md(m, itens, v),
         "memorial-descritivo.md": dap.memorial_descritivo(m),
-        "quadro-parâmetros-urbanísticos.md": quadro_md(m),
+        "quadro-parametros-urbanisticos.md": quadro_md(m),
     }
     for nome, conteudo in arquivos.items():
         with open(os.path.join(PACOTE, nome), "w", encoding="utf-8") as f:
@@ -113,6 +113,8 @@ def main():
         json.dump(estado, f, ensure_ascii=False, indent=1)
     manifesto = {}
     for nome in sorted(os.listdir(PACOTE)):
+        if nome == "manifesto.json":
+            continue  # manifesto não hasheia a si mesmo
         dados = open(os.path.join(PACOTE, nome), "rb").read()
         manifesto[nome] = {"bytes": len(dados),
                            "sha256": hashlib.sha256(dados).hexdigest()}

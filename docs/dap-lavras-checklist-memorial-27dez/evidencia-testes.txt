@@ -12,6 +12,6 @@ test_recusas_formato_escala_rt_prefeitura (test_dap_lavras.TestDapLavras.test_re
 test_tudo_declarado_mas_parciais_do_modelo_seguem_bloqueando (test_dap_lavras.TestDapLavras.test_tudo_declarado_mas_parciais_do_modelo_seguem_bloqueando) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.004s
+Ran 12 tests in 0.003s
 
 OK
