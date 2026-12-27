@@ -1,0 +1,17 @@
+test_abertura_contorno (test_aurion_vertex.TestVertex.test_abertura_contorno) ... ok
+test_abertura_fora_recusa (test_aurion_vertex.TestVertex.test_abertura_fora_recusa) ... ok
+test_cnc_generico (test_aurion_vertex.TestVertex.test_cnc_generico) ... ok
+test_espacamento_fora_faixa (test_aurion_vertex.TestVertex.test_espacamento_fora_faixa) ... ok
+test_hash_rt_preco (test_aurion_vertex.TestVertex.test_hash_rt_preco) ... ok
+test_lista_corte_reconcilia (test_aurion_vertex.TestVertex.test_lista_corte_reconcilia) ... ok
+test_piso_area_chapas (test_aurion_vertex.TestVertex.test_piso_area_chapas) ... ok
+test_piso_bordas_bloqueios (test_aurion_vertex.TestVertex.test_piso_bordas_bloqueios) ... ok
+test_piso_vigas (test_aurion_vertex.TestVertex.test_piso_vigas) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_vertex.TestVertex.test_premissa_sem_fonte_recusa) ... ok
+test_telhado_caibro (test_aurion_vertex.TestVertex.test_telhado_caibro) ... ok
+test_telhado_pecas (test_aurion_vertex.TestVertex.test_telhado_pecas) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.005s
+
+OK

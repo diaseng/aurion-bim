@@ -1,0 +1,22 @@
+{
+ "piso": {
+  "pecas": 67,
+  "linear_m": 164.0,
+  "volume_madeira_m3": 1.7712,
+  "massa_kg": 885.6,
+  "area_m2": 48.0,
+  "chapas": 17,
+  "hash": "f7a07260d4bbda48c6e432918b1be75afdc573d7583b7191472a88705fe3a1f9"
+ },
+ "telhado": {
+  "pecas": 68,
+  "linear_m": 386.755,
+  "volume_madeira_m3": 1.3278,
+  "massa_kg": 663.878,
+  "area_m2": 60.1362,
+  "chapas": 21,
+  "hash": "b1844954cfd1ec2e976330d7521d73ccc2eef33655638dd8c8185463fe82d09a"
+ },
+ "cnc_operacoes": 135,
+ "ensaio_declarado": true
+}
