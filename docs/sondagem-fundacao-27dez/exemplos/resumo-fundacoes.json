@@ -1,0 +1,44 @@
+{
+ "exemplo": "ficticio declarado, premissas ensaio nao normativas",
+ "intake_sha256": "498dfe2447f212e44de4e791c04272c146db8c94eff9e5b06a42cd0f577affc3",
+ "modelo": {
+  "perfil": [
+   {
+    "de_m": 0.0,
+    "ate_m": 1.0,
+    "nspt_min": 5.0,
+    "nspt_med": 5.5
+   },
+   {
+    "de_m": 1.0,
+    "ate_m": 2.0,
+    "nspt_min": 5.0,
+    "nspt_med": 5.5
+   }
+  ],
+  "nspt_min_apoio": 5.0,
+  "sigma_adm_kPa": 100.0,
+  "nivel_agua_m": 3.5,
+  "metodo": "Nspt minimo entre furos x coeficiente declarado (premissa RT, nao tabela normativa transcrita)",
+  "premissa_fonte": "premissa ensaio declarada",
+  "premissa_data": "2026-12-27",
+  "selo": {
+   "ferramenta": "Aurion BIM — Vulcano/sondagem",
+   "estado": "anteprojeto — RT 0/21",
+   "rt": "",
+   "art_rrt": "",
+   "veredito": "profissional habilitado (RT), nao o software"
+  }
+ },
+ "quantitativo": {
+  "concreto_m3": 17.3862,
+  "aco_kg": 1390.896,
+  "forma_m2": 45.936,
+  "n_elementos": 15
+ },
+ "recalque_premissa_mm": 10.0,
+ "carga_total_majorada_kN": 3336.9,
+ "estado_pacote": "pronto_para_RT_assinar",
+ "assinatura_rt": "",
+ "art_rrt": ""
+}

@@ -1,0 +1,21 @@
+test_calculo_alterado_recusa (test_aurion_sondagem_fundacao.T.test_calculo_alterado_recusa) ... ok
+test_decisao_invalida (test_aurion_sondagem_fundacao.T.test_decisao_invalida) ... ok
+test_estaca_sigma_baixo (test_aurion_sondagem_fundacao.T.test_estaca_sigma_baixo) ... ok
+test_hash_e_aceito (test_aurion_sondagem_fundacao.T.test_hash_e_aceito) ... ok
+test_modelo_nspt_minimo (test_aurion_sondagem_fundacao.T.test_modelo_nspt_minimo) ... ok
+test_pacote_apos_concordancia_assinatura_vazia (test_aurion_sondagem_fundacao.T.test_pacote_apos_concordancia_assinatura_vazia) ... ok
+test_pacote_sem_concordancia_recusa (test_aurion_sondagem_fundacao.T.test_pacote_sem_concordancia_recusa) ... ok
+test_prancha_svg_selo (test_aurion_sondagem_fundacao.T.test_prancha_svg_selo) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_sondagem_fundacao.T.test_premissa_sem_fonte_recusa) ... ok
+test_quarentena_campo_ausente (test_aurion_sondagem_fundacao.T.test_quarentena_campo_ausente) ... ok
+test_quarentena_descontinuidade (test_aurion_sondagem_fundacao.T.test_quarentena_descontinuidade) ... ok
+test_recusa_rt_nao_gera_pacote (test_aurion_sondagem_fundacao.T.test_recusa_rt_nao_gera_pacote) ... ok
+test_sapatas_quantitativo (test_aurion_sondagem_fundacao.T.test_sapatas_quantitativo) ... ok
+test_sem_cargas_recusa (test_aurion_sondagem_fundacao.T.test_sem_cargas_recusa) ... ok
+test_sem_laudo_recusa (test_aurion_sondagem_fundacao.T.test_sem_laudo_recusa) ... ok
+test_sondagem_rasa_recusa (test_aurion_sondagem_fundacao.T.test_sondagem_rasa_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.015s
+
+OK
