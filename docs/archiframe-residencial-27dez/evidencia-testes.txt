@@ -1,0 +1,14 @@
+test_abertura_fora_da_parede_recusa (test_aurion_archiframe.TestArchiFrame.test_abertura_fora_da_parede_recusa) ... ok
+test_aberturas_geram_verga_apoio_reforco (test_aurion_archiframe.TestArchiFrame.test_aberturas_geram_verga_apoio_reforco) ... ok
+test_guid_deterministico_e_rt_vazio (test_aurion_archiframe.TestArchiFrame.test_guid_deterministico_e_rt_vazio) ... ok
+test_lista_corte_agrupa_e_csv (test_aurion_archiframe.TestArchiFrame.test_lista_corte_agrupa_e_csv) ... ok
+test_paineis_area_e_pecas (test_aurion_archiframe.TestArchiFrame.test_paineis_area_e_pecas) ... ok
+test_piso_e_telhado (test_aurion_archiframe.TestArchiFrame.test_piso_e_telhado) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_archiframe.TestArchiFrame.test_premissa_sem_fonte_recusa) ... ok
+test_sistema_desconhecido_recusa (test_aurion_archiframe.TestArchiFrame.test_sistema_desconhecido_recusa) ... ok
+test_totais_reconciliam (test_aurion_archiframe.TestArchiFrame.test_totais_reconciliam) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.011s
+
+OK

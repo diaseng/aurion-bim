@@ -1,0 +1,52 @@
+{
+ "totais": {
+  "pecas": 116,
+  "paineis": 4,
+  "por_tipo": {
+   "barrote_piso": 11,
+   "caibro": 30,
+   "contraverga": 2,
+   "cumeeira": 1,
+   "guia_inferior": 4,
+   "guia_superior": 4,
+   "montante": 49,
+   "montante_apoio": 6,
+   "montante_reforco": 6,
+   "verga": 3
+  },
+  "metros_lineares": 420.27306,
+  "volume_m3": 1.70210589,
+  "volume_com_perda_m3": 1.838274361,
+  "massa_kg": 851.052945
+ },
+ "paineis": [
+  {
+   "parede": "P1",
+   "sistema": "wood_frame",
+   "pecas": 26,
+   "area_m2": 22.4,
+   "guid": "71b81a3241a935fde380e9"
+  },
+  {
+   "parede": "P2",
+   "sistema": "wood_frame",
+   "pecas": 18,
+   "area_m2": 16.8,
+   "guid": "1702d43340da500641d2d3"
+  },
+  {
+   "parede": "P3",
+   "sistema": "light_steel_frame",
+   "pecas": 17,
+   "area_m2": 22.4,
+   "guid": "d1205386881416d083cea5"
+  },
+  {
+   "parede": "P4",
+   "sistema": "wood_frame",
+   "pecas": 13,
+   "area_m2": 16.8,
+   "guid": "2deb24fcf0ede5d4d9722f"
+  }
+ ]
+}
