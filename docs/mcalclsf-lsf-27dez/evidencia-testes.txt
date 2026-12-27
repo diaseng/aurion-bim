@@ -1,0 +1,13 @@
+ok montantes gerados
+ok verga na lista
+ok peitoril janela
+ok corte reconcilia peças
+ok linear reconcilia
+ok utilização premissa
+ok veredito premissa
+ok norma citada
+ok etiqueta
+ok recusa sem fonte
+ok abertura fora recusa
+ok sobrecarga nomeada
+12/12 testes OK

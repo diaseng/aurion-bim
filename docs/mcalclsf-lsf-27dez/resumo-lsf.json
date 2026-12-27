@@ -1,0 +1,121 @@
+{
+ "resumo": {
+  "parede": {
+   "comprimento_m": 6.0,
+   "altura_m": 2.8,
+   "area_m2": 16.8,
+   "aberturas": 2
+  },
+  "montantes_regulares": 12,
+  "pecas_total": 26,
+  "lista_corte": [
+   {
+    "tipo": "contraventamento_diagonal",
+    "comprimento_m": 4.1037,
+    "qtd": 2,
+    "linear_m": 8.2074
+   },
+   {
+    "tipo": "guia_inferior",
+    "comprimento_m": 6.0,
+    "qtd": 1,
+    "linear_m": 6.0
+   },
+   {
+    "tipo": "guia_superior",
+    "comprimento_m": 6.0,
+    "qtd": 1,
+    "linear_m": 6.0
+   },
+   {
+    "tipo": "montante",
+    "comprimento_m": 2.8,
+    "qtd": 12,
+    "linear_m": 33.6
+   },
+   {
+    "tipo": "montante_curto_inferior",
+    "comprimento_m": 1.0,
+    "qtd": 1,
+    "linear_m": 1.0
+   },
+   {
+    "tipo": "montante_curto_superior",
+    "comprimento_m": 0.6,
+    "qtd": 1,
+    "linear_m": 0.6
+   },
+   {
+    "tipo": "montante_curto_superior",
+    "comprimento_m": 0.7,
+    "qtd": 1,
+    "linear_m": 0.7
+   },
+   {
+    "tipo": "ombreira_dir",
+    "comprimento_m": 2.8,
+    "qtd": 2,
+    "linear_m": 5.6
+   },
+   {
+    "tipo": "ombreira_esq",
+    "comprimento_m": 2.8,
+    "qtd": 2,
+    "linear_m": 5.6
+   },
+   {
+    "tipo": "peitoril",
+    "comprimento_m": 1.4,
+    "qtd": 1,
+    "linear_m": 1.4
+   },
+   {
+    "tipo": "verga",
+    "comprimento_m": 1.1,
+    "qtd": 1,
+    "linear_m": 1.1
+   },
+   {
+    "tipo": "verga",
+    "comprimento_m": 1.4,
+    "qtd": 1,
+    "linear_m": 1.4
+   }
+  ],
+  "linear_total_m": 71.2074,
+  "massa_total_kg": 131.734,
+  "verificacao": {
+   "carga_montante_kn": 3.2,
+   "capacidade_premissa_kn": 12.0,
+   "utilizacao": 0.2667,
+   "veredito": "ATENDE_PREMISSA_RT",
+   "normas_citadas": [
+    "ABNT NBR 16970:2022",
+    "ABNT NBR 14762:2010",
+    "ABNT NBR 6355:2012",
+    "ABNT NBR 15575"
+   ],
+   "flambagem": "local/distorcional/global nomeadas — coeficiente RT, sem tabela paga"
+  },
+  "parafusos_estimados": 104,
+  "ancoragem": "premissa RT — quantidade por guia declarada no perfil",
+  "sinapi": "preço fora do módulo; Saturno SINAPI por estado UF/regime/data-base",
+  "rt": "vazio — veredito do RT",
+  "prefeitura": "NÃO APROVADO",
+  "hash": "e609f52215738ceb"
+ },
+ "folha": {
+  "painel": "P-01",
+  "sequencia": [
+   "guias",
+   "montantes",
+   "ombreiras/verga/peitoril",
+   "contraventamento",
+   "fechamento",
+   "ancoragem"
+  ],
+  "pecas": 26,
+  "hash": "e609f52215738ceb",
+  "etiqueta_qr": "AURION-LSF-P-01-e609f52215738ceb"
+ }
+}
