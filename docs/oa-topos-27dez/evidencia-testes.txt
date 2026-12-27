@@ -1,0 +1,13 @@
+test_curvas OK
+test_grade_desnivel OK
+test_hotelaria OK
+test_multifamiliar_10x20 OK
+test_nao_atende OK
+test_poucos_pontos OK
+test_prova OK
+test_sem_certidao OK
+test_sem_fonte OK
+test_sem_hash OK
+test_sem_premissa OK
+test_unifamiliar_10x20_ok OK
+12/12 testes OK (runner local, pytest ausente)

@@ -1,0 +1,44 @@
+{
+ "pontos": 24,
+ "grade_celulas": 325,
+ "desnivel_m": 2.36,
+ "curvas": [
+  100.0,
+  100.5,
+  101.0,
+  101.5,
+  102.0
+ ],
+ "zoneamento": {
+  "area_lote": 300,
+  "frente": 12,
+  "uso": "kitnets",
+  "checks": {
+   "TO": [
+    0.5,
+    true
+   ],
+   "CA": [
+    1.2,
+    true
+   ],
+   "RECUO_MIN": [
+    1.5,
+    true
+   ],
+   "VAGAS": [
+    4,
+    true
+   ]
+  },
+  "veredito": "PREMISSA_DECLARADA_RT_CONFIRMA",
+  "certidao": {
+   "fonte": "certidao_ensaio_declarada",
+   "data": "2026-12-27",
+   "zona": "zona_ensaio"
+  },
+  "rt": "",
+  "prefeitura": "NÃO APROVADO"
+ },
+ "hash": "e880bd91954e671ba3976436656e48dfa9f12a0ad098df5067a85c90103a63bb"
+}
