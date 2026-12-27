@@ -1,0 +1,7 @@
+secao;chave;codigo;tipo;descricao;unidade;detalhe
+virada;MG;;;2026-11 -> 2026-11;;"tipo=retificacao_mesmo_mes; layout_mudou=False; registros 3 -> 3"
+movimento;sem_desoneracao;;;;;"comparados=3; subiram=1; cairam=0; estaveis=2; mediana_pct=0.00; p10_pct=0.00; p90_pct=8.00"
+maiores_altas;composicao:8001;;;;;"sem_desoneracao; variacao_pct=10.00"
+movimento;com_desoneracao;;;;;"comparados=3; subiram=1; cairam=0; estaveis=2; mediana_pct=0.00; p10_pct=0.00; p90_pct=8.00"
+maiores_altas;composicao:8001;;;;;"com_desoneracao; variacao_pct=10.00"
+selo;Anteprojeto — RT ausente 0/21 — executivo bloqueado;;;;;

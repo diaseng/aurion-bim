@@ -1,0 +1,64 @@
+{
+  "arquivo_oficial": "SINAPI-2026-11-formato-xlsx.zip",
+  "sha256": "a0cc876c6a202f5fa7d8ab9e0ab4aaaa0b3efe54fc74242ce0389eacaf4969c5",
+  "ingestao_mg_s": 23.13,
+  "chave": "2026-11-a0cc876c6a20",
+  "cobertura_confirmada_mg": "0/147",
+  "auto_diff_mg_s": 0.32,
+  "auto_diff": {
+    "tipo_virada": "mesmo_arquivo",
+    "registros": 15795,
+    "entraram": 0,
+    "sairam": 0,
+    "descricao_mudou": 0,
+    "movimento_sem_desoneracao": {
+      "comparados": 13081,
+      "subiram": 0,
+      "cairam": 0,
+      "estaveis": 13081,
+      "mediana_pct": "0.00",
+      "p10_pct": "0.00",
+      "p90_pct": "0.00",
+      "maiores_altas": [],
+      "maiores_baixas": []
+    },
+    "movimento_com_desoneracao": {
+      "comparados": 13081,
+      "subiram": 0,
+      "cairam": 0,
+      "estaveis": 13081,
+      "mediana_pct": "0.00",
+      "p10_pct": "0.00",
+      "p90_pct": "0.00",
+      "maiores_altas": [],
+      "maiores_baixas": []
+    }
+  },
+  "previa_primeira_versao": {
+    "diff_ausencia": "primeira versão gravada — sem mês anterior para comparar; prévia cobre só o impacto na fila",
+    "confirmados_que_seguem": 0,
+    "suspensos_previstos": 0,
+    "candidatos_afetados": 0,
+    "dry_run": true
+  },
+  "diff_uma_versao": "recusado 409: só há uma versão gravada — diff entre meses exige a base do mês seguinte (ou retificação) ingerida; nada inventado",
+  "fixture_sintetica_retificacao": {
+    "rotulo": "fixture sintética de teste, preço fictício",
+    "tipo_virada": "retificacao_mesmo_mes",
+    "maiores_altas_sem_desoneracao": [
+      {
+        "chave": "composicao:8001",
+        "variacao_pct": "10.00"
+      }
+    ]
+  },
+  "http": {
+    "diff_sem_token": 401,
+    "diff_viewer": 200,
+    "virada_previa_viewer": 200,
+    "diff_csv_viewer": 200
+  },
+  "cobertura_confirmada": "0/147",
+  "rt": "0/21 — selo vazio, veredito do profissional",
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

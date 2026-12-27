@@ -1,0 +1,19 @@
+{
+  "uf": "MG",
+  "versao_para": "2026-11-a0cc876c6a20",
+  "versao_anterior": null,
+  "diff": null,
+  "diff_ausencia": "primeira versão gravada — sem mês anterior para comparar; prévia cobre só o impacto na fila",
+  "impacto_fila_rt": {
+    "mes_base_nova": "2026-11",
+    "uf": "MG",
+    "confirmados_vigentes_que_seguem": 0,
+    "suspensos_previstos": [],
+    "candidatos_afetados": [],
+    "dry_run": true,
+    "aviso": "prévia não grava nem suspende: suspensão acontece na ingestão/revalidação; reconfirmar é ato do RT",
+    "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+  },
+  "dry_run": true,
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}

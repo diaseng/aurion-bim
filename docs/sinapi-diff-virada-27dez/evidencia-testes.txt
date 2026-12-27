@@ -1,0 +1,15 @@
+Aurion BIM — evidência de testes diff/virada SINAPI (27/12/2026)
+Comando: python3 -m unittest discover -s tests
+Resultado: Ran 46 tests — OK (37 da rodada API anterior + 9 novos
+test_sinapi_diff: transições/movimento sem preço, mesmo arquivo,
+retificação, recusas UF/mês/fonte, CSV, uma versão recusa 409,
+prévia dry-run não mexe na fila, versão desconhecida/UF não
+ingerida, HTTP com papéis, auto-diff zero MG real + recusa cross-UF)
+Regressões: sinapi-elementos 15/15, sprint100 22/22, sprint100b 20/20
+Prova real: python3 aplicar.py — ingestão MG 23,13 s, auto-diff
+15.795 registros em 0,32 s (entraram/sairam/mudanças = 0, mediana
+0,00%, 13.081 comparados por regime), prévia primeira versão com
+ausência declarada, HTTP 401/200/200/200. Cobertura 0/147, RT 0/21.
+Screenshot 1440x900: erros/rede/overflow = 0; index.html SHA-256
+843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d
+(idêntico ao congelado). Staging local smoke OK; LetsCloud não tocada.

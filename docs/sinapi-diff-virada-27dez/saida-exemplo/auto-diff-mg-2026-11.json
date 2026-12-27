@@ -1,0 +1,175 @@
+{
+  "uf": "MG",
+  "de": {
+    "mes": "2026-11",
+    "sha256": "a0cc876c6a202f5fa7d8ab9e0ab4aaaa0b3efe54fc74242ce0389eacaf4969c5",
+    "registros": 15795,
+    "layout_fingerprint": "7072deddf29c7824",
+    "localidade_coleta": "BELO HORIZONTE"
+  },
+  "para": {
+    "mes": "2026-11",
+    "sha256": "a0cc876c6a202f5fa7d8ab9e0ab4aaaa0b3efe54fc74242ce0389eacaf4969c5",
+    "registros": 15795,
+    "layout_fingerprint": "7072deddf29c7824",
+    "localidade_coleta": "BELO HORIZONTE"
+  },
+  "tipo_virada": "mesmo_arquivo",
+  "layout_mudou": false,
+  "localidade_mudou": false,
+  "encargos_sociais": {
+    "de": {
+      "sem_desoneracao": {
+        "horista": "1.1623",
+        "mensalista": "0.7383"
+      },
+      "com_desoneracao": {
+        "horista": "1.0033",
+        "mensalista": "0.6106"
+      }
+    },
+    "para": {
+      "sem_desoneracao": {
+        "horista": "1.1623",
+        "mensalista": "0.7383"
+      },
+      "com_desoneracao": {
+        "horista": "1.0033",
+        "mensalista": "0.6106"
+      }
+    },
+    "mudou": false
+  },
+  "codigos": {
+    "entraram": {
+      "total": 0,
+      "itens": [],
+      "truncado": false
+    },
+    "sairam": {
+      "total": 0,
+      "itens": [],
+      "truncado": false
+    },
+    "comuns": 15795
+  },
+  "descricao_mudou": {
+    "total": 0,
+    "itens": [],
+    "truncado": false
+  },
+  "unidade_mudou": {
+    "total": 0,
+    "itens": [],
+    "truncado": false
+  },
+  "origem_preco_mudou": {
+    "total": 0,
+    "itens": [],
+    "truncado": false
+  },
+  "preco_por_regime": {
+    "sem_desoneracao": {
+      "ganhou_preco": {
+        "total": 0,
+        "itens": [],
+        "truncado": false
+      },
+      "perdeu_preco": {
+        "total": 0,
+        "itens": [],
+        "truncado": false
+      },
+      "manteve_com_preco": 13081,
+      "manteve_sem_preco": 2714,
+      "movimento": {
+        "comparados": 13081,
+        "subiram": 0,
+        "cairam": 0,
+        "estaveis": 13081,
+        "mediana_pct": "0.00",
+        "p10_pct": "0.00",
+        "p90_pct": "0.00",
+        "maiores_altas": [],
+        "maiores_baixas": []
+      },
+      "movimento_por_tipo": {
+        "composicao": {
+          "comparados": 8549,
+          "subiram": 0,
+          "cairam": 0,
+          "estaveis": 8549,
+          "mediana_pct": "0.00",
+          "p10_pct": "0.00",
+          "p90_pct": "0.00",
+          "maiores_altas": [],
+          "maiores_baixas": []
+        },
+        "insumo": {
+          "comparados": 4532,
+          "subiram": 0,
+          "cairam": 0,
+          "estaveis": 4532,
+          "mediana_pct": "0.00",
+          "p10_pct": "0.00",
+          "p90_pct": "0.00",
+          "maiores_altas": [],
+          "maiores_baixas": []
+        }
+      },
+      "pct_as_mudou": 0
+    },
+    "com_desoneracao": {
+      "ganhou_preco": {
+        "total": 0,
+        "itens": [],
+        "truncado": false
+      },
+      "perdeu_preco": {
+        "total": 0,
+        "itens": [],
+        "truncado": false
+      },
+      "manteve_com_preco": 13081,
+      "manteve_sem_preco": 2714,
+      "movimento": {
+        "comparados": 13081,
+        "subiram": 0,
+        "cairam": 0,
+        "estaveis": 13081,
+        "mediana_pct": "0.00",
+        "p10_pct": "0.00",
+        "p90_pct": "0.00",
+        "maiores_altas": [],
+        "maiores_baixas": []
+      },
+      "movimento_por_tipo": {
+        "composicao": {
+          "comparados": 8549,
+          "subiram": 0,
+          "cairam": 0,
+          "estaveis": 8549,
+          "mediana_pct": "0.00",
+          "p10_pct": "0.00",
+          "p90_pct": "0.00",
+          "maiores_altas": [],
+          "maiores_baixas": []
+        },
+        "insumo": {
+          "comparados": 4532,
+          "subiram": 0,
+          "cairam": 0,
+          "estaveis": 4532,
+          "mediana_pct": "0.00",
+          "p10_pct": "0.00",
+          "p90_pct": "0.00",
+          "maiores_altas": [],
+          "maiores_baixas": []
+        }
+      },
+      "pct_as_mudou": 0
+    }
+  },
+  "aviso": "diff interno sem preço: movimento é % por código e estatística; ausência que aparece/some é transição nomeada, nunca zero; veredito é do RT",
+  "selo": "Anteprojeto — RT ausente 0/21 — executivo bloqueado"
+}
