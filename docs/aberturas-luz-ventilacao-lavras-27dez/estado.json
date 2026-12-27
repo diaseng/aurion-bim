@@ -1,0 +1,130 @@
+{
+  "veredito": {
+    "item_checklist": "PAS-09 aberturas (LC 425/2021) — luz/ventilação por ambiente",
+    "veredito": "ABERTURAS NÃO FECHAM AINDA — ver bloqueantes/parciais",
+    "bloqueantes": [
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro"
+    ],
+    "parciais": [],
+    "recusas_modelo": [],
+    "status_prefeitura": "aguardando protocolo/aprovação — NÃO APROVADO",
+    "rt_assinados": "0/21",
+    "criterio_fonte": "premissa de ensaio declarada (portfólio Unilavras 2023, fonte secundária; LC 425/2021 não traz razão numérica localizada)",
+    "hash_modelo_sha256": "c07d41f8e38650aad788a66a2d532b1ae40bb787c68d708088db8a23942e73aa",
+    "nota": "Software é ferramenta; veredito é do RT habilitado e da autoridade competente. 'Atende' é só contra a premissa declarada ao lado."
+  },
+  "linhas": [
+    {
+      "ambiente": "Sala/estar",
+      "classe": "permanencia_prolongada",
+      "piso_m2": 18.0,
+      "aberturas_declaradas": 2,
+      "area_bruta_exterior_m2": 5.49,
+      "area_efetiva_declarada_m2": 3.4065,
+      "razao_premissa": 0.1667,
+      "area_exigida_premissa_m2": 3.0,
+      "deficit_m2": 0.0,
+      "estado": "atende_premissa",
+      "notas": []
+    },
+    {
+      "ambiente": "Cozinha",
+      "classe": "permanencia_transitoria",
+      "piso_m2": 10.5,
+      "aberturas_declaradas": 1,
+      "area_bruta_exterior_m2": 1.5,
+      "area_efetiva_declarada_m2": 1.35,
+      "razao_premissa": 0.125,
+      "area_exigida_premissa_m2": 1.3125,
+      "deficit_m2": 0.0,
+      "estado": "atende_premissa",
+      "notas": []
+    },
+    {
+      "ambiente": "Quarto 1",
+      "classe": "permanencia_prolongada",
+      "piso_m2": 12.0,
+      "aberturas_declaradas": 1,
+      "area_bruta_exterior_m2": 2.7,
+      "area_efetiva_declarada_m2": 1.35,
+      "razao_premissa": 0.1667,
+      "area_exigida_premissa_m2": 2.0,
+      "deficit_m2": 0.65,
+      "estado": "abaixo_premissa",
+      "notas": []
+    },
+    {
+      "ambiente": "Quarto 2",
+      "classe": "permanencia_prolongada",
+      "piso_m2": 10.0,
+      "aberturas_declaradas": 1,
+      "area_bruta_exterior_m2": 1.8,
+      "area_efetiva_declarada_m2": 0.9,
+      "razao_premissa": 0.1667,
+      "area_exigida_premissa_m2": 1.6667,
+      "deficit_m2": 0.7667,
+      "estado": "abaixo_premissa",
+      "notas": []
+    },
+    {
+      "ambiente": "Banheiro",
+      "classe": "servico",
+      "piso_m2": 4.5,
+      "aberturas_declaradas": 0,
+      "area_bruta_exterior_m2": 0.0,
+      "area_efetiva_declarada_m2": 0.0,
+      "razao_premissa": 0.125,
+      "area_exigida_premissa_m2": 0.5625,
+      "deficit_m2": 0.5625,
+      "estado": "abaixo_premissa",
+      "notas": [
+        "nenhuma abertura declarada p/ o ambiente"
+      ]
+    },
+    {
+      "ambiente": "Circulação",
+      "classe": "circulacao",
+      "piso_m2": 6.0,
+      "aberturas_declaradas": 0,
+      "area_bruta_exterior_m2": 0.0,
+      "area_efetiva_declarada_m2": 0.0,
+      "razao_premissa": null,
+      "area_exigida_premissa_m2": null,
+      "deficit_m2": null,
+      "estado": "nao_aplicavel",
+      "notas": [
+        "classe sem razão na premissa de ensaio — RT declara se exige"
+      ]
+    },
+    {
+      "ambiente": "Área de serviço",
+      "classe": "servico",
+      "piso_m2": 5.0,
+      "aberturas_declaradas": 1,
+      "area_bruta_exterior_m2": 0.8,
+      "area_efetiva_declarada_m2": 0.72,
+      "razao_premissa": 0.125,
+      "area_exigida_premissa_m2": 0.625,
+      "deficit_m2": 0.0,
+      "estado": "atende_premissa",
+      "notas": []
+    },
+    {
+      "ambiente": "Paredes/estrutura",
+      "classe": "estrutura",
+      "piso_m2": 30.0,
+      "aberturas_declaradas": 0,
+      "area_bruta_exterior_m2": 0.0,
+      "area_efetiva_declarada_m2": 0.0,
+      "razao_premissa": null,
+      "area_exigida_premissa_m2": null,
+      "deficit_m2": null,
+      "estado": "nao_aplicavel",
+      "notas": [
+        "classe sem razão na premissa de ensaio — RT declara se exige"
+      ]
+    }
+  ]
+}

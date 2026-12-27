@@ -1,0 +1,9 @@
+ambiente;classe;piso_m2;aberturas_declaradas;area_bruta_exterior_m2;area_efetiva_declarada_m2;razao_premissa;area_exigida_premissa_m2;deficit_m2;estado
+Sala/estar;permanencia_prolongada;18.0;2;5.49;3.4065;0.1667;3.0;0.0;atende_premissa
+Cozinha;permanencia_transitoria;10.5;1;1.5;1.35;0.125;1.3125;0.0;atende_premissa
+Quarto 1;permanencia_prolongada;12.0;1;2.7;1.35;0.1667;2.0;0.65;abaixo_premissa
+Quarto 2;permanencia_prolongada;10.0;1;1.8;0.9;0.1667;1.6667;0.7667;abaixo_premissa
+Banheiro;servico;4.5;0;0.0;0.0;0.125;0.5625;0.5625;abaixo_premissa
+Circulação;circulacao;6.0;0;0.0;0.0;;;;nao_aplicavel
+Área de serviço;servico;5.0;1;0.8;0.72;0.125;0.625;0.0;atende_premissa
+Paredes/estrutura;estrutura;30.0;0;0.0;0.0;;;;nao_aplicavel

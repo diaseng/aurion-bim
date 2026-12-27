@@ -1,0 +1,27 @@
+{
+  "modelo_hash_sha256": "c07d41f8e38650aad788a66a2d532b1ae40bb787c68d708088db8a23942e73aa",
+  "veredito": {
+    "item_checklist": "PAS-09 aberturas (LC 425/2021) — luz/ventilação por ambiente",
+    "veredito": "ABERTURAS NÃO FECHAM AINDA — ver bloqueantes/parciais",
+    "bloqueantes": [
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro"
+    ],
+    "parciais": [],
+    "recusas_modelo": [],
+    "status_prefeitura": "aguardando protocolo/aprovação — NÃO APROVADO",
+    "rt_assinados": "0/21",
+    "criterio_fonte": "premissa de ensaio declarada (portfólio Unilavras 2023, fonte secundária; LC 425/2021 não traz razão numérica localizada)",
+    "hash_modelo_sha256": "c07d41f8e38650aad788a66a2d532b1ae40bb787c68d708088db8a23942e73aa",
+    "nota": "Software é ferramenta; veredito é do RT habilitado e da autoridade competente. 'Atende' é só contra a premissa declarada ao lado."
+  },
+  "arquivos_sha256": {
+    "quadro-aberturas-luz-ventilacao.md": "f18f22a7bb4a027973be43baf4928152cb0d9926c533b44712ed724e167da748",
+    "quadro-aberturas-luz-ventilacao.csv": "85633ca3b0c8b40800dfaa79d8198c3248c176957b2add771151895215ef34cf",
+    "aberturas-luz-ventilacao-ensaio-A4.pdf": "8931d9c276a619ba29d240ffc949e74c0002d2a11410bff74ea6cce7a3d40879"
+  },
+  "sinapi_confirmado": "0/147",
+  "rt_assinados": "0/21",
+  "preco_no_pacote": null
+}

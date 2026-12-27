@@ -1,0 +1,16 @@
+test_abertura_interna_conta_zero (test_aberturas_lavras.TestAberturas.test_abertura_interna_conta_zero) ... ok
+test_aritmetica_por_ambiente (test_aberturas_lavras.TestAberturas.test_aritmetica_por_ambiente) ... ok
+test_coeficiente_ausente_marca_teto (test_aberturas_lavras.TestAberturas.test_coeficiente_ausente_marca_teto) ... ok
+test_criterio_sem_fonte_recusado (test_aberturas_lavras.TestAberturas.test_criterio_sem_fonte_recusado) ... ok
+test_golden_sem_recusas_e_banheiro_bloqueante (test_aberturas_lavras.TestAberturas.test_golden_sem_recusas_e_banheiro_bloqueante) ... ok
+test_hash_estavel_e_sensivel_e_quadro_sem_preco (test_aberturas_lavras.TestAberturas.test_hash_estavel_e_sensivel_e_quadro_sem_preco) ... ok
+test_mecanica_declarada_vira_parcial_nao_aprovado (test_aberturas_lavras.TestAberturas.test_mecanica_declarada_vira_parcial_nao_aprovado) ... ok
+test_recusas_dimensao_e_ambiente (test_aberturas_lavras.TestAberturas.test_recusas_dimensao_e_ambiente) ... ok
+test_recusas_uso_rt_prefeitura_preco (test_aberturas_lavras.TestAberturas.test_recusas_uso_rt_prefeitura_preco) ... ok
+test_sem_criterio_nao_avalia (test_aberturas_lavras.TestAberturas.test_sem_criterio_nao_avalia) ... ok
+test_tudo_atendendo_fecha_contra_premissa (test_aberturas_lavras.TestAberturas.test_tudo_atendendo_fecha_contra_premissa) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.008s
+
+OK
