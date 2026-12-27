@@ -1,0 +1,30 @@
+{
+ "ensaio_declarado": true,
+ "dem_desnivel_m": 2.36,
+ "superficie": {
+  "grade": "7x10",
+  "celula_m": 1.3333,
+  "rugosidade": 1.1358,
+  "volume_acima_101_m3": 35.7467,
+  "hash": "2982d22ac5f7208a"
+ },
+ "copa_42_ipes_primavera": {
+  "estacao": "primavera",
+  "copa_total_m2": 378.0,
+  "fora_do_total_sem_premissa": []
+ },
+ "copa_42_ipes_inverno": {
+  "estacao": "inverno",
+  "copa_total_m2": 168.0,
+  "fora_do_total_sem_premissa": []
+ },
+ "floresta_1000m2": {
+  "total": 80,
+  "quotas": {
+   "ipe": 48,
+   "quaresmeira": 32
+  },
+  "seed": 42,
+  "hash": "1da771870fa12b44"
+ }
+}

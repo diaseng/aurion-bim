@@ -1,0 +1,14 @@
+OK test_copa_estacao_fora_do_total_nomeada
+OK test_dem_google_recusa
+OK test_dem_ok
+OK test_dem_sem_licenca_recusa
+OK test_estacao_com_premissa
+OK test_estacao_sem_premissa_recusa
+OK test_floresta_seed_reproduzivel_e_quotas
+OK test_gis_atribuicao_e_quarentena
+OK test_gis_sem_fonte_recusa
+OK test_mistura_nao_100_recusa
+OK test_suavizacao_fora_recusa_sem_clamp
+OK test_superficie_suave_refina_e_preserva_extremos_aprox
+OK test_volume_sobre_cota
+13/13 testes OK
