@@ -1,0 +1,13 @@
+OK test_arrimo_sem_premissa_recusa
+OK test_cota_pontual_e_fora
+OK test_declividade_classes_somam_100
+OK test_drenagem_d8_acumula
+OK test_geo_e_norte
+OK test_hidrico_com_e_sem_teto
+OK test_jardim_chuva_premissa
+OK test_pacote_documental_rt_vazio
+OK test_pad_corte_aterro_reconcilia
+OK test_pad_fora_recusa
+OK test_planilha_quarentena_e_total
+OK test_preservacao_conflito_e_sem_dap
+12/12 testes OK

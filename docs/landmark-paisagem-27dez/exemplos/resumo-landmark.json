@@ -1,0 +1,42 @@
+{
+ "ensaio_declarado": true,
+ "corte_m3": 10.8,
+ "aterro_m3": 1.2,
+ "saldo_m3": -9.6,
+ "declividade_max_pct": 26.58,
+ "classes": {
+  "<=5%": {
+   "celulas": 4,
+   "pct_area": 13.33
+  },
+  "<=15%": {
+   "celulas": 18,
+   "pct_area": 60.0
+  },
+  "<=30%": {
+   "celulas": 8,
+   "pct_area": 26.67
+  },
+  ">30%": {
+   "celulas": 0,
+   "pct_area": 0.0
+  }
+ },
+ "drenagem_saida_celulas": 16,
+ "area_contribuicao_m2": 64.0,
+ "jardim_chuva": {
+  "volume_m3": 0.96,
+  "area_jardim_m2": 3.2,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27",
+   "chuva_mm": 25,
+   "coef_escoamento": 0.6,
+   "profundidade_util_m": 0.3
+  }
+ },
+ "hidrico_total_l_dia": 466.67,
+ "hidrico_veredito": "ATENDE",
+ "planilha_total": 78,
+ "modelo_hash": "183f55b775eaaf20"
+}
