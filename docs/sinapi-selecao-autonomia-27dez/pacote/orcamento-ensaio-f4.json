@@ -1,0 +1,40 @@
+{
+ "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT",
+ "uf": "MG",
+ "mes_base": "2026-11",
+ "regime": "sem_desoneracao",
+ "regime_rotulo": "sem desoneração (não desonerado)",
+ "regime_justificativa": "golden residencial unifamiliar em Lavras sem declaração do dono/RT de enquadramento em desoneração (CPRB); não se presume benefício fiscal — RT pode trocar o regime, registrado em cada linha",
+ "fonte": "SINAPI — CAIXA/IBGE (relatório mensal oficial 11/2026)",
+ "bdi": null,
+ "bdi_ausente_declarado": "BDI ausente: nenhum percentual inventado; total é custo direto parcial de ensaio, sem BDI",
+ "itens": [
+  {
+   "elemento_id": "fam64-961927d835",
+   "descricao_item": "Parede vedação 14 cm — área líquida paginada derivada das fiadas (F4)",
+   "quantidade": "98.24",
+   "unidade": "m2",
+   "codigo": "103324",
+   "descricao": "ALVENARIA DE VEDAÇÃO DE BLOCOS CERÂMICOS FURADOS NA VERTICAL DE 14X19X39 CM (ESPESSURA 14 CM) E ARGAMASSA DE ASSENTAMENTO COM PREPARO EM BETONEIRA. AF_08/2026",
+   "preco_unitario_rs": "96.54",
+   "subtotal_rs": "9484.09",
+   "estado": "precificado_no_ensaio"
+  },
+  {
+   "elemento_id": "vul-verga",
+   "descricao_item": "Canaleta de verga/contraverga (11 x 0,40 m, F4)",
+   "quantidade": "4.40",
+   "unidade": "m",
+   "codigo": null,
+   "descricao": null,
+   "preco_unitario_rs": null,
+   "subtotal_rs": null,
+   "estado": "sem_preco_ausencia_nomeada",
+   "motivo": "receita a montar: coeficientes são do RT, composição única não cobre o conjunto"
+  }
+ ],
+ "total_parcial_rs": "9484.09",
+ "total_parcial_nomeado": "total parcial de ensaio = só itens precificados (parede); canaleta sem preço fora do total",
+ "criterio_medicao": "não declarado: quantidade é área líquida paginada derivada das fiadas (F4); critério de medição da composição é do RT",
+ "selo": "selo RT vazio 0/21; selo Lavras genérico; caixa da prefeitura AGUARDANDO PROTOCOLO/APROVAÇÃO — NÃO APROVADO"
+}

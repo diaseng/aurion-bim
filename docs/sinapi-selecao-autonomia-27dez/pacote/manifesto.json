@@ -1,0 +1,20 @@
+{
+ "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT",
+ "resumo": {
+  "total_elementos": 147,
+  "selecionado_por_claude": "54/147",
+  "confirmado_rt": "0/147",
+  "rt": "0/21",
+  "nao_selecionados": 57,
+  "nao_precificaveis": 36,
+  "rotulo": "seleção Muse por autonomia do dono 27/12/2026; selo RT vazio 0/21; veredito profissional do RT"
+ },
+ "hash_selecao": "30a5d74242fd8e6bfa50c98eba23e59199683f2a7b99184ab6fbaeb75ec99b2d",
+ "total_parcial_ensaio_rs": "9484.09",
+ "arquivos": {
+  "selecao-sinapi-autonomia.json": "c78fc4f1780c54cb3001330078eb8e72c6625a9aafc696576abc99e2ab0ae035",
+  "selecao-sinapi-autonomia.csv": "4a1970db90fb70dba51473ce785115e28a70a997bbefe42dba6e1f2c17c24f3f",
+  "orcamento-ensaio-f4.json": "bd318acdfee0259d19cf205acc56d18385c2730202ba7966e5dab03b61429109",
+  "orcamento-ensaio-f4.csv": "e93108597ded316110897f212c52090bd878249ca45ac487ba3c3d080085719a"
+ }
+}

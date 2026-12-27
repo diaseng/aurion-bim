@@ -1,0 +1,13 @@
+test_canaleta_sem_composicao_nao_seleciona (test_selecao.TestSelecao.test_canaleta_sem_composicao_nao_seleciona) ... ok
+test_contradicao_simples_nao_pega_paralelo (test_selecao.TestSelecao.test_contradicao_simples_nao_pega_paralelo) ... ok
+test_orcamento_ensaio_total_parcial_bdi_ausente (test_selecao.TestSelecao.test_orcamento_ensaio_total_parcial_bdi_ausente) ... ok
+test_parede_14cm_escolhe_103324_nao_topo_10cm (test_selecao.TestSelecao.test_parede_14cm_escolhe_103324_nao_topo_10cm) ... ok
+test_preco_nao_entra_no_escore (test_selecao.TestSelecao.test_preco_nao_entra_no_escore) ... ok
+test_resumo_selecionado_nao_e_confirmado (test_selecao.TestSelecao.test_resumo_selecionado_nao_e_confirmado) ... ok
+test_sem_preco_no_regime_nao_seleciona (test_selecao.TestSelecao.test_sem_preco_no_regime_nao_seleciona) ... ok
+test_terreno_fora_da_lei_recusa_citando_lc156 (test_selecao.TestSelecao.test_terreno_fora_da_lei_recusa_citando_lc156) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
