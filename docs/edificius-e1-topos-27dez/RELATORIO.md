@@ -11,3 +11,11 @@ Leis municipais: regra confirmada ATENDE, ausente ausência declarada.
 Pendentes: MDT triangulação, nuvem real escala trena, estabilidade talude/
 arrimo dimensionado RT, drenagem terreno, tela→API descongelar, merge/CI.
 Próximo E2 Flora paisagismo.
+
+## Adendo 20:01 — mapa aéreo/ortofoto
+Importação com fonte/licença/data/hash, escala m/px, norte, origem;
+comercial só OSM ODbL/fotogrametria usuário/imagem autorizada/levantamento
+próprio; Google Earth/Maps/Street View/YouTube só referência, recusa como
+textura comercial; sem licença recusa uso comercial. Alinhamento imagem-
+modelo por pontos de controle com RMS. Terreno 3D + curvas nível integrado.
+18/18 testes.

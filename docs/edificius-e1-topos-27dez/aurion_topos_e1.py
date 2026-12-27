@@ -144,3 +144,55 @@ def prova_kitnets():
 
 if __name__=="__main__":
     print(json.dumps(prova_kitnets(),ensure_ascii=False,indent=1))
+
+# --- Importacao mapa aereo/ortofoto (dono 27/12 20:01) ---
+FONTES_COMERCIAIS={"osm_odbl","fotogrametria_usuario","imagem_autorizada","levantamento_proprio"}
+FONTES_REFERENCIA={"google_earth","google_maps","street_view","youtube"}
+@dataclass
+class MapaAereo:
+    fonte: str=""; licenca: str=""; data: str=""; hash_arquivo: str=""
+    escala_m_por_px: float=0.0; norte_graus: float=0.0
+    origem_xy: tuple=(0.0,0.0); uso: str="comercial"  # comercial|referencia
+    def validar(self):
+        if not self.fonte or not self.data or not self.hash_arquivo:
+            raise Recusa("MAPA_SEM_FONTE_DATA_HASH")
+        if self.escala_m_por_px<=0: raise Recusa("MAPA_SEM_ESCALA")
+        if not math.isfinite(self.norte_graus): raise Recusa("NORTE_INVALIDO")
+        if self.uso=="comercial":
+            if self.fonte in FONTES_REFERENCIA:
+                raise Recusa("FONTE_REFERENCIA_NAO_TEXTURA_COMERCIAL")
+            if self.fonte not in FONTES_COMERCIAIS or not self.licenca:
+                raise Recusa("MAPA_SEM_LICENCA_USO_COMERCIAL_RECUSADO")
+        elif self.uso!="referencia":
+            raise Recusa("USO_MAPA_INVALIDO")
+        return {"fonte":self.fonte,"licenca":self.licenca or "referencia_declarada",
+                "data":self.data,"escala_m_por_px":self.escala_m_por_px,
+                "norte_graus":self.norte_graus,"origem_xy":self.origem_xy,
+                "uso":self.uso,"comercial_ok":self.uso=="comercial"}
+
+def alinhar_imagem_modelo(mapa, pontos_controle):
+    """pontos_controle [(px,py,x_m,y_m)]; residuo RMS, recusa sem controle.
+    Transforma pixel->modelo por escala/norte/origem declarados."""
+    mapa.validar()
+    if len(pontos_controle)<3: raise Recusa("ALINHAMENTO_SEM_PONTOS_CONTROLE")
+    th=math.radians(mapa.norte_graus); residuos=[]
+    for px,py,xm,ym in pontos_controle:
+        # pixel: x direita, y baixo; modelo: norte rotacionado
+        dx=px*mapa.escala_m_por_px; dy=-py*mapa.escala_m_por_px
+        x=mapa.origem_xy[0]+dx*math.cos(th)-dy*math.sin(th)
+        y=mapa.origem_xy[1]+dx*math.sin(th)+dy*math.cos(th)
+        residuos.append(math.hypot(x-xm,y-ym))
+    rms=math.sqrt(sum(r*r for r in residuos)/len(residuos))
+    return {"pontos":len(pontos_controle),"rms_m":round(rms,4),
+            "residuo_max_m":round(max(residuos),4),
+            "veredito":"ALINHADO_PREMISSA_RT_CONFIRMA" if rms<=0.5 else "DESALINHADO_REVISAR_CONTROLE"}
+
+def terreno_3d_curvas(t, mapa=None, pontos_controle=None, intervalo=0.5):
+    """Terreno 3D + curvas nivel, com mapa aereo opcional validado/alinhado."""
+    g=grade(t); out={"desnivel_m":g["desnivel"],"grade_celulas":len(g["celulas"]),
+                      "curvas":curvas_nivel(g,intervalo),"mapa":None,"alinhamento":None}
+    if mapa is not None:
+        out["mapa"]=mapa.validar()
+        if pontos_controle:
+            out["alinhamento"]=alinhar_imagem_modelo(mapa,pontos_controle)
+    return out

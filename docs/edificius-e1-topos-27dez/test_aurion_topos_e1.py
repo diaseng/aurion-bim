@@ -29,6 +29,25 @@ def test_11_leis():
     assert c["h"]["veredito"]=="ATENDE" and "AUSENCIA" in c["x"]["veredito"]
 def test_12_prova():
     p=prova_kitnets(); assert p["movimentacao"]["reconciliado"] and p["curvas"]["segmentos_total"]>0
+
+def test_13_mapa_osm_ok():
+    m=MapaAereo("osm_odbl","ODbL","2026-12-27","h",0.1,0.0,(0,0))
+    assert m.validar()["comercial_ok"]
+def test_14_google_comercial_recusa():
+    recusa(lambda: MapaAereo("google_maps","","2026-12-27","h",0.1).validar(),"REFERENCIA")
+def test_15_sem_licenca_recusa():
+    recusa(lambda: MapaAereo("imagem_autorizada","","2026-12-27","h",0.1).validar(),"SEM_LICENCA")
+def test_16_google_referencia_ok():
+    m=MapaAereo("google_earth","","2026-12-27","h",0.1,0,(0,0),"referencia")
+    assert not m.validar()["comercial_ok"]
+def test_17_alinhamento():
+    m=MapaAereo("fotogrametria_usuario","propria","2026-12-27","h",0.1,0.0,(0,0))
+    a=alinhar_imagem_modelo(m,[(0,0,0,0),(100,0,10,0),(0,-100,0,10)])
+    assert a["rms_m"]<0.01
+def test_18_terreno_3d_mapa():
+    m=MapaAereo("osm_odbl","ODbL","2026-12-27","h",0.1)
+    assert terreno_3d_curvas(base(),m)["curvas"]["segmentos_total"]>0
+
 if __name__=="__main__":
     n=0
     for k,v in sorted(globals().items()):
