@@ -1,0 +1,6 @@
+Sprint lacunas modulos complementares Aurion 27/12/2026 - reexecucao do integrador
+frente-a: Ran 26 tests OK + jupiter OA 6 tests OK
+frente-b: Ran 23 tests OK
+frente-c: Ran 12 tests OK
+total: 67 testes OK
+index.html sha256 843f17724f7d3ca935b56461004cf1690e5fa8a27e097b019ca046658f35156d (identico ao congelado)

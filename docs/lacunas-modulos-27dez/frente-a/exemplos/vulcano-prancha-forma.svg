@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="658" height="602" viewBox="0 0 658 602">
+<rect width="100%" height="100%" fill="white"/>
+<text x="46.0" y="26" font-family="monospace" font-size="14">Vulcano — planta de forma (anteprojeto)</text>
+<line x1="46.0" y1="46.0" x2="46.0" y2="556.0" stroke="#888"/>
+<line x1="199.0" y1="46.0" x2="199.0" y2="556.0" stroke="#888"/>
+<line x1="352.0" y1="46.0" x2="352.0" y2="556.0" stroke="#888"/>
+<line x1="46.0" y1="46.0" x2="352.0" y2="46.0" stroke="#888"/>
+<line x1="46.0" y1="173.5" x2="352.0" y2="173.5" stroke="#888"/>
+<line x1="46.0" y1="301.0" x2="352.0" y2="301.0" stroke="#888"/>
+<line x1="46.0" y1="428.5" x2="352.0" y2="428.5" stroke="#888"/>
+<line x1="46.0" y1="556.0" x2="352.0" y2="556.0" stroke="#888"/>
+<rect x="40.0" y="40.0" width="12" height="12" fill="#222"/>
+<rect x="40.0" y="167.5" width="12" height="12" fill="#222"/>
+<rect x="40.0" y="295.0" width="12" height="12" fill="#222"/>
+<rect x="40.0" y="422.5" width="12" height="12" fill="#222"/>
+<rect x="40.0" y="550.0" width="12" height="12" fill="#222"/>
+<rect x="193.0" y="40.0" width="12" height="12" fill="#222"/>
+<rect x="193.0" y="167.5" width="12" height="12" fill="#222"/>
+<rect x="193.0" y="295.0" width="12" height="12" fill="#222"/>
+<rect x="193.0" y="422.5" width="12" height="12" fill="#222"/>
+<rect x="193.0" y="550.0" width="12" height="12" fill="#222"/>
+<rect x="346.0" y="40.0" width="12" height="12" fill="#222"/>
+<rect x="346.0" y="167.5" width="12" height="12" fill="#222"/>
+<rect x="346.0" y="295.0" width="12" height="12" fill="#222"/>
+<rect x="346.0" y="422.5" width="12" height="12" fill="#222"/>
+<rect x="346.0" y="550.0" width="12" height="12" fill="#222"/>
+<text x="376.0" y="46.0" font-family="monospace" font-size="12">Malha 4,50 x 3,75 m — 15 pilares</text>
+<text x="376.0" y="64.0" font-family="monospace" font-size="12">Barras do modelo: 74</text>
+<text x="376.0" y="82.0" font-family="monospace" font-size="12">Nós do modelo: 45</text>
+<text x="376.0" y="100.0" font-family="monospace" font-size="12"></text>
+<text x="376.0" y="118.0" font-family="monospace" font-size="12">SELO: ferramenta Aurion; RT: (vazio)</text>
+<text x="376.0" y="136.0" font-family="monospace" font-size="12">Estado: anteprojeto RT 0/21</text>
+<text x="376.0" y="154.0" font-family="monospace" font-size="12">Fundação: sem sondagem, tipo não escolhido</text>
+</svg>

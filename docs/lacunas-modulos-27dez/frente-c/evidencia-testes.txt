@@ -1,0 +1,42 @@
+Frente C — evidência de testes — 2026-12-27T22:29:59+00:00
+python: Python 3.12.3
+
+{
+  "id": "APOLO-68a294f4d2b2",
+  "p_dc_kwp": 30.8,
+  "janela_strings": {
+    "voc_frio_v": 52.2784,
+    "voc_quente_v": 43.5736,
+    "vmp_frio_v": 44.4288,
+    "vmp_quente_v": 35.2352,
+    "n_min": 6,
+    "n_max": 19,
+    "limites": {
+      "n_max_dc_voc_frio": 19,
+      "n_max_mppt_vmp_frio": 19,
+      "n_min_mppt_vmp_quente": 6,
+      "n_min_partida_voc_quente": 6
+    }
+  },
+  "geracao": null,
+  "ausencia_geracao": "geração não dimensionada: irradiação local sem fonte/data declarada e sem hipótese nomeada (R60); área técnica de cobertura reservada"
+}
+
+test_dimensionamento_completo_e_jupiter (test_aurion_lacunas_c.TestApolo.test_dimensionamento_completo_e_jupiter) ... ok
+test_fusivel_tres_strings_paralelo (test_aurion_lacunas_c.TestApolo.test_fusivel_tres_strings_paralelo) ... ok
+test_geracao_so_com_fonte_ou_hipotese_nomeada (test_aurion_lacunas_c.TestApolo.test_geracao_so_com_fonte_ou_hipotese_nomeada) ... ok
+test_janela_string_conferivel (test_aurion_lacunas_c.TestApolo.test_janela_string_conferivel) ... ok
+test_recusas_sem_clamp (test_aurion_lacunas_c.TestApolo.test_recusas_sem_clamp) ... ok
+test_ids_estaveis_e_resultado_identico (test_aurion_lacunas_c.TestDeterminismo.test_ids_estaveis_e_resultado_identico) ... ok
+test_area_quadra_conferivel (test_aurion_lacunas_c.TestStadium.test_area_quadra_conferivel) ... ok
+test_modalidade_sem_fonte_ausencia_mantida (test_aurion_lacunas_c.TestStadium.test_modalidade_sem_fonte_ausencia_mantida) ... ok
+test_com_certidao_fonte_hash_e_checagens (test_aurion_lacunas_c.TestTopos.test_com_certidao_fonte_hash_e_checagens) ... ok
+test_declividade_e_curvas_grade (test_aurion_lacunas_c.TestTopos.test_declividade_e_curvas_grade) ... ok
+test_recusa_multifamiliar_10x20_citando_lei (test_aurion_lacunas_c.TestTopos.test_recusa_multifamiliar_10x20_citando_lei) ... ok
+test_to_ca_conferivel_e_bloqueio_sem_certidao (test_aurion_lacunas_c.TestTopos.test_to_ca_conferivel_e_bloqueio_sem_certidao) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK
+exit=0

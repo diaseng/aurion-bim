@@ -1,0 +1,37 @@
+Frente B — evidência de testes — 27/12/2026
+Rota de execução declarada: kernel Python stdlib local (sem pool externo nesta frente; material de produto, conferência na fonte pelo pai/RT)
+Python 3.12.3
+$ python3 -m unittest -v test_aurion_lacunas_b
+test_ids_estaveis (test_aurion_lacunas_b.TestDeterminismo.test_ids_estaveis) ... ok
+test_prova_deterministica_e_serializavel (test_aurion_lacunas_b.TestDeterminismo.test_prova_deterministica_e_serializavel) ... ok
+test_catalogo_ausencia_nomeada (test_aurion_lacunas_b.TestFlora.test_catalogo_ausencia_nomeada) ... ok
+test_irrigacao_netuno (test_aurion_lacunas_b.TestFlora.test_irrigacao_netuno) ... ok
+test_permeavel_34pct_hipotese_bloqueado_sem_certidao (test_aurion_lacunas_b.TestFlora.test_permeavel_34pct_hipotese_bloqueado_sem_certidao) ... ok
+test_permeavel_area_excede_lote_recusa (test_aurion_lacunas_b.TestFlora.test_permeavel_area_excede_lote_recusa) ... ok
+test_permeavel_com_certidao (test_aurion_lacunas_b.TestFlora.test_permeavel_com_certidao) ... ok
+test_hazen_williams_sem_c_recusa (test_aurion_lacunas_b.TestHidraulica.test_hazen_williams_sem_c_recusa) ... ok
+test_hazen_williams_valor_conferivel (test_aurion_lacunas_b.TestHidraulica.test_hazen_williams_valor_conferivel) ... ok
+test_sem_clamp_negativo (test_aurion_lacunas_b.TestHidraulica.test_sem_clamp_negativo) ... ok
+test_dispensa_alegada_sem_fonte_recusa (test_aurion_lacunas_b.TestMEP.test_dispensa_alegada_sem_fonte_recusa) ... ok
+test_gas_com_premissa (test_aurion_lacunas_b.TestMEP.test_gas_com_premissa) ... ok
+test_gas_sem_premissa_recusa (test_aurion_lacunas_b.TestMEP.test_gas_sem_premissa_recusa) ... ok
+test_hvac_carga_e_selecao_sem_fabricante (test_aurion_lacunas_b.TestMEP.test_hvac_carga_e_selecao_sem_fabricante) ... ok
+test_hvac_sem_capacidade_recusa_sem_clamp (test_aurion_lacunas_b.TestMEP.test_hvac_sem_capacidade_recusa_sem_clamp) ... ok
+test_reserva_q_vezes_t (test_aurion_lacunas_b.TestMEP.test_reserva_q_vezes_t) ... ok
+test_rota_fuga_7m_veredito_bloqueado (test_aurion_lacunas_b.TestMEP.test_rota_fuga_7m_veredito_bloqueado) ... ok
+test_rota_fuga_limite_sem_fonte_recusa (test_aurion_lacunas_b.TestMEP.test_rota_fuga_limite_sem_fonte_recusa) ... ok
+test_sprinklers (test_aurion_lacunas_b.TestMEP.test_sprinklers) ... ok
+test_sprinklers_simultaneos_fora_recusa_sem_clamp (test_aurion_lacunas_b.TestMEP.test_sprinklers_simultaneos_fora_recusa_sem_clamp) ... ok
+test_eficiencia_acima_de_1_recusa_sem_clamp (test_aurion_lacunas_b.TestNaiade.test_eficiencia_acima_de_1_recusa_sem_clamp) ... ok
+test_lago_31_86_volume_renovacao (test_aurion_lacunas_b.TestNaiade.test_lago_31_86_volume_renovacao) ... ok
+test_sem_premissa_renovacao_recusa (test_aurion_lacunas_b.TestNaiade.test_sem_premissa_renovacao_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.002s
+
+OK
+exit=0
+
+$ python3 -c prova_kitnets_12x25 (resumo)
+{"rota_m": 7.0, "rota_veredito": "BLOQUEADO_LIMITE_SEM_PREMISSA_FONTE", "permeavel_pct": 34.0, "permeavel_veredito": "BLOQUEADO_CERTIDAO_AUSENTE", "lago_m2": 31.86, "selo_rt": null}
+hf_conferivel_m= 1.9017

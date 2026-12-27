@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="206" viewBox="0 0 760 206">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-family="monospace" font-size="15">Jupiter — diagrama multifilar (anteprojeto)</text>
+<rect x="24" y="42" width="712" height="26" fill="none" stroke="#333"/>
+<text x="34" y="60" font-family="monospace" font-size="12">C1 iluminação: F 1.5 mm² + N 1.5 mm² + PE 1.5 mm² — 9.1 m de eletroduto</text>
+<rect x="24" y="76" width="712" height="26" fill="none" stroke="#333"/>
+<text x="34" y="94" font-family="monospace" font-size="12">C2 tomadas: F 2.5 mm² + N 2.5 mm² + PE 2.5 mm² — 11.1 m de eletroduto</text>
+<rect x="24" y="110" width="712" height="26" fill="none" stroke="#333"/>
+<text x="34" y="128" font-family="monospace" font-size="12">C3 chuveiro: F 6.0 mm² + N 6.0 mm² + PE 6.0 mm² — 7.6 m de eletroduto</text>
+<rect x="24" y="144" width="712" height="26" fill="none" stroke="#333"/>
+<text x="34" y="162" font-family="monospace" font-size="12">C4 cozinha: F 2.5 mm² + N 2.5 mm² + PE 2.5 mm² — 6.4 m de eletroduto</text>
+<text x="24" y="198" font-family="monospace" font-size="11">SELO: ferramenta Aurion; RT: (vazio); anteprojeto RT 0/21</text>
+</svg>

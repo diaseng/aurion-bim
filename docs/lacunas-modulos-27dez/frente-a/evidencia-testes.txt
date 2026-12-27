@@ -1,0 +1,32 @@
+test_mesma_entrada_mesma_saida_guid_estavel (test_aurion_lacunas_a.TestDeterminismoESelo.test_mesma_entrada_mesma_saida_guid_estavel) ... ok
+test_selo_rt_vazio_em_tudo (test_aurion_lacunas_a.TestDeterminismoESelo.test_selo_rt_vazio_em_tudo) ... ok
+test_demanda_predio (test_aurion_lacunas_a.TestJupiter.test_demanda_predio) ... ok
+test_diagramas_e_cabeamento (test_aurion_lacunas_a.TestJupiter.test_diagramas_e_cabeamento) ... ok
+test_fotovoltaico_circuito (test_aurion_lacunas_a.TestJupiter.test_fotovoltaico_circuito) ... ok
+test_protecao_sem_tabela_recusa_com_tabela_escolhe (test_aurion_lacunas_a.TestJupiter.test_protecao_sem_tabela_recusa_com_tabela_escolhe) ... ok
+test_rede_completa_e_queda_trecho_a_trecho (test_aurion_lacunas_a.TestJupiter.test_rede_completa_e_queda_trecho_a_trecho) ... ok
+test_secao_por_queda_prova_da_tela (test_aurion_lacunas_a.TestJupiter.test_secao_por_queda_prova_da_tela) ... ok
+test_spda_circuito_e_recusa (test_aurion_lacunas_a.TestJupiter.test_spda_circuito_e_recusa) ... ok
+test_agua_quente_energia (test_aurion_lacunas_a.TestNetuno.test_agua_quente_energia) ... ok
+test_esgoto_uhc_circuito (test_aurion_lacunas_a.TestNetuno.test_esgoto_uhc_circuito) ... ok
+test_hazen_williams_e_pressao_residual_a_mao (test_aurion_lacunas_a.TestNetuno.test_hazen_williams_e_pressao_residual_a_mao) ... ok
+test_pluvial_sem_idf_recusa_com_idf_calcula (test_aurion_lacunas_a.TestNetuno.test_pluvial_sem_idf_recusa_com_idf_calcula) ... ok
+test_rede_kitnet_completa_quantitativo_isometrico (test_aurion_lacunas_a.TestNetuno.test_rede_kitnet_completa_quantitativo_isometrico) ... ok
+test_vazao_pesos_e_reserva_provas_da_tela (test_aurion_lacunas_a.TestNetuno.test_vazao_pesos_e_reserva_provas_da_tela) ... ok
+test_balanço_conferivel_a_mao (test_aurion_lacunas_a.TestVulcano.test_balanço_conferivel_a_mao) ... ok
+test_carga_distribuida_balanço_a_mao (test_aurion_lacunas_a.TestVulcano.test_carga_distribuida_balanço_a_mao) ... ok
+test_combinacao_incompleta_recusa (test_aurion_lacunas_a.TestVulcano.test_combinacao_incompleta_recusa) ... ok
+test_detalhamento_lista_e_quantitativo (test_aurion_lacunas_a.TestVulcano.test_detalhamento_lista_e_quantitativo) ... ok
+test_els_flecha_a_mao (test_aurion_lacunas_a.TestVulcano.test_els_flecha_a_mao) ... ok
+test_elu_flexao_a_mao_e_recusas (test_aurion_lacunas_a.TestVulcano.test_elu_flexao_a_mao_e_recusas) ... ok
+test_grelha_equilibrio_e_flecha_central (test_aurion_lacunas_a.TestVulcano.test_grelha_equilibrio_e_flecha_central) ... ok
+test_kitnet_15_pilares_equilibrio (test_aurion_lacunas_a.TestVulcano.test_kitnet_15_pilares_equilibrio) ... ok
+test_mecanismo_recusa_sem_regularizar (test_aurion_lacunas_a.TestVulcano.test_mecanismo_recusa_sem_regularizar) ... ok
+test_prancha_svg_deterministica (test_aurion_lacunas_a.TestVulcano.test_prancha_svg_deterministica) ... ok
+test_recusas_sistemas_e_fundacao (test_aurion_lacunas_a.TestVulcano.test_recusas_sistemas_e_fundacao) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.396s
+
+OK
+EXIT=0
