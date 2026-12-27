@@ -1,0 +1,17 @@
+test_conjuntos_e_paineis (test_aurion_madeira_3d.TestMadeira3D.test_conjuntos_e_paineis) ... ok
+test_eixo_e_referencial_ortonormal (test_aurion_madeira_3d.TestMadeira3D.test_eixo_e_referencial_ortonormal) ... ok
+test_encaixe_fora_do_eixo_recusa (test_aurion_madeira_3d.TestMadeira3D.test_encaixe_fora_do_eixo_recusa) ... ok
+test_encaixe_posicao_e_angulo (test_aurion_madeira_3d.TestMadeira3D.test_encaixe_posicao_e_angulo) ... ok
+test_encaixe_profundo_recusa_sem_clamp (test_aurion_madeira_3d.TestMadeira3D.test_encaixe_profundo_recusa_sem_clamp) ... ok
+test_guid_deterministico_rt_vazio_csv (test_aurion_madeira_3d.TestMadeira3D.test_guid_deterministico_rt_vazio_csv) ... ok
+test_operacoes_reconciliam (test_aurion_madeira_3d.TestMadeira3D.test_operacoes_reconciliam) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_madeira_3d.TestMadeira3D.test_premissa_sem_fonte_recusa) ... ok
+test_proximidade_sem_encaixe_alerta (test_aurion_madeira_3d.TestMadeira3D.test_proximidade_sem_encaixe_alerta) ... ok
+test_referencia_paralela_recusa (test_aurion_madeira_3d.TestMadeira3D.test_referencia_paralela_recusa) ... ok
+test_totais_reconciliam (test_aurion_madeira_3d.TestMadeira3D.test_totais_reconciliam) ... ok
+test_xml_proprio_roundtrip_nao_btl (test_aurion_madeira_3d.TestMadeira3D.test_xml_proprio_roundtrip_nao_btl) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.302s
+
+OK

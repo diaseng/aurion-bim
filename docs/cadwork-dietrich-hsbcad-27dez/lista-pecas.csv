@@ -1,0 +1,14 @@
+id,tipo,conjunto,painel,comprimento_m,secao_m,volume_m3,massa_kg,operacoes,guid
+PIL1,pilar,portico,parede_frontal,3.0,0.150x0.150,0.0675,40.5,corte_extremidade;marcacao_identificacao;entalhe;corte_extremidade;espiga;furo_cavilha;furo_cavilha,0f3d9f9b1b55a8d138364f
+PIL2,pilar,portico,parede_frontal,3.0,0.150x0.150,0.0675,40.5,corte_extremidade;marcacao_identificacao;entalhe;corte_extremidade;espiga;furo_cavilha;furo_cavilha,a8663d7b073856bfe6370a
+PIL3,pilar,portico,parede_fundo,3.0,0.150x0.150,0.0675,40.5,corte_extremidade;marcacao_identificacao;entalhe;corte_extremidade;espiga;furo_cavilha;furo_cavilha,2386763aee3451b97d6a2d
+PIL4,pilar,portico,parede_fundo,3.0,0.150x0.150,0.0675,40.5,corte_extremidade;marcacao_identificacao;entalhe;corte_extremidade;espiga;furo_cavilha;furo_cavilha,ca0d325daa9e85b8498af2
+VIG1,viga,portico,,6.0,0.150x0.250,0.225,135.0,corte_extremidade;furo_retangular;furo_cavilha;entalhe;marcacao_identificacao;corte_extremidade;furo_retangular;furo_cavilha;entalhe,b30e7563931dcf56b143cb
+VIG2,viga,portico,,6.0,0.150x0.250,0.225,135.0,corte_extremidade;furo_retangular;furo_cavilha;entalhe;marcacao_identificacao;corte_extremidade;furo_retangular;furo_cavilha;entalhe,1ecc65a207df27d8b68428
+FRE1,frechal,cobertura,,4.0,0.120x0.150,0.072,43.2,corte_extremidade;furo_cavilha;marcacao_identificacao;corte_extremidade;furo_cavilha,cd7defd70fb00e077d227d
+FRE2,frechal,cobertura,,4.0,0.120x0.150,0.072,43.2,corte_extremidade;furo_cavilha;marcacao_identificacao;corte_extremidade;furo_cavilha,488ea924fa69fc38010bc7
+DIA1,diagonal,portico,parede_frontal,1.4142,0.080x0.120,0.013576,8.1459,corte_extremidade;entalhe;marcacao_identificacao;corte_extremidade;entalhe,9becd325edb728a10c533c
+DIA2,diagonal,portico,parede_frontal,1.4142,0.080x0.120,0.013576,8.1459,corte_extremidade;entalhe;marcacao_identificacao;corte_extremidade;entalhe,bcc9570749c75b8d6df368
+DIA3,diagonal,portico,parede_fundo,1.4142,0.080x0.120,0.013576,8.1459,corte_extremidade;entalhe;marcacao_identificacao;corte_extremidade;entalhe,d84b27c81c37ee6af7b4f1
+DIA4,diagonal,portico,parede_fundo,1.4142,0.080x0.120,0.013576,8.1459,corte_extremidade;entalhe;marcacao_identificacao;corte_extremidade;entalhe,c66fc3c6c699e2359c6548
+TER1,terca,cobertura,,6.0,0.080x0.150,0.072,43.2,corte_extremidade;marcacao_identificacao;corte_extremidade,0de55f7254414e49f48ffa

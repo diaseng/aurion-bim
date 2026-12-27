@@ -1,0 +1,88 @@
+{
+ "totais": {
+  "pecas": 13,
+  "nos": 18,
+  "encaixes": 20,
+  "comprimento_total_m": 43.6568,
+  "volume_m3": 0.990304,
+  "massa_kg": 594.1836,
+  "especie_declarada": "ensaio declarado",
+  "densidade_kg_m3": 600
+ },
+ "operacoes_resumo": {
+  "corte_extremidade": 26,
+  "entalhe": 16,
+  "espiga": 4,
+  "furo_cavilha": 16,
+  "furo_retangular": 4,
+  "marcacao_identificacao": 13
+ },
+ "conjuntos": [
+  {
+   "nome": "cobertura",
+   "pecas": [
+    "FRE1",
+    "FRE2",
+    "TER1"
+   ],
+   "qtd_pecas": 3,
+   "volume_m3": 0.216,
+   "massa_kg": 129.6
+  },
+  {
+   "nome": "portico",
+   "pecas": [
+    "PIL1",
+    "PIL2",
+    "PIL3",
+    "PIL4",
+    "VIG1",
+    "VIG2",
+    "DIA1",
+    "DIA2",
+    "DIA3",
+    "DIA4"
+   ],
+   "qtd_pecas": 10,
+   "volume_m3": 0.774304,
+   "massa_kg": 464.5836
+  }
+ ],
+ "paineis": [
+  {
+   "nome": "parede_frontal",
+   "pecas": [
+    "PIL1",
+    "PIL2",
+    "DIA1",
+    "DIA2"
+   ],
+   "qtd_pecas": 4,
+   "volume_m3": 0.162152,
+   "massa_kg": 97.2918
+  },
+  {
+   "nome": "parede_fundo",
+   "pecas": [
+    "PIL3",
+    "PIL4",
+    "DIA3",
+    "DIA4"
+   ],
+   "qtd_pecas": 4,
+   "volume_m3": 0.162152,
+   "massa_kg": 97.2918
+  }
+ ],
+ "alertas_proximidade": [],
+ "normas_citadas": [
+  "NBR 7190:2022",
+  "NBR 16936:2023",
+  "SiNAT 005"
+ ],
+ "veredito": "premissa declarada, RT confirma",
+ "rt": null,
+ "prefeitura": "NÃO APROVADO",
+ "preco": "fora do módulo — SINAPI por estado no Saturno",
+ "intercambio": "XML próprio Aurion tipo BTL (conceito); não é BTL/BTLx, sem controlador prometido"
+}

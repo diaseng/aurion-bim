@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<aurion_timber_exchange versao="1" esquema="proprio-aurion" compatibilidade="nao-btl-btlx">
+  <peca id="PIL1" guid="0f3d9f9b1b55a8d138364f" tipo="pilar" conjunto="portico" comprimento_m="3.0" secao_b_m="0.15" secao_h_m="0.15">
+    <eixo inicio="0.0,0.0,0.0" fim="0.0,0.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="1.5" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="2.0" encaixe="E5" profundidade_m="0.04" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="3.0" />
+    <operacao tipo="espiga" face="topo" posicao_ao_longo_m="3.0" encaixe="E1" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E1" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E13" profundidade_m="0.05" />
+  </peca>
+  <peca id="PIL2" guid="a8663d7b073856bfe6370a" tipo="pilar" conjunto="portico" comprimento_m="3.0" secao_b_m="0.15" secao_h_m="0.15">
+    <eixo inicio="6.0,0.0,0.0" fim="6.0,0.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="1.5" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="2.0" encaixe="E6" profundidade_m="0.04" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="3.0" />
+    <operacao tipo="espiga" face="topo" posicao_ao_longo_m="3.0" encaixe="E2" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E2" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E15" profundidade_m="0.05" />
+  </peca>
+  <peca id="PIL3" guid="2386763aee3451b97d6a2d" tipo="pilar" conjunto="portico" comprimento_m="3.0" secao_b_m="0.15" secao_h_m="0.15">
+    <eixo inicio="0.0,4.0,0.0" fim="0.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="1.5" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="2.0" encaixe="E7" profundidade_m="0.04" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="3.0" />
+    <operacao tipo="espiga" face="topo" posicao_ao_longo_m="3.0" encaixe="E3" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E3" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E14" profundidade_m="0.05" />
+  </peca>
+  <peca id="PIL4" guid="ca0d325daa9e85b8498af2" tipo="pilar" conjunto="portico" comprimento_m="3.0" secao_b_m="0.15" secao_h_m="0.15">
+    <eixo inicio="6.0,4.0,0.0" fim="6.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="1.5" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="2.0" encaixe="E8" profundidade_m="0.04" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="3.0" />
+    <operacao tipo="espiga" face="topo" posicao_ao_longo_m="3.0" encaixe="E4" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E4" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="3.0" encaixe="E16" profundidade_m="0.05" />
+  </peca>
+  <peca id="VIG1" guid="b30e7563931dcf56b143cb" tipo="viga" conjunto="portico" comprimento_m="6.0" secao_b_m="0.15" secao_h_m="0.25">
+    <eixo inicio="0.0,0.0,3.0" fim="6.0,0.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="furo_retangular" face="topo" posicao_ao_longo_m="0.0" encaixe="E1" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="0.0" encaixe="E1" profundidade_m="0.06" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="0.0" encaixe="E17" profundidade_m="0.03" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="6.0" />
+    <operacao tipo="furo_retangular" face="topo" posicao_ao_longo_m="6.0" encaixe="E2" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="6.0" encaixe="E2" profundidade_m="0.06" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="6.0" encaixe="E18" profundidade_m="0.03" />
+  </peca>
+  <peca id="VIG2" guid="1ecc65a207df27d8b68428" tipo="viga" conjunto="portico" comprimento_m="6.0" secao_b_m="0.15" secao_h_m="0.25">
+    <eixo inicio="0.0,4.0,3.0" fim="6.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="furo_retangular" face="topo" posicao_ao_longo_m="0.0" encaixe="E3" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="0.0" encaixe="E3" profundidade_m="0.06" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="0.0" encaixe="E19" profundidade_m="0.03" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="6.0" />
+    <operacao tipo="furo_retangular" face="topo" posicao_ao_longo_m="6.0" encaixe="E4" profundidade_m="0.06" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="6.0" encaixe="E4" profundidade_m="0.06" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="6.0" encaixe="E20" profundidade_m="0.03" />
+  </peca>
+  <peca id="FRE1" guid="cd7defd70fb00e077d227d" tipo="frechal" conjunto="cobertura" comprimento_m="4.0" secao_b_m="0.12" secao_h_m="0.15">
+    <eixo inicio="0.0,0.0,3.0" fim="0.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="0.0" encaixe="E13" profundidade_m="0.05" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="2.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="4.0" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="4.0" encaixe="E14" profundidade_m="0.05" />
+  </peca>
+  <peca id="FRE2" guid="488ea924fa69fc38010bc7" tipo="frechal" conjunto="cobertura" comprimento_m="4.0" secao_b_m="0.12" secao_h_m="0.15">
+    <eixo inicio="6.0,0.0,3.0" fim="6.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="0.0" encaixe="E15" profundidade_m="0.05" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="2.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="4.0" />
+    <operacao tipo="furo_cavilha" face="topo" posicao_ao_longo_m="4.0" encaixe="E16" profundidade_m="0.05" />
+  </peca>
+  <peca id="DIA1" guid="9becd325edb728a10c533c" tipo="diagonal" conjunto="portico" comprimento_m="1.4142" secao_b_m="0.08" secao_h_m="0.12">
+    <eixo inicio="0.0,0.0,2.0" fim="1.0,0.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="0.0" encaixe="E5" profundidade_m="0.04" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="0.7071" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="1.4142" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="1.4142" encaixe="E9" profundidade_m="0.03" />
+  </peca>
+  <peca id="DIA2" guid="bcc9570749c75b8d6df368" tipo="diagonal" conjunto="portico" comprimento_m="1.4142" secao_b_m="0.08" secao_h_m="0.12">
+    <eixo inicio="6.0,0.0,2.0" fim="5.0,0.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="0.0" encaixe="E6" profundidade_m="0.04" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="0.7071" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="1.4142" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="1.4142" encaixe="E10" profundidade_m="0.03" />
+  </peca>
+  <peca id="DIA3" guid="d84b27c81c37ee6af7b4f1" tipo="diagonal" conjunto="portico" comprimento_m="1.4142" secao_b_m="0.08" secao_h_m="0.12">
+    <eixo inicio="0.0,4.0,2.0" fim="1.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="0.0" encaixe="E7" profundidade_m="0.04" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="0.7071" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="1.4142" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="1.4142" encaixe="E11" profundidade_m="0.03" />
+  </peca>
+  <peca id="DIA4" guid="c66fc3c6c699e2359c6548" tipo="diagonal" conjunto="portico" comprimento_m="1.4142" secao_b_m="0.08" secao_h_m="0.12">
+    <eixo inicio="6.0,4.0,2.0" fim="5.0,4.0,3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="entalhe" face="esquerda" posicao_ao_longo_m="0.0" encaixe="E8" profundidade_m="0.04" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="0.7071" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="1.4142" />
+    <operacao tipo="entalhe" face="base" posicao_ao_longo_m="1.4142" encaixe="E12" profundidade_m="0.03" />
+  </peca>
+  <peca id="TER1" guid="0de55f7254414e49f48ffa" tipo="terca" conjunto="cobertura" comprimento_m="6.0" secao_b_m="0.08" secao_h_m="0.15">
+    <eixo inicio="0.0,2.0,3.6" fim="6.0,2.0,3.6" />
+    <operacao tipo="corte_extremidade" face="extremidade_inicio" posicao_ao_longo_m="0.0" />
+    <operacao tipo="marcacao_identificacao" face="topo" posicao_ao_longo_m="3.0" />
+    <operacao tipo="corte_extremidade" face="extremidade_fim" posicao_ao_longo_m="6.0" />
+  </peca>
+</aurion_timber_exchange>
