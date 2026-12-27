@@ -1,0 +1,17 @@
+test_abertura_fora_recusa (test_aurion_framecad.TestFramecad.test_abertura_fora_recusa) ... ok
+test_aberturas (test_aurion_framecad.TestFramecad.test_aberturas) ... ok
+test_bobina_estreita_recusa (test_aurion_framecad.TestFramecad.test_bobina_estreita_recusa) ... ok
+test_consumo_bobina (test_aurion_framecad.TestFramecad.test_consumo_bobina) ... ok
+test_guias (test_aurion_framecad.TestFramecad.test_guias) ... ok
+test_hash_rt_preco (test_aurion_framecad.TestFramecad.test_hash_rt_preco) ... ok
+test_kg_por_m (test_aurion_framecad.TestFramecad.test_kg_por_m) ... ok
+test_lista_reconcilia (test_aurion_framecad.TestFramecad.test_lista_reconcilia) ... ok
+test_montantes (test_aurion_framecad.TestFramecad.test_montantes) ... ok
+test_operacoes_por_peca (test_aurion_framecad.TestFramecad.test_operacoes_por_peca) ... ok
+test_paineis_split (test_aurion_framecad.TestFramecad.test_paineis_split) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_framecad.TestFramecad.test_premissa_sem_fonte_recusa) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.018s
+
+OK
