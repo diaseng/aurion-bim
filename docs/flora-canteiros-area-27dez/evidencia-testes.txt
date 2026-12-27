@@ -1,0 +1,18 @@
+test_especie_sem_fonte_quarentena (test_aurion_flora_canteiros.TestAplicarArea.test_especie_sem_fonte_quarentena) ... ok
+test_percentual_nao_fecha_recusa (test_aurion_flora_canteiros.TestAplicarArea.test_percentual_nao_fecha_recusa) ... ok
+test_pincel (test_aurion_flora_canteiros.TestAplicarArea.test_pincel) ... ok
+test_pontos_dentro_contorno (test_aurion_flora_canteiros.TestAplicarArea.test_pontos_dentro_contorno) ... ok
+test_prova_hash (test_aurion_flora_canteiros.TestAplicarArea.test_prova_hash) ... ok
+test_seed_reproduzivel (test_aurion_flora_canteiros.TestAplicarArea.test_seed_reproduzivel) ... ok
+test_sem_seed_recusa (test_aurion_flora_canteiros.TestAplicarArea.test_sem_seed_recusa) ... ok
+test_total_e_quotas_reconciliados (test_aurion_flora_canteiros.TestAplicarArea.test_total_e_quotas_reconciliados) ... ok
+test_area_contorno_livre (test_aurion_flora_canteiros.TestCanteiro.test_area_contorno_livre) ... ok
+test_ausencia_declarada (test_aurion_flora_canteiros.TestCanteiro.test_ausencia_declarada) ... ok
+test_borda_sem_tipo_recusa (test_aurion_flora_canteiros.TestCanteiro.test_borda_sem_tipo_recusa) ... ok
+test_premissa_sem_fonte_recusa (test_aurion_flora_canteiros.TestCanteiro.test_premissa_sem_fonte_recusa) ... ok
+test_quantitativo (test_aurion_flora_canteiros.TestCanteiro.test_quantitativo) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK

@@ -1,0 +1,294 @@
+{
+ "canteiro": {
+  "id": "CANTEIRO-FRENTE",
+  "area_m2": 24.0,
+  "perimetro_m": 26.0,
+  "borda": {
+   "tipo": "pedra ensaio",
+   "comprimento_m": 26.0,
+   "largura_m": 0.15,
+   "pecas": 52
+  },
+  "area_util_plantio_m2": 20.1,
+  "solo_m3": 6.03,
+  "mulch_m3": 1.005,
+  "premissa": {
+   "fonte": "premissa ensaio declarada",
+   "data": "2026-12-27"
+  },
+  "rt_assinatura": "",
+  "prefeitura": "NAO APROVADO",
+  "hash": "f5b617db0210f7259b14fec5027401e2eb4adb5c7e1ed1ca01b54ecf41029da9"
+ },
+ "aplicar_area": {
+  "area_selecionada_m2": 24.0,
+  "seed": 42,
+  "jitter": 0.35,
+  "total_plantas": 42,
+  "por_especie": {
+   "arbusto ensaio A": {
+    "quantidade": 21,
+    "percentual_area": 50,
+    "espacamento_m": 1.0,
+    "fonte": "catalogo ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "forracao ensaio B": {
+    "quantidade": 13,
+    "percentual_area": 30,
+    "espacamento_m": 0.5,
+    "fonte": "catalogo ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "arbusto ensaio C": {
+    "quantidade": 8,
+    "percentual_area": 20,
+    "espacamento_m": 2.0,
+    "fonte": "catalogo ensaio declarado",
+    "data": "2026-12-27"
+   }
+  },
+  "plantio": [
+   {
+    "x": 3.015,
+    "y": 0.471,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 2.318,
+    "y": 1.189,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 10.691,
+    "y": 0.291,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 9.435,
+    "y": 2.763,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 7.277,
+    "y": 0.425,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 10.668,
+    "y": 1.868,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 7.959,
+    "y": 0.992,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 4.661,
+    "y": 1.964,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 9.765,
+    "y": 1.062,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 1.162,
+    "y": 0.92,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 2.015,
+    "y": 0.232,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 3.052,
+    "y": 1.255,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 9.187,
+    "y": 2.837,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 8.444,
+    "y": 2.661,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 10.38,
+    "y": 0.98,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 9.136,
+    "y": 1.792,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 8.726,
+    "y": 1.016,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 10.545,
+    "y": 2.665,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 5.009,
+    "y": 0.381,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 7.328,
+    "y": 1.767,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 4.36,
+    "y": 0.129,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 5.663,
+    "y": 0.219,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 6.105,
+    "y": 1.175,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 6.526,
+    "y": 1.642,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 2.212,
+    "y": 1.948,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 8.345,
+    "y": 0.117,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 6.778,
+    "y": 0.894,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 7.194,
+    "y": 2.583,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 3.853,
+    "y": 0.159,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 9.775,
+    "y": 1.835,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 8.028,
+    "y": 2.124,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 9.609,
+    "y": 0.196,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 3.665,
+    "y": 1.384,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 1.452,
+    "y": 0.127,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 5.188,
+    "y": 1.988,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 9.099,
+    "y": 0.483,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 3.468,
+    "y": 1.826,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 5.332,
+    "y": 1.197,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 6.749,
+    "y": 0.402,
+    "especie": "forracao ensaio B"
+   },
+   {
+    "x": 7.281,
+    "y": 1.022,
+    "especie": "arbusto ensaio C"
+   },
+   {
+    "x": 4.337,
+    "y": 1.161,
+    "especie": "arbusto ensaio A"
+   },
+   {
+    "x": 9.16,
+    "y": 2.934,
+    "especie": "arbusto ensaio C"
+   }
+  ],
+  "rt_assinatura": "",
+  "prefeitura": "NAO APROVADO",
+  "hash": "bbee6a0921f51878487d110bea583ff577d258ff93a5e76c01c0382c272b14e6"
+ },
+ "pincel_resumo": {
+  "area_efetiva_m2": 20.75,
+  "total_plantas": 36,
+  "por_especie": {
+   "arbusto ensaio A": {
+    "quantidade": 18,
+    "percentual_area": 50,
+    "espacamento_m": 1.0,
+    "fonte": "catalogo ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "forracao ensaio B": {
+    "quantidade": 11,
+    "percentual_area": 30,
+    "espacamento_m": 0.5,
+    "fonte": "catalogo ensaio declarado",
+    "data": "2026-12-27"
+   },
+   "arbusto ensaio C": {
+    "quantidade": 7,
+    "percentual_area": 20,
+    "espacamento_m": 2.0,
+    "fonte": "catalogo ensaio declarado",
+    "data": "2026-12-27"
+   }
+  }
+ }
+}
