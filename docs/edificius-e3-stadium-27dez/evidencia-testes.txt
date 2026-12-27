@@ -1,0 +1,17 @@
+test_alambrado_sem_fonte (test_aurion_stadium_e3.T.test_alambrado_sem_fonte) ... ok
+test_ausencias (test_aurion_stadium_e3.T.test_ausencias) ... ok
+test_drenagem_sem_fonte (test_aurion_stadium_e3.T.test_drenagem_sem_fonte) ... ok
+test_fora_lote (test_aurion_stadium_e3.T.test_fora_lote) ... ok
+test_modalidade_sem_fonte (test_aurion_stadium_e3.T.test_modalidade_sem_fonte) ... ok
+test_norte_ausente (test_aurion_stadium_e3.T.test_norte_ausente) ... ok
+test_osm_sem_atribuicao (test_aurion_stadium_e3.T.test_osm_sem_atribuicao) ... ok
+test_prova (test_aurion_stadium_e3.T.test_prova) ... ok
+test_sobreposicao (test_aurion_stadium_e3.T.test_sobreposicao) ... ok
+test_superficie_sem_fonte (test_aurion_stadium_e3.T.test_superficie_sem_fonte) ... ok
+test_tenis_recuos (test_aurion_stadium_e3.T.test_tenis_recuos) ... ok
+test_vagas_pcd (test_aurion_stadium_e3.T.test_vagas_pcd) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

@@ -1,0 +1,179 @@
+{
+  "modulo": "Stadium",
+  "lote_m": [
+    72.0,
+    30.0
+  ],
+  "area_lote_m2": 2160.0,
+  "quadras": [
+    {
+      "id": "Q1",
+      "modalidade": "futsal",
+      "fonte_dimensao": "FIFA Futsal Laws of the Game 2025/26 Law 1; CBFS escape 1,5 m",
+      "quadra_m": [
+        40.0,
+        20.0
+      ],
+      "implantacao_m": [
+        43.0,
+        23.0
+      ],
+      "area_jogo_m2": 800.0,
+      "area_total_recuo_m2": 989.0,
+      "perimetro_alambrado_m": 132.0,
+      "marcacao_linhas_m": 240.0,
+      "superficie": "piso poliesportivo ensaio",
+      "orientacao": {
+        "azimute_graus": 0.0,
+        "norte": "verdadeiro"
+      },
+      "alambrado": {
+        "altura_m": 4.0,
+        "area_tela_m2": 528.0,
+        "postes": 44,
+        "espacamento_m": 3.0,
+        "portoes": 2,
+        "fonte": "premissa ensaio declarada",
+        "data": "2026-12-27"
+      },
+      "drenagem": {
+        "metodo": "racional Q=C.i.A area total recuo",
+        "chuva_mm_h": 120.0,
+        "coef": 0.85,
+        "vazao_l_s": 28.022,
+        "canaleta_perimetral_m": 132.0,
+        "fonte": "IDF ensaio declarado RT confirma",
+        "data": "2026-12-27",
+        "nota": "IDF local/tempo retorno premissa RT; nao dimensionamento final"
+      },
+      "acessibilidade": {
+        "norma_por_numero": "ABNT NBR 9050",
+        "rota": {
+          "largura_m": 1.5,
+          "area_perimetro_m2": 198.0,
+          "fonte": "premissa ensaio NBR9050 numero",
+          "data": "2026-12-27"
+        },
+        "vagas_pcd": 1,
+        "vagas_nota": "percentual premissa declarada; conferir lei local/NBR9050 RT"
+      },
+      "iluminacao": {
+        "postes": 6,
+        "altura_m": 9.0,
+        "lux": "AUSENCIA_DECLARADA_sem_calculo_luminotecnico",
+        "fonte": "premissa ensaio declarada",
+        "data": "2026-12-27"
+      }
+    },
+    {
+      "id": "Q2",
+      "modalidade": "volei_praia",
+      "fonte_dimensao": "FIVB Beach Volleyball Rules 16x8 m zona livre >=3 m",
+      "quadra_m": [
+        16.0,
+        8.0
+      ],
+      "implantacao_m": [
+        22.0,
+        14.0
+      ],
+      "area_jogo_m2": 128.0,
+      "area_total_recuo_m2": 308.0,
+      "perimetro_alambrado_m": 72.0,
+      "marcacao_linhas_m": 48.0,
+      "superficie": "areia ensaio",
+      "orientacao": {
+        "azimute_graus": 0.0,
+        "norte": "verdadeiro"
+      },
+      "alambrado": {
+        "altura_m": 4.0,
+        "area_tela_m2": 288.0,
+        "postes": 24,
+        "espacamento_m": 3.0,
+        "portoes": 2,
+        "fonte": "premissa ensaio declarada",
+        "data": "2026-12-27"
+      },
+      "drenagem": {
+        "metodo": "racional Q=C.i.A area total recuo",
+        "chuva_mm_h": 120.0,
+        "coef": 0.85,
+        "vazao_l_s": 8.727,
+        "canaleta_perimetral_m": 72.0,
+        "fonte": "IDF ensaio declarado RT confirma",
+        "data": "2026-12-27",
+        "nota": "IDF local/tempo retorno premissa RT; nao dimensionamento final"
+      },
+      "acessibilidade": {
+        "norma_por_numero": "ABNT NBR 9050",
+        "rota": {
+          "largura_m": 1.5,
+          "area_perimetro_m2": 108.0,
+          "fonte": "premissa ensaio NBR9050 numero",
+          "data": "2026-12-27"
+        },
+        "vagas_pcd": 1,
+        "vagas_nota": "percentual premissa declarada; conferir lei local/NBR9050 RT"
+      },
+      "iluminacao": {
+        "postes": 6,
+        "altura_m": 9.0,
+        "lux": "AUSENCIA_DECLARADA_sem_calculo_luminotecnico",
+        "fonte": "premissa ensaio declarada",
+        "data": "2026-12-27"
+      }
+    }
+  ],
+  "quantitativo": {
+    "quadras": 2,
+    "area_jogo_m2": 928.0,
+    "area_implantacao_m2": 1297.0,
+    "area_livre_lote_m2": 863.0,
+    "ocupacao_pct": 60.05,
+    "alambrado_perimetro_m": 204.0,
+    "marcacao_linhas_m": 288.0,
+    "alambrado_tela_m2": 816.0,
+    "alambrado_postes": 68,
+    "drenagem_vazao_total_l_s": 36.749,
+    "canaleta_total_m": 204.0
+  },
+  "selo": {
+    "rt": "",
+    "assinatura_rt": "",
+    "prefeitura": "NAO APROVADO",
+    "natureza": "ferramenta; veredito RT/federacao"
+  },
+  "sinapi": "por estado; preco fora do modulo, selecao registrada",
+  "fora_escopo": [
+    "arquibancada estrutural",
+    "vestiario",
+    "luminotecnico lux",
+    "gramado natural especificacao agronomica"
+  ],
+  "contexto_osm_lazer": {
+    "total_contexto": 2,
+    "por_camada": {
+      "lazer_esporte": 1,
+      "praia": 1
+    },
+    "itens": [
+      {
+        "id": "way/1",
+        "camada": "lazer_esporte",
+        "modulo": "Stadium/Flora",
+        "confianca": 0.9
+      },
+      {
+        "id": "way/2",
+        "camada": "praia",
+        "modulo": "Naiade/Stadium",
+        "confianca": 0.95
+      }
+    ],
+    "licenca": "ODbL",
+    "atribuicao": "(c) OpenStreetMap contributors",
+    "nota": "contexto existente OSM nao e levantamento; conferir campo"
+  },
+  "hash": "ccda092ff03bb0c599dae5406a55c594ca065f3073c5709f7ef5f594a2479c74"
+}
