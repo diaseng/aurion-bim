@@ -1,0 +1,9 @@
+OK test_bdi_componente_faltante_nao_entra
+OK test_bdi_componentes_declarados_entra
+OK test_bdi_direto_declarado
+OK test_declaracao_incompleta_recusa
+OK test_revogacao_volta_ausencia
+OK test_selo_rt_preenchido_assinatura_vazia
+OK test_sem_bdi_ausencia_declarada
+OK test_sinapi_uf_perfil_divergente_recusa
+8/8 testes OK

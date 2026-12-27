@@ -1,0 +1,75 @@
+{
+  "sem_bdi_total_rs": "9484.09",
+  "bdi": {
+    "bdi_pct": "26.24",
+    "origem": "componentes_declarados",
+    "formula": "(1+AC+SG+R)(1+DF)(1+L)/(1-I)-1"
+  },
+  "com_bdi_resumo": {
+    "uf_projeto": "MG",
+    "regime": "sem_desoneracao",
+    "data_base": "2026-11",
+    "linhas": 1,
+    "quarentena": [],
+    "itens_sem_preco": 0,
+    "subtotal_rs": "9484.09",
+    "bdi_percentual_declarado": "26.24",
+    "total_rs": "11972.72",
+    "rotulo_total": "TOTAL PARCIAL (ensaio; 0 sem preço fora; BDI declarado; confirmação RT pendente; SINAPI MG/sem_desoneracao/2026-11)",
+    "rotulo": "seleção Muse por autonomia; selo RT vazio 0/21; veredito do RT"
+  },
+  "perfil": {
+    "escritorio": "Escritório Exemplo (ensaio fictício declarado)",
+    "declarados": [
+      "bdi_ac_pct",
+      "bdi_df_pct",
+      "bdi_i_pct",
+      "bdi_l_pct",
+      "bdi_r_pct",
+      "bdi_sg_pct",
+      "rt_nome",
+      "rt_registro_crea_cau_uf",
+      "rt_titulo",
+      "sinapi_data_base",
+      "sinapi_regime",
+      "sinapi_uf"
+    ],
+    "ausencias_declaradas": [
+      "rt_disciplinas",
+      "rt_email",
+      "rt_validade_registro",
+      "escritorio_razao_social",
+      "escritorio_logo_hash",
+      "selo_padrao",
+      "padrao_prancha",
+      "bdi_direto_pct",
+      "encargos_sociais_pct",
+      "margem_pct",
+      "prazo_padrao_dias",
+      "condicoes_comerciais",
+      "validade_proposta_dias",
+      "premissa_estrutural",
+      "premissa_eletrica",
+      "premissa_hidraulica",
+      "premissa_mep_incendio",
+      "premissa_fundacao_sondagem",
+      "biblioteca_familias"
+    ],
+    "bdi": {
+      "bdi_pct": "26.24",
+      "origem": "componentes_declarados",
+      "formula": "(1+AC+SG+R)(1+DF)(1+L)/(1-I)-1"
+    },
+    "selo": {
+      "rt_nome": "RT Exemplo",
+      "rt_titulo": "Eng. Civil",
+      "rt_registro": "CREA-MG 000000 (fictício)",
+      "escritorio": "",
+      "assinatura_rt": "",
+      "art_rrt": "",
+      "marca": "selo RT do escritório autorizado; assinatura/ART ato do RT"
+    },
+    "trilha_hash": "052bfc715b93bdd731759b676be2ab5c8b50aefe41fabc0bdc34ac28c263d153",
+    "usos": 13
+  }
+}
