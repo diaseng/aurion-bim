@@ -1,0 +1,47 @@
+{
+  "hash_modelo": "f3ef8ef16cf28c1342b33e44e54b9913717e33087de829696f6062f0b3d637db",
+  "cobertura": {
+    "elementos": 12,
+    "pranchas": 5,
+    "elementos_documentados": 12,
+    "sem_prancha": [],
+    "guid_em_varias_pranchas": {
+      "PAI-0001": [
+        "CMP-01",
+        "PAI-01"
+      ],
+      "PIS-0001": [
+        "CMP-01",
+        "PIS-01"
+      ],
+      "TOP-0002": [
+        "PIS-01",
+        "TOP-01"
+      ],
+      "TOP-0004": [
+        "CMP-01",
+        "TOP-01",
+        "VIA-01"
+      ],
+      "VIA-0001": [
+        "CMP-01",
+        "VIA-01"
+      ]
+    },
+    "norte": "NORTE VERDADEIRO · coordenadas ausência declarada",
+    "rotulo": "anteprojeto/ensaio; selo genérico declarado; NÃO APROVADO; RT vazio"
+  },
+  "arquivos_sha256": {
+    "TOP-01.svg": "c191c492b89fd27f65f010ce2b0b5c56cd3401a52922daa48e2ce096f5c28fd4",
+    "PAI-01.svg": "0882ff8dabb6af3f54e559aa7881b6a101c11cb5e31b067b228e9a5f5a7b31c5",
+    "VIA-01.svg": "ae393f5b884e4395fedf08d9d24fcdd372e99780f58575f6b1fa251ef1ebd8db",
+    "PIS-01.svg": "cdda1f2dbdff01831d5b219650712f8d4fd9309146642f5b8f6c0aa405bb0561",
+    "CMP-01.svg": "cc8abcbfd1debb077d4c6388b1dcb063de877575acd665983e92e7f6d20b92d8",
+    "conjunto-terreno.pdf": "37d681d92b1eeeb0f94928398a9735e8c253ca08fc87f1aef2614cdf00445ea7",
+    "conjunto-terreno.dxf": "e7054cef03db78108f4c55c3c82415ac17fad7ae1a3941c5fca3138d6890c3a3",
+    "lista-pranchas.json": "1a09c0038e2d23efe9aad5c7d96cb189bec1553e46524f46b2b215841cafe814",
+    "lista-pranchas.csv": "30057efc066ef1fd8d7be54ad82e2ee25267733abe06ff9152b9aa34d41c8771"
+  },
+  "rotulo": "anteprojeto/ensaio; selo genérico declarado; NÃO APROVADO; RT vazio",
+  "dwg": "não gerado — DXF ASCII R12 aberto; DWG só convertido/conferido pelo RT"
+}

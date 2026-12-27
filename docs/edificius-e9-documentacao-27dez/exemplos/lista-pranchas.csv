@@ -1,0 +1,6 @@
+codigo,modulo,titulo,formato,escala,revisao,elementos_guid,protocolo_formato_ok,norte_referencia,status,rt,prefeitura
+CMP-01,Mercurio,Compatibilização exterior federada,A1,1:100,R00,4,True,verdadeiro,NÃO APROVADO,,
+PAI-01,Flora,"Paisagismo, canteiros e permeável",A1,1:100,R00,4,True,verdadeiro,NÃO APROVADO,,
+PIS-01,Naiade,Lago orgânico e borda praia,A1,1:50,R00,3,True,verdadeiro,NÃO APROVADO,,
+TOP-01,Topos,"Terreno, curvas de nível e plataformas",A1,1:100,R00,4,True,verdadeiro,NÃO APROVADO,,
+VIA-01,Vias,"Vias, eixo e rampa acessível",A1,1:100,R00,3,True,verdadeiro,NÃO APROVADO,,

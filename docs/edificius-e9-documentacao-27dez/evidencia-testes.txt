@@ -1,0 +1,11 @@
+OK test_lista_e_hash_deterministico
+OK test_norte_magnetico_exige_fonte
+OK test_norte_projeto_exige_declarante
+OK test_pacote_manifesto
+OK test_pdf_dxf
+OK test_prova_cobertura
+OK test_recusas_codigo_guid_lote
+OK test_recusas_selo
+OK test_selo_norte_rt_prefeitura
+OK test_svg_vista_e_norte
+10/10 testes OK

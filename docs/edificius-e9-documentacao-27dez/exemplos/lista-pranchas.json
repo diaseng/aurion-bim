@@ -1,0 +1,108 @@
+{
+  "projeto": "Kitnets ensaio 12x25 exterior",
+  "hash_modelo": "f3ef8ef16cf28c1342b33e44e54b9913717e33087de829696f6062f0b3d637db",
+  "cobertura": {
+    "elementos": 12,
+    "pranchas": 5,
+    "elementos_documentados": 12,
+    "sem_prancha": [],
+    "guid_em_varias_pranchas": {
+      "PAI-0001": [
+        "CMP-01",
+        "PAI-01"
+      ],
+      "PIS-0001": [
+        "CMP-01",
+        "PIS-01"
+      ],
+      "TOP-0002": [
+        "PIS-01",
+        "TOP-01"
+      ],
+      "TOP-0004": [
+        "CMP-01",
+        "TOP-01",
+        "VIA-01"
+      ],
+      "VIA-0001": [
+        "CMP-01",
+        "VIA-01"
+      ]
+    },
+    "norte": "NORTE VERDADEIRO · coordenadas ausência declarada",
+    "rotulo": "anteprojeto/ensaio; selo genérico declarado; NÃO APROVADO; RT vazio"
+  },
+  "pranchas": [
+    {
+      "codigo": "CMP-01",
+      "modulo": "Mercurio",
+      "titulo": "Compatibilização exterior federada",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 4,
+      "protocolo_formato_ok": true,
+      "norte_referencia": "verdadeiro",
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "PAI-01",
+      "modulo": "Flora",
+      "titulo": "Paisagismo, canteiros e permeável",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 4,
+      "protocolo_formato_ok": true,
+      "norte_referencia": "verdadeiro",
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "PIS-01",
+      "modulo": "Naiade",
+      "titulo": "Lago orgânico e borda praia",
+      "formato": "A1",
+      "escala": "1:50",
+      "revisao": "R00",
+      "elementos_guid": 3,
+      "protocolo_formato_ok": true,
+      "norte_referencia": "verdadeiro",
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "TOP-01",
+      "modulo": "Topos",
+      "titulo": "Terreno, curvas de nível e plataformas",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 4,
+      "protocolo_formato_ok": true,
+      "norte_referencia": "verdadeiro",
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    },
+    {
+      "codigo": "VIA-01",
+      "modulo": "Vias",
+      "titulo": "Vias, eixo e rampa acessível",
+      "formato": "A1",
+      "escala": "1:100",
+      "revisao": "R00",
+      "elementos_guid": 3,
+      "protocolo_formato_ok": true,
+      "norte_referencia": "verdadeiro",
+      "status": "NÃO APROVADO",
+      "rt": "",
+      "prefeitura": ""
+    }
+  ],
+  "rotulo": "anteprojeto/ensaio; selo genérico declarado; NÃO APROVADO; RT vazio"
+}
