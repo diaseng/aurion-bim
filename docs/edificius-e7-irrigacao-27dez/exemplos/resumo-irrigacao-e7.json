@@ -1,0 +1,111 @@
+{
+ "ensaio_declarado": true,
+ "lote": "kitnets 12x25=300m2, paisagismo Flora 132m2",
+ "zonas": [
+  {
+   "nome": "canteiro",
+   "area_m2": 30.0,
+   "lamina_mm_dia": 4.0,
+   "eficiencia": 0.9,
+   "tipo_emissor": "gotejador",
+   "vazao_emissor_lh": 2.0,
+   "n_emissores": 60,
+   "vazao_zona_lh": 120.0,
+   "precipitacao_mm_h": 4.0,
+   "volume_dia_l": 133.3333,
+   "tempo_rega_h": 1.1111,
+   "pressao_requerida_kpa": 100.0,
+   "comprimento_ramal_m": 18.0,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   }
+  },
+  {
+   "nome": "gramado",
+   "area_m2": 50.0,
+   "lamina_mm_dia": 5.0,
+   "eficiencia": 0.75,
+   "tipo_emissor": "aspersor",
+   "vazao_emissor_lh": 120.0,
+   "n_emissores": 5,
+   "vazao_zona_lh": 600.0,
+   "precipitacao_mm_h": 12.0,
+   "volume_dia_l": 333.3333,
+   "tempo_rega_h": 0.5556,
+   "pressao_requerida_kpa": 250.0,
+   "comprimento_ramal_m": 22.0,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   }
+  },
+  {
+   "nome": "caminho",
+   "area_m2": 12.0,
+   "lamina_mm_dia": 3.0,
+   "eficiencia": 0.9,
+   "tipo_emissor": "microaspersor",
+   "vazao_emissor_lh": 30.0,
+   "n_emissores": 6,
+   "vazao_zona_lh": 180.0,
+   "precipitacao_mm_h": 15.0,
+   "volume_dia_l": 40.0,
+   "tempo_rega_h": 0.2222,
+   "pressao_requerida_kpa": 150.0,
+   "comprimento_ramal_m": 12.0,
+   "premissa": {
+    "fonte": "ensaio declarado",
+    "data": "2026-12-27"
+   }
+  }
+ ],
+ "rede": {
+  "zonas": 3,
+  "area_irrigada_m2": 92.0,
+  "consumo_dia_l": 506.6666,
+  "vazao_projeto_lh": 600.0,
+  "tempo_total_rega_h": 1.8889,
+  "pressao_requerida_max_kpa": 250.0,
+  "grupos_simultaneos": [],
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  },
+  "quantitativo": {
+   "emissores": 71,
+   "valvulas_zona": 3,
+   "controlador": 1,
+   "filtro": 1,
+   "tubo_principal_m": 25.0,
+   "tubo_ramais_m": 52.0,
+   "tubo_total_m": 77.0
+  }
+ },
+ "pressao": {
+  "pressao_disponivel_kpa": 300.0,
+  "perda_carga_kpa": 30.0,
+  "pressao_util_kpa": 270.0,
+  "pressao_requerida_max_kpa": 250.0,
+  "margem_kpa": 20.0,
+  "veredito": "ATENDE",
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  }
+ },
+ "reservatorio": {
+  "consumo_dia_l": 506.6666,
+  "autonomia_dias": 2.0,
+  "volume_util_l": 1013.3332,
+  "premissa": {
+   "fonte": "ensaio declarado",
+   "data": "2026-12-27"
+  },
+  "tamanho_adotado_l": 1500
+ },
+ "rt": "vazio",
+ "prefeitura": "NAO APROVADO",
+ "sinapi": "por estado, orcamento E8",
+ "hash": "5bb83380bf37dc58"
+}

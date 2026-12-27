@@ -1,0 +1,20 @@
+test_area_lamina_invalidas (test_aurion_irrigacao_e7.T.test_area_lamina_invalidas) ... ok
+test_eficiencia_invalida (test_aurion_irrigacao_e7.T.test_eficiencia_invalida) ... ok
+test_emissor_desconhecido (test_aurion_irrigacao_e7.T.test_emissor_desconhecido) ... ok
+test_grupo_invalido (test_aurion_irrigacao_e7.T.test_grupo_invalido) ... ok
+test_grupo_simultaneo (test_aurion_irrigacao_e7.T.test_grupo_simultaneo) ... ok
+test_pressao_atende (test_aurion_irrigacao_e7.T.test_pressao_atende) ... ok
+test_pressao_nao_atende (test_aurion_irrigacao_e7.T.test_pressao_nao_atende) ... ok
+test_pressao_requerida_invalida (test_aurion_irrigacao_e7.T.test_pressao_requerida_invalida) ... ok
+test_pressao_sem_premissa_sem_veredito (test_aurion_irrigacao_e7.T.test_pressao_sem_premissa_sem_veredito) ... ok
+test_prova_reconcilia (test_aurion_irrigacao_e7.T.test_prova_reconcilia) ... ok
+test_rede_sequencial (test_aurion_irrigacao_e7.T.test_rede_sequencial) ... ok
+test_reservatorio (test_aurion_irrigacao_e7.T.test_reservatorio) ... ok
+test_reservatorio_sem_tamanho_declarado (test_aurion_irrigacao_e7.T.test_reservatorio_sem_tamanho_declarado) ... ok
+test_sem_premissa_recusa (test_aurion_irrigacao_e7.T.test_sem_premissa_recusa) ... ok
+test_zona_volume_vazao_tempo (test_aurion_irrigacao_e7.T.test_zona_volume_vazao_tempo) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK
