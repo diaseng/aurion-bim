@@ -1,0 +1,92 @@
+{
+ "chief": {
+  "pecas": 87,
+  "metros_lineares": 430.12306,
+  "manuais_preservados": 1
+ },
+ "medeek": {
+  "linhas_estimativa": 6,
+  "eixos_grade": 9,
+  "quarentena": 1,
+  "estimativa": [
+   {
+    "modulo": "fundacao",
+    "categoria": "ancoragens_premissa_rt",
+    "unidade": "un",
+    "quantidade": 21
+   },
+   {
+    "modulo": "fundacao",
+    "categoria": "armadura_premissa_rt",
+    "unidade": "kg",
+    "quantidade": 697.2
+   },
+   {
+    "modulo": "fundacao",
+    "categoria": "concreto",
+    "unidade": "m3",
+    "quantidade": 9.96
+   },
+   {
+    "modulo": "parede",
+    "categoria": "montantes",
+    "unidade": "un",
+    "quantidade": 40.0
+   },
+   {
+    "modulo": "piso",
+    "categoria": "barrotes",
+    "unidade": "un",
+    "quantidade": 22.0
+   },
+   {
+    "modulo": "trelica",
+    "categoria": "trelicas",
+    "unidade": "un",
+    "quantidade": 9.0
+   }
+  ]
+ },
+ "plan7": {
+  "area_total_m2": 72.0,
+  "ambientes": 3,
+  "paredes": 2,
+  "caixas_3d": 5,
+  "telhado": {
+   "area_projecao_m2": 48.0,
+   "perimetro_m": 28.0,
+   "area_inclinada_m2": 55.425626,
+   "inclinacao_graus": 30.0
+  },
+  "quarentena": 1
+ },
+ "wood": {
+  "totais": {
+   "pecas": 24,
+   "metros_lineares": 81.950848,
+   "area_bruta_m2": 28.0,
+   "area_aberturas_m2": 1.8,
+   "area_liquida_m2": 26.2,
+   "chapas_layout": 14,
+   "chapas_area_equivalente": 9.097222,
+   "juntas_fora_montante": 0,
+   "isolamento_volume_m3": 2.358
+  },
+  "termica": {
+   "u_w_m2k": 0.465915,
+   "r_cavidade_m2k_w": 2.562308,
+   "r_montante_m2k_w": 1.004615,
+   "fracao_frame": 0.125,
+   "metodo": "caminhos paralelos premissa RT; sem veredito normativo"
+  },
+  "compra": {
+   "qtd_barras": 20,
+   "estoque_total_m": 91.8,
+   "cortes_total_m": 81.950848,
+   "sobra_total_m": 9.777152
+  },
+  "condensacao_interfaces": 0
+ },
+ "rt": null,
+ "prefeitura": "NÃO APROVADO"
+}

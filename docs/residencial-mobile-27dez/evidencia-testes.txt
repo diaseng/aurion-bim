@@ -1,0 +1,19 @@
+test_chief_diff_materiais (test_aurion_residencial_mobile.ResidencialMobileTest.test_chief_diff_materiais) ... ok
+test_chief_rebuild_escopo_preserva_fora_e_manual (test_aurion_residencial_mobile.ResidencialMobileTest.test_chief_rebuild_escopo_preserva_fora_e_manual) ... ok
+test_chief_sem_fonte_recusa (test_aurion_residencial_mobile.ResidencialMobileTest.test_chief_sem_fonte_recusa) ... ok
+test_chief_todos_sistemas_e_manual (test_aurion_residencial_mobile.ResidencialMobileTest.test_chief_todos_sistemas_e_manual) ... ok
+test_medeek_divisao_invalida_recusa (test_aurion_residencial_mobile.ResidencialMobileTest.test_medeek_divisao_invalida_recusa) ... ok
+test_medeek_estimativa_fundacao_quarentena (test_aurion_residencial_mobile.ResidencialMobileTest.test_medeek_estimativa_fundacao_quarentena) ... ok
+test_medeek_operacoes_membro (test_aurion_residencial_mobile.ResidencialMobileTest.test_medeek_operacoes_membro) ... ok
+test_plan7_areas_camadas_3d (test_aurion_residencial_mobile.ResidencialMobileTest.test_plan7_areas_camadas_3d) ... ok
+test_plan7_calibracao_e_exportacoes (test_aurion_residencial_mobile.ResidencialMobileTest.test_plan7_calibracao_e_exportacoes) ... ok
+test_wood_chapas_isolamento_termica (test_aurion_residencial_mobile.ResidencialMobileTest.test_wood_chapas_isolamento_termica) ... ok
+test_wood_compra_estoque_reconcilia (test_aurion_residencial_mobile.ResidencialMobileTest.test_wood_compra_estoque_reconcilia) ... ok
+test_wood_corte_maior_estoque_recusa (test_aurion_residencial_mobile.ResidencialMobileTest.test_wood_corte_maior_estoque_recusa) ... ok
+test_wood_dxf_e_limites (test_aurion_residencial_mobile.ResidencialMobileTest.test_wood_dxf_e_limites) ... ok
+test_wood_parede_duas_aguas (test_aurion_residencial_mobile.ResidencialMobileTest.test_wood_parede_duas_aguas) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.025s
+
+OK
