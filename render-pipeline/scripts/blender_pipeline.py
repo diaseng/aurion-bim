@@ -46,6 +46,7 @@ cam_data.lens=42; cam_data.clip_end=radius*30
 scene=bpy.context.scene
 scene.render.resolution_x=640; scene.render.resolution_y=480; scene.render.resolution_percentage=100
 scene.render.image_settings.file_format='PNG'
+scene.eevee.taa_render_samples=1
 scene.view_settings.view_transform='Standard'; scene.view_settings.look='None'
 results={}
 def render(name,engine,samples=None):
@@ -71,10 +72,15 @@ render("depois-cycles-oidn","CYCLES",16)
 clay=bpy.data.materials.new('clay'); clay.use_nodes=True
 clay.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(0.82,0.82,0.82,1)
 clay.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=0.85
-bpy.context.view_layer.material_override=clay
-render('clay','BLENDER_EEVEE_NEXT')
-# depth pelo Z pass
-bpy.context.view_layer.material_override=None
+ground.hide_render=True
+orig=[list(o.data.materials) for o in objs]
+for o in objs:
+    o.data.materials.clear(); o.data.materials.append(clay)
+render('clay','CYCLES',8)
+for o,mats in zip(objs,orig):
+    o.data.materials.clear()
+    for m in mats: o.data.materials.append(m)
+# depth pelo Z pass (sem chao)
 scene.use_nodes=True
 nt=scene.node_tree; nt.nodes.clear()
 rl=nt.nodes.new('CompositorNodeRLayers')
@@ -83,7 +89,7 @@ inv=nt.nodes.new('CompositorNodeInvert')
 out=nt.nodes.new('CompositorNodeComposite')
 bpy.context.view_layer.use_pass_z=True
 nt.links.new(rl.outputs['Depth'],norm.inputs[0]); nt.links.new(norm.outputs[0],inv.inputs[1]); nt.links.new(inv.outputs[0],out.inputs[0])
-render('depth','BLENDER_EEVEE_NEXT')
+render('depth','CYCLES',8)
 meta={'label':label,'entrada':os.path.basename(inp),'objetos':len(objs),'bounds_min':list(mn),'bounds_max':list(mx),'camera':list(cam.location),'renders':results}
 open(os.path.join(outdir,f'{label}-meta.json'),'w').write(json.dumps(meta,indent=2))
 print('RESULT',json.dumps(meta))
