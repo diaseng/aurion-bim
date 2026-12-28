@@ -1,0 +1,133 @@
+{
+ "ensaio_declarado": true,
+ "deck": {
+  "area_m2": 24.0,
+  "modo": "freestanding",
+  "vaos_barrote": 2,
+  "vao_real_m": 2.0,
+  "barrotes": 16,
+  "linhas_viga": 3,
+  "postes": 12,
+  "carga_total_kn": 72.0,
+  "bloqueios": 45,
+  "contraventamento": true,
+  "tabuas": 28,
+  "picture_frame_m": 20.0,
+  "parafusos_tabua": 896,
+  "pecas": [
+   {
+    "tipo": "barrote",
+    "qtd": 16,
+    "comp_m": 4.0
+   },
+   {
+    "tipo": "viga",
+    "qtd": 3,
+    "comp_m": 6.0
+   },
+   {
+    "tipo": "poste",
+    "qtd": 12,
+    "comp_m": 1.5
+   },
+   {
+    "tipo": "bloqueio",
+    "qtd": 45,
+    "comp_m": 0.4
+   },
+   {
+    "tipo": "tabua_deck",
+    "qtd": 28,
+    "comp_m": 6.0
+   },
+   {
+    "tipo": "picture_frame",
+    "qtd": 4,
+    "comp_m": 5.0
+   },
+   {
+    "tipo": "contraventamento_diagonal",
+    "qtd": 12,
+    "comp_m": 2.5
+   }
+  ],
+  "total_linear_m": 336.0,
+  "veredito_rt": null,
+  "preco": "fora_modulo_saturno_sinapi_estado",
+  "hash": "ed14de7ffc4d7ab85f165ee7fcdc88c4aaeded63ac23f6642850762c6c2ab43f"
+ },
+ "sapatas_resumo": {
+  "qtd": 12,
+  "carga_total_kn": 72.0,
+  "maior_lado_m": 0.3
+ },
+ "escada": {
+  "escada": {
+   "espelhos": 8,
+   "espelho_m": 0.1875,
+   "pisos": 7,
+   "piso_m": 0.28,
+   "projecao_m": 1.96,
+   "longarinas": 3,
+   "comp_longarina_m": 2.4681,
+   "tabuas_piso": 7,
+   "corrimao_obrigatorio_premissa": true,
+   "sapatas_escada": 3,
+   "veredito_rt": null
+  },
+  "abertura_guarda_corpo_m": 1.2,
+  "guarda_corpo_restante_m": 18.8
+ },
+ "guarda_corpo": {
+  "comprimento_m": 18.8,
+  "portao_m": 1.0,
+  "postes": 11,
+  "balaustres": 148,
+  "corrimao_m": 17.8,
+  "altura_premissa_m": 1.1,
+  "veredito_rt": null
+ },
+ "corte_estoque_3m_pecas_ate_3m": {
+  "barras_estoque": 24,
+  "estoque_m": 3.0,
+  "pecas": 69,
+  "sobra_total_m": 6.0,
+  "aproveitamento_pct": 91.67
+ },
+ "borda_pedras": {
+  "comprimento_ligado_m": 33.245,
+  "pedras": 66,
+  "por_tamanho": {
+   "media": 23,
+   "pequena": 31,
+   "grande": 12
+  },
+  "volume_equivalente_m3": 5.160593,
+  "peso_kg": 13417.54,
+  "seed": 42
+ },
+ "cascata_riacho": {
+  "degraus": 3,
+  "queda_total_m": 1.0,
+  "largura_m": 1.2,
+  "vazao_m3_s": 0.011473,
+  "vazao_l_s": 11.473,
+  "vazao_m3_h": 41.303,
+  "riacho": {
+   "comprimento_m": 9.0,
+   "desnivel_m": 0.5,
+   "declividade_pct": 5.556,
+   "sentido": "cascata_para_lago"
+  },
+  "altura_manometrica_m": 1.6,
+  "ordem_render": 1,
+  "material_planta": "pedra",
+  "material_perspectiva": "pedra_umida"
+ },
+ "padrao_espinha": {
+  "padrao": "espinha_peixe",
+  "area_m2": 24.0,
+  "linear_tabua_m": 266.6803,
+  "perda_pct_declarada": 10
+ }
+}

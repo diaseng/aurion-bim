@@ -1,0 +1,20 @@
+test_45_boards (test_aurion_deck_exterior.T.test_45_boards) ... ok
+test_chief_room_manual_preserved (test_aurion_deck_exterior.T.test_chief_room_manual_preserved) ... ok
+test_cut_stock (test_aurion_deck_exterior.T.test_cut_stock) ... ok
+test_deck (test_aurion_deck_exterior.T.test_deck) ... ok
+test_lattice_tiered (test_aurion_deck_exterior.T.test_lattice_tiered) ... ok
+test_ledger_less_posts (test_aurion_deck_exterior.T.test_ledger_less_posts) ... ok
+test_plank_patterns (test_aurion_deck_exterior.T.test_plank_patterns) ... ok
+test_premise_refusal (test_aurion_deck_exterior.T.test_premise_refusal) ... ok
+test_railing_gate (test_aurion_deck_exterior.T.test_railing_gate) ... ok
+test_rock_border_toggle (test_aurion_deck_exterior.T.test_rock_border_toggle) ... ok
+test_solver (test_aurion_deck_exterior.T.test_solver) ... ok
+test_stair (test_aurion_deck_exterior.T.test_stair) ... ok
+test_stair_opening (test_aurion_deck_exterior.T.test_stair_opening) ... ok
+test_waterfall (test_aurion_deck_exterior.T.test_waterfall) ... ok
+test_waterfall_no_friction_absence (test_aurion_deck_exterior.T.test_waterfall_no_friction_absence) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK
