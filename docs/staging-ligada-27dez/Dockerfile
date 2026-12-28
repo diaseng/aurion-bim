@@ -1,7 +1,8 @@
 FROM python:3.12-slim
 RUN useradd -u 10001 -m aurion
 WORKDIR /app
-COPY --chmod=644 app/ /app/
+COPY app/ /app/
+RUN chmod -R a+rX /app
 USER aurion
 ENV ALLOW_REAL_DATA=0 BILLING=off AURION_ENV=staging-privado PYTHONDONTWRITEBYTECODE=1
 EXPOSE 8081
