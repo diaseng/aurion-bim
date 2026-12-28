@@ -112,3 +112,57 @@ confirmado, selo oficial, produção e cliente.
 
 Selo RT vazio, prefeitura NÃO APROVADO, SINAPI sempre por estado.
 Software é ferramenta; veredito é do profissional habilitado.
+
+## Rodada 2 — confirmação do dono: fluxos 1–8 da matriz de lacunas
+
+Interface descongelada nesta rodada por confirmação do dono;
+`FONTES-INVENTARIO.md` e `MATRIZ-LACUNAS.md` incorporados como mapa
+(sem copiar fonte alguma). Um fluxo por vez, cada um provado:
+
+- **Fluxo 1 modelo vivo + desenho**: desenhar parede por dois pontos
+  com snap na tela (modo Desenhar parede), inserir porta/janela por
+  clique, seleção por janela, zoom/pan/enquadrar, salvar com modelo
+  completo e recarregar idêntico (hash confere), undo/redo.
+- **Fluxo 2 árvore + datum**: nível/eixo/norte como objetos do estado;
+  editar cota do nível move `cota_z` dos elementos do nível, mover
+  eixo leva elementos alinhados; árvore abre a vista viva.
+- **Fluxo 3 vistas/pranchas vivas**: abrir vista recalcula
+  visíveis/cortados do modelo atual, duplicar/renomear vista, vista
+  na folha com revisão, cota associativa que recalcula ao mover o
+  elemento, exportar folha em SVG real com selo honesto (PDF/DXF do
+  conjunto seguem nos kernels de Normas).
+- **Fluxo 4 famílias inseríveis/tipos**: inserir instância de
+  família/tipo no ponto, duplicar tipo, parâmetro de tipo muda todas
+  as instâncias (× parâmetro de instância muda uma).
+- **Fluxo 5 restrições/hospedeiro**: porta/janela exigem parede
+  hospedeira no ponto (recusa nomeada sem parede), mover a parede
+  leva os hospedados, pin e cota travada recusam movimento com nome,
+  igualdade copia parâmetro do alvo.
+- **Fluxo 6 rooms/tags/schedules vivos**: criar/editar ambiente com
+  etiqueta recalculada, criar tabela, editar via tabela muda o
+  modelo e a tabela relê o valor novo.
+- **Fluxo 7 fases/opções**: atribuir fase/opção por elemento,
+  comparador de opções (elementos/área/exclusivos), aceitar opção
+  promove a escolhida e descarta a outra.
+- **Fluxo 8 massa/terreno/sistemas**: massa conceitual caixa
+  paramétrica (volume/pisos) desenhada tracejada e conversão
+  massa → 4 paredes + laje; terreno com pontos de cota e
+  movimentação corte/aterro por grade; circuito elétrico com soma de
+  cargas/corrente e rede hidráulica como objetos; clash geométrico
+  entre disciplinas com pares clicáveis (ids).
+- Fluxo 9 colaboração segue gate de decisão (dado real/cliente);
+  worksets locais com reserva/conflito executam.
+
+Contagem rodada 2: **210 comandos, 197 executando** (63 universais no
+kernel de modelo + 134 do inventário), **13 sem kernel nomeados**
+(9 inventário + parede curva livre, render Colab, importar IFC,
+sincronizar central). Testes **19/19** (cada comando via HTTP +
+pronto-quando dos fluxos 1–8). Screenshots: 17 módulos + desenho de
+parede por dois cliques + massa conceitual, conferidos, sem
+erro/overflow/rede externa.
+
+Percentual honesto rodada 2: cobertura familiar **197/210 (93,8%)**;
+comercial Aurion ~99,12% → **~99,18% (falta ~0,82%)** — fluxos vivos
+fecham a lacuna-mãe; restante é curva/render/IFC/central, editor
+visual de família, deploy, demo, merges/CI, RT/SINAPI confirmado,
+selo oficial, produção e cliente. Harpya não misturado nesta rodada.

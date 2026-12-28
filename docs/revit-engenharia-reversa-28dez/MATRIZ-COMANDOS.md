@@ -1,6 +1,6 @@
-# Matriz de comandos — cobertura familiar Aurion (28/12/2026)
+# Matriz de comandos — cobertura familiar Aurion (28/12/2026, rodada 2)
 
-Total 185 comandos · ligáveis 171 · sem kernel nomeado 14 (9 do inventário 27/12 + 5 universais). Execução provada via API em `tests/test_cobertura.py` (cada comando). Selo RT vazio 0/21 · prefeitura NÃO APROVADO · SINAPI MG 2026-11, seleção 54/147, confirmado RT 0/147.
+Total 210 comandos · ligáveis 197 · sem kernel nomeado 13 (9 do inventário 27/12 + 4 universais). Fluxos 1–8 da MATRIZ-LACUNAS.md incorporados. Execução provada via API em `tests/test_cobertura.py` (cada comando, 19/19). Selo RT vazio 0/21 · prefeitura NÃO APROVADO · SINAPI MG 2026-11, seleção 54/147, confirmado RT 0/147.
 
 | Grupo | Módulo | Comando | Atalho | Origem/kernel | Estado | API |
 |---|---|---|---|---|---|---|
@@ -41,8 +41,33 @@ Total 185 comandos · ligáveis 171 · sem kernel nomeado 14 (9 do inventário 2
 | Gerenciar | — | Refazer (`ger.refazer`) | CTRL+Y | kernel-modelo/refazer | ligavel | `POST /api/comandos/ger.refazer/executar` |
 | Gerenciar | — | Salvar ensaio (`ger.salvar`) | CTRL+S | kernel-modelo/salvar-ensaio | ligavel | `POST /api/comandos/ger.salvar/executar` |
 | Gerenciar | — | Recarregar ensaio (`ger.reset`) | CTRL+R | kernel-modelo/reset | ligavel | `POST /api/comandos/ger.reset/executar` |
+| Modelo | — | Desenhar parede (`modelo.desenhar-parede`) | DP | kernel-modelo/desenhar-parede | ligavel | `POST /api/comandos/modelo.desenhar-parede/executar` |
+| Modelo | — | Inserir família (`modelo.inserir-familia`) | IN | kernel-modelo/inserir-familia | ligavel | `POST /api/comandos/modelo.inserir-familia/executar` |
+| Modelo | — | Parâmetro de tipo (`modelo.parametro-tipo`) | PT | kernel-modelo/editar-parametro-tipo | ligavel | `POST /api/comandos/modelo.parametro-tipo/executar` |
+| Modelo | — | Duplicar tipo (`modelo.duplicar-tipo`) | DT | kernel-modelo/duplicar-tipo | ligavel | `POST /api/comandos/modelo.duplicar-tipo/executar` |
+| Modelo | — | Níveis/eixos/norte (`modelo.datum`) | DA | kernel-modelo/datum | ligavel | `POST /api/comandos/modelo.datum/executar` |
+| Modelo | — | Massa conceitual (`modelo.massa`) | MC | kernel-modelo/criar-massa | ligavel | `POST /api/comandos/modelo.massa/executar` |
+| Modelo | — | Massa → paredes/laje (`modelo.massa-elementos`) | ME | kernel-modelo/massa-para-elementos | ligavel | `POST /api/comandos/modelo.massa-elementos/executar` |
+| Modelo | — | Terreno/movimentação (`modelo.terreno`) | TE | kernel-modelo/terreno | ligavel | `POST /api/comandos/modelo.terreno/executar` |
+| Modificar | — | Pinar/cota travada (`mod.travar`) | TR | kernel-modelo/travar-elemento | ligavel | `POST /api/comandos/mod.travar/executar` |
+| Modificar | — | Seleção por janela (`mod.janela`) | SJ | kernel-modelo/selecionar-janela | ligavel | `POST /api/comandos/mod.janela/executar` |
+| Anotar | — | Cota associativa (`anot.cota`) | CA | kernel-modelo/cota-associativa | ligavel | `POST /api/comandos/anot.cota/executar` |
+| Anotar | — | Criar ambiente (`anot.criar-ambiente`) | CR | kernel-modelo/criar-ambiente | ligavel | `POST /api/comandos/anot.criar-ambiente/executar` |
+| Anotar | — | Editar ambiente/tag (`anot.editar-ambiente`) | EA | kernel-modelo/editar-ambiente | ligavel | `POST /api/comandos/anot.editar-ambiente/executar` |
+| Vista | — | Abrir vista viva (`vista.abrir`) | AB | kernel-modelo/abrir-vista | ligavel | `POST /api/comandos/vista.abrir/executar` |
+| Vista | — | Duplicar vista (`vista.duplicar`) | DV | kernel-modelo/duplicar-vista | ligavel | `POST /api/comandos/vista.duplicar/executar` |
+| Vista | — | Renomear vista (`vista.renomear`) | RV | kernel-modelo/renomear-vista | ligavel | `POST /api/comandos/vista.renomear/executar` |
+| Vista | — | Vista na folha (`vista.folha-adicionar`) | VF | kernel-modelo/adicionar-vista-folha | ligavel | `POST /api/comandos/vista.folha-adicionar/executar` |
+| Vista | — | Exportar folha SVG (`vista.exportar-folha`) | EX | kernel-modelo/exportar-folha | ligavel | `POST /api/comandos/vista.exportar-folha/executar` |
+| Vista | — | Criar tabela (`vista.criar-tabela`) | CT | kernel-modelo/criar-tabela | ligavel | `POST /api/comandos/vista.criar-tabela/executar` |
+| Vista | — | Editar via tabela (`vista.editar-tabela`) | ED | kernel-modelo/editar-via-tabela | ligavel | `POST /api/comandos/vista.editar-tabela/executar` |
+| Gerenciar | — | Atribuir fase/opção (`ger.atribuir-fase-opcao`) | AF | kernel-modelo/atribuir-fase-opcao | ligavel | `POST /api/comandos/ger.atribuir-fase-opcao/executar` |
+| Gerenciar | — | Comparar opções (`ger.comparar-opcoes`) | CP | kernel-modelo/comparar-opcoes | ligavel | `POST /api/comandos/ger.comparar-opcoes/executar` |
+| Gerenciar | — | Aceitar opção (`ger.aceitar-opcao`) | AO | kernel-modelo/aceitar-opcao | ligavel | `POST /api/comandos/ger.aceitar-opcao/executar` |
+| Gerenciar | — | Sistemas/circuitos (`ger.sistemas`) | SI2 | kernel-modelo/sistemas | ligavel | `POST /api/comandos/ger.sistemas/executar` |
+| Gerenciar | — | Clash entre disciplinas (`ger.clash`) | CL | kernel-modelo/clash | ligavel | `POST /api/comandos/ger.clash/executar` |
+| Gerenciar | — | Recarregar modelo salvo (`ger.carregar`) | RC | kernel-modelo/carregar-ensaio | ligavel | `POST /api/comandos/ger.carregar/executar` |
 | Modelo | — | Parede curva livre (`modelo.parede-curva`) | PC | sem-kernel/— | sem_kernel — kernel de geometria curva ainda não existe nesta cobertura; paredes ortogonais paramétricas executam em Modelo/Disciplina | `POST /api/comandos/modelo.parede-curva/executar` |
-| Modelo | — | Massa conceitual editável (`modelo.massa-conceitual`) | MC | sem-kernel/— | sem_kernel — kernel de massa/superfície ainda não ligado a esta tela; massa-esboço do inventário segue no módulo Vesta | `POST /api/comandos/modelo.massa-conceitual/executar` |
 | Vista | — | Render fotorrealista (`vista.render`) | RD | sem-kernel/— | sem_kernel — render é pipeline Colab (regra da casa), fora desta API local; nenhum render fingido na tela | `POST /api/comandos/vista.render/executar` |
 | Gerenciar | — | Importar IFC externo (`ger.importar-ifc`) | IF | sem-kernel/— | sem_kernel — importação IFC de terceiro exige arquivo e validação; exportação/BCF do inventário executam nos módulos Mercurio/Normas | `POST /api/comandos/ger.importar-ifc/executar` |
 | Gerenciar | — | Sincronizar modelo central (`ger.sincronizar-central`) | SCN | sem-kernel/— | sem_kernel — modelo central multiusuário é gate de produção; worksets locais com reserva/conflito executam em Gerenciar | `POST /api/comandos/ger.sincronizar-central/executar` |
