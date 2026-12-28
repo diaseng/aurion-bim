@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:06,000
+Um lote em Lavras. Doze por vinte e cinco.
+
+2
+00:00:06,000 --> 00:00:12,000
+Terreno, curvas de nível e a lei do município no mesmo modelo.
+
+3
+00:00:12,000 --> 00:00:18,000
+Multifamiliar pede 300 m² e 12 m de frente. O lote atende a régua.
+
+4
+00:00:18,000 --> 00:00:24,000
+Estrutura com a sondagem do RT. O software calcula, o RT assina.
+
+5
+00:00:24,000 --> 00:00:30,000
+Elétrica contada ponto a ponto, circuito a circuito.
+
+6
+00:00:30,000 --> 00:00:36,000
+Hidráulica com trecho, peça e pressao reconciliados.
+
+7
+00:00:36,000 --> 00:00:42,000
+Incêndio, rota de fuga e clash com as outras disciplinas.
+
+8
+00:00:42,000 --> 00:00:48,000
+Solar com norte verdadeiro, magnético ou de projeto.
+
+9
+00:00:48,000 --> 00:00:54,000
+Canteiro por contorno livre. Area selecionada, várias espécies.
+
+10
+00:00:54,000 --> 00:01:00,000
+Lago, deck e cozinha planejada entram no mesmo quantitativo.
+
+11
+00:01:00,000 --> 00:01:06,000
+SINAPI sempre por estado. MG, com auditoria do RT e orçamento lançado.
+
+12
+00:01:06,000 --> 00:01:12,000
+Interface congelada. Tela e motor se ligam ao descongelar.
+

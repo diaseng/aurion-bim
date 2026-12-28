@@ -1,0 +1,46 @@
+{
+ "projeto": "Kitnets Lavras 12x25 - ensaio declarado, sem cliente, sem certidao",
+ "lote_m2": 300,
+ "projecao_m2": 135,
+ "TO": 0.45,
+ "area_total_2pav_m2": 270,
+ "CA": 0.9,
+ "area_livre_m2": 165,
+ "deck_m2": 24.0,
+ "lago_m2": 18.0,
+ "canteiros_m2": 36.0,
+ "permeavel_m2_premissa": 48.0,
+ "permeavel_pct": 16.0,
+ "lago_volume_m3_premissa": 19.8,
+ "lago_renovacao_m3h_premissa": 3.3000000000000003,
+ "sinapi": {
+  "uf": "MG",
+  "regime": "sem desoneracao",
+  "base": "2026-11",
+  "composicao": "103324",
+  "preco_m2": "96.54",
+  "parede_m2": "98.24",
+  "total_lancado": "9484.09",
+  "bdi_declarado_pct": "26.24",
+  "total_com_bdi_declarado": "11972.72",
+  "rt_confirmado": "0/147 selecao Muse por autonomia do dono; selo RT vazio"
+ },
+ "provas_mesmo_cenario_kitnets": {
+  "jupiter": "96 pontos / 24 ambientes -> 24 circuitos -> 51.840 W reconciliados",
+  "netuno": "24 ambientes -> 40 pecas -> 96 pontos -> 160 trechos -> 532,0 m tubo, 472 pecas",
+  "vulcano": "30 pilares, 44 vigas, 16 lajes, carga base 2.268 kN, concreto 53,52 m3, aco 8.380,851 kg",
+  "documentacao": "9 pranchas A1 1:100, 148 elementos documentados, 0 sem prancha, mesmo GUID",
+  "topos": "desnivel 2,36 m, curvas 100,0-102,0 m, 4 vagas, premissa declarada, RT confirma"
+ },
+ "provas_outros_ensaios_rotuladas": {
+  "cozinha_promob": "6 modulos -> 74 pecas de corte, fita 55,7675 m, 7 chapas (ensaio cozinha)",
+  "deck_deckbuild": "deck 6x4 m -> 16 barrotes, 12 postes/sapatas, 72 kN (ensaio deck)",
+  "lsf_mcalclsf": "parede 6,0x2,8 m -> 26 pecas, 71,2074 m, 131,734 kg (ensaio parede)",
+  "lago_poolstudio": "espelho 72,5 m2, volume 63,6432 m3, borda infinita 11,04 L/s (ensaio lago)"
+ },
+ "limites": [
+  "interface congelada em early adopter; tela->API ao descongelar",
+  "selo generico, caixa prefeitura vazia NAO APROVADO, RT vazio",
+  "sem promessa de aprovacao, certificacao ou economia"
+ ]
+}
