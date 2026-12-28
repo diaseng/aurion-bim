@@ -1,0 +1,213 @@
+{
+  "premissas": {
+    "intensidade_mm_h": 150.0,
+    "fonte_intensidade": "ensaio declarado; confirmar chuva local/RT",
+    "declividade_pct": 0.5,
+    "manning_n": 0.011,
+    "lamina_pct": 80,
+    "perda_pct": 10.0,
+    "norma_referencia": "ABNT NBR 10844 (referência; tabelas pagas não reproduzidas)"
+  },
+  "vesta_telhado": {
+    "tipo_calha": "platibanda",
+    "aguas": 2,
+    "projecao_agua_m": 4.0,
+    "altura_cumeeira_m": 1.2,
+    "comprimento_beiral_m": 9.0,
+    "area_contribuicao_por_agua_m2": 41.4,
+    "area_total_m2": 82.8
+  },
+  "netuno_pluvial": {
+    "vazao_por_agua_l_min": 103.5,
+    "descidas_por_agua": 2,
+    "vazao_trecho_l_min": 51.75,
+    "capacidade_calha_l_min": 227.99,
+    "atende_premissa": true,
+    "margem_pct": 340.6,
+    "condutor_vertical_mm": 70,
+    "extravasor_mm": 50,
+    "desnivel_trecho_m": 0.022,
+    "tampas_calha": 4,
+    "bocais": 4
+  },
+  "rufos": [
+    {
+      "tipo": "cumeeira",
+      "comprimento_m": 9.0,
+      "corte_m": 0.4,
+      "faces_cm": [
+        20,
+        20
+      ],
+      "pecas": 5,
+      "barra_m": 2.0,
+      "transpasse_m": 0.1,
+      "comprimento_bruto_m": 10.0,
+      "perda_declarada_pct": 10.0,
+      "comprimento_compra_m": 11.0,
+      "chapa_m2": 4.4,
+      "dobras": 1
+    },
+    {
+      "tipo": "parede_encosto",
+      "comprimento_m": 18.0,
+      "corte_m": 0.3,
+      "faces_cm": [
+        15,
+        15
+      ],
+      "pecas": 10,
+      "barra_m": 2.0,
+      "transpasse_m": 0.1,
+      "comprimento_bruto_m": 20.0,
+      "perda_declarada_pct": 10.0,
+      "comprimento_compra_m": 22.0,
+      "chapa_m2": 6.6,
+      "dobras": 1
+    },
+    {
+      "tipo": "agua_furtada",
+      "comprimento_m": 4.0,
+      "corte_m": 0.5,
+      "faces_cm": [
+        25,
+        25
+      ],
+      "pecas": 3,
+      "barra_m": 2.0,
+      "transpasse_m": 0.1,
+      "comprimento_bruto_m": 6.0,
+      "perda_declarada_pct": 10.0,
+      "comprimento_compra_m": 6.6,
+      "chapa_m2": 3.3,
+      "dobras": 1
+    },
+    {
+      "tipo": "platibanda_capa_pingadeira",
+      "comprimento_m": 34,
+      "corte_m": 0.35,
+      "faces_cm": [
+        10,
+        15,
+        10
+      ],
+      "pecas": 18,
+      "barra_m": 2.0,
+      "transpasse_m": 0.1,
+      "comprimento_bruto_m": 36.0,
+      "perda_declarada_pct": 10.0,
+      "comprimento_compra_m": 39.6,
+      "chapa_m2": 13.86,
+      "dobras": 2
+    },
+    {
+      "tipo": "contra_rufo",
+      "comprimento_m": 18.0,
+      "corte_m": 0.2,
+      "faces_cm": [
+        10,
+        10
+      ],
+      "pecas": 10,
+      "barra_m": 2.0,
+      "transpasse_m": 0.1,
+      "comprimento_bruto_m": 20.0,
+      "perda_declarada_pct": 10.0,
+      "comprimento_compra_m": 22.0,
+      "chapa_m2": 4.4,
+      "dobras": 1
+    }
+  ],
+  "calha": {
+    "comprimento_m": 18.0,
+    "largura_m": 0.1,
+    "profundidade_m": 0.08,
+    "corte_chapa_m": 0.3,
+    "chapa_m2": 6.6,
+    "pecas": 10,
+    "barra_m": 2.0,
+    "transpasse_m": 0.1,
+    "comprimento_bruto_m": 20.0,
+    "perda_declarada_pct": 10.0,
+    "comprimento_compra_m": 22.0,
+    "suportes_espacamento_0_60m": 31
+  },
+  "vulcano_carga": {
+    "agua_calha_cheia_kg": 115.2,
+    "nota": "carga de ensaio p/ RT conferir apoio/estrutura"
+  },
+  "saturno_quantitativo": [
+    {
+      "item": "calha chapa dobrada",
+      "unidade": "m",
+      "quantidade": 18.0,
+      "chapa_m2": 6.6
+    },
+    {
+      "item": "rufo cumeeira",
+      "unidade": "m",
+      "quantidade": 9.0,
+      "chapa_m2": 4.4
+    },
+    {
+      "item": "rufo parede_encosto",
+      "unidade": "m",
+      "quantidade": 18.0,
+      "chapa_m2": 6.6
+    },
+    {
+      "item": "rufo agua_furtada",
+      "unidade": "m",
+      "quantidade": 4.0,
+      "chapa_m2": 3.3
+    },
+    {
+      "item": "rufo platibanda_capa_pingadeira",
+      "unidade": "m",
+      "quantidade": 34,
+      "chapa_m2": 13.86
+    },
+    {
+      "item": "rufo contra_rufo",
+      "unidade": "m",
+      "quantidade": 18.0,
+      "chapa_m2": 4.4
+    },
+    {
+      "item": "condutor vertical",
+      "unidade": "un",
+      "quantidade": 4,
+      "diametro_mm": 70
+    },
+    {
+      "item": "extravasor",
+      "unidade": "un",
+      "quantidade": 2,
+      "diametro_mm": 50
+    },
+    {
+      "item": "suporte calha",
+      "unidade": "un",
+      "quantidade": 31
+    }
+  ],
+  "sinapi": {
+    "uf": "MG",
+    "regime": "sem desoneração",
+    "base": "2026-11",
+    "preco": "ausente até composição confirmada pelo RT; quantidade lançada sem inventar preço",
+    "confirmado_rt": "0/147"
+  },
+  "manutencao": {
+    "limpeza": "acesso pela extremidade, tampa removível e extravasor visível",
+    "frequencia_sugerida": "antes e depois da estação chuvosa (premissa do usuário)",
+    "flora_naiade": "folhas de árvores próximas = risco de entupimento; destino pluvial separado da piscina salvo projeto RT"
+  },
+  "clash_alertas": [
+    "condutor × janela/porta",
+    "calha × platibanda",
+    "rufo × painel FV",
+    "descida × deck/piscina"
+  ],
+  "hash": "6460310ad9fc6aa8"
+}
