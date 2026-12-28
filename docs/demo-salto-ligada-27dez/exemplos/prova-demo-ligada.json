@@ -1,0 +1,116 @@
+{
+ "projeto": "Kitnets Lavras 12x25 m (300 m2, 8 unidades) - ensaio declarado, sem cliente, sem certidao",
+ "interface": "ligacao tela->API 27/12/2026 executada na tela (capturas/registro-capturas.json, 12 execucoes HTTP 200)",
+ "limite_viewport": "rotulo/viewport da interface ligada ainda e o lote 10x20 de referencia; os numeros executados sao do ensaio kitnets 12x25 - declarado na peca",
+ "numeros_executados": {
+  "topos_zoneamento": {
+   "area_lote_m2": 300,
+   "frente_m": 12,
+   "desnivel_m": 2.36,
+   "pontos": 24
+  },
+  "lei_municipal": {
+   "regras_rascunho": 11,
+   "kitnets_10x20": "NAO_ATENDE_LEI_CONFIRMADA",
+   "nota": "perfil de lei de ensaio confirmado regra a regra; lei real do municipio e confirmada pelo RT"
+  },
+  "vulcano": {
+   "pilares": 30,
+   "vigas": 44,
+   "lajes": 16,
+   "carga_base_kN": 2268.0
+  },
+  "jupiter_unidades_8": {
+   "selo": {
+    "ferramenta": "Aurion Jupiter OA",
+    "rt": null,
+    "veredito": "profissional habilitado"
+   },
+   "ambientes": 24,
+   "pontos_total": 96,
+   "pontos_por_tipo": {
+    "luz": 24,
+    "tomada": 64,
+    "tue": 8
+   },
+   "circuitos": 24,
+   "carga_total_w": 51840.0,
+   "trechos_conduto": 96,
+   "conduto_m_premissa_trecho": 384.0,
+   "cabo_m": 1152.0,
+   "disjuntores": 24,
+   "reconciliado": true,
+   "prova_numero_um_por_vez": "96 pontos em 24 ambientes -> 24 circuitos -> 51840 W reconciliado ponto a ponto"
+  },
+  "netuno_unidades_8": {
+   "selo": {
+    "ferramenta": "Aurion BIM — Netuno OA hidrossanitário",
+    "estado": "anteprojeto — RT 0/21",
+    "rt": "",
+    "veredito": "profissional habilitado (RT)",
+    "aviso": "Ferramenta de cálculo rastreável. Veredito, assinatura e responsabilidade técnica são do profissional habilitado (RT)."
+   },
+   "aparelhos": 40,
+   "pontos_total": 96,
+   "pontos_por_sistema": {
+    "AF": 40,
+    "AQ": 16,
+    "esgoto": 40
+   },
+   "trechos": 160,
+   "ramais": 64,
+   "subramais": 96,
+   "tubos_m_por_sistema_dn": {
+    "AF/DN20": 237.6,
+    "AQ/DN15": 96.8,
+    "esgoto/DN40": 166.4,
+    "esgoto/DN50": 14.8,
+    "esgoto/DN75": 16.4
+   },
+   "tubos_m_total": 532.0,
+   "pecas_unidades": {
+    "AF/joelho_90": 80,
+    "AF/registro": 64,
+    "AF/te": 64,
+    "AQ/joelho_90": 32,
+    "AQ/registro": 32,
+    "AQ/te": 32,
+    "esgoto/inspecao": 24,
+    "esgoto/joelho_90": 80,
+    "esgoto/juncao": 64
+   },
+   "pecas_total": 472,
+   "reconciliado": true,
+   "prova_numero_um_por_vez": "96 pontos AF/AQ/esgoto de 40 aparelhos -> 160 trechos -> 532.0 m de tubo e 472 peças, reconciliado ponto a ponto"
+  },
+  "flora_exterior": {
+   "deck_m2": 24.0,
+   "pergolado_m2": 24
+  },
+  "cozinha_ensaio_unidade": {
+   "modulos": 6,
+   "pecas_corte": 74,
+   "chapas": 7
+  },
+  "frame_ensaio_parede": {
+   "paineis": 5,
+   "pecas": 65
+  },
+  "sinapi_mg": {
+   "uf": "MG",
+   "regime": "sem_desoneracao",
+   "data_base": "2026-11",
+   "selecao": "54/147",
+   "confirmado_rt": "0/147",
+   "parede_total_lancado_rs": "9484.09",
+   "quarentena_uf_divergente": 1,
+   "bdi": "ausente, so entra declarado"
+  }
+ },
+ "limites": [
+  "selo generico, caixa da prefeitura vazia NAO APROVADO, RT vazio 0/21",
+  "sem promessa de aprovacao, certificacao ou economia",
+  "percentual interno fora da peca",
+  "zero cliente; demo acompanhada com consentimento"
+ ]
+}

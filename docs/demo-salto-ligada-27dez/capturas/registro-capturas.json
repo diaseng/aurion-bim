@@ -1,0 +1,158 @@
+{
+ "origem": "http://127.0.0.1:18081",
+ "viewport": "1440x900",
+ "erros": [],
+ "redeFora": [],
+ "respostas_executar": [
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.oa-topos-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.edificius-e1-topos-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.leis-municipais-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.oa-vulcano-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/cand.oa-altoqi-item-1-jupiter-eletrica/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/cand.oa-altoqi-netuno-hidrossanitario/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/cand.oa-altoqi-item-1-jupiter-eletrica/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.flora-exterior-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.promob-cozinha-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.framecad-fabrica-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.sinapi-xls-auditoria-27dez/executar",
+   "status": 200
+  },
+  {
+   "url": "http://127.0.0.1:18081/api/ferramentas/pkg.oa-saturno-27dez/executar",
+   "status": 200
+  }
+ ],
+ "cenas": [
+  {
+   "arquivo": "01-topos-projeto.png",
+   "modulo": "Topos",
+   "busca": "oa-topos-27dez",
+   "titulo": "Topos OA as-is — item 6 fila OA",
+   "entrada": "{ \"cenario\": \"ensaio declarado do pacote (kitnets/Lavras 10x20)\", \"fonte\": \"ensaio declarado\", \"data\": \"2026-12-27\" }",
+   "resultado": "pontos24grade_celulas325desnivel_m2.36curvas5 itenszoneamento8 camposhashe880bd91954e671ba3976436656e48dfa9f12a0ad098df5067a85c90103a63bb{ \"pontos\": 24, \"grade_celulas\": 325, \"desnivel_m\": 2.36, \"curvas\": [ 1"
+  },
+  {
+   "arquivo": "02-topos-terreno.png",
+   "modulo": "Topos",
+   "busca": "edificius-e1-topos",
+   "titulo": "E1 Topos terreno/movimentação",
+   "entrada": "{ \"cenario\": \"ensaio declarado do pacote (kitnets/Lavras 10x20)\", \"fonte\": \"ensaio declarado\", \"data\": \"2026-12-27\" }",
+   "resultado": "pontos24desnivel_m2.36curvas4 camposmovimentacao8 camposleis_municipais2 camposhash6d57bc92a75d44ed3286d42800b44c965555d498a0f6c30b7a72076800183eca{ \"pontos\": 24, \"desnivel_m\": 2.36, \"curvas\": { \"intervalo_m\": "
+  },
+  {
+   "arquivo": "03-lei-municipal.png",
+   "modulo": "Topos",
+   "busca": "leis-municipais",
+   "titulo": "Pacote de leis municipais Aurion",
+   "entrada": "{ \"cenario\": \"ensaio declarado do pacote (kitnets/Lavras 10x20)\", \"fonte\": \"ensaio declarado\", \"data\": \"2026-12-27\" }",
+   "resultado": "regras_extraidas_rascunho11antes_confirmacaoPARCIAL_AUSENCIAS_DECLARADAS_RT_CONFIRMAdepois_confirmacao10 camposlavras_kitnets_10x202 camposcitacao_prancha6 campos{ \"regras_extraidas_rascunho\": 11, \"antes_confirmacao\""
+  },
+  {
+   "arquivo": "04-vulcano.png",
+   "modulo": "Vulcano",
+   "busca": "oa-vulcano",
+   "titulo": "Vulcano OA estrutural — item 2 fila OA",
+   "entrada": "{ \"cenario\": \"ensaio declarado do pacote (kitnets/Lavras 10x20)\", \"fonte\": \"ensaio declarado\", \"data\": \"2026-12-27\" }",
+   "resultado": "modelo_resumo5 camposanalise6 camposquantitativo10 camposclash0 itenssinapi3 itenslote5 camposfundacao4 camposselo4 campos_modelo7 campos{ \"modelo_resumo\": { \"pilares\": 30, \"vigas\": 44, \"lajes\": 16, \"ar"
+  },
+  {
+   "arquivo": "05-jupiter.png",
+   "modulo": "Jupiter",
+   "busca": "item-1-jupiter",
+   "unidades": 8,
+   "titulo": "OA/AltoQi item 1 — Jupiter (elétrica)",
+   "entrada": "{ \"unidades\": 8 }",
+   "resultado": "ambientes24 itenspontos96 itenscircuitos24 itensquantitativo12 campos{ \"ambientes\": [ { \"id\": \"UN1-SALA\", \"unidade\": \"UN1\", \"nome\": \"sala/quarto\", \"area_m2\": 16, \"perimetro_m\": 16, "
+  },
+  {
+   "arquivo": "06-netuno.png",
+   "modulo": "Netuno",
+   "busca": "netuno-hidrossanitario",
+   "unidades": 8,
+   "titulo": "OA/AltoQi — Netuno (hidrossanitário)",
+   "entrada": "{ \"unidades\": 8 }",
+   "resultado": "selo5 camposambientes24 itensaparelhos40 itenspontos96 itensnos184 campostrechos121 itensquantitativo13 campospluvial5 camposisometrico_prancha_svg<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"873\" height=\"477\" viewBox="
+  },
+  {
+   "arquivo": "07-visibilidade.png",
+   "modulo": "Jupiter",
+   "busca": "item-1-jupiter",
+   "unidades": 8,
+   "vis": "fantasma",
+   "titulo": "OA/AltoQi item 1 — Jupiter (elétrica)",
+   "entrada": "{ \"unidades\": 8 }",
+   "resultado": "ambientes24 itenspontos96 itenscircuitos24 itensquantitativo12 campos{ \"ambientes\": [ { \"id\": \"UN1-SALA\", \"unidade\": \"UN1\", \"nome\": \"sala/quarto\", \"area_m2\": 16, \"perimetro_m\": 16, "
+  },
+  {
+   "arquivo": "08-flora-exterior.png",
+   "modulo": "Flora",
+   "busca": "flora-exterior",
+   "titulo": "Flora/exterior inteligente",
+   "entrada": "{ \"largura_m\": 6 }",
+   "resultado": "deck7 campospergolado8 camposescada_terreno8 campospedras9 campos{ \"deck\": { \"area_m2\": 24, \"perimetro_m\": 20, \"linear_tabuas_m\": 165.5172, \"pecas_comerciais\": 61, \"perda_pct_declarada\": 10, \"li"
+  },
+  {
+   "arquivo": "09-lares-cozinha.png",
+   "modulo": "Lares",
+   "busca": "promob-cozinha",
+   "titulo": "Promob cozinhas planejadas executado",
+   "entrada": "{ \"cenario\": \"ensaio declarado do pacote (kitnets/Lavras 10x20)\", \"fonte\": \"ensaio declarado\", \"data\": \"2026-12-27\" }",
+   "resultado": "ensaio_declaradotruematerial4 camposmodulos6 itensn_modulos6n_pecas_corte74fita_borda_m55.7675ferragens5 camposplano_corte9 camposclash_federadocozinha dentro do modelo: Jupiter pontos e Netuno pia conferidos no Mercurio"
+  },
+  {
+   "arquivo": "10-frame.png",
+   "modulo": "Vulcano",
+   "busca": "framecad-fabrica",
+   "titulo": "Fila steel/wood — FRAMECAD executado",
+   "entrada": "{ \"parede1_m\": 8 }",
+   "resultado": "paineis11 camposbobina_maquina14 campos{ \"paineis\": { \"paineis\": [ { \"id\": \"P1-P1\", \"parede\": \"P1\", \"x0_m\": 0, \"comprimento_m\": 2.6667, \"altura_m\": 2.8, \"pecas\""
+  },
+  {
+   "arquivo": "11-sinapi-auditoria.png",
+   "modulo": "Saturno",
+   "busca": "sinapi-xls-auditoria",
+   "titulo": "Aurion BIM — XLS SINAPI + auditoria RT + orçamento lançado",
+   "entrada": "{ \"uf\": \"MG\", \"data_base\": \"2026-11\" }",
+   "resultado": "importacao8 campossinapi10 campos{ \"importacao\": { \"fonte\": \"SINAPI — CAIXA/IBGE (relatório mensal oficial 11/2026), levantamento Aurion\", \"data_base\": \"2026-11\", \"uf\": \"MG\", \"regime\": \"sem_desoneracao\""
+  },
+  {
+   "arquivo": "12-saturno-orcamento.png",
+   "modulo": "Saturno",
+   "busca": "oa-saturno",
+   "titulo": "Saturno OA orçamentação — item 4 fila OA",
+   "entrada": "{ \"cenario\": \"ensaio declarado do pacote (kitnets/Lavras 10x20)\", \"fonte\": \"ensaio declarado\", \"data\": \"2026-12-27\" }",
+   "resultado": "uf_projetoMGregimesem_desoneracaodata_base2026-11linhas3 itensquarentena1 itensbdi_percentual_declarado{ \"uf_projeto\": \"MG\", \"regime\": \"sem_desoneracao\", \"data_base\": \"2026-11\", \"linhas\": [ { \"guid\": \"p"
+  }
+ ]
+}

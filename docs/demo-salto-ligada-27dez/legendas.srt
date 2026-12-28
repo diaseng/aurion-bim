@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:06,000
+Um lote em Lavras. Doze por vinte e cinco. A tela agora executa.
+
+2
+00:00:06,000 --> 00:00:12,000
+Terreno executado na tela: pontos, curvas e desnível do ensaio.
+
+3
+00:00:12,000 --> 00:00:18,000
+Lei carregada e confirmada regra a regra. Sem confirmação, ausência declarada.
+
+4
+00:00:18,000 --> 00:00:24,000
+Estrutura calculada na tela. O software calcula, o RT assina.
+
+5
+00:00:24,000 --> 00:00:30,000
+Elétrica contada ponto a ponto, com a entrada editada para 8 unidades.
+
+6
+00:00:30,000 --> 00:00:36,000
+Hidráulica reconciliada trecho a trecho, nas mesmas 8 unidades.
+
+7
+00:00:36,000 --> 00:00:42,000
+Cada disciplina vê só o seu elemento. Alvenaria fantasma guia, nada apaga.
+
+8
+00:00:42,000 --> 00:00:48,000
+Deck, pérgola e escada do fundo entram no mesmo quantitativo.
+
+9
+00:00:48,000 --> 00:00:54,000
+Cozinha de ensaio da unidade vira plano de corte na tela.
+
+10
+00:00:54,000 --> 00:01:00,000
+Parede de ensaio vira painel com lista de peças para a fábrica.
+
+11
+00:01:00,000 --> 00:01:06,000
+SINAPI sempre por estado. MG, com XLS para o RT auditar e confirmar.
+
+12
+00:01:06,000 --> 00:01:12,000
+Orçamento lançado mesmo assim. Preço de outra UF vai para a quarentena.
+
+13
+00:01:12,000 --> 00:01:18,000
+RT vazio, prefeitura NÃO APROVADO. Quer ver a demo acompanhada?
+
