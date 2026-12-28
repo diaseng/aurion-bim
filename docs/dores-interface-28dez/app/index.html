@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurion BIM — projeto</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header>
+  <div class="marca">AURION <b>BIM</b></div>
+  <nav id="abas" aria-label="Módulos"></nav>
+  <div class="cab-direita">
+    <button id="ux-buscar" class="ux-btn" aria-label="Buscar comando (Ctrl+K)">Buscar comando Ctrl+K</button>
+    <button id="ux-paineis" class="ux-btn" aria-label="Mostrar ou ocultar painéis">Painéis</button>
+    <button id="ux-contraste" class="ux-btn" aria-label="Alternar contraste alto e fonte maior">Acessibilidade</button>
+    <button id="ux-perf" class="ux-btn" aria-label="Alternar modo leve da viewport">Viewport leve</button>
+    <span id="ux-autosave" role="status">autosave: —</span>
+    <span class="minerva">Minerva ●</span><span id="preco"></span></div>
+</header>
+<section id="ribbon" aria-label="Faixa de comandos contextual"></section>
+<main>
+  <aside id="esquerda">
+    <h2>Navegador do projeto</h2>
+    <div id="arvore"></div>
+    <h2>Visibilidade</h2>
+    <label class="linha-sel">Fase
+      <select id="sel-fase"><option>nova</option><option>existente</option><option>demolicao</option></select></label>
+    <label class="linha-sel">Opção
+      <select id="sel-opcao"><option>principal</option><option>opcao-a</option><option>opcao-b</option></select></label>
+    <label class="linha-sel">Vista
+      <select id="sel-vista"></select></label>
+    <label class="linha-sel">Nível (filtro e elemento novo)
+      <select id="sel-nivel"></select></label>
+    <p class="nota">Ocultar nunca apaga do modelo federado.</p>
+    <h2>Favoritos e recentes</h2><div id="ux-fav-rec"><p class="vazio">Execute um comando ou favorite na paleta (Ctrl+K).</p></div>
+    <h2>Template de projeto</h2>
+    <label class="linha-sel">Template <select id="ux-template"></select></label>
+    <button id="ux-template-aplicar" class="ux-largo">Aplicar template (vistas+folha+tabela)</button>
+    <p id="ux-template-nota" class="nota"></p>
+    <h2>Ajuda do módulo</h2><div id="ux-ajuda"><p class="vazio">—</p></div>
+    <h2>Seleção inteligente</h2>
+    <div id="ux-selecao" class="ux-grade">
+      <button data-sel="categoria:Parede">Paredes</button>
+      <button data-sel="categoria:Porta">Portas</button>
+      <button data-sel="com_warning:">Com warning</button>
+      <button data-sel="inverter:">Inverter</button>
+    </div>
+  </aside>
+  <section id="viewport">
+    <div class="vp-topo"><span id="vp-titulo">Planta</span>
+      <span id="vp-modulo"></span><span id="vp-selecao">nada selecionado</span>
+      <span id="vp-ferramentas">
+        <button data-modo="selecionar" class="ativo">Selecionar</button>
+        <button data-modo="parede">Desenhar parede</button>
+        <button data-modo="porta">Inserir porta</button>
+        <button data-modo="janela">Inserir janela</button>
+        <button data-modo="janela-selecao">Janela de seleção</button>
+        <button data-modo="sketch">Sketch</button>
+        <button id="sketch-fechar">Fechar sketch</button>
+        <button id="sketch-extrudir">Sketch → extrusão</button>
+        <button id="zoom-mais">Zoom +</button>
+        <button id="zoom-menos">Zoom −</button>
+        <button id="zoom-reset">Enquadrar</button>
+      </span></div>
+    <div id="vp-palco">
+      <canvas id="c" width="920" height="600" aria-label="Viewport do projeto"></canvas>
+      <figure id="vp-3d-caixa">
+        <canvas id="c3d" width="300" height="220" aria-label="Vista 3D sincronizada"></canvas>
+        <figcaption>3D sincronizado — clique seleciona na planta; arraste vertical no selecionado muda a altura</figcaption>
+      </figure>
+    </div>
+    <div class="vp-rodape">
+      <span id="snaps" aria-label="Snaps declarados"></span>
+      <span id="cursor-pos">—</span>
+      <span id="sinapi-rotulo"></span>
+    </div>
+  </section>
+  <aside id="direita">
+    <h2>Propriedades</h2>
+    <div id="propriedades"><p class="vazio">Clique num elemento da planta ou use Selecionar (S).</p></div>
+    <h2>Comando</h2>
+    <p id="cmd-meta" class="nota">Escolha um comando na faixa, na árvore ou na barra abaixo.</p>
+    <div id="campos"></div>
+    <textarea id="entrada" rows="5" spellcheck="false" aria-label="Entradas do comando em JSON">{}</textarea>
+    <button id="executar">Executar comando</button>
+    <h2>Histórico paramétrico</h2>
+    <div id="historico"><p class="vazio">Operações gestuais aparecem aqui.</p></div>
+    <div class="hist-botoes">
+      <button id="hist-desfazer">Desfazer (rótulo)</button>
+      <button id="hist-refazer">Refazer</button>
+    </div>
+    <h2>Warnings acionáveis <button id="ux-warnings-atualizar" class="ux-mini">atualizar</button></h2>
+    <div id="ux-warnings"><p class="vazio">—</p></div>
+    <h2>Primeiros passos</h2><div id="ux-onboarding"><p class="vazio">—</p></div>
+    <h2>Resultado</h2>
+    <div id="resultado"><p class="vazio">O resultado do kernel aparece aqui.</p></div>
+  </aside>
+</main>
+<footer>
+  <span id="barra-comandos">
+    <label for="cmd-input">Comando</label>
+    <input id="cmd-input" list="cmd-lista" placeholder="digite comando ou atalho — ex.: tabela portas, TP, snap… (Ctrl+K)">
+    <datalist id="cmd-lista"></datalist>
+    <button id="cmd-ir">Executar</button>
+  </span>
+  <span class="rodape-nota">Software é ferramenta — veredito do profissional habilitado · selo RT vazio 0/21 · prefeitura NÃO APROVADO</span>
+</footer>
+<div id="ux-paleta" role="dialog" aria-modal="true" aria-label="Paleta de comandos" hidden>
+  <div class="ux-paleta-caixa">
+    <label for="ux-paleta-input">Buscar comando pelo nome, sem acento ou pelo atalho</label>
+    <input id="ux-paleta-input" type="search" autocomplete="off"
+      placeholder="ex.: prancha, eletrica, tabela portas, TP…">
+    <div id="ux-paleta-lista" role="listbox" aria-label="Resultados"></div>
+    <p class="nota">↑↓ navega · Enter executa · ★ favorita · Esc fecha. Busca no registro real da API.</p>
+  </div>
+</div>
+<div id="ux-banner" role="alert" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
