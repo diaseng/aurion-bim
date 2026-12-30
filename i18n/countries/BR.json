@@ -1,0 +1,13 @@
+{
+  "locale": "pt-BR",
+  "currency": "BRL",
+  "units": "SI",
+  "price_base": "SINAPI por UF/regime/data-base",
+  "norms": "ABNT/NR (licença)",
+  "formats": [
+    "IFC4",
+    "BCF",
+    "STEP",
+    "PDF"
+  ]
+}

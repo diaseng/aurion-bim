@@ -1,0 +1,11 @@
+{
+  "locale": "es",
+  "currency": "EUR",
+  "units": "SI",
+  "price_base": "CYPE Generador/FIEBDC-3 importação",
+  "norms": "Eurocodes + Anexo Nacional ES / CTE",
+  "formats": [
+    "IFC4",
+    "FIEBDC-3"
+  ]
+}

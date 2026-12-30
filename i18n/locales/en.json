@@ -1,0 +1,22 @@
+{
+  "app.save": "Save",
+  "app.project": "Project",
+  "app.budget": "Estimate",
+  "app.sheet": "Sheet",
+  "app.not_approved": "NOT APPROVED",
+  "app.source": "Source",
+  "app.next_step": "Next step",
+  "harpya.dossier": "Certification dossier",
+  "verilastro.citation": "Traceable citation",
+  "app.open": "Open",
+  "app.export": "Export",
+  "app.import": "Import",
+  "app.warning": "Warning",
+  "app.error": "Error",
+  "app.language": "Language",
+  "app.country_pack": "Country pack",
+  "app.currency": "Currency",
+  "app.units": "Units",
+  "app.professional_verdict": "Qualified professional verdict",
+  "app.declared_absence": "Declared absence"
+}

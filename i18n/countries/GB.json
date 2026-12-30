@@ -1,0 +1,11 @@
+{
+  "locale": "en",
+  "currency": "GBP",
+  "units": "SI",
+  "price_base": "BCIS/SPON importação assinatura cliente",
+  "norms": "Eurocodes UK NA / NRM",
+  "formats": [
+    "IFC4",
+    "BCF"
+  ]
+}

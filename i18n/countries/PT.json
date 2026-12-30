@@ -1,0 +1,12 @@
+{
+  "locale": "pt-PT",
+  "currency": "EUR",
+  "units": "SI",
+  "price_base": "CYPE/FIEBDC-3 importação assinatura cliente",
+  "norms": "Eurocodes + Anexo Nacional PT",
+  "formats": [
+    "IFC4",
+    "BCF",
+    "FIEBDC-3"
+  ]
+}

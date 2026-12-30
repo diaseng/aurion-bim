@@ -1,0 +1,11 @@
+{
+  "locale": "es",
+  "currency": "MXN",
+  "units": "SI",
+  "price_base": "CYPE MX importação",
+  "norms": "NTC/NOM por jurisdição",
+  "formats": [
+    "IFC4",
+    "FIEBDC-3"
+  ]
+}

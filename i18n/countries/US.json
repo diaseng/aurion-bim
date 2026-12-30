@@ -1,0 +1,11 @@
+{
+  "locale": "en",
+  "currency": "USD",
+  "units": "SI+imperial dual, sem conversão silenciosa",
+  "price_base": "RSMeans importação assinatura cliente, nunca copiar",
+  "norms": "14 CFR Part 23 / códigos locais",
+  "formats": [
+    "IFC4",
+    "STEP"
+  ]
+}
