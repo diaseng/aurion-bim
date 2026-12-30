@@ -1,11 +1,23 @@
 {
   "locale": "en",
   "currency": "GBP",
+  "currency_symbol": "£",
   "units": "SI",
-  "price_base": "BCIS/SPON importação assinatura cliente",
-  "norms": "Eurocodes UK NA / NRM",
+  "length_unit": "m",
+  "decimal_separator": ".",
+  "thousands_separator": ",",
+  "date_format": "dd/MM/yyyy",
+  "number_locale": "en-GB",
+  "price_base": "BCIS/SPON por importação da assinatura do cliente, nunca copiar/raspar",
+  "norms": "Eurocodes UK NA / NRM (licença)",
+  "authority_aviation": "UK CAA / EASA CS-23 referência",
+  "authority_legal": "jurisdição GB declarada pelo profissional",
   "formats": [
     "IFC4",
-    "BCF"
-  ]
+    "BCF",
+    "STEP",
+    "PDF"
+  ],
+  "tax_note": "VAT/regime declarados pelo usuário",
+  "review_status": "native review pending"
 }

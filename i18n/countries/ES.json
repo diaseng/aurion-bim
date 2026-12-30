@@ -1,11 +1,24 @@
 {
   "locale": "es",
   "currency": "EUR",
+  "currency_symbol": "€",
   "units": "SI",
-  "price_base": "CYPE Generador/FIEBDC-3 importação",
-  "norms": "Eurocodes + Anexo Nacional ES / CTE",
+  "length_unit": "m",
+  "decimal_separator": ",",
+  "thousands_separator": ".",
+  "date_format": "dd/MM/yyyy",
+  "number_locale": "es-ES",
+  "price_base": "CYPE Generador/FIEBDC-3 por importação da assinatura do cliente",
+  "norms": "Eurocodes + Anexo Nacional ES / CTE (licença)",
+  "authority_aviation": "EASA CS-23 / AESA",
+  "authority_legal": "jurisdição ES declarada pelo profissional",
   "formats": [
     "IFC4",
+    "BCF",
+    "STEP",
+    "PDF",
     "FIEBDC-3"
-  ]
+  ],
+  "tax_note": "IVA/regime declarados pelo usuário",
+  "review_status": "revisión nativa pendiente"
 }

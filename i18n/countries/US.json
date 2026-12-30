@@ -1,11 +1,23 @@
 {
   "locale": "en",
   "currency": "USD",
+  "currency_symbol": "$",
   "units": "SI+imperial dual, sem conversão silenciosa",
-  "price_base": "RSMeans importação assinatura cliente, nunca copiar",
-  "norms": "14 CFR Part 23 / códigos locais",
+  "length_unit": "m/ft (dual declarado)",
+  "decimal_separator": ".",
+  "thousands_separator": ",",
+  "date_format": "MM/dd/yyyy",
+  "number_locale": "en-US",
+  "price_base": "RSMeans por importação da assinatura do cliente, nunca copiar/raspar",
+  "norms": "códigos locais/IBC declarados por jurisdição (licença)",
+  "authority_aviation": "FAA 14 CFR Part 23",
+  "authority_legal": "jurisdição US declarada pelo profissional",
   "formats": [
     "IFC4",
-    "STEP"
-  ]
+    "BCF",
+    "STEP",
+    "PDF"
+  ],
+  "tax_note": "sales tax/regime declarados pelo usuário",
+  "review_status": "native review pending"
 }

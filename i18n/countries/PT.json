@@ -1,12 +1,24 @@
 {
   "locale": "pt-PT",
   "currency": "EUR",
+  "currency_symbol": "€",
   "units": "SI",
-  "price_base": "CYPE/FIEBDC-3 importação assinatura cliente",
-  "norms": "Eurocodes + Anexo Nacional PT",
+  "length_unit": "m",
+  "decimal_separator": ",",
+  "thousands_separator": ".",
+  "date_format": "dd/MM/yyyy",
+  "number_locale": "pt-PT",
+  "price_base": "CYPE/FIEBDC-3 por importação da assinatura do cliente, nunca copiar/raspar",
+  "norms": "Eurocodes + Anexo Nacional PT (licença)",
+  "authority_aviation": "EASA CS-23 / ANAC-PT",
+  "authority_legal": "jurisdição PT declarada pelo profissional",
   "formats": [
     "IFC4",
     "BCF",
+    "STEP",
+    "PDF",
     "FIEBDC-3"
-  ]
+  ],
+  "tax_note": "IVA/regime declarados pelo usuário",
+  "review_status": "revisão nativa pendente"
 }

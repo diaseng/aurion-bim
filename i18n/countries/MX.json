@@ -1,11 +1,24 @@
 {
   "locale": "es",
   "currency": "MXN",
+  "currency_symbol": "$",
   "units": "SI",
-  "price_base": "CYPE MX importação",
-  "norms": "NTC/NOM por jurisdição",
+  "length_unit": "m",
+  "decimal_separator": ".",
+  "thousands_separator": ",",
+  "date_format": "dd/MM/yyyy",
+  "number_locale": "es-MX",
+  "price_base": "CYPE MX/FIEBDC-3 por importação da assinatura do cliente",
+  "norms": "NTC/NOM por jurisdição (licença)",
+  "authority_aviation": "AFAC / referência FAA-EASA declarada",
+  "authority_legal": "jurisdição MX declarada pelo profissional",
   "formats": [
     "IFC4",
+    "BCF",
+    "STEP",
+    "PDF",
     "FIEBDC-3"
-  ]
+  ],
+  "tax_note": "IVA/regime declarados pelo usuário",
+  "review_status": "revisión nativa pendiente"
 }

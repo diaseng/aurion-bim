@@ -1,13 +1,24 @@
 {
   "locale": "pt-BR",
   "currency": "BRL",
+  "currency_symbol": "R$",
   "units": "SI",
-  "price_base": "SINAPI por UF/regime/data-base",
-  "norms": "ABNT/NR (licença)",
+  "length_unit": "m",
+  "decimal_separator": ",",
+  "thousands_separator": ".",
+  "date_format": "dd/MM/yyyy",
+  "number_locale": "pt-BR",
+  "price_base": "SINAPI por UF/regime/data-base (base nacional; equivalente estrangeiro só por importação da assinatura do cliente)",
+  "norms": "ABNT/NR (licença do cliente)",
+  "authority_aviation": "ANAC RBAC 21/23",
+  "authority_legal": "CNJ/DataJud (jurisdição BR)",
   "formats": [
     "IFC4",
     "BCF",
     "STEP",
-    "PDF"
-  ]
+    "PDF",
+    "FIEBDC-3"
+  ],
+  "tax_note": "Impostos/BDI declarados pelo usuário/RT; software não presume alíquota",
+  "review_status": "revisão nativa pendente"
 }
