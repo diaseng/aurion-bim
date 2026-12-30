@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/utils/cn'
 
@@ -35,13 +36,17 @@ export interface ButtonProps
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, asChild = false, ...props }, ref) => {
+  ({ className, variant, size, asChild = false, children, title, ...props }, ref) => {
+    useI18nTick() // re-render ao trocar idioma/país
     return (
       <button
         className={cn(buttonVariants({ variant, size, className }))}
         ref={ref}
+        title={title ? translateServerLabel(title) : title}
         {...props}
-      />
+      >
+        {typeof children === 'string' ? translateServerLabel(children) : children}
+      </button>
     )
   }
 )

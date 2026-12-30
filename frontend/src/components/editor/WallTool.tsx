@@ -1,4 +1,5 @@
 import React, { useState, useCallback } from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import * as THREE from 'three'
 import { Button } from '@/components/ui'
 import { cn } from '@/utils/cn'
@@ -16,6 +17,7 @@ export const WallTool: React.FC<WallToolProps> = ({
   snapDistance = 0.5,
   gridSize = 1,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [isActive, setIsActive] = useState(false)
   const [startPoint, setStartPoint] = useState<THREE.Vector3 | null>(null)
   const [endPoint, setEndPoint] = useState<THREE.Vector3 | null>(null)
@@ -137,11 +139,11 @@ export const WallTool: React.FC<WallToolProps> = ({
         size="sm"
         onClick={() => setIsActive(!isActive)}
       >
-        {isActive ? 'Cancel Wall' : 'Draw Wall'}
+        {isActive ? t('aurion.walltool_cancel') : t('aurion.walltool_draw')}
       </Button>
       {isActive && (
         <span className="text-sm text-muted-foreground">
-          Click to set wall start/end points
+          {t('aurion.walltool_hint')}
         </span>
       )}
     </div>

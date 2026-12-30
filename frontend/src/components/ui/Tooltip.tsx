@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/utils/cn'
 
@@ -69,6 +70,7 @@ const TooltipComponent = ({
   side = 'top',
   variant = 'default'
 }: TooltipComponentProps) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [isVisible, setIsVisible] = React.useState(false)
 
   return (
@@ -91,7 +93,7 @@ const TooltipComponent = ({
             }
           )}
         >
-          {content}
+          {translateServerLabel(content)}
           <div
             className={cn(
               'absolute w-2 h-2 bg-gray-900 transform rotate-45',

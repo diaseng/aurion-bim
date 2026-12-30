@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { X } from 'lucide-react'
 import { cn } from '@/utils/cn'
@@ -62,13 +63,18 @@ ModalHeader.displayName = 'ModalHeader'
 const ModalTitle = React.forwardRef<
   HTMLHeadingElement,
   React.HTMLAttributes<HTMLHeadingElement>
->(({ className, ...props }, ref) => (
+>(({ className, children, ...props }, ref) => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <h2
     ref={ref}
     className={cn('text-lg font-semibold', className)}
     {...props}
-  />
-))
+  >
+    {typeof children === 'string' ? translateServerLabel(children) : children}
+  </h2>
+  )
+})
 ModalTitle.displayName = 'ModalTitle'
 
 const ModalContent = React.forwardRef<
@@ -101,7 +107,9 @@ const ModalCloseButton = ({
 }: {
   onClose: () => void
   className?: string
-}) => (
+}) => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <button
     onClick={onClose}
     className={cn(
@@ -110,8 +118,9 @@ const ModalCloseButton = ({
     )}
   >
     <X className="h-4 w-4" />
-    <span className="sr-only">Close</span>
+    <span className="sr-only">{t('aurion.ui_close')}</span>
   </button>
-)
+  )
+}
 
 export { Modal, ModalHeader, ModalTitle, ModalContent, ModalFooter, ModalCloseButton }

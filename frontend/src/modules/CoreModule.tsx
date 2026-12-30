@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { getModulePresentation } from '@/app/modulePresentation'
 import {
   normalizeRegistryEngines,
@@ -11,6 +12,7 @@ import {
 import { Button, Card, CardContent, CardHeader, CardTitle } from '@/components/ui'
 
 export const CoreModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const presentation = React.useMemo(() => getModulePresentation('core'), [])
   const [health, setHealth] = React.useState<SystemHealthResponse | null>(null)
   const [ready, setReady] = React.useState<SystemReadyResponse | null>(null)
@@ -19,7 +21,7 @@ export const CoreModule: React.FC = () => {
   const [modules, setModules] = React.useState<SystemModulesResponse | null>(null)
   const [registryEngines, setRegistryEngines] = React.useState<Array<Record<string, unknown>>>([])
   const [statusMessage, setStatusMessage] = React.useState(
-    'Core consolidado a partir de /system, /registry e /system/modules.'
+    t('aurion.core_initial_status')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
   const [loading, setLoading] = React.useState(false)
@@ -38,7 +40,7 @@ export const CoreModule: React.FC = () => {
     setLoading(false)
 
     if (healthResponse.error && readyResponse.error && modulesResponse.error) {
-      setErrorMessage(healthResponse.error || readyResponse.error || modulesResponse.error || 'Sistema indisponivel.')
+      setErrorMessage(healthResponse.error || readyResponse.error || modulesResponse.error || t('aurion.core_system_unavailable'))
       return
     }
 
@@ -48,7 +50,7 @@ export const CoreModule: React.FC = () => {
     setIntegrity(integrityResponse.data ?? null)
     setModules(modulesResponse.data ?? null)
     setRegistryEngines(normalizeRegistryEngines(registryResponse.data).map((entry) => entry as Record<string, unknown>))
-    setStatusMessage('Core sincronizado com sinais reais de readiness, integridade e mapa canonico.')
+    setStatusMessage(t('aurion.core_synced_status'))
   }, [])
 
   React.useEffect(() => {
@@ -66,26 +68,26 @@ export const CoreModule: React.FC = () => {
           <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
             <div>
               <div className="text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
-                Plataforma Canonica
+                {t('aurion.core_canonical_platform')}
               </div>
-              <h2 className="mt-2 text-2xl font-semibold text-slate-950">{presentation.publicName}</h2>
-              <p className="mt-2 max-w-3xl text-sm text-slate-600">{presentation.description}</p>
+              <h2 className="mt-2 text-2xl font-semibold text-slate-950">{translateServerLabel(presentation.publicName)}</h2>
+              <p className="mt-2 max-w-3xl text-sm text-slate-600">{translateServerLabel(presentation.description)}</p>
               <p className="mt-2 max-w-3xl text-sm text-slate-500">
-                Core agora expõe o mapa completo do sistema, readiness, integridade e registry sem depender do painel administrativo.
+                {t('aurion.core_desc')}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
               <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Ready</div>
-                <div className="text-sm font-semibold text-slate-900">{String(ready?.ready ?? 'n/a')}</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.core_ready')}</div>
+                <div className="text-sm font-semibold text-slate-900">{String(ready?.ready ?? t('aurion.pipeline_na'))}</div>
               </div>
               <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Engines</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.admin_engines')}</div>
                 <div className="text-sm font-semibold text-slate-900">{registryEngines.length}</div>
               </div>
               <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Modules</div>
-                <div className="text-sm font-semibold text-slate-900">{String(modules?.counts?.total ?? 'n/a')}</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.core_modules')}</div>
+                <div className="text-sm font-semibold text-slate-900">{String(modules?.counts?.total ?? t('aurion.pipeline_na'))}</div>
               </div>
             </div>
           </div>
@@ -95,43 +97,43 @@ export const CoreModule: React.FC = () => {
           <div className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle>Saude do Sistema</CardTitle>
+                <CardTitle>{t('aurion.core_system_health')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex flex-wrap gap-2">
                   <Button type="button" onClick={() => void refresh()} disabled={loading}>
-                    {loading ? 'Atualizando...' : 'Atualizar sistema'}
+                    {loading ? t('aurion.cat_updating') : t('aurion.core_refresh_system')}
                   </Button>
                 </div>
-                <p className="text-sm text-slate-600">{statusMessage}</p>
-                {errorMessage ? <p className="text-sm text-rose-700">{errorMessage}</p> : null}
+                <p className="text-sm text-slate-600">{translateServerLabel(statusMessage)}</p>
+                {errorMessage ? <p className="text-sm text-rose-700">{translateServerLabel(errorMessage)}</p> : null}
                 <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Service</div>
-                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.service || 'n/a')}</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.core_service')}</div>
+                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.service || t('aurion.pipeline_na'))}</div>
                   </div>
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Status</div>
-                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.status || 'n/a')}</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.admin_status')}</div>
+                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.status || t('aurion.pipeline_na'))}</div>
                   </div>
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Runtime</div>
-                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.runtime_env || 'n/a')}</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.core_runtime')}</div>
+                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.runtime_env || t('aurion.pipeline_na'))}</div>
                   </div>
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Uptime</div>
-                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.uptime || 'n/a')}</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.core_uptime')}</div>
+                    <div className="mt-1 text-sm font-semibold text-slate-900">{String(health?.uptime || t('aurion.pipeline_na'))}</div>
                   </div>
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                  Integridade: {String(integrity?.status || 'n/a')} | Requests {String(metrics?.requests_total || 'n/a')} | Errors {String(metrics?.errors_total || 'n/a')}
+                  {t('aurion.core_integrity_template', undefined, { status: String(integrity?.status || t('aurion.pipeline_na')), requests: String(metrics?.requests_total || t('aurion.pipeline_na')), errors: String(metrics?.errors_total || t('aurion.pipeline_na')) })}
                 </div>
               </CardContent>
             </Card>
 
             <Card>
               <CardHeader>
-                <CardTitle>Mapa Canonico</CardTitle>
+                <CardTitle>{t('aurion.core_canonical_map')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex flex-wrap gap-2">
@@ -141,7 +143,7 @@ export const CoreModule: React.FC = () => {
                     </span>
                   )) : (
                     <span className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-600">
-                      primary navigation indisponivel
+                      {t('aurion.core_primary_nav_unavailable')}
                     </span>
                   )}
                 </div>
@@ -151,18 +153,18 @@ export const CoreModule: React.FC = () => {
                       <div className="flex flex-wrap items-start justify-between gap-2">
                         <div>
                           <div className="font-medium text-slate-900">
-                            {moduleRow.canonical_product_name || moduleRow.name}
+                            {translateServerLabel(moduleRow.canonical_product_name || moduleRow.name)}
                           </div>
                           <div className="mt-1 text-xs text-slate-500">
                             {moduleRow.module_id} | {moduleRow.layer}
                           </div>
                         </div>
                         <span className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-700">
-                          {moduleRow.status}
+                          {translateServerLabel(moduleRow.status)}
                         </span>
                       </div>
                       <div className="mt-2 text-xs text-slate-500">
-                        {moduleRow.description || ''}
+                        {moduleRow.description ? translateServerLabel(moduleRow.description) : ''}
                       </div>
                     </div>
                   ))}
@@ -174,7 +176,7 @@ export const CoreModule: React.FC = () => {
           <div className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle>Readiness</CardTitle>
+                <CardTitle>{t('aurion.core_readiness')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm text-slate-600">
                 {checks.length ? checks.map(([key, value]) => (
@@ -184,7 +186,7 @@ export const CoreModule: React.FC = () => {
                   </div>
                 )) : (
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                    Checks de readiness nao retornaram neste ambiente.
+                    {t('aurion.core_checks_missing')}
                   </div>
                 )}
               </CardContent>
@@ -192,17 +194,17 @@ export const CoreModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Registry Engines</CardTitle>
+                <CardTitle>{t('aurion.core_registry_engines')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm text-slate-700">
                 {registryEngines.length ? registryEngines.slice(0, 10).map((entry, index) => (
                   <div key={`${String(entry.module || entry.name || index)}_${index}`} className="rounded-xl border border-slate-200 bg-white p-3">
                     <div className="font-medium text-slate-900">{String(entry.module || entry.name || 'engine')}</div>
-                    <div className="mt-1 text-xs text-slate-500">{String(entry.base_url || entry.url || 'sem url')}</div>
+                    <div className="mt-1 text-xs text-slate-500">{String(entry.base_url || entry.url || t('aurion.core_no_url'))}</div>
                   </div>
                 )) : (
                   <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-slate-600">
-                    Registry vazio neste ambiente.
+                    {t('aurion.core_registry_empty')}
                   </div>
                 )}
               </CardContent>

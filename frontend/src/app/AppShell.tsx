@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { Header } from '@/components/layout/Header'
 import { ModuleSwitcherBar } from '@/components/layout/ModuleSwitcherBar'
 import { Sidebar } from '@/components/layout/Sidebar'
@@ -42,6 +43,7 @@ function compactToastMessage(message: string): string {
 }
 
 export const AppShell: React.FC<AppShellProps> = ({ children }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [layoutPreset, setLayoutPreset] = React.useState<LayoutPresetId>('modeling')
   const [showSidebar, setShowSidebar] = React.useState(false)
   const [showProperties, setShowProperties] = React.useState(true)
@@ -81,8 +83,8 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
         action: 'Selecionar',
         section: 'architecture',
         tool: 'Selecionar',
-        mode: 'Vesta pronto',
-        hint: 'Selecione uma ferramenta para agir no modelo.',
+        mode: t('aurion.shell_vesta_ready'),
+        hint: t('aurion.select_tool_hint'),
       })
       setShellFocusMode(false)
       setShowSidebar(false)
@@ -198,18 +200,18 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
         (!startedSession.valid || licensingEnvelope.shell.trial_active === false)
       ) {
         const licensingMessage = licensingEnvelope.shell.trial_active === false
-          ? 'Trial inativo ou expirado; revise licenciamento antes de editar.'
-          : 'Sessao local revalidada com restricoes; integridade do shell em atencao.'
+          ? t('aurion.trial_expired')
+          : t('aurion.shell_session_restricted')
         if (suppressLicensingToast) {
           pushLog({
             level: 'warning',
-            source: 'Licensing',
+            source: t('aurion.shell_licensing'),
             message: licensingMessage,
           })
         } else {
           pushToast({
             level: 'warning',
-            source: 'Licensing',
+            source: t('aurion.shell_licensing'),
             message: licensingMessage,
           })
         }
@@ -266,7 +268,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
           {visibleToasts.map((toast) => (
             <div
               key={toast.id}
-              title={toast.message}
+              title={translateServerLabel(toast.message)}
               className={`rounded-xl border px-2.5 py-2 text-left text-[9px] shadow-[0_10px_20px_rgba(15,23,42,0.08)] backdrop-blur ${
                 toast.level === 'error'
                   ? 'border-rose-200/50 bg-rose-50/82 text-rose-800'
@@ -278,16 +280,16 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
               }`}
             >
               <div className="text-[8px] font-semibold uppercase tracking-[0.16em] opacity-70">
-                {toast.source}
+                {translateServerLabel(toast.source)}
               </div>
               <div className="mt-0.5 font-medium leading-3.5 [display:-webkit-box] [-webkit-box-orient:vertical] [-webkit-line-clamp:2] overflow-hidden">
-                {compactToastMessage(toast.message)}
+                {compactToastMessage(translateServerLabel(toast.message))}
               </div>
             </div>
           ))}
           {toasts.length > visibleToasts.length ? (
             <div className="self-end rounded-full border border-slate-300/70 bg-white/78 px-2 py-1 text-[8px] font-semibold uppercase tracking-[0.16em] text-slate-500 shadow-sm backdrop-blur">
-              +{toasts.length - visibleToasts.length} aviso(s)
+              {t('aurion.shell_notices_template', undefined, { count: toasts.length - visibleToasts.length })}
             </div>
           ) : null}
         </div>
@@ -298,11 +300,11 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(15,23,42,0.12)_0%,rgba(15,23,42,0.68)_55%,rgba(2,6,23,0.92)_100%)] backdrop-blur-[5px]" />
           <div className="absolute inset-0 aurion-entry-grid opacity-40" />
           <div className="absolute left-1/2 top-1/2 w-[68vw] max-w-[920px] -translate-x-1/2 -translate-y-1/2 rounded-lg border border-white/12 bg-white/8 p-8 shadow-2xl animate-[aurion-enter_680ms_ease-out_forwards]">
-            <div className="text-[12px] font-semibold uppercase tracking-[0.28em] text-cyan-100">Entry Flow Transition</div>
+            <div className="text-[12px] font-semibold uppercase tracking-[0.28em] text-cyan-100">{t('aurion.shell_entry_transition')}</div>
             <div className="mt-4 flex items-center justify-between gap-6">
               <div>
-                <div className="text-3xl font-semibold text-white">{entryTransition.label}</div>
-                <div className="mt-2 text-sm text-slate-200">{entryTransition.detail}</div>
+                <div className="text-3xl font-semibold text-white">{translateServerLabel(entryTransition.label)}</div>
+                <div className="mt-2 text-sm text-slate-200">{translateServerLabel(entryTransition.detail)}</div>
               </div>
               <div className="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-slate-100">
                 {entryTransition.targetModule || activeModule}

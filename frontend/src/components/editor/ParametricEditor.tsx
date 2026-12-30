@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import * as THREE from 'three'
 import { WallTool, SnappingSystem } from './'
 import { Button } from '@/components/ui'
@@ -15,14 +16,15 @@ export const ParametricEditor: React.FC<ParametricEditorProps> = ({
   onElementCreate,
   ...props
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [activeTool, setActiveTool] = useState<string | null>(null)
 
   const tools = [
-    { id: 'wall', name: 'Parede', component: WallTool },
-    { id: 'floor', name: 'Piso', component: null }, // Placeholder
-    { id: 'roof', name: 'Telhado', component: null }, // Placeholder
-    { id: 'door', name: 'Porta', component: null }, // Placeholder
-    { id: 'window', name: 'Janela', component: null }, // Placeholder
+    { id: 'wall', name: t('aurion.wall'), component: WallTool },
+    { id: 'floor', name: t('aurion.editor_floor'), component: null }, // Placeholder
+    { id: 'roof', name: t('aurion.editor_roof'), component: null }, // Placeholder
+    { id: 'door', name: t('aurion.door'), component: null }, // Placeholder
+    { id: 'window', name: t('aurion.window'), component: null }, // Placeholder
   ]
 
   const handleToolSelect = (toolId: string) => {

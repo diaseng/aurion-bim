@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { useAppStore } from '@/state/appStore'
 import { StructuralModule } from './StructuralModule'
 import { DisciplineWorkspace, type DisciplineResourceConfig } from './shared/DisciplineWorkspace'
@@ -6,22 +7,23 @@ import { buildVulcanoBrowserSections } from './shared/disciplineBrowserBuilders'
 import { numberValue, point3, textValue } from './shared/configHelpers'
 import { boxElement, segmentElement } from './shared/scenePrimitives'
 
-const resources: DisciplineResourceConfig[] = [
+function buildResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'columns',
-    label: 'Pilares',
+    label: t('aurion.vulcano_columns'),
     endpoint: '/vulcano/columns',
     idPrefix: 'COL',
-    description: 'Pilares estruturais com base, seção e altura reais.',
+    description: t('aurion.vulcano_columns_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.01', defaultValue: '0.3' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.01', defaultValue: '0.3' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '3' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.01', defaultValue: '0.3' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.01', defaultValue: '0.3' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '3' },
     ],
     buildPayload: (values) => {
       const [x, y, z] = point3(values, 'position', [0, 0, 0])
@@ -39,25 +41,25 @@ const resources: DisciplineResourceConfig[] = [
       }
     },
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | ${item.width_m} x ${item.depth_m}m | altura ${item.height_m}m`,
+      t('aurion.vulcano_column_summary_template', undefined, { level: String(item.level_id), width: String(item.width_m), depth: String(item.depth_m), height: String(item.height_m) }),
   },
   {
     key: 'beams',
-    label: 'Vigas',
+    label: t('aurion.vulcano_beams'),
     endpoint: '/vulcano/beams',
     idPrefix: 'BEAM',
-    description: 'Vigas lineares com seção e vão reais para o fluxo estrutural mínimo.',
+    description: t('aurion.vulcano_beams_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'start_x', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'start_y', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'start_z', label: 'Z1', type: 'number', step: '0.1', defaultValue: '3' },
       { name: 'end_x', label: 'X2', type: 'number', step: '0.1', defaultValue: '4' },
       { name: 'end_y', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'end_z', label: 'Z2', type: 'number', step: '0.1', defaultValue: '3' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.01', defaultValue: '0.25' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.01', defaultValue: '0.45' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.01', defaultValue: '0.25' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.01', defaultValue: '0.45' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -70,23 +72,23 @@ const resources: DisciplineResourceConfig[] = [
       source: 'manual',
     }),
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | secao ${item.width_m} x ${item.height_m}m | ${item.start?.join(', ')} -> ${item.end?.join(', ')}`,
+      t('aurion.vulcano_beam_summary_template', undefined, { level: String(item.level_id), width: String(item.width_m), height: String(item.height_m), start: String(item.start?.join(', ')), end: String(item.end?.join(', ')) }),
   },
   {
     key: 'foundations',
-    label: 'Fundacoes',
+    label: t('aurion.vulcano_foundations'),
     endpoint: '/vulcano/foundations',
     idPrefix: 'FND',
-    description: 'Fundações isoladas mínimas para lançamento e conferência de quantitativos.',
+    description: t('aurion.vulcano_foundations_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '-0.6' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '1' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '1' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '0.6' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '1' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '1' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '0.6' },
     ],
     buildPayload: (values) => {
       const [x, y, z] = point3(values, 'position', [0, 0, -0.6])
@@ -104,18 +106,19 @@ const resources: DisciplineResourceConfig[] = [
       }
     },
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | ${item.width_m} x ${item.depth_m} x ${item.height_m}m`,
+      t('aurion.vulcano_foundation_summary_template', undefined, { level: String(item.level_id), width: String(item.width_m), depth: String(item.depth_m), height: String(item.height_m) }),
   },
-]
+  ]
+}
 
 function metrics(summary: any, itemsByResource: Record<string, any[]>) {
   const counts = summary?.counts ?? {}
   const quantities = summary?.quantities ?? {}
   return [
-    { label: 'Pilares', value: String(counts.columns ?? itemsByResource.columns?.length ?? 0) },
-    { label: 'Vigas', value: String(counts.beams ?? itemsByResource.beams?.length ?? 0) },
-    { label: 'Fundacoes', value: String(counts.foundations ?? itemsByResource.foundations?.length ?? 0) },
-    { label: 'Volume total', value: `${Number(quantities.total_structural_volume_m3 ?? 0).toFixed(2)} m3` },
+    { label: t('aurion.vulcano_columns'), value: String(counts.columns ?? itemsByResource.columns?.length ?? 0) },
+    { label: t('aurion.vulcano_beams'), value: String(counts.beams ?? itemsByResource.beams?.length ?? 0) },
+    { label: t('aurion.vulcano_foundations'), value: String(counts.foundations ?? itemsByResource.foundations?.length ?? 0) },
+    { label: t('aurion.vulcano_total_volume'), value: `${Number(quantities.total_structural_volume_m3 ?? 0).toFixed(2)} m3` },
   ]
 }
 
@@ -169,19 +172,21 @@ function buildScene(itemsByResource: Record<string, any[]>) {
   return { elements, totalElements: elements.length }
 }
 
-const LegacyVulcanoWorkspace: React.FC = () => (
+const LegacyVulcanoWorkspace: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <DisciplineWorkspace
     title="Vulcano"
-    subtitle="Fluxo estrutural mínimo com pilares, vigas e fundações usando o engine oficial."
+    subtitle={t('aurion.vulcano_subtitle')}
     summaryEndpoint="/vulcano/structural/summary"
     uiMode="minimal"
-    resources={resources}
+    resources={buildResources()}
     authoringKit={{
-      createTools: ['Pilar', 'Viga', 'Fundacao'],
-      modifyTools: ['Mover eixo', 'Alinhar apoio', 'Copiar nivel'],
-      analyzeTools: ['Precheck', 'Load path', 'Warnings'],
-      defaultMode: 'modelar estrutura',
-      spatialEditingHint: 'Use o viewer como base espacial do lancamento, deixando o formulario como apoio e nao como entrada principal.',
+      createTools: [t('aurion.vulcano_tool_column'), t('aurion.vulcano_tool_beam'), t('aurion.vulcano_tool_foundation')],
+      modifyTools: [t('aurion.vulcano_tool_move_axis'), t('aurion.vulcano_tool_align_support'), t('aurion.vulcano_tool_copy_level')],
+      analyzeTools: [t('aurion.vulcano_precheck'), t('aurion.vulcano_load_path'), t('aurion.warnings')],
+      defaultMode: t('aurion.vulcano_default_mode'),
+      spatialEditingHint: t('aurion.vulcano_hint'),
     }}
     buildScene={buildScene}
     getMetrics={metrics}
@@ -189,7 +194,8 @@ const LegacyVulcanoWorkspace: React.FC = () => (
       buildVulcanoBrowserSections(summaryPayload, itemsByResource)
     }
   />
-)
+  )
+}
 
 export const VulcanoModule: React.FC = () => {
   const currentProject = useAppStore((state) => state.currentProject)

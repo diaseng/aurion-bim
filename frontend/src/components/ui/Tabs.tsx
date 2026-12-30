@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/utils/cn'
 
@@ -71,7 +72,9 @@ const TabsTrigger = React.forwardRef<
     value: string
     onValueChange?: (value: string) => void
   }
->(({ className, value, onValueChange, children, ...props }, ref) => (
+>(({ className, value, onValueChange, children, title, ...props }, ref) => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <button
     ref={ref}
     className={cn(
@@ -79,11 +82,13 @@ const TabsTrigger = React.forwardRef<
       className
     )}
     onClick={() => onValueChange?.(value)}
+    title={title ? translateServerLabel(title) : title}
     {...props}
   >
-    {children}
+    {typeof children === 'string' ? translateServerLabel(children) : children}
   </button>
-))
+  )
+})
 TabsTrigger.displayName = 'TabsTrigger'
 
 const TabsContent = React.forwardRef<

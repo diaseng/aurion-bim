@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { ChevronDown, Check } from 'lucide-react'
 import { cn } from '@/utils/cn'
@@ -30,6 +31,7 @@ export interface SelectProps
 
 const Select = React.forwardRef<HTMLDivElement, SelectProps>(
   ({ className, variant, options, value, onValueChange, placeholder, ...props }, ref) => {
+    useI18nTick() // re-render ao trocar idioma/país
     const [isOpen, setIsOpen] = useState(false)
 
     const handleSelect = (selectedValue: string) => {
@@ -47,7 +49,7 @@ const Select = React.forwardRef<HTMLDivElement, SelectProps>(
           onClick={() => setIsOpen(!isOpen)}
         >
           <span className="truncate">
-            {selectedOption ? selectedOption.label : placeholder || 'Select...'}
+            {selectedOption ? translateServerLabel(selectedOption.label) : placeholder ? translateServerLabel(placeholder) : t('aurion.ui_select_placeholder')}
           </span>
           <ChevronDown className="h-4 w-4 opacity-50" />
         </button>
@@ -65,7 +67,7 @@ const Select = React.forwardRef<HTMLDivElement, SelectProps>(
                   )}
                   onClick={() => handleSelect(option.value)}
                 >
-                  <span>{option.label}</span>
+                  <span>{translateServerLabel(option.label)}</span>
                   {value === option.value && <Check className="h-4 w-4" />}
                 </button>
               ))}

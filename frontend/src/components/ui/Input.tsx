@@ -1,11 +1,13 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cn } from '@/utils/cn'
 
 export interface InputProps
   extends React.InputHTMLAttributes<HTMLInputElement> {}
 
 const Input = React.forwardRef<HTMLInputElement, InputProps>(
-  ({ className, type, ...props }, ref) => {
+  ({ className, type, placeholder, title, 'aria-label': ariaLabel, ...props }, ref) => {
+    useI18nTick() // re-render ao trocar idioma/país
     return (
       <input
         type={type}
@@ -14,6 +16,9 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
           className
         )}
         ref={ref}
+        placeholder={placeholder ? translateServerLabel(placeholder) : placeholder}
+        title={title ? translateServerLabel(title) : title}
+        aria-label={ariaLabel ? translateServerLabel(ariaLabel) : ariaLabel}
         {...props}
       />
     )

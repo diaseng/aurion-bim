@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { ArrowRight, Layers3, Zap } from 'lucide-react'
 import { cn } from '@/utils/cn'
 
@@ -25,6 +26,7 @@ export const CanvasHeroCard: React.FC<CanvasHeroCardProps> = ({
   visible = true,
   nonInteractive = false,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   if (!visible) return null
 
   return (
@@ -40,14 +42,14 @@ export const CanvasHeroCard: React.FC<CanvasHeroCardProps> = ({
           <Layers3 className="h-8 w-8" />
         </div>
 
-        <h2 className="text-center text-[1.7rem] font-bold leading-tight text-slate-900">{title}</h2>
+        <h2 className="text-center text-[1.7rem] font-bold leading-tight text-slate-900">{translateServerLabel(title)}</h2>
 
-        <p className="mt-2 text-center text-sm text-slate-600">{detail}</p>
+        <p className="mt-2 text-center text-sm text-slate-600">{translateServerLabel(detail)}</p>
 
         {nonInteractive ? (
           <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-cyan-200 bg-white/78 px-6 py-3 font-semibold text-cyan-800 shadow-sm">
             {actionIcon || <Zap className="h-4 w-4" />}
-            {actionLabel}
+            {translateServerLabel(actionLabel)}
           </div>
         ) : (
           <button
@@ -56,13 +58,13 @@ export const CanvasHeroCard: React.FC<CanvasHeroCardProps> = ({
             className="mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 font-semibold text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl active:scale-95"
           >
             {actionIcon || <Zap className="h-4 w-4" />}
-            {actionLabel}
+            {translateServerLabel(actionLabel)}
             <ArrowRight className="h-4 w-4" />
           </button>
         )}
 
         <div className="mt-5 rounded-full border border-slate-200 bg-white/72 px-4 py-2 text-center text-xs text-slate-600">
-          {outcome}
+          {translateServerLabel(outcome)}
         </div>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import type { CatalogItem } from '@/api/catalog'
 import { Button } from '@/components/ui'
 import { generateCatalogPlaceholderDataUri, resolveCatalogPreviewImageSrc } from './catalogAssetFallback'
@@ -54,6 +55,7 @@ export const CatalogItemCard: React.FC<CatalogItemCardProps> = ({
   onToggleFavorite,
   onDragStart,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [imageError, setImageError] = React.useState(false)
   const [isHovering, setIsHovering] = React.useState(false)
   const [cursorPos, setCursorPos] = React.useState({ x: 0, y: 0 })
@@ -127,12 +129,12 @@ export const CatalogItemCard: React.FC<CatalogItemCardProps> = ({
                 : 'border-emerald-200 bg-emerald-50/95 text-emerald-700'
             }`}
           >
-            {item.placeholder ? 'rascunho' : 'pronto'}
+            {item.placeholder ? t('aurion.catcard_draft') : t('aurion.ws_ready')}
           </span>
         </div>
         {isSelected ? (
           <div className="pointer-events-none absolute right-2 top-2 rounded-full border border-sky-200 bg-white/95 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-sky-700 shadow-sm">
-            ativo
+            {t('aurion.badge_active')}
           </div>
         ) : null}
         {isHovering || isSelected ? (
@@ -144,7 +146,7 @@ export const CatalogItemCard: React.FC<CatalogItemCardProps> = ({
               onClick={handleInsertClick}
               data-testid={`catalog-quick-insert-${item.id}`}
             >
-              Inserir agora
+              {t('aurion.catcard_insert_now')}
             </Button>
           </div>
         ) : null}
@@ -152,16 +154,16 @@ export const CatalogItemCard: React.FC<CatalogItemCardProps> = ({
 
       <div className="space-y-3 p-3">
         <div>
-          <div className="line-clamp-2 text-sm font-semibold leading-snug text-slate-950">{item.name}</div>
-          <div className="mt-1 text-xs text-slate-500">{familyLabel}</div>
-          {productLine ? <div className="mt-1 truncate text-[11px] text-slate-400">{productLine}</div> : null}
+          <div className="line-clamp-2 text-sm font-semibold leading-snug text-slate-950">{translateServerLabel(item.name)}</div>
+          <div className="mt-1 text-xs text-slate-500">{familyLabel ? translateServerLabel(familyLabel) : familyLabel}</div>
+          {productLine ? <div className="mt-1 truncate text-[11px] text-slate-400">{translateServerLabel(productLine)}</div> : null}
         </div>
 
         {(item.tags ?? []).length ? (
           <div className="flex flex-wrap gap-1">
             {(item.tags ?? []).slice(0, 2).map((tag) => (
               <span key={tag} className="rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[10px] text-slate-600">
-                {tag}
+                {translateServerLabel(tag)}
               </span>
             ))}
           </div>
@@ -175,7 +177,7 @@ export const CatalogItemCard: React.FC<CatalogItemCardProps> = ({
             onClick={handleInsertClick}
             data-testid={`catalog-insert-${item.id}`}
           >
-            Inserir
+            {t('aurion.insert')}
           </Button>
 
           {onToggleFavorite ? (
@@ -185,9 +187,9 @@ export const CatalogItemCard: React.FC<CatalogItemCardProps> = ({
               variant={isFavorite ? 'default' : 'outline'}
               onClick={handleFavoriteClick}
               className="rounded-full px-3"
-              title={isFavorite ? 'Remover favorito' : 'Adicionar favorito'}
+              title={isFavorite ? t('aurion.catcard_remove_favorite') : t('aurion.catcard_add_favorite')}
             >
-              {isFavorite ? 'Fav' : '+'}
+              {isFavorite ? t('aurion.catcard_fav') : '+'}
             </Button>
           ) : null}
         </div>

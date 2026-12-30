@@ -1,4 +1,5 @@
 import React, { Suspense, lazy } from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { getModulePresentation } from '@/app/modulePresentation'
 import { WorkspaceNoticeStrip } from '@/modules/shared/WorkspaceNoticeStrip'
 import { useAppStore } from '@/state/appStore'
@@ -49,6 +50,7 @@ const OnboardingModule = DEMO_BUILD ? null : lazyModule(() => import('@/modules/
 const MarketplaceModule = DEMO_BUILD ? null : lazyModule(() => import('@/modules/MarketplaceModule'), 'MarketplaceModule')
 
 function ModuleLoadingState({ activeModule }: { activeModule: ModuleType }) {
+  useI18nTick() // re-render ao trocar idioma/país
   const presentation = getModulePresentation(activeModule)
 
   return (
@@ -57,17 +59,17 @@ function ModuleLoadingState({ activeModule }: { activeModule: ModuleType }) {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-              Workspace loading
+              {t('aurion.router_workspace_loading')}
             </div>
             <div className="mt-1 text-lg font-semibold text-slate-900">
-              Abrindo {presentation.publicName}
+              {t('aurion.router_opening_template', undefined, { name: translateServerLabel(presentation.publicName) })}
             </div>
             <div className="mt-1 text-sm text-slate-600">
-              Restaurando contexto do modulo e preparando o canvas.
+              {t('aurion.router_loading_desc')}
             </div>
           </div>
           <div className="rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700">
-            {presentation.publicSubtitle}
+            {translateServerLabel(presentation.publicSubtitle)}
           </div>
         </div>
 
@@ -80,7 +82,7 @@ function ModuleLoadingState({ activeModule }: { activeModule: ModuleType }) {
           items={[
             {
               tone: 'info',
-              message: 'Estado de projeto, revisao e selecao sera reaplicado assim que a superficie terminar de carregar.',
+              message: t('aurion.router_loading_notice'),
             },
           ]}
         />

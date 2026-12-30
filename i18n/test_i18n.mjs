@@ -8,7 +8,7 @@ import { applyTranslations, translator, interpolate, observeTranslations, transl
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 2002, ref.length); // meta continuação 14 (1844+158)
+assert.ok(ref.length >= 2239, ref.length); // meta continuação 15 (2002+237)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -116,4 +116,7 @@ assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Sem itens disponiveis."), "
 assert.equal(translator(dict("en"))("aurion.toolbar_hint_wall").startsWith("Build walls"), true);
 assert.equal(translator(dict("es"))("aurion.props_quick_actions"), "Acciones Rápidas");
 assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Parede"), "Wall");
+assert.equal(translator(dict("en"))("aurion.router_workspace_loading"), "Workspace loading");
+assert.equal(translator(dict("es"))("aurion.walltool_draw"), "Dibujar pared");
+assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Pilares"), "Columns");
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

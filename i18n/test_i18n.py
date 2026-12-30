@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, translate_server_l
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 2002, len(ref)  # meta: 1844+158 continuação 14
+assert len(ref) >= 2239, len(ref)  # meta: 2002+237 continuação 15
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -88,5 +88,15 @@ assert t("aurion.admin_dashboard", "pt-PT") == "Painel"
 assert t("aurion.cat_synced_template", "en", {"count": 3}).startswith("Catalog synced with 3")
 assert t("aurion.ws_action_needed", "en") == "action needed"
 assert translate_server_label("Atual", "en") == "Current"  # hub badge display
+assert t("aurion.router_opening_template", "en", {"name": "Vesta"}) == "Opening Vesta"
+assert t("aurion.entry_imported_status_template", "es", {"file": "a.ifc", "discipline": "architecture"}).startswith("a.ifc entró en Mercurio")
+assert t("aurion.core_system_health", "pt-PT") == "Saúde do Sistema"
+assert t("aurion.vulcano_column_summary_template", "en", {"level": "L1", "width": "0.3", "depth": "0.3", "height": "3"}) == "Level L1 | 0.3 x 0.3m | height 3m"
+assert t("aurion.jupiter_spda", "en") == "Lightning protection"
+assert t("aurion.netuno_capacity", "en") == "Capacity"
+assert t("aurion.lares_items_loaded_template", "pt-PT", {"furniture": 2, "layouts": 1}) == "Itens carregados: 2 móveis e 1 layouts/análises."
+assert t("aurion.hud_waiting", "es") == "Esperando acción"
+assert translate_server_label("Hub operacional", "en") == "Operational hub"
+assert translate_server_label("Documentacao", "es") == "Documentación"
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")

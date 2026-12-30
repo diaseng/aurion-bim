@@ -1,13 +1,17 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { PlatformEngineModule } from './PlatformEngineModule'
 
-export const AtlasModule: React.FC = () => (
+export const AtlasModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <PlatformEngineModule
     moduleId="atlas"
-    summary="Atlas torna visivel a fila operacional de jobs, artifacts e estados de execucao da plataforma."
-    productGoal="O objetivo deste modulo e deixar a orquestracao legivel para operacao e suporte, sem fingir um scheduler comercial maior do que o backend atual entrega."
-    pipelineRole="Recebe pedidos tecnicos e materializa jobs reais para a camada operacional."
-    upstream={['Vesta', 'Jupiter', 'Netuno', 'Vulcano', 'Lares', 'Apolo']}
-    downstream={['Chronos', 'Hermes', 'Hephaestus', 'Saturno']}
+    summary={t('aurion.atlas_summary')}
+    productGoal={t('aurion.atlas_goal')}
+    pipelineRole={t('aurion.atlas_role')}
+    upstream={['Vesta', 'Jupiter', 'Netuno', 'Vulcano', 'Lares', 'Apolo'].map((label) => translateServerLabel(label))}
+    downstream={['Chronos', 'Hermes', 'Hephaestus', 'Saturno'].map((label) => translateServerLabel(label))}
   />
-)
+  )
+}

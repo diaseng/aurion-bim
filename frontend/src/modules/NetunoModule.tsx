@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { useAppStore } from '@/state/appStore'
 import { HydraulicModule } from './HydraulicModule'
 import { DisciplineWorkspace, type DisciplineResourceConfig } from './shared/DisciplineWorkspace'
@@ -6,23 +7,24 @@ import { buildNetunoBrowserSections } from './shared/disciplineBrowserBuilders'
 import { numberValue, point3, textValue } from './shared/configHelpers'
 import { boxElement, segmentElement } from './shared/scenePrimitives'
 
-const resources: DisciplineResourceConfig[] = [
+function buildResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'pipes',
-    label: 'Tubulacoes',
+    label: t('aurion.netuno_pipes'),
     endpoint: '/netuno/pipes',
     idPrefix: 'PIPE',
-    description: 'Tubulações hidráulicas com ponto inicial, final e diâmetro real.',
+    description: t('aurion.netuno_pipes_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'start_x', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'start_y', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'start_z', label: 'Z1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'end_x', label: 'X2', type: 'number', step: '0.1', defaultValue: '4' },
       { name: 'end_y', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'end_z', label: 'Z2', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'diameter_mm', label: 'Diametro mm', type: 'number', step: '1', defaultValue: '32' },
+      { name: 'diameter_mm', label: t('aurion.field_diameter_mm'), type: 'number', step: '1', defaultValue: '32' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -36,24 +38,24 @@ const resources: DisciplineResourceConfig[] = [
       source: 'manual',
     }),
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | diam ${item.diameter_mm}mm | ${item.start?.join(', ')} -> ${item.end?.join(', ')}`,
+      t('aurion.jupiter_conduit_summary_template', undefined, { level: String(item.level_id), diameter: String(item.diameter_mm), start: String(item.start?.join(', ')), end: String(item.end?.join(', ')) }),
   },
   {
     key: 'reservoirs',
-    label: 'Reservatorios',
+    label: t('aurion.netuno_reservoirs'),
     endpoint: '/netuno/reservoirs',
     idPrefix: 'RES',
-    description: 'Reservatórios superiores ou inferiores com capacidade e dimensões paramétricas.',
+    description: t('aurion.netuno_reservoirs_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'capacity_l', label: 'Capacidade L', type: 'number', step: '10', defaultValue: '1000' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '1.5' },
+      { name: 'capacity_l', label: t('aurion.netuno_field_capacity_l'), type: 'number', step: '10', defaultValue: '1000' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '1.5' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -67,23 +69,23 @@ const resources: DisciplineResourceConfig[] = [
       kind: 'upper_tank',
     }),
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | ${item.capacity_l}L | ${item.width_m} x ${item.depth_m} x ${item.height_m}m`,
+      t('aurion.netuno_reservoir_summary_template', undefined, { level: String(item.level_id), capacity: String(item.capacity_l), width: String(item.width_m), depth: String(item.depth_m), height: String(item.height_m) }),
   },
   {
     key: 'pumps',
-    label: 'Bombas',
+    label: t('aurion.netuno_pumps'),
     endpoint: '/netuno/pumps',
     idPrefix: 'PMP',
-    description: 'Bombas hidráulicas com potência, vazão e altura manométrica.',
+    description: t('aurion.netuno_pumps_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'flow_rate_m3h', label: 'Vazao m3/h', type: 'number', step: '0.1', defaultValue: '2' },
-      { name: 'head_m', label: 'Altura m', type: 'number', step: '0.1', defaultValue: '12' },
-      { name: 'power_kw', label: 'Potencia kW', type: 'number', step: '0.1', defaultValue: '0.75' },
+      { name: 'flow_rate_m3h', label: t('aurion.netuno_field_flow'), type: 'number', step: '0.1', defaultValue: '2' },
+      { name: 'head_m', label: t('aurion.netuno_field_head_m'), type: 'number', step: '0.1', defaultValue: '12' },
+      { name: 'power_kw', label: t('aurion.netuno_field_power_kw'), type: 'number', step: '0.1', defaultValue: '0.75' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -96,21 +98,21 @@ const resources: DisciplineResourceConfig[] = [
       material: 'cast_iron',
     }),
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | ${item.flow_rate_m3h} m3/h | ${item.power_kw} kW`,
+      t('aurion.netuno_pump_summary_template', undefined, { level: String(item.level_id), flow: String(item.flow_rate_m3h), power: String(item.power_kw) }),
   },
   {
     key: 'connections',
-    label: 'Conexoes',
+    label: t('aurion.netuno_connections'),
     endpoint: '/netuno/connections',
     idPrefix: 'CNX',
-    description: 'Conexões lógicas entre reservatórios, bombas, tubulações e elementos de água.',
+    description: t('aurion.netuno_connections_desc'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'from_type', label: 'Origem tipo', defaultValue: 'reservoir' },
-      { name: 'from_id', label: 'Origem ID' },
-      { name: 'to_type', label: 'Destino tipo', defaultValue: 'pump' },
-      { name: 'to_id', label: 'Destino ID' },
-      { name: 'system', label: 'Sistema', defaultValue: 'cold_water' },
+      { name: 'from_type', label: t('aurion.netuno_field_from_type'), defaultValue: 'reservoir' },
+      { name: 'from_id', label: t('aurion.netuno_field_from_id') },
+      { name: 'to_type', label: t('aurion.netuno_field_to_type'), defaultValue: 'pump' },
+      { name: 'to_id', label: t('aurion.netuno_field_to_id') },
+      { name: 'system', label: t('aurion.netuno_field_system'), defaultValue: 'cold_water' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -124,17 +126,18 @@ const resources: DisciplineResourceConfig[] = [
     itemSummary: (item) =>
       `${item.from_type}:${item.from_id} -> ${item.to_type}:${item.to_id} | ${item.system}`,
   },
-]
+  ]
+}
 
 function metrics(summary: any, itemsByResource: Record<string, any[]>) {
   const counts = summary?.counts ?? {}
   const quantities = summary?.quantities ?? {}
   return [
-    { label: 'Tubos', value: String(counts.pipes ?? itemsByResource.pipes?.length ?? 0) },
-    { label: 'Reservatorios', value: String(counts.reservoirs ?? itemsByResource.reservoirs?.length ?? 0) },
-    { label: 'Bombas', value: String(counts.pumps ?? itemsByResource.pumps?.length ?? 0) },
-    { label: 'Comprimento', value: `${Number(quantities.pipe_length_m ?? 0).toFixed(2)} m` },
-    { label: 'Capacidade', value: `${Number(quantities.reservoir_capacity_l ?? 0).toFixed(0)} L` },
+    { label: t('aurion.netuno_tubes'), value: String(counts.pipes ?? itemsByResource.pipes?.length ?? 0) },
+    { label: t('aurion.netuno_reservoirs'), value: String(counts.reservoirs ?? itemsByResource.reservoirs?.length ?? 0) },
+    { label: t('aurion.netuno_pumps'), value: String(counts.pumps ?? itemsByResource.pumps?.length ?? 0) },
+    { label: t('aurion.field_length'), value: `${Number(quantities.pipe_length_m ?? 0).toFixed(2)} m` },
+    { label: t('aurion.netuno_capacity'), value: `${Number(quantities.reservoir_capacity_l ?? 0).toFixed(0)} L` },
   ]
 }
 
@@ -188,19 +191,21 @@ function buildScene(itemsByResource: Record<string, any[]>) {
   return { elements, totalElements: elements.length }
 }
 
-const LegacyNetunoWorkspace: React.FC = () => (
+const LegacyNetunoWorkspace: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <DisciplineWorkspace
     title="Netuno"
-    subtitle="Fluxo hidráulico mínimo com tubulação, reservatórios, bombas e conexões usando o engine oficial."
+    subtitle={t('aurion.netuno_subtitle')}
     summaryEndpoint="/netuno/hydraulic/summary"
     uiMode="minimal"
-    resources={resources}
+    resources={buildResources()}
     authoringKit={{
-      createTools: ['Tubulacao', 'Reservatorio', 'Bomba'],
-      modifyTools: ['Mover trecho', 'Ajustar diametro', 'Reorientar rede'],
-      analyzeTools: ['Pressao', 'Declividade', 'Warnings'],
-      defaultMode: 'lancar rede hidraulica',
-      spatialEditingHint: 'Netuno agora explicita create/modify/analyze para empurrar o modulo para authoring espacial, nao apenas cadastro.',
+      createTools: [t('aurion.netuno_tool_pipe'), t('aurion.netuno_tool_reservoir'), t('aurion.netuno_tool_pump')],
+      modifyTools: [t('aurion.netuno_tool_move_segment'), t('aurion.netuno_tool_adjust_diameter'), t('aurion.netuno_tool_reorient_network')],
+      analyzeTools: [t('aurion.netuno_tool_pressure'), t('aurion.slope'), t('aurion.warnings')],
+      defaultMode: t('aurion.netuno_default_mode'),
+      spatialEditingHint: t('aurion.netuno_hint'),
     }}
     buildScene={buildScene}
     getMetrics={metrics}
@@ -208,7 +213,8 @@ const LegacyNetunoWorkspace: React.FC = () => (
       buildNetunoBrowserSections(summaryPayload, itemsByResource)
     }
   />
-)
+  )
+}
 
 export const NetunoModule: React.FC = () => {
   const currentProject = useAppStore((state) => state.currentProject)

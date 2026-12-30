@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/utils/cn'
 
@@ -48,7 +49,9 @@ CardHeader.displayName = 'CardHeader'
 const CardTitle = React.forwardRef<
   HTMLParagraphElement,
   React.HTMLAttributes<HTMLHeadingElement>
->(({ className, ...props }, ref) => (
+>(({ className, children, ...props }, ref) => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <h3
     ref={ref}
     className={cn(
@@ -56,20 +59,28 @@ const CardTitle = React.forwardRef<
       className
     )}
     {...props}
-  />
-))
+  >
+    {typeof children === 'string' ? translateServerLabel(children) : children}
+  </h3>
+  )
+})
 CardTitle.displayName = 'CardTitle'
 
 const CardDescription = React.forwardRef<
   HTMLParagraphElement,
   React.HTMLAttributes<HTMLParagraphElement>
->(({ className, ...props }, ref) => (
+>(({ className, children, ...props }, ref) => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <p
     ref={ref}
     className={cn('text-sm text-muted-foreground', className)}
     {...props}
-  />
-))
+  >
+    {typeof children === 'string' ? translateServerLabel(children) : children}
+  </p>
+  )
+})
 CardDescription.displayName = 'CardDescription'
 
 const CardContent = React.forwardRef<

@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/utils/cn'
 
@@ -33,13 +34,19 @@ export interface BadgeProps
     VariantProps<typeof badgeVariants> {}
 
 const Badge = React.forwardRef<HTMLDivElement, BadgeProps>(
-  ({ className, variant, ...props }, ref) => (
+  ({ className, variant, children, title, ...props }, ref) => {
+    useI18nTick() // re-render ao trocar idioma/país
+    return (
     <div
       ref={ref}
       className={cn(badgeVariants({ variant }), className)}
+      title={title ? translateServerLabel(title) : title}
       {...props}
-    />
-  )
+    >
+      {typeof children === 'string' ? translateServerLabel(children) : children}
+    </div>
+    )
+  }
 )
 Badge.displayName = 'Badge'
 

@@ -1,13 +1,17 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { PlatformEngineModule } from './PlatformEngineModule'
 
-export const ChronosModule: React.FC = () => (
+export const ChronosModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
+  return (
   <PlatformEngineModule
     moduleId="chronos"
-    summary="Chronos expoe o estado temporal das rotinas, permitindo ler fila, dependencias e disponibilidade do scheduler."
-    productGoal="Nesta consolidacao o foco e clarificar dependencias e visibilidade de execucao, nao prometer planejamento completo fora dos contratos reais."
-    pipelineRole="Ordena janelas e dependencias das rotinas reais antes da execucao pesada."
-    upstream={['Atlas', 'Hub operacional']}
-    downstream={['Hermes', 'Hephaestus', 'Saturno']}
+    summary={t('aurion.chronos_summary')}
+    productGoal={t('aurion.chronos_goal')}
+    pipelineRole={t('aurion.chronos_role')}
+    upstream={['Atlas', 'Hub operacional'].map((label) => translateServerLabel(label))}
+    downstream={['Hermes', 'Hephaestus', 'Saturno'].map((label) => translateServerLabel(label))}
   />
-)
+  )
+}

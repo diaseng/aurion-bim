@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/utils/cn'
 
@@ -66,15 +67,18 @@ interface AvatarComponentProps extends AvatarProps {
 }
 
 const AvatarComponent = React.forwardRef<HTMLDivElement, AvatarComponentProps>(
-  ({ src, fallback, size, ...props }, ref) => (
+  ({ src, fallback, size, ...props }, ref) => {
+    useI18nTick() // re-render ao trocar idioma/país
+    return (
     <Avatar ref={ref} size={size} {...props}>
       {src ? (
-        <AvatarImage src={src} alt="Avatar" />
+        <AvatarImage src={src} alt={t('aurion.ui_avatar')} />
       ) : (
-        <AvatarFallback>{fallback}</AvatarFallback>
+        <AvatarFallback>{fallback ? translateServerLabel(fallback) : fallback}</AvatarFallback>
       )}
     </Avatar>
-  )
+    )
+  }
 )
 AvatarComponent.displayName = 'AvatarComponent'
 

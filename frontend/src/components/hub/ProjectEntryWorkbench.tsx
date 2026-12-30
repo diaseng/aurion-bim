@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { apiClient } from '@/api/client'
 import { mercurioAPI } from '@/api/mercurio'
 import { mapProjectRecordToAppProject, projectsAPI } from '@/api/projects'
@@ -42,7 +43,7 @@ function formatBytes(bytes: number): string {
 function formatNameAsProject(value: string): string {
   const normalized = value.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').trim()
   if (!normalized) {
-    return 'Projeto Importado'
+    return t('aurion.entry_imported_project')
   }
   return normalized
     .split(/\s+/)
@@ -92,11 +93,11 @@ function buildPreview(file: File | null): ImportPreview | null {
     format,
     sizeLabel: formatBytes(file.size),
     discipline,
-    destination: format === 'IFC' ? 'Federacao + Vesta authoring' : 'Federacao + overlay de referencia no Mercurio',
+    destination: format === 'IFC' ? t('aurion.entry_dest_federation_vesta') : t('aurion.entry_dest_federation_overlay'),
     pipeline:
       format === 'IFC'
-        ? ['Preview', 'Import', 'Open in Vesta', 'Publish federation']
-        : ['Preview', 'Reference normalization', 'Open overlay', 'Publish federation'],
+        ? [t('aurion.toolbar_preview'), t('aurion.toolbar_import'), t('aurion.entry_open_in_vesta_en'), t('aurion.entry_publish_federation')]
+        : [t('aurion.toolbar_preview'), t('aurion.entry_reference_normalization'), t('aurion.entry_open_overlay'), t('aurion.entry_publish_federation')],
   }
 }
 
@@ -112,6 +113,7 @@ function toProjectRecord(project: Project, revisionId?: string, metadata?: Recor
 }
 
 export const ProjectEntryWorkbench: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
   const setActiveModule = useAppStore((state) => state.setActiveModule)
@@ -119,20 +121,20 @@ export const ProjectEntryWorkbench: React.FC = () => {
   const setEditMode = useAppStore((state) => state.setEditMode)
   const pushLog = useRuntimeFeedbackStore((state) => state.pushLog)
   const pushToast = useRuntimeFeedbackStore((state) => state.pushToast)
-  const [projectName, setProjectName] = React.useState(currentProject?.name || 'Novo Projeto')
+  const [projectName, setProjectName] = React.useState(currentProject?.name || t('aurion.entry_new_project'))
   const [selectedFile, setSelectedFile] = React.useState<File | null>(null)
   const [preview, setPreview] = React.useState<ImportPreview | null>(null)
   const [manifest, setManifest] = React.useState<IFCImportManifest | null>(null)
   const [importSummary, setImportSummary] = React.useState<IFCImportResponse | null>(null)
   const [busyState, setBusyState] = React.useState<EntryBusyState>('')
   const [statusMessage, setStatusMessage] = React.useState(
-    'Escolha entre criar um projeto authoring no Vesta ou importar IFC, RVT, SKP, DWG/DWF para federação imediata.'
+    t('aurion.entry_initial_status')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
 
   React.useEffect(() => {
     setPreview(buildPreview(selectedFile))
-    if (selectedFile && (!projectName || projectName === 'Novo Projeto' || projectName === currentProject?.name)) {
+    if (selectedFile && (!projectName || (projectName === 'Novo Projeto' || projectName === t('aurion.entry_new_project')) || projectName === currentProject?.name)) {
       setProjectName(formatNameAsProject(selectedFile.name))
     }
   }, [currentProject?.name, projectName, selectedFile])
@@ -184,8 +186,8 @@ export const ProjectEntryWorkbench: React.FC = () => {
     setBusyState('create')
     setErrorMessage('')
     const response = await projectsAPI.createProject({
-      name: projectName.trim() || 'Novo Projeto',
-      description: 'Projeto criado pela entrada principal do Product Hub.',
+      name: projectName.trim() || t('aurion.entry_new_project'),
+      description: t('aurion.entry_created_description'),
       metadata: {
         source: 'project_entry_workbench',
         mode: 'create',
@@ -198,18 +200,18 @@ export const ProjectEntryWorkbench: React.FC = () => {
         ? {
             id: response.data.project_id,
             project_id: response.data.project_id,
-            name: response.data?.name || projectName || 'Novo Projeto',
-            description: 'Projeto criado pela entrada principal do Product Hub.',
+            name: response.data?.name || projectName || t('aurion.entry_new_project'),
+            description: t('aurion.entry_created_description'),
             created_at: response.data?.created_at || new Date().toISOString(),
           }
         : null)
     if (response.error || !projectPayload) {
       setBusyState('')
-      setErrorMessage(response.error || 'Nao foi possivel criar o projeto real para abrir o Vesta.')
+      setErrorMessage(response.error || t('aurion.entry_err_create'))
       pushToast({
         source: 'project-entry',
         level: 'error',
-        message: response.error || 'Nao foi possivel criar o projeto real para abrir o Vesta.',
+        message: response.error || t('aurion.entry_err_create'),
       })
       return
     }
@@ -224,17 +226,17 @@ export const ProjectEntryWorkbench: React.FC = () => {
     setBusyState('')
 
     if (sceneResponse.error) {
-      setErrorMessage(`Falha ao carregar a cena inicial do Vesta: ${sceneResponse.error}`)
+      setErrorMessage(t('aurion.entry_err_scene_template', undefined, { error: sceneResponse.error }))
       pushToast({
         source: 'project-entry',
         level: 'error',
-        message: `Falha ao carregar a cena inicial do Vesta: ${sceneResponse.error}`,
+        message: t('aurion.entry_err_scene_template', undefined, { error: sceneResponse.error }),
       })
       return
     }
 
     openProjectInVesta(project)
-    setStatusMessage(`Projeto ${project.name} criado. Vesta aberto com canvas authoring pronto.`)
+    setStatusMessage(t('aurion.entry_created_status_template', undefined, { name: project.name }))
     pushLog({
       source: 'project-entry',
       level: 'success',
@@ -244,7 +246,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
 
   const handleImportProject = async () => {
     if (!selectedFile) {
-      setErrorMessage('Selecione um arquivo IFC, RVT, SKP, DWG ou DWF antes de importar.')
+      setErrorMessage(t('aurion.entry_select_file_first'))
       return
     }
 
@@ -255,7 +257,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
 
     const projectResponse = await projectsAPI.createProject({
       name: projectName.trim() || formatNameAsProject(selectedFile.name),
-      description: `Projeto importado via ${selectedFile.name}.`,
+      description: t('aurion.entry_imported_description_template', undefined, { file: selectedFile.name }),
       metadata: {
         source: 'project_entry_workbench',
         mode: 'import',
@@ -265,7 +267,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
 
     if (projectResponse.error && !projectResponse.data?.project_id && !projectResponse.data?.project) {
       setBusyState('')
-      setErrorMessage(projectResponse.error || 'Nao foi possivel criar o projeto para o import.')
+      setErrorMessage(projectResponse.error || t('aurion.entry_err_create_import'))
       return
     }
 
@@ -274,7 +276,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
         id: projectResponse.data?.project_id || `prj_import_${Date.now().toString(36)}`,
         project_id: projectResponse.data?.project_id || `prj_import_${Date.now().toString(36)}`,
         name: projectResponse.data?.name || projectName || formatNameAsProject(selectedFile.name),
-        description: `Projeto importado via ${selectedFile.name}.`,
+        description: t('aurion.entry_imported_description_template', undefined, { file: selectedFile.name }),
         created_at: projectResponse.data?.created_at || new Date().toISOString(),
       }
     )
@@ -282,7 +284,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
     const importResponse = await mercurioAPI.importFile(selectedFile)
     if (importResponse.error || !importResponse.data) {
       setBusyState('')
-      setErrorMessage(importResponse.error || 'Falha ao importar arquivo.')
+      setErrorMessage(importResponse.error || t('aurion.entry_err_import'))
       return
     }
 
@@ -323,12 +325,12 @@ export const ProjectEntryWorkbench: React.FC = () => {
 
     openImportedProject(project, revisionId, sourceFormat)
     setStatusMessage(
-      `${selectedFile.name} entrou no Mercurio, disciplina ${detectedDiscipline} detectada e federação pronta para revisão.`
+      t('aurion.entry_imported_status_template', undefined, { file: selectedFile.name, discipline: detectedDiscipline })
     )
     pushToast({
       source: 'project-entry',
       level: 'success',
-      message: `Import ${sourceFormat.toUpperCase()} publicado com revisão ${revisionId || 'ativa'} no workspace.`,
+      message: t('aurion.entry_import_published_template', undefined, { format: sourceFormat.toUpperCase(), revision: revisionId || t('aurion.entry_active_revision') }),
     })
     pushLog({
       source: 'project-entry',
@@ -341,46 +343,46 @@ export const ProjectEntryWorkbench: React.FC = () => {
     <section className="grid gap-4 xl:grid-cols-[minmax(0,1.05fr)_minmax(0,1.2fr)]">
       <Card className="border-slate-200 shadow-sm">
         <CardHeader className="pb-4">
-          <CardTitle className="text-lg">Criar projeto</CardTitle>
+          <CardTitle className="text-lg">{t('aurion.ob_create_project')}</CardTitle>
           <CardDescription>
-            Entrada direta no Vesta authoring com cena inicial, grid e contexto persistente entre módulos.
+            {t('aurion.entry_create_desc')}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <label className="block space-y-1">
-            <span className="text-xs font-medium uppercase tracking-wide text-slate-500">Nome do projeto</span>
+            <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.ob_project_name')}</span>
             <Input value={projectName} onChange={(event) => setProjectName(event.target.value)} />
           </label>
           <div className="grid gap-2 sm:grid-cols-3">
             <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Destino</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.entry_destination')}</div>
               <div className="mt-1 text-sm font-semibold text-slate-900">Vesta</div>
             </div>
             <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Canvas</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.main_canvas')}</div>
               <div className="mt-1 text-sm font-semibold text-slate-900">2D + authoring</div>
             </div>
             <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Contexto</div>
-              <div className="mt-1 text-sm font-semibold text-slate-900">project_id persistente</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.entry_context')}</div>
+              <div className="mt-1 text-sm font-semibold text-slate-900">{t('aurion.entry_persistent_project_id')}</div>
             </div>
           </div>
           <Button type="button" onClick={() => void handleCreateProject()} disabled={busyState === 'create'}>
-            {busyState === 'create' ? 'Criando projeto...' : 'Abrir no Vesta'}
+            {busyState === 'create' ? t('aurion.ob_creating') : t('aurion.entry_open_vesta')}
           </Button>
         </CardContent>
       </Card>
 
       <Card className="border-slate-200 shadow-sm">
         <CardHeader className="pb-4">
-          <CardTitle className="text-lg">Importar projeto</CardTitle>
+          <CardTitle className="text-lg">{t('aurion.entry_import_project')}</CardTitle>
           <CardDescription>
-            Wizard curto para IFC, RVT, SKP, DWG/DWF com detecção de disciplina e publicação automática na federação.
+            {t('aurion.entry_import_desc')}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <label className="block space-y-1">
-            <span className="text-xs font-medium uppercase tracking-wide text-slate-500">Arquivo</span>
+            <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.entry_file')}</span>
             <Input
               type="file"
               accept=".ifc,.rvt,.skp,.dwg,.dwf"
@@ -389,7 +391,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
           </label>
 
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Formatos suportados</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.entry_supported_formats')}</div>
             <div className="mt-2 flex flex-wrap gap-2">
               {SUPPORTED_IMPORT_FORMATS.map((format) => (
                 <span key={format} className="rounded-full border border-slate-200 bg-white px-2 py-1 text-xs font-medium text-slate-600">
@@ -405,41 +407,41 @@ export const ProjectEntryWorkbench: React.FC = () => {
                 <div>
                   <div className="text-sm font-semibold text-slate-900">{selectedFile?.name}</div>
                   <div className="mt-1 text-xs text-slate-500">
-                    preview antes do import | {preview.sizeLabel} | {preview.format}
+                    {t('aurion.entry_preview_template', undefined, { size: preview.sizeLabel, format: preview.format })}
                   </div>
                 </div>
                 <span className="rounded-full border border-sky-200 bg-sky-50 px-2 py-1 text-xs font-semibold uppercase tracking-wide text-sky-700">
-                  {preview.discipline}
+                  {translateServerLabel(preview.discipline)}
                 </span>
               </div>
               <div className="mt-3 grid gap-2 sm:grid-cols-2">
                 <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
-                  <div className="text-[11px] uppercase tracking-wide text-slate-500">Destino</div>
+                  <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.entry_destination')}</div>
                   <div className="mt-1 text-sm font-semibold text-slate-900">{preview.destination}</div>
                 </div>
                 <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
-                  <div className="text-[11px] uppercase tracking-wide text-slate-500">Pipeline</div>
+                  <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.console_pipeline')}</div>
                   <div className="mt-1 text-sm font-semibold text-slate-900">{preview.pipeline.join(' -> ')}</div>
                 </div>
               </div>
             </div>
           ) : (
             <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 px-4 py-5 text-sm text-slate-500">
-              Selecione um arquivo para abrir o preview do import antes de publicar na federação.
+              {t('aurion.entry_select_file_preview')}
             </div>
           )}
 
           <Button type="button" onClick={() => void handleImportProject()} disabled={!selectedFile || busyState === 'import'}>
-            {busyState === 'import' ? 'Importando e federando...' : 'Importar e federar'}
+            {busyState === 'import' ? t('aurion.entry_importing_federating') : t('aurion.entry_import_federate')}
           </Button>
 
           {manifest ? (
             <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-950">
-              <div className="font-semibold">Manifest pronto para coordenação</div>
+              <div className="font-semibold">{t('aurion.entry_manifest_ready')}</div>
               <div className="mt-2 grid gap-2 sm:grid-cols-2">
                 <div>import_id: {manifest.import_id}</div>
-                <div>source_format: {manifest.source_format || 'n/a'}</div>
-                <div>pipeline: {(manifest.normalized_pipeline ?? []).join(' -> ') || 'n/a'}</div>
+                <div>source_format: {manifest.source_format || t('aurion.pipeline_na')}</div>
+                <div>pipeline: {(manifest.normalized_pipeline ?? []).join(' -> ') || t('aurion.pipeline_na')}</div>
                 <div>editing readiness: {String(manifest.editing_readiness?.status || 'ready')}</div>
               </div>
             </div>
@@ -447,7 +449,7 @@ export const ProjectEntryWorkbench: React.FC = () => {
 
           {importSummary?.next ? (
             <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
-              Proximo passo canonico: {String(importSummary.next.open_model_endpoint || 'viewer open')} + publish no modelo federado.
+              {t('aurion.entry_next_step_template', undefined, { endpoint: String(importSummary.next.open_model_endpoint || t('aurion.entry_viewer_open')) })}
             </div>
           ) : null}
         </CardContent>
@@ -455,9 +457,9 @@ export const ProjectEntryWorkbench: React.FC = () => {
 
       <div className="xl:col-span-2">
         <div className="rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 shadow-sm">
-          <div className="font-medium text-slate-900">Entrada principal do produto</div>
-          <div className="mt-1">{statusMessage}</div>
-          {errorMessage ? <div className="mt-2 text-rose-700">{errorMessage}</div> : null}
+          <div className="font-medium text-slate-900">{t('aurion.entry_main_entry')}</div>
+          <div className="mt-1">{translateServerLabel(statusMessage)}</div>
+          {errorMessage ? <div className="mt-2 text-rose-700">{translateServerLabel(errorMessage)}</div> : null}
         </div>
       </div>
     </section>
