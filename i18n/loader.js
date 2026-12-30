@@ -1,6 +1,8 @@
 // i18n loader + screen wiring (browser/node): fetch JSON packs, fallback pt-BR.
 // Screens mark strings with data-i18n / data-i18n-aria / data-i18n-placeholder and
 // values with data-format-currency|date|length|area|mass="<raw value>".
+// Dynamic nodes added after init are translated via MutationObserver
+// (observeTranslations); translator() interpolates {name} params for JS templates.
 // If packs cannot be fetched, original screen text stays (honest fallback).
 import { createLanguageSelector, createCountrySelector, resolveLocale, localeForCountry } from "./selector.js";
 import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
@@ -19,40 +21,82 @@ export async function loadCountry(code = "BR", base = "./i18n") {
   if (!r.ok) throw new Error(`country ${code}: ${r.status}`);
   return r.json();
 }
+export function interpolate(text, params) {
+  if (!params) return text;
+  return String(text).replace(/\{(\w+)\}/g, (m, name) =>
+    params[name] === undefined ? m : String(params[name]));
+}
 export function translator(dict, fallback = {}) {
-  return (key) => dict?.[key] ?? fallback?.[key] ?? key;
+  return (key, params) => interpolate(dict?.[key] ?? fallback?.[key] ?? key, params);
+}
+// querySelectorAll misses the root itself; include it when it matches.
+function collect(root, selector) {
+  const found = [...root.querySelectorAll(selector)];
+  if (typeof root.matches === "function" && root.matches(selector)) found.unshift(root);
+  return found;
 }
 export function applyTranslations(root, dict, pack) {
   const t = translator(dict);
-  root.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
-  root.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
-  root.querySelectorAll("[data-i18n-placeholder]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder)));
-  root.querySelectorAll("[data-i18n-content]").forEach((el) => el.setAttribute("content", t(el.dataset.i18nContent)));
-  root.querySelectorAll("[data-i18n-title]").forEach((el) => el.setAttribute("title", t(el.dataset.i18nTitle)));
+  collect(root, "[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  collect(root, "[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
+  collect(root, "[data-i18n-placeholder]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder)));
+  collect(root, "[data-i18n-content]").forEach((el) => el.setAttribute("content", t(el.dataset.i18nContent)));
+  collect(root, "[data-i18n-title]").forEach((el) => el.setAttribute("title", t(el.dataset.i18nTitle)));
   if (pack) {
     const kinds = { formatCurrency, formatDate, formatLength, formatArea, formatMass };
     for (const [name, fn] of Object.entries(kinds)) {
       const attr = "data-" + name.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase());
-      root.querySelectorAll(`[${attr}]`).forEach((el) => {
+      collect(root, `[${attr}]`).forEach((el) => {
         const raw = el.getAttribute(attr);
         el.textContent = fn(name === "formatDate" ? raw : Number(raw), pack);
       });
     }
   }
 }
+// Watch for nodes added at runtime (JS-rendered lists, cards, table rows) and
+// translate/format only the added subtrees, using the current dict/pack from
+// getState(). Disconnects while applying so its own text writes do not loop.
+// Returns the observer (call .disconnect() to stop), or null when unavailable.
+export function observeTranslations(root, getState, ObserverCtor) {
+  const Ctor = ObserverCtor || (typeof MutationObserver !== "undefined" ? MutationObserver : null);
+  if (!Ctor || !root) return null;
+  const target = root.body || root;
+  const observer = new Ctor((mutations) => {
+    const state = getState();
+    if (!state?.dict) return;
+    observer.disconnect();
+    try {
+      for (const m of mutations) {
+        for (const node of m.addedNodes || []) {
+          if (node && typeof node.querySelectorAll === "function") {
+            applyTranslations(node, state.dict, state.pack);
+          }
+        }
+      }
+    } finally {
+      observer.observe(target, { childList: true, subtree: true });
+    }
+  });
+  observer.observe(target, { childList: true, subtree: true });
+  return observer;
+}
 // Mount language+country selectors into `mount`, load packs, apply to document.
 // Country change also switches locale to the pack locale (declared in the pack).
+// Runtime-added nodes keep being translated in the current locale/country.
 export async function initI18n({ base = "./i18n", mount, root = document } = {}) {
   let country = "BR";
   try { country = localStorage.getItem("i18n.country") || "BR"; } catch { /* private mode */ }
   if (!COUNTRIES.includes(country)) country = "BR";
   let locale = resolveLocale([(() => { try { return localStorage.getItem("i18n.locale"); } catch { return null; } })(),
     ...(navigator.languages || [navigator.language])]);
+  let current = null;
+  const observer = observeTranslations(root, () => current);
   const apply = async () => {
     const [dict, pack] = await Promise.all([loadLocale(locale, base), loadCountry(country, base)]);
     document.documentElement.lang = locale;
+    current = { locale, country, dict, pack, observer, t: translator(dict) };
     applyTranslations(root, dict, pack);
-    return { locale, country, dict, pack };
+    return current;
   };
   const langSel = createLanguageSelector({ onChange: (l) => { locale = l; apply().catch(() => {}); } });
   const countrySel = createCountrySelector({ initial: country, onChange: (c) => {

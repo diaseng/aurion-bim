@@ -3,12 +3,12 @@ import assert from "node:assert";
 import { readFileSync } from "node:fs";
 import { resolveLocale, localeForCountry } from "./selector.js";
 import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
-import { applyTranslations, translator } from "./loader.js";
+import { applyTranslations, translator, interpolate, observeTranslations } from "./loader.js";
 
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 742, ref.length); // meta continuação 5
+assert.ok(ref.length >= 885, ref.length); // meta continuação 6
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -51,4 +51,30 @@ assert.match(els["[data-format-currency]"][0].textContent, /\$1,234\.56/);
 assert.equal(els["[data-format-date]"][0].textContent, "12/30/2026");
 assert.equal(els["[data-format-length]"][0].textContent, "10.00 m (32.81 ft)");
 assert.match(els["[data-i18n-content]"][0]._attrs.content, /conceptual parametric viewer/);
-console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply OK`);
+// interpolation for JS templates + dynamic-node observer (fake DOM/observer)
+assert.equal(interpolate("Olá {nome}, {n} itens", { nome: "Ana", n: 3 }), "Olá Ana, 3 itens");
+assert.equal(interpolate("Olá {nome}", {}), "Olá {nome}");
+assert.equal(translator({ k: "Hi {who}" })("k", { who: "Ana" }), "Hi Ana");
+// root itself is translated, not only descendants
+const selfEl = mk({ i18n: "harpya.wing" });
+selfEl.matches = (sel) => sel === "[data-i18n]";
+selfEl.querySelectorAll = () => [];
+applyTranslations(selfEl, dict("en"), pack("US"));
+assert.equal(selfEl.textContent, "Wing");
+// observer applies to added subtrees with current state, disconnect/reconnect
+let cb; const seen = [];
+class FakeObserver {
+  constructor(fn) { cb = fn; }
+  observe() { seen.push("observe"); }
+  disconnect() { seen.push("disconnect"); }
+}
+const dyn = mk({ i18n: "aurion.discipline" });
+dyn.matches = (sel) => sel === "[data-i18n]";
+dyn.querySelectorAll = () => [];
+const obs = observeTranslations({ querySelectorAll: () => [] },
+  () => ({ dict: dict("en"), pack: pack("US") }), FakeObserver);
+assert.ok(obs);
+cb([{ addedNodes: [dyn, { nodeType: 3 }] }]);
+assert.equal(dyn.textContent, "Discipline");
+assert.deepEqual(seen, ["observe", "disconnect", "observe"]);
+console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

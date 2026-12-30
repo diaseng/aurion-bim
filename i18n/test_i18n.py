@@ -1,11 +1,11 @@
 import json, os, sys
 from datetime import date
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from loader import load_locale, load_country, t, LOCALES, COUNTRIES
+from loader import load_locale, load_country, t, interpolate, LOCALES, COUNTRIES
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 742, len(ref)  # meta: 587+155 continuação 5
+assert len(ref) >= 885, len(ref)  # meta: 742+143 continuação 6
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -43,5 +43,10 @@ assert format_length(10, us) == "10.00 m (32.81 ft)"  # dual declarado, métrico
 assert format_area(72, br) == "72,00 m²" and "ft²" in format_area(72, us)
 assert format_mass(100, br) == "100,0 kg" and "lb" in format_mass(100, us)
 assert "ft" not in format_length(10, gb)  # GB métrico no pacote
+assert interpolate("Olá {nome}, {n} itens", {"nome": "Ana", "n": 3}) == "Olá Ana, 3 itens"
+assert interpolate("Olá {nome}", {}) == "Olá {nome}"  # param ausente fica visível, não inventa
+assert t("aurion.discipline", "en") == "Discipline"
+assert t("verilastro.tour_done_message", "es").startswith("Guion recorrido")
+assert t("harpya.no_solver_desc", "en").startswith("No solver is connected")
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
-      "countries, selector+format OK")
+      "countries, selector+format+interpolate OK")
