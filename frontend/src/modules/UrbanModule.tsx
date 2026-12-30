@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { projectsAPI } from '@/api/projects'
 import {
   urbanAPI,
@@ -48,6 +49,7 @@ function toProjectSummary(value: unknown): Record<string, unknown> | null {
 }
 
 export const UrbanModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const [projectId, setProjectId] = React.useState(currentProject?.id || '')
   const [cityModelResponse, setCityModelResponse] = React.useState<UrbanCityModelResponse | null>(null)
@@ -57,7 +59,7 @@ export const UrbanModule: React.FC = () => {
   const [projectSummary, setProjectSummary] = React.useState<Record<string, unknown> | null>(null)
   const [busyAction, setBusyAction] = React.useState<BusyAction>('')
   const [statusMessage, setStatusMessage] = React.useState(
-    'Informe um project_id real para gerar city model, metricas urbanas e energia distrital.'
+    t('aurion.urb_initial_status')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
   const [, startTransition] = React.useTransition()
@@ -96,7 +98,7 @@ export const UrbanModule: React.FC = () => {
 
   const handleGenerateCityModel = async () => {
     if (!projectId) {
-      setErrorMessage('Informe um project_id antes de gerar o city model.')
+      setErrorMessage(t('aurion.urb_err_no_project'))
       return
     }
 
@@ -106,7 +108,7 @@ export const UrbanModule: React.FC = () => {
     setBusyAction('')
 
     if (response.error || !response.data) {
-      setErrorMessage(response.error || 'Falha ao gerar city model.')
+      setErrorMessage(response.error || t('aurion.urb_err_city_model'))
       return
     }
 
@@ -116,12 +118,12 @@ export const UrbanModule: React.FC = () => {
       setEnergy(null)
     })
     await refreshProjectContext()
-    setStatusMessage('City model carregado pelo contrato canonico /simulation/city-model.')
+    setStatusMessage(t('aurion.urb_city_loaded'))
   }
 
   const handleComputeMetrics = async () => {
     if (!projectId || !cityModelResponse?.city_model) {
-      setErrorMessage('Gere o city model antes de calcular as metricas urbanas.')
+      setErrorMessage(t('aurion.urb_err_metrics_first'))
       return
     }
 
@@ -133,16 +135,16 @@ export const UrbanModule: React.FC = () => {
     )
     setBusyAction('')
     if (response.error || !response.data) {
-      setErrorMessage(response.error || 'Falha ao calcular metricas urbanas.')
+      setErrorMessage(response.error || t('aurion.urb_err_metrics'))
       return
     }
     setMetrics(response.data)
-    setStatusMessage('Metricas urbanas calculadas com o contrato canonico /simulation/urban-metrics.')
+    setStatusMessage(t('aurion.urb_metrics_done'))
   }
 
   const handleComputeEnergy = async () => {
     if (!projectId || !cityModelResponse?.city_model) {
-      setErrorMessage('Gere o city model antes de calcular a energia distrital.')
+      setErrorMessage(t('aurion.urb_err_energy_first'))
       return
     }
 
@@ -154,11 +156,11 @@ export const UrbanModule: React.FC = () => {
     )
     setBusyAction('')
     if (response.error || !response.data) {
-      setErrorMessage(response.error || 'Falha ao calcular energia distrital.')
+      setErrorMessage(response.error || t('aurion.urb_err_energy'))
       return
     }
     setEnergy(response.data)
-    setStatusMessage('Energia distrital calculada com o contrato canonico /simulation/energy-district.')
+    setStatusMessage(t('aurion.urb_energy_done'))
   }
 
   const plotCount = extractPlots(cityModelResponse?.city_model ?? null).length
@@ -175,20 +177,20 @@ export const UrbanModule: React.FC = () => {
           <div>
             <h2 className="text-xl font-semibold text-slate-900">Urban</h2>
             <p className="text-sm text-slate-600">
-              Fluxo minimo de city model, metricas urbanas e energia distrital usando apenas as rotas canonicas de /simulation.
+              {t('aurion.urb_header_desc')}
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
             <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Plots</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.urb_plots')}</div>
               <div className="text-sm font-semibold text-slate-900">{plotCount}</div>
             </div>
             <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Buildings</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.urb_buildings')}</div>
               <div className="text-sm font-semibold text-slate-900">{buildingCount}</div>
             </div>
             <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Revisao</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.props_revision')}</div>
               <div className="font-mono text-sm text-slate-900">{latestRevision?.revision_id ?? 'n/a'}</div>
             </div>
           </div>
@@ -204,7 +206,7 @@ export const UrbanModule: React.FC = () => {
           <div className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle>Projeto e city model</CardTitle>
+                <CardTitle>{t('aurion.urb_project_city_title')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <label className="block space-y-1">
@@ -217,39 +219,39 @@ export const UrbanModule: React.FC = () => {
                 </label>
                 <div className="flex flex-wrap gap-2">
                   <Button type="button" onClick={() => void handleGenerateCityModel()} disabled={busyAction === 'city-model'}>
-                    {busyAction === 'city-model' ? 'Gerando...' : 'Gerar city model'}
+                    {busyAction === 'city-model' ? t('aurion.urb_generating') : t('aurion.urb_generate_city')}
                   </Button>
                   <Button type="button" variant="outline" onClick={() => void refreshProjectContext()} disabled={!projectId || busyAction === 'project'}>
-                    {busyAction === 'project' ? 'Atualizando...' : 'Atualizar projeto'}
+                    {busyAction === 'project' ? t('aurion.cat_updating') : t('aurion.urb_update_project')}
                   </Button>
                 </div>
                 <p className="text-sm text-slate-600">{statusMessage}</p>
                 {errorMessage ? <p className="text-sm text-rose-700">{errorMessage}</p> : null}
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                  <div>Projeto atual: {projectId || 'nao informado'}</div>
-                  <div>Nome: {String(projectSummary?.name || currentProject?.name || 'n/a')}</div>
-                  <div>Status: {String(projectSummary?.status || 'n/a')}</div>
-                  <div>Ultima revisao conhecida: {latestRevision?.revision_id ?? 'n/a'}</div>
+                  <div>{t('aurion.urb_current_project_template', undefined, { project: projectId || t('aurion.urb_not_informed_plain') })}</div>
+                  <div>{t('aurion.urb_name_template', undefined, { name: String(projectSummary?.name || currentProject?.name || 'n/a') })}</div>
+                  <div>{t('aurion.urb_status_template', undefined, { status: String(projectSummary?.status || 'n/a') })}</div>
+                  <div>{t('aurion.urb_last_revision_template', undefined, { revision: latestRevision?.revision_id ?? 'n/a' })}</div>
                 </div>
               </CardContent>
             </Card>
 
             <Card>
               <CardHeader>
-                <CardTitle>Analises canonicas</CardTitle>
+                <CardTitle>{t('aurion.urb_analyses_title_plain')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex flex-wrap gap-2">
                   <Button type="button" variant="outline" onClick={() => void handleComputeMetrics()} disabled={!cityModelResponse || busyAction === 'metrics'}>
-                    {busyAction === 'metrics' ? 'Calculando...' : 'Calcular metricas'}
+                    {busyAction === 'metrics' ? t('aurion.urb_calculating') : t('aurion.urb_calc_metrics_plain')}
                   </Button>
                   <Button type="button" variant="outline" onClick={() => void handleComputeEnergy()} disabled={!cityModelResponse || busyAction === 'energy'}>
-                    {busyAction === 'energy' ? 'Calculando...' : 'Calcular energia'}
+                    {busyAction === 'energy' ? t('aurion.urb_calculating') : t('aurion.urb_calc_energy')}
                   </Button>
                 </div>
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Density</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.urb_density')}</div>
                     <div className="mt-1 text-lg font-semibold text-slate-900">
                       {formatNumber(metrics?.density)}
                     </div>
@@ -261,13 +263,13 @@ export const UrbanModule: React.FC = () => {
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Open space</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.urb_open_space')}</div>
                     <div className="mt-1 text-lg font-semibold text-slate-900">
                       {formatNumber(metrics?.open_space_ratio)}
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Peak load</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.urb_peak_load')}</div>
                     <div className="mt-1 text-lg font-semibold text-slate-900">
                       {formatNumber(energy?.peak_load, ' kW')}
                     </div>
@@ -278,15 +280,15 @@ export const UrbanModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Resumo urbano</CardTitle>
+                <CardTitle>{t('aurion.urb_summary_title')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm">
                 <div className="rounded-lg border border-slate-200 p-3">
-                  <div>Project id: {cityModelResponse?.city_model?.project_id ?? 'n/a'}</div>
-                  <div>Plots no modelo: {plotCount}</div>
-                  <div>Buildings no modelo: {buildingCount}</div>
-                  <div>Site area: {formatNumber(Number(cityModelResponse?.city_model?.geometry?.site_area ?? 0), ' m2')}</div>
-                  <div>Energy demand: {formatNumber(energy?.energy_demand, ' kWh/ano')}</div>
+                  <div>{t('aurion.urb_project_id_template', undefined, { project: cityModelResponse?.city_model?.project_id ?? 'n/a' })}</div>
+                  <div>{t('aurion.urb_plots_model_template', undefined, { count: plotCount })}</div>
+                  <div>{t('aurion.urb_buildings_model_template', undefined, { count: buildingCount })}</div>
+                  <div>{t('aurion.urb_site_area_template', undefined, { area: formatNumber(Number(cityModelResponse?.city_model?.geometry?.site_area ?? 0), ' m2') })}</div>
+                  <div>{t('aurion.urb_energy_demand_template', undefined, { demand: formatNumber(energy?.energy_demand, t('aurion.urb_kwh_year_suffix')) })}</div>
                 </div>
                 {warnings.length ? (
                   <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-amber-900">
@@ -296,7 +298,7 @@ export const UrbanModule: React.FC = () => {
                   </div>
                 ) : (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-slate-600">
-                    Sem warnings no ultimo ciclo de simulacao.
+                    {t('aurion.urb_no_warnings')}
                   </div>
                 )}
               </CardContent>
@@ -304,17 +306,17 @@ export const UrbanModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Limites safe mode</CardTitle>
+                <CardTitle>{t('aurion.urb_safe_mode_title')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-2 text-sm text-slate-600">
                 <div>
-                  O modulo Urban usa somente `GET /simulation/city-model`, `POST /simulation/urban-metrics` e `POST /simulation/energy-district`.
+                  {t('aurion.urb_safe_routes')}
                 </div>
                 <div>
-                  Walkability e multi-cenario continuam fora do contrato HTTP canonico; por isso nao foram expostos como fluxo falso neste sprint.
+                  {t('aurion.urb_safe_walkability')}
                 </div>
                 <div>
-                  A conexao com federacao fica limitada ao `project_id` e ao contexto de revisao do projeto; ainda nao ha publish disciplinar proprio de Urban.
+                  {t('aurion.urb_safe_federation')}
                 </div>
               </CardContent>
             </Card>

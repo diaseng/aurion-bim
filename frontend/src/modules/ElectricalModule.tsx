@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { disciplineEnginesAPI } from '@/api'
 import { Button, Input } from '@/components/ui'
 import { useAppStore } from '@/state/appStore'
@@ -19,26 +20,26 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
   return [
     {
       key: 'circuits',
-      label: 'Circuitos',
+      label: t('aurion.elec_circuits'),
       endpoint: basePath ? `${basePath}/circuits` : '',
       idPrefix: 'CIR',
-      description: 'Circuitos revision-aware com vínculo a projeto, revisão, pontos lançados e faixa de percurso para o viewer.',
+      description: t('aurion.elec_circuits_desc'),
       allowDelete: false,
       extractItems: (payload) => payload?.circuits ?? [],
       fields: [
         { name: 'id', label: 'ID' },
-        { name: 'floor', label: 'Pavimento', defaultValue: 'L1' },
-        { name: 'panel_id', label: 'Quadro', defaultValue: 'PANEL_MAIN' },
-        { name: 'voltage_v', label: 'Tensão V', type: 'number', step: '1', defaultValue: '127' },
-        { name: 'power_factor', label: 'Fator de potência', type: 'number', step: '0.01', defaultValue: '0.92' },
-        { name: 'demand_factor', label: 'Fator de demanda', type: 'number', step: '0.01', defaultValue: '0.85' },
+        { name: 'floor', label: t('aurion.disc_floor'), defaultValue: 'L1' },
+        { name: 'panel_id', label: t('aurion.jupiter_tool_panel'), defaultValue: 'PANEL_MAIN' },
+        { name: 'voltage_v', label: t('aurion.elec_voltage_v'), type: 'number', step: '1', defaultValue: '127' },
+        { name: 'power_factor', label: t('aurion.elec_power_factor'), type: 'number', step: '0.01', defaultValue: '0.92' },
+        { name: 'demand_factor', label: t('aurion.elec_demand_factor'), type: 'number', step: '0.01', defaultValue: '0.85' },
         { name: 'path_start_x', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'path_start_y', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'path_start_z', label: 'Z1', type: 'number', step: '0.1', defaultValue: '2.6' },
         { name: 'path_end_x', label: 'X2', type: 'number', step: '0.1', defaultValue: '4' },
         { name: 'path_end_y', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'path_end_z', label: 'Z2', type: 'number', step: '0.1', defaultValue: '2.6' },
-        { name: 'architecture_element_id', label: 'Elemento arquitetura', defaultValue: '' },
+        { name: 'architecture_element_id', label: t('aurion.disc_architecture_element'), defaultValue: '' },
       ],
       buildPayload: (values) => ({
         id: textValue(values, 'id'),
@@ -56,23 +57,23 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
     },
     {
       key: 'points',
-      label: 'Pontos',
+      label: t('aurion.elec_points'),
       endpoint: basePath ? `${basePath}/points` : '',
       idPrefix: 'PNT',
-      description: 'Pontos elétricos, iluminação e tomadas com referência opcional à arquitetura para revisão por elemento.',
+      description: t('aurion.elec_points_desc'),
       allowDelete: false,
       extractItems: (payload) => payload?.points ?? [],
       fields: [
         { name: 'id', label: 'ID' },
-        { name: 'floor', label: 'Pavimento', defaultValue: 'L1' },
-        { name: 'point_type', label: 'Tipo', defaultValue: 'outlet' },
+        { name: 'floor', label: t('aurion.disc_floor'), defaultValue: 'L1' },
+        { name: 'point_type', label: t('aurion.type'), defaultValue: 'outlet' },
         { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0.3' },
-        { name: 'power_w', label: 'Carga W', type: 'number', step: '1', defaultValue: '100' },
-        { name: 'voltage_v', label: 'Tensão V', type: 'number', step: '1', defaultValue: '127' },
-        { name: 'circuit_id', label: 'Circuito', defaultValue: 'CIR_MAIN' },
-        { name: 'architecture_element_id', label: 'Elemento arquitetura', defaultValue: '' },
+        { name: 'power_w', label: t('aurion.elec_load_w'), type: 'number', step: '1', defaultValue: '100' },
+        { name: 'voltage_v', label: t('aurion.elec_voltage_v'), type: 'number', step: '1', defaultValue: '127' },
+        { name: 'circuit_id', label: t('aurion.circuit'), defaultValue: 'CIR_MAIN' },
+        { name: 'architecture_element_id', label: t('aurion.disc_architecture_element'), defaultValue: '' },
       ],
       buildPayload: (values) => ({
         id: textValue(values, 'id'),
@@ -85,28 +86,28 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
         architecture_element_id: textValue(values, 'architecture_element_id'),
       }),
       itemSummary: (item) =>
-        `${item.point_type || 'outlet'} | ${item.power_w ?? 0}W | circuito ${item.circuit_id || 'n/a'}`,
+        t('aurion.elec_point_summary_template', undefined, { type: String(item.point_type || 'outlet'), power: String(item.power_w ?? 0), circuit: String(item.circuit_id || 'n/a') }),
     },
     {
       key: 'conduits',
-      label: 'Condutos',
+      label: t('aurion.elec_conduits'),
       endpoint: basePath ? `${basePath}/condutos` : '',
       idPrefix: 'CDT',
-      description: 'Condutos lineares conectando circuitos, com geometria e diâmetro mínimos para dimensionamento e compatibilização.',
+      description: t('aurion.elec_conduits_desc'),
       allowDelete: false,
       extractItems: (payload) => payload?.conduits ?? [],
       fields: [
         { name: 'id', label: 'ID' },
-        { name: 'floor', label: 'Pavimento', defaultValue: 'L1' },
+        { name: 'floor', label: t('aurion.disc_floor'), defaultValue: 'L1' },
         { name: 'start_x', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'start_y', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'start_z', label: 'Z1', type: 'number', step: '0.1', defaultValue: '2.6' },
         { name: 'end_x', label: 'X2', type: 'number', step: '0.1', defaultValue: '4' },
         { name: 'end_y', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'end_z', label: 'Z2', type: 'number', step: '0.1', defaultValue: '2.6' },
-        { name: 'diameter_mm', label: 'Diâmetro mm', type: 'number', step: '1', defaultValue: '25' },
-        { name: 'circuit_id', label: 'Circuito', defaultValue: 'CIR_MAIN' },
-        { name: 'architecture_element_id', label: 'Elemento arquitetura', defaultValue: '' },
+        { name: 'diameter_mm', label: t('aurion.elec_diameter_mm'), type: 'number', step: '1', defaultValue: '25' },
+        { name: 'circuit_id', label: t('aurion.circuit'), defaultValue: 'CIR_MAIN' },
+        { name: 'architecture_element_id', label: t('aurion.disc_architecture_element'), defaultValue: '' },
       ],
       buildPayload: (values) => ({
         id: textValue(values, 'id'),
@@ -118,7 +119,7 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
         architecture_element_id: textValue(values, 'architecture_element_id'),
       }),
       itemSummary: (item) =>
-        `${item.circuit_id || 'CIR_MAIN'} | diam ${item.diameter_mm ?? 25}mm`,
+        t('aurion.elec_conduit_summary_template', undefined, { circuit: String(item.circuit_id || 'CIR_MAIN'), diameter: String(item.diameter_mm ?? 25) }),
     },
   ]
 }
@@ -128,16 +129,16 @@ function metrics(summary: any, itemsByResource: Record<string, any[]>) {
   const materials = summary?.materials ?? summary?.summary?.materials ?? {}
   const connectionFeedback = summary?.summary?.connection_feedback ?? {}
   return [
-    { label: 'Circuitos', value: String(counts.circuits ?? itemsByResource.circuits?.length ?? 0) },
-    { label: 'Pontos', value: String(counts.points ?? itemsByResource.points?.length ?? 0) },
-    { label: 'Condutos', value: String(counts.conduits ?? itemsByResource.conduits?.length ?? 0) },
-    { label: 'Carga instalada', value: `${Number(materials.installed_power_w ?? 0).toFixed(0)} W` },
-    { label: 'Condutor estimado', value: `${Number(materials.estimated_conductor_length_m ?? 0).toFixed(1)} m` },
+    { label: t('aurion.elec_circuits'), value: String(counts.circuits ?? itemsByResource.circuits?.length ?? 0) },
+    { label: t('aurion.elec_points'), value: String(counts.points ?? itemsByResource.points?.length ?? 0) },
+    { label: t('aurion.elec_conduits'), value: String(counts.conduits ?? itemsByResource.conduits?.length ?? 0) },
+    { label: t('aurion.jupiter_installed_load'), value: `${Number(materials.installed_power_w ?? 0).toFixed(0)} W` },
+    { label: t('aurion.elec_estimated_conductor'), value: `${Number(materials.estimated_conductor_length_m ?? 0).toFixed(1)} m` },
     {
-      label: 'Pontos ligados',
+      label: t('aurion.elec_connected_points'),
       value: `${Number(connectionFeedback.connected_point_count ?? 0)}/${Number(connectionFeedback.point_count ?? 0)}`,
     },
-    { label: 'Ligação', value: String(connectionFeedback.status ?? 'pending') },
+    { label: t('aurion.elec_connection'), value: String(connectionFeedback.status ?? 'pending') },
   ]
 }
 
@@ -190,13 +191,14 @@ function buildScene(itemsByResource: Record<string, any[]>) {
 }
 
 export const ElectricalModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
   const [projectId, setProjectId] = React.useState(currentProject?.id || '')
   const [revisionId, setRevisionId] = React.useState('')
   const [latestRevision, setLatestRevision] = React.useState<RevisionSummary | null>(null)
   const [statusMessage, setStatusMessage] = React.useState(
-    'Selecione um project_id e uma revisão real para abrir o authoring de Jupiter com circuitos, pontos, condutos e quadro visível na revisão ativa.'
+    t('aurion.elec_initial_status')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
   const [loadingRevision, setLoadingRevision] = React.useState(false)
@@ -218,7 +220,7 @@ export const ElectricalModule: React.FC = () => {
     if (result.error) {
       setLatestRevision(null)
       setRevisionId('')
-      setErrorMessage(result.error || 'Nao foi possivel resolver a revisao ativa do projeto.')
+      setErrorMessage(result.error || t('aurion.disc_resolve_revision_error'))
       return
     }
 
@@ -248,7 +250,7 @@ export const ElectricalModule: React.FC = () => {
       })
     }
     setErrorMessage('')
-    setStatusMessage(`Revisao ${nextRevisionId} aplicada ao workspace de Jupiter.`)
+    setStatusMessage(t('aurion.disc_revision_applied_template', undefined, { revision: nextRevisionId, module: 'Jupiter' }))
   }, [currentProject, latestRevision?.revision_id, projectId, setProject])
 
   React.useEffect(() => {
@@ -265,7 +267,7 @@ export const ElectricalModule: React.FC = () => {
   }, [currentProject, projectId, revisionId, setProject])
 
   const workspaceReady = Boolean(projectId && revisionId)
-  const resources = React.useMemo(() => createResources(projectId, revisionId), [projectId, revisionId])
+  const resources = React.useMemo(() => createResources(projectId, revisionId), [projectId, revisionId, i18nTick])
   const workspaceState = React.useMemo(
     () =>
       resolveRevisionWorkspaceState({
@@ -275,13 +277,13 @@ export const ElectricalModule: React.FC = () => {
         latestRevision,
         loadingRevision,
         errorMessage,
-        missingProjectDetail: 'Informe ou abra um project_id real antes de lancar circuitos, pontos e paineis.',
+        missingProjectDetail: t('aurion.elec_missing_project'),
         missingRevisionDetail:
-          'Publique uma revisao valida da arquitetura ou escolha uma revisao existente antes do authoring revision-aware.',
+          t('aurion.elec_missing_revision'),
         onRefresh: () => void refreshProjectContext(),
         onUseLatestRevision: latestRevision ? applyLatestRevision : undefined,
       }),
-    [applyLatestRevision, errorMessage, latestRevision, loadingRevision, projectId, refreshProjectContext, revisionId]
+    [applyLatestRevision, errorMessage, i18nTick, latestRevision, loadingRevision, projectId, refreshProjectContext, revisionId]
   )
 
   return (
@@ -291,21 +293,21 @@ export const ElectricalModule: React.FC = () => {
           <div>
             <h2 className="text-xl font-semibold text-slate-900">Jupiter</h2>
             <p className="text-sm text-slate-600">
-              Authoring revision-aware de elétrica com fluxo de pontos, circuitos, condutos, quadro, visibilidade de painel e feedback técnico de confiança.
+              {t('aurion.elec_header_desc')}
             </p>
           </div>
           <div className="grid gap-2 md:grid-cols-[180px_160px_auto]">
             <Input value={projectId} placeholder="project_id" onChange={(event) => setProjectId(event.target.value)} />
             <Input value={revisionId} placeholder="revision_id" onChange={(event) => setRevisionId(event.target.value)} />
             <Button type="button" variant="outline" onClick={() => void refreshProjectContext()} disabled={loadingRevision}>
-              {loadingRevision ? 'Atualizando...' : 'Atualizar revisão'}
+              {loadingRevision ? t('aurion.cat_updating') : t('aurion.disc_update_revision')}
             </Button>
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-3 text-xs text-slate-500">
-          <span>Projeto: {projectId || 'n/a'}</span>
-          <span>Revisão ativa: {revisionId || latestRevision?.revision_id || 'n/a'}</span>
-          <span>Última revisão publicada: {latestRevision?.revision_id || 'n/a'}</span>
+          <span>{t('aurion.disc_project_label')} {projectId || 'n/a'}</span>
+          <span>{t('aurion.disc_active_revision_label')} {revisionId || latestRevision?.revision_id || 'n/a'}</span>
+          <span>{t('aurion.disc_last_published_revision_label')} {latestRevision?.revision_id || 'n/a'}</span>
         </div>
         {statusMessage ? <p className="mt-2 text-sm text-sky-700">{statusMessage}</p> : null}
         {errorMessage ? <p className="mt-2 text-sm text-rose-700">{errorMessage}</p> : null}
@@ -314,21 +316,21 @@ export const ElectricalModule: React.FC = () => {
       <div className="min-h-0 flex-1">
         <DisciplineWorkspace
           title="Jupiter"
-          subtitle="Cada entidade nasce vinculada a project_id, revision_id e discipline = electrical, pronta para authoring espacial, comentários, aprovação e trilha por shared element."
+          subtitle={t('aurion.elec_subtitle')}
           projectId={projectId}
           revisionId={revisionId}
           summaryEndpoint={workspaceReady ? `/electrical/project/${projectId}/summary?revision_id=${encodeURIComponent(revisionId)}` : undefined}
           uiMode="minimal"
           workspaceReady={workspaceReady}
-          workspaceDisabledReason="Informe um project_id válido e uma revisão existente antes de lançar ou revisar Jupiter na camada revision-aware."
+          workspaceDisabledReason={t('aurion.elec_disabled_reason')}
           workspaceState={workspaceState}
           resources={resources}
           authoringKit={{
-            createTools: ['Ponto elétrico', 'Circuito', 'Conduto', 'Quadro'],
-            modifyTools: ['Mover ponto', 'Ajustar rota', 'Snap em referência', 'Reorganizar circuito'],
-            analyzeTools: ['Painel / schedule', 'Queda de tensão', 'Consistência', 'Warnings ABNT'],
-            defaultMode: 'editar circuitos e pontos com quadro visível',
-            spatialEditingHint: 'Jupiter usa o viewer como entrada principal: selecione, mova, ajuste percurso e valide painel/circuito antes de consolidar o dimensionamento.',
+            createTools: [t('aurion.elec_tool_point'), t('aurion.circuit'), t('aurion.elec_tool_conduit'), t('aurion.jupiter_tool_panel')],
+            modifyTools: [t('aurion.jupiter_tool_move_point'), t('aurion.elec_tool_adjust_route'), t('aurion.elec_tool_snap_reference'), t('aurion.elec_tool_reorganize_circuit')],
+            analyzeTools: [t('aurion.elec_tool_panel_schedule'), t('aurion.voltage_drop'), t('aurion.disc_consistency'), t('aurion.disc_warnings_abnt')],
+            defaultMode: t('aurion.elec_default_mode'),
+            spatialEditingHint: t('aurion.elec_spatial_hint'),
           }}
           buildScene={buildScene}
           getMetrics={metrics}
@@ -339,9 +341,9 @@ export const ElectricalModule: React.FC = () => {
             <div className="space-y-3 text-sm text-slate-600">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <div className="font-medium text-slate-900">Fluxo de circuitos e painéis</div>
+                  <div className="font-medium text-slate-900">{t('aurion.elec_flow_title')}</div>
                   <div>
-                    Painel, circuito, conduto e ponto ficam no mesmo contexto de authoring para que a seleção no viewer guie o ajuste técnico e não apenas o cadastro.
+                    {t('aurion.elec_aux_desc')}
                   </div>
                 </div>
                 <Button
@@ -350,7 +352,7 @@ export const ElectricalModule: React.FC = () => {
                   variant="outline"
                   onClick={async () => {
                     if (!workspaceReady) {
-                      setErrorMessage('Resolva project_id e revision_id antes de iniciar a disciplina eletrica.')
+                      setErrorMessage(t('aurion.elec_resolve_before_start'))
                       return
                     }
                     const response = await disciplineEnginesAPI.createElectricalProject(projectId, revisionId, { level_id: 'L1' })
@@ -358,19 +360,19 @@ export const ElectricalModule: React.FC = () => {
                       setErrorMessage(response.error)
                       return
                     }
-                    setStatusMessage('Projeto eletrico inicial criado com quadro principal.')
+                    setStatusMessage(t('aurion.elec_project_created'))
                     setErrorMessage('')
                     await reloadWorkspace()
                   }}
                 >
-                  Criar base
+                  {t('aurion.disc_create_base')}
                 </Button>
                 <Button
                   type="button"
                   size="sm"
                   onClick={async () => {
                     if (!workspaceReady) {
-                      setErrorMessage('Resolva project_id e revision_id antes de dimensionar.')
+                      setErrorMessage(t('aurion.elec_resolve_before_sizing'))
                       return
                     }
                     const response = await disciplineEnginesAPI.dimensionElectricalProject(projectId, revisionId)
@@ -378,37 +380,31 @@ export const ElectricalModule: React.FC = () => {
                       setErrorMessage(response.error)
                       return
                     }
-                    setStatusMessage('Dimensionamento elétrico executado na revisão ativa.')
+                    setStatusMessage(t('aurion.elec_sizing_done'))
                     setErrorMessage('')
                     await reloadWorkspace()
                   }}
                 >
-                  Dimensionar
+                  {t('aurion.dimension')}
                 </Button>
                 <div className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
-                  Circuitos: {itemsByResource.circuits?.length ?? 0} | pontos: {itemsByResource.points?.length ?? 0} | condutos: {itemsByResource.conduits?.length ?? 0} | painel schedule:{' '}
-                  {Number(summaryPayload?.summary?.panel_schedule_count ?? 0)}
+                  {t('aurion.elec_counts_template', undefined, { circuits: itemsByResource.circuits?.length ?? 0, points: itemsByResource.points?.length ?? 0, conduits: itemsByResource.conduits?.length ?? 0, schedule: Number(summaryPayload?.summary?.panel_schedule_count ?? 0) })}
                 </div>
               </div>
               <div>
-                Seleção ativa: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || 'elemento')}` : 'nenhuma'}.
+                {t('aurion.disc_active_selection')}: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || t('aurion.disc_element_lower'))}` : t('aurion.disc_none_fem')}.
               </div>
               <div>
-                Último processamento: {String(summaryPayload?.last_dimensioning?.computed_at || 'ainda não executado')}
+                {t('aurion.elec_last_processing')} {String(summaryPayload?.last_dimensioning?.computed_at || t('aurion.elec_not_executed_yet'))}
               </div>
               <div>
-                Referências de arquitetura válidas: {Number(summaryPayload?.summary?.architecture_reference_count ?? 0)} de{' '}
-                {Number(summaryPayload?.summary?.architecture_available_count ?? 0)} elementos disponíveis.
+                {t('aurion.elec_arch_refs_template', undefined, { valid: Number(summaryPayload?.summary?.architecture_reference_count ?? 0), available: Number(summaryPayload?.summary?.architecture_available_count ?? 0) })}
               </div>
               <div>
-                Dependências estruturais mapeadas: {Number(summaryPayload?.summary?.structural_dependency_count ?? 0)} elementos.
+                {t('aurion.elec_struct_deps_template', undefined, { count: Number(summaryPayload?.summary?.structural_dependency_count ?? 0) })}
               </div>
               <div>
-                Conexão: {String(summaryPayload?.summary?.connection_feedback?.status || 'pending')} | pontos conectados:{' '}
-                {Number(summaryPayload?.summary?.connection_feedback?.connected_point_count ?? 0)}/
-                {Number(summaryPayload?.summary?.connection_feedback?.point_count ?? 0)} | circuitos roteados:{' '}
-                {Number(summaryPayload?.summary?.connection_feedback?.routed_circuit_count ?? 0)}/
-                {Number(summaryPayload?.summary?.connection_feedback?.circuit_count ?? 0)}
+                {t('aurion.elec_connection_template', undefined, { status: String(summaryPayload?.summary?.connection_feedback?.status || 'pending'), connected: Number(summaryPayload?.summary?.connection_feedback?.connected_point_count ?? 0), points: Number(summaryPayload?.summary?.connection_feedback?.point_count ?? 0), routed: Number(summaryPayload?.summary?.connection_feedback?.routed_circuit_count ?? 0), circuits: Number(summaryPayload?.summary?.connection_feedback?.circuit_count ?? 0) })}
               </div>
               <div
                 className={`rounded-lg border px-3 py-2 text-xs ${
@@ -417,7 +413,7 @@ export const ElectricalModule: React.FC = () => {
                     : 'border-amber-200 bg-amber-50 text-amber-800'
                 }`}
               >
-                {String(summaryPayload?.summary?.circuit_consistency_message || 'Dimensione os circuitos para consolidar quadro, visibilidade de painel e coerência elétrica.')}
+                {String(summaryPayload?.summary?.circuit_consistency_message || t('aurion.elec_sizing_hint'))}
               </div>
             </div>
           )}

@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button } from '@/components/ui'
 import { apiClient } from '@/api/client'
 import { DisciplineWorkspace, type DisciplineResourceConfig } from './shared/DisciplineWorkspace'
@@ -10,13 +11,14 @@ function safeNumber(value: unknown, fallback = 0): number {
   return Number.isFinite(numeric) ? numeric : fallback
 }
 
-const resources: DisciplineResourceConfig[] = [
+function buildResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'courts',
-    label: 'Quadras',
+    label: t('aurion.stad_courts'),
     endpoint: '/stadium/courts',
     idPrefix: 'COURT',
-    description: 'Quadras esportivas com posicao, marcacao, zonas de apoio e hooks de iluminacao/drenagem.',
+    description: t('aurion.stad_courts_desc'),
     allowDelete: true,
     extractItems: (payload) => payload?.courts ?? [],
     buildFormValues: (item) => {
@@ -38,16 +40,16 @@ const resources: DisciplineResourceConfig[] = [
     },
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'sport_type', label: 'Esporte', defaultValue: 'futsal' },
-      { name: 'length_m', label: 'Comprimento', type: 'number', step: '0.1', defaultValue: '28' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '15' },
+      { name: 'sport_type', label: t('aurion.stad_sport'), defaultValue: 'futsal' },
+      { name: 'length_m', label: t('aurion.field_length'), type: 'number', step: '0.1', defaultValue: '28' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '15' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'surface_type', label: 'Superficie', defaultValue: 'synthetic' },
-      { name: 'court_marking', label: 'Marcacao', defaultValue: 'multi_sport' },
-      { name: 'spectator_support', label: 'Apoio', defaultValue: 'bleacher_light' },
-      { name: 'surrounding_zone', label: 'Entorno', defaultValue: 'outdoor_sports' },
+      { name: 'surface_type', label: t('aurion.stad_surface_plain'), defaultValue: 'synthetic' },
+      { name: 'court_marking', label: t('aurion.lares_tool_marking'), defaultValue: 'multi_sport' },
+      { name: 'spectator_support', label: t('aurion.stad_support'), defaultValue: 'bleacher_light' },
+      { name: 'surrounding_zone', label: t('aurion.stad_surrounding'), defaultValue: 'outdoor_sports' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -68,10 +70,10 @@ const resources: DisciplineResourceConfig[] = [
   },
   {
     key: 'equipment',
-    label: 'Equipamentos',
+    label: t('aurion.stad_equipment'),
     endpoint: '/stadium/equipment',
     idPrefix: 'EQP',
-    description: 'Equipamentos esportivos com zona de apoio e hooks de infraestrutura.',
+    description: t('aurion.stad_equipment_desc'),
     allowDelete: true,
     extractItems: (payload) => payload?.equipment ?? [],
     buildFormValues: (item) => {
@@ -93,16 +95,16 @@ const resources: DisciplineResourceConfig[] = [
     },
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'goal' },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'goal' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'length_m', label: 'Comprimento', type: 'number', step: '0.1', defaultValue: '2' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '0.6' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'support_zone', label: 'Support zone', defaultValue: 'sideline' },
-      { name: 'lighting_hook_id', label: 'Lighting hook', defaultValue: 'LGT_MAIN' },
-      { name: 'drainage_hook_id', label: 'Drainage hook', defaultValue: 'DRN_MAIN' },
+      { name: 'length_m', label: t('aurion.field_length'), type: 'number', step: '0.1', defaultValue: '2' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '0.6' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'support_zone', label: t('aurion.stad_support_zone'), defaultValue: 'sideline' },
+      { name: 'lighting_hook_id', label: t('aurion.stad_lighting_hook'), defaultValue: 'LGT_MAIN' },
+      { name: 'drainage_hook_id', label: t('aurion.stad_drainage_hook'), defaultValue: 'DRN_MAIN' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -124,10 +126,10 @@ const resources: DisciplineResourceConfig[] = [
   },
   {
     key: 'lighting',
-    label: 'Iluminacao',
+    label: t('aurion.stad_lighting_plain'),
     endpoint: '/stadium/lighting',
     idPrefix: 'LGT',
-    description: 'Iluminacao esportiva com grupo, altura do poste e gancho de drenagem.',
+    description: t('aurion.stad_lighting_desc'),
     allowDelete: true,
     extractItems: (payload) => payload?.lighting ?? [],
     buildFormValues: (item) => {
@@ -148,16 +150,16 @@ const resources: DisciplineResourceConfig[] = [
     },
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'floodlight' },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'floodlight' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'power_watts', label: 'Potencia', type: 'number', step: '1', defaultValue: '1200' },
-      { name: 'coverage_area', label: 'Cobertura', type: 'number', step: '0.1', defaultValue: '120' },
-      { name: 'pole_height_m', label: 'Altura poste', type: 'number', step: '0.1', defaultValue: '12' },
-      { name: 'lighting_hook_group', label: 'Grupo', defaultValue: 'field_main' },
-      { name: 'drainage_hook_id', label: 'Drainage hook', defaultValue: 'DRN_MAIN' },
-      { name: 'support_zone', label: 'Zona', defaultValue: 'perimeter' },
+      { name: 'power_watts', label: t('aurion.stad_power_plain'), type: 'number', step: '1', defaultValue: '1200' },
+      { name: 'coverage_area', label: t('aurion.stad_coverage'), type: 'number', step: '0.1', defaultValue: '120' },
+      { name: 'pole_height_m', label: t('aurion.stad_pole_height'), type: 'number', step: '0.1', defaultValue: '12' },
+      { name: 'lighting_hook_group', label: t('aurion.stad_group'), defaultValue: 'field_main' },
+      { name: 'drainage_hook_id', label: t('aurion.stad_drainage_hook'), defaultValue: 'DRN_MAIN' },
+      { name: 'support_zone', label: t('aurion.lares_tool_zone'), defaultValue: 'perimeter' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -171,14 +173,14 @@ const resources: DisciplineResourceConfig[] = [
       support_zone: textValue(values, 'support_zone', 'perimeter'),
     }),
     itemSummary: (item) =>
-      `${item.type} | ${item.power_watts} W | grupo ${item.lighting_hook_group || '-'}`,
+      t('aurion.stad_lighting_summary_template', undefined, { type: String(item.type), power: String(item.power_watts), group: String(item.lighting_hook_group || '-') }),
   },
   {
     key: 'supportZones',
-    label: 'Support zones',
+    label: t('aurion.tree_support_zones'),
     endpoint: '/stadium/support-zones',
     idPrefix: 'SUP',
-    description: 'Zonas de apoio, espectadores e servicos que organizam o entorno esportivo outdoor.',
+    description: t('aurion.stad_support_zones_desc'),
     allowDelete: true,
     extractItems: (payload) => payload?.items ?? [],
     buildFormValues: (item) => ({
@@ -192,12 +194,12 @@ const resources: DisciplineResourceConfig[] = [
     }),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'name', label: 'Nome', defaultValue: 'Support zone' },
-      { name: 'zone_type', label: 'Tipo', defaultValue: 'support_zone' },
-      { name: 'points', label: 'Pontos JSON', defaultValue: '[[0,0],[8,0],[8,3],[0,3]]' },
-      { name: 'sport_type', label: 'Esporte', defaultValue: 'multi_sport' },
-      { name: 'spectator_support', label: 'Apoio', defaultValue: 'bleacher_light' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'inspecao_trimestral' },
+      { name: 'name', label: t('aurion.stad_name'), defaultValue: 'Support zone' },
+      { name: 'zone_type', label: t('aurion.type'), defaultValue: 'support_zone' },
+      { name: 'points', label: t('aurion.stad_points_json'), defaultValue: '[[0,0],[8,0],[8,3],[0,3]]' },
+      { name: 'sport_type', label: t('aurion.stad_sport'), defaultValue: 'multi_sport' },
+      { name: 'spectator_support', label: t('aurion.stad_support'), defaultValue: 'bleacher_light' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'inspecao_trimestral' },
     ],
     buildPayload: (values) => {
       let points: Array<Array<number>> = [[0, 0], [8, 0], [8, 3], [0, 3]]
@@ -220,14 +222,14 @@ const resources: DisciplineResourceConfig[] = [
       }
     },
     itemSummary: (item) =>
-      `${item.zone_type} | ${(item.points ?? []).length} ponto(s) | ${item.spectator_support || '-'}`,
+      t('aurion.stad_zone_summary_template', undefined, { type: String(item.zone_type), points: (item.points ?? []).length, support: String(item.spectator_support || '-') }),
   },
   {
     key: 'outdoorAssets',
-    label: 'Outdoor assets',
+    label: t('aurion.stad_outdoor_assets'),
     endpoint: '/stadium/outdoor-assets',
     idPrefix: 'OUT',
-    description: 'Arquibancadas leves, sinalizacao, mobiliario e apoios outdoor integrados ao viewer e ao catalogo.',
+    description: t('aurion.stad_outdoor_assets_desc'),
     allowDelete: true,
     extractItems: (payload) => payload?.items ?? [],
     buildFormValues: (item) => ({
@@ -248,19 +250,19 @@ const resources: DisciplineResourceConfig[] = [
     }),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'bleacher' },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'bleacher' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '2.4' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '1.1' },
-      { name: 'rotation_deg', label: 'Rotacao', type: 'number', step: '1', defaultValue: '0' },
-      { name: 'support_zone', label: 'Support zone', defaultValue: 'SUPPORT_01' },
-      { name: 'lighting_hook_group', label: 'Lighting', defaultValue: 'field_main' },
-      { name: 'drainage_hook_id', label: 'Drainage', defaultValue: 'DRN_MAIN' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'inspecao_trimestral' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '2.4' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '1.1' },
+      { name: 'rotation_deg', label: t('aurion.stad_rotation_plain'), type: 'number', step: '1', defaultValue: '0' },
+      { name: 'support_zone', label: t('aurion.stad_support_zone'), defaultValue: 'SUPPORT_01' },
+      { name: 'lighting_hook_group', label: t('aurion.tree_lighting'), defaultValue: 'field_main' },
+      { name: 'drainage_hook_id', label: t('aurion.stad_drainage'), defaultValue: 'DRN_MAIN' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'inspecao_trimestral' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -277,9 +279,10 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: textValue(values, 'sinapi_code'),
     }),
     itemSummary: (item) =>
-      `${item.type} | ${item.width_m} x ${item.depth_m} m | zona ${item.support_zone || '-'}`,
+      t('aurion.stad_asset_summary_template', undefined, { type: String(item.type), width: String(item.width_m), depth: String(item.depth_m), zone: String(item.support_zone || '-') }),
   },
-]
+  ]
+}
 
 function metrics(_: any, itemsByResource: Record<string, any[]>) {
   const courts = itemsByResource.courts ?? []
@@ -297,20 +300,21 @@ function metrics(_: any, itemsByResource: Record<string, any[]>) {
   )
 
   return [
-    { label: 'Quadras', value: String(courts.length) },
-    { label: 'Support zones', value: String(supportZones.length) },
-    { label: 'Outdoor assets', value: String(outdoorAssets.length) },
-    { label: 'Equipamentos', value: String(equipmentItems.length) },
-    { label: 'Iluminacao', value: String(lightingSystems.length) },
-    { label: 'Potencia', value: `${totalLightingPower.toFixed(0)} W` },
-    { label: 'Cobertura', value: `${totalCoverage.toFixed(1)} m2` },
+    { label: t('aurion.stad_courts'), value: String(courts.length) },
+    { label: t('aurion.tree_support_zones'), value: String(supportZones.length) },
+    { label: t('aurion.stad_outdoor_assets'), value: String(outdoorAssets.length) },
+    { label: t('aurion.stad_equipment'), value: String(equipmentItems.length) },
+    { label: t('aurion.stad_lighting_plain'), value: String(lightingSystems.length) },
+    { label: t('aurion.stad_power_plain'), value: `${totalLightingPower.toFixed(0)} W` },
+    { label: t('aurion.stad_coverage'), value: `${totalCoverage.toFixed(1)} m2` },
   ]
 }
 
 export const StadiumModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [toolBusy, setToolBusy] = React.useState('')
   const [toolMessage, setToolMessage] = React.useState(
-    'Use os atalhos para criar support zones e ativos outdoor sem sair do fluxo esportivo.'
+    t('aurion.stad_tool_initial')
   )
 
   const createSupportZoneTool = async (reloadWorkspace: () => Promise<void>) => {
@@ -330,7 +334,7 @@ export const StadiumModule: React.FC = () => {
       return
     }
     await reloadWorkspace()
-    setToolMessage('Support zone criada para arquibancada leve e apoio do entorno esportivo.')
+    setToolMessage(t('aurion.stad_support_created'))
   }
 
   const createOutdoorAssetTool = async (reloadWorkspace: () => Promise<void>) => {
@@ -354,21 +358,21 @@ export const StadiumModule: React.FC = () => {
       return
     }
     await reloadWorkspace()
-    setToolMessage('Outdoor asset criado para apoio esportivo e showcase do viewer.')
+    setToolMessage(t('aurion.stad_asset_created'))
   }
 
   return (
     <DisciplineWorkspace
       title="Stadium"
-      subtitle="Fluxo outdoor esportivo com quadras, support zones, equipamentos, ativos de apoio, iluminacao e entorno integrado ao catalogo."
+      subtitle={t('aurion.stad_subtitle')}
       uiMode="minimal"
-      resources={resources}
+      resources={buildResources()}
       authoringKit={{
-        createTools: ['Quadra', 'Support zone', 'Equipamento', 'Iluminacao'],
-        modifyTools: ['Mover ativo', 'Snap por zona', 'Ajustar suporte', 'Reposicionar entorno'],
-        analyzeTools: ['Cobertura de luz', 'Apoio esportivo', 'Hooks drenagem', 'Warnings'],
-        defaultMode: 'editar quadra e zonas de apoio com ativos posicionados',
-        spatialEditingHint: 'Stadium usa o viewer para editar quadra, suporte e iluminacao em conjunto, deixando o fluxo esportivo mais proximo de authoring do que de cadastro isolado.',
+        createTools: [t('aurion.stad_tool_court'), t('aurion.stad_support_zone'), t('aurion.stad_tool_equipment'), t('aurion.stad_lighting_plain')],
+        modifyTools: [t('aurion.stad_tool_move_asset'), t('aurion.stad_tool_snap_zone'), t('aurion.stad_tool_adjust_support'), t('aurion.stad_tool_reposition')],
+        analyzeTools: [t('aurion.stad_tool_light_coverage'), t('aurion.stad_tool_sports_support'), t('aurion.stad_tool_drainage_hooks'), t('aurion.warnings')],
+        defaultMode: t('aurion.stad_default_mode'),
+        spatialEditingHint: t('aurion.stad_spatial_hint'),
       }}
       buildScene={(itemsByResource) =>
         buildStadiumViewerScene(
@@ -383,14 +387,14 @@ export const StadiumModule: React.FC = () => {
       renderAuxPanel={({ itemsByResource, reloadWorkspace, selectedViewerElement }) => (
         <div className="space-y-4 text-sm text-slate-600">
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <div className="font-medium text-slate-900">Outdoor tools</div>
-            <div className="mt-1">Atalhos para support zones e ativos outdoor no fluxo esportivo.</div>
+            <div className="font-medium text-slate-900">{t('aurion.nai_outdoor_tools')}</div>
+            <div className="mt-1">{t('aurion.stad_shortcuts_desc')}</div>
             <div className="mt-3 flex flex-wrap gap-2">
               <Button type="button" onClick={() => void createSupportZoneTool(reloadWorkspace)} disabled={toolBusy === 'support'}>
-                {toolBusy === 'support' ? 'Criando support zone...' : 'Support zone tool'}
+                {toolBusy === 'support' ? t('aurion.stad_creating_support') : t('aurion.stad_support_tool')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void createOutdoorAssetTool(reloadWorkspace)} disabled={toolBusy === 'asset'}>
-                {toolBusy === 'asset' ? 'Criando asset outdoor...' : 'Outdoor asset tool'}
+                {toolBusy === 'asset' ? t('aurion.stad_creating_asset') : t('aurion.stad_asset_tool')}
               </Button>
             </div>
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
@@ -398,28 +402,24 @@ export const StadiumModule: React.FC = () => {
             </div>
           </div>
           <div className="rounded-xl border border-slate-200 bg-white p-4">
-            <div className="font-medium text-slate-900">Confianca de authoring</div>
+            <div className="font-medium text-slate-900">{t('aurion.nai_authoring_confidence_plain')}</div>
             <div className="mt-2">
-              Selecao ativa: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || 'elemento')}` : 'nenhuma'}.
+              {t('aurion.disc_active_selection_plain')}: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || t('aurion.disc_element_lower'))}` : t('aurion.disc_none_fem')}.
             </div>
             <div className="mt-2">
-              Quadras: {itemsByResource.courts?.length ?? 0} | support zones: {itemsByResource.supportZones?.length ?? 0} | assets:{' '}
-              {itemsByResource.outdoorAssets?.length ?? 0}
+              {t('aurion.stad_counts_template', undefined, { courts: itemsByResource.courts?.length ?? 0, zones: itemsByResource.supportZones?.length ?? 0, assets: itemsByResource.outdoorAssets?.length ?? 0 })}
             </div>
             <div className="mt-2">
-              Equipamentos: {itemsByResource.equipment?.length ?? 0} | iluminacao: {itemsByResource.lighting?.length ?? 0}
+              {t('aurion.stad_counts2_template', undefined, { equipment: itemsByResource.equipment?.length ?? 0, lighting: itemsByResource.lighting?.length ?? 0 })}
             </div>
           </div>
           <div className="space-y-2 text-sm text-slate-600">
-            <div className="font-medium text-slate-900">Outdoor schema Stadium</div>
+            <div className="font-medium text-slate-900">{t('aurion.stad_schema_title')}</div>
             <div>
-              Quadras agora aceitam posicao real, marcacao, zonas de apoio, hooks de iluminacao/drenagem e
-              melhor leitura do entorno esportivo.
+              {t('aurion.stad_note')}
             </div>
             <div>
-              Itens carregados: {itemsByResource.courts?.length ?? 0} quadras, {itemsByResource.supportZones?.length ?? 0} support zones,{' '}
-              {itemsByResource.outdoorAssets?.length ?? 0} assets outdoor, {itemsByResource.equipment?.length ?? 0} equipamentos e{' '}
-              {itemsByResource.lighting?.length ?? 0} sistemas de iluminacao.
+              {t('aurion.stad_loaded_template', undefined, { courts: itemsByResource.courts?.length ?? 0, zones: itemsByResource.supportZones?.length ?? 0, assets: itemsByResource.outdoorAssets?.length ?? 0, equipment: itemsByResource.equipment?.length ?? 0, lighting: itemsByResource.lighting?.length ?? 0 })}
             </div>
           </div>
         </div>

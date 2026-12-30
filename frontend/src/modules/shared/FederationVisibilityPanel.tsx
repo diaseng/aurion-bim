@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button } from '@/components/ui'
 import type { FederationSurface } from '@/types'
 
@@ -42,6 +43,7 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
   disciplineFilter,
   onDisciplineChange,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const complianceEntries = React.useMemo(
     () => Object.entries(federation?.compliance_by_module ?? {}).slice(0, 4),
     [federation]
@@ -52,9 +54,9 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
       <div className="rounded-lg border border-slate-200 bg-white p-3">
         <div className="flex flex-col gap-2 lg:flex-row lg:items-start lg:justify-between">
           <div>
-            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Federation visibility</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.fed_title')}</div>
             <div className="mt-1 text-sm text-slate-700">
-              Leitura rápida por disciplina, isolamento de domínio e sinais de clash/compliance sem sair do canvas.
+              {t('aurion.fed_desc')}
             </div>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -64,20 +66,20 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
               variant={disciplineFilter === 'all' ? 'default' : 'outline'}
               onClick={() => onDisciplineChange('all')}
             >
-              Todas
+              {t('aurion.fed_all_fem')}
             </Button>
             {ISOLATION_PRESETS.map((preset) => {
               const discipline = resolveVisibleDiscipline(federation, preset.candidates)
               return (
                 <Button
-                  key={preset.label}
+                  key={translateServerLabel(preset.label)}
                   type="button"
                   size="sm"
                   variant={disciplineFilter === discipline && discipline ? 'default' : 'outline'}
                   disabled={!discipline}
                   onClick={() => discipline && onDisciplineChange(discipline)}
                 >
-                  {preset.label}
+                  {translateServerLabel(preset.label)}
                 </Button>
               )
             })}
@@ -88,7 +90,7 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
       <div className="grid gap-3 xl:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.95fr)]">
         <div className="space-y-3">
           <div className="rounded-lg border border-slate-200 bg-white p-3">
-            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Disciplinas na federação</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.fed_disciplines')}</div>
             <div className="mt-3 grid gap-2 md:grid-cols-2">
               {(federation?.discipline_states ?? []).map((state) => {
                 const layer = (federation?.layers ?? []).find(
@@ -108,7 +110,7 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
                       <div>
                         <div className="text-sm font-semibold capitalize">{state.discipline}</div>
                         <div className={`mt-1 text-xs ${active ? 'text-slate-300' : 'text-slate-500'}`}>
-                          {state.layer_name || layer?.layer_name || 'layer sem nome'} | rev {state.revision_id}
+                          {t('aurion.fed_rev_template', undefined, { layer: state.layer_name || layer?.layer_name || t('aurion.fed_unnamed_layer'), revision: state.revision_id })}
                         </div>
                       </div>
                       <span
@@ -118,13 +120,13 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
                     </div>
                     <div className={`mt-3 flex flex-wrap gap-2 text-xs ${active ? 'text-slate-200' : 'text-slate-600'}`}>
                       <span className={`rounded-full px-2 py-1 ${active ? 'bg-white/10' : 'bg-white'}`}>
-                        {state.element_count} elementos
+                        {t('aurion.fed_elements_template', undefined, { count: state.element_count })}
                       </span>
                       <span className={`rounded-full px-2 py-1 ${active ? 'bg-white/10' : 'bg-white'}`}>
-                        compliance {state.compliance_status || 'pending'}
+                        {t('aurion.fed_compliance_template', undefined, { status: state.compliance_status || 'pending' })}
                       </span>
                       <span className={`rounded-full px-2 py-1 ${active ? 'bg-white/10' : 'bg-white'}`}>
-                        shared coords {state.shared_coordinates_ready ? 'ready' : 'pending'}
+                        {t('aurion.fed_shared_coords_template', undefined, { status: state.shared_coordinates_ready ? 'ready' : 'pending' })}
                       </span>
                     </div>
                   </button>
@@ -132,7 +134,7 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
               })}
               {!federation?.discipline_states?.length ? (
                 <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 px-3 py-4 text-sm text-slate-500">
-                  Publique ao menos uma revisão para popular a leitura disciplinar da federação.
+                  {t('aurion.fed_empty')}
                 </div>
               ) : null}
             </div>
@@ -140,7 +142,7 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
 
           {Array.isArray(federation?.linked_models) && federation.linked_models.length ? (
             <div className="rounded-lg border border-slate-200 bg-white p-3">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Modelos vinculados</div>
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.fed_linked_models')}</div>
               <div className="mt-3 grid gap-2 md:grid-cols-2">
                 {federation.linked_models.slice(0, 4).map((model) => (
                   <div key={model.import_id} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-sm text-slate-700">
@@ -157,22 +159,22 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
 
         <div className="space-y-3">
           <div className="rounded-lg border border-slate-200 bg-white p-3">
-            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Clash</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.fed_clash')}</div>
             <div className="mt-3 grid grid-cols-3 gap-2">
               <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Total</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.fed_total')}</div>
                 <div className="mt-1 text-lg font-semibold text-slate-900">
                   {Number(federation?.clash_detection?.total_clashes ?? 0)}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Abertos</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.fed_open')}</div>
                 <div className="mt-1 text-lg font-semibold text-rose-700">
                   {Number(federation?.clash_detection?.open_clashes ?? 0)}
                 </div>
               </div>
               <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Resolvidos</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.fed_resolved')}</div>
                 <div className="mt-1 text-lg font-semibold text-emerald-700">
                   {Number(federation?.clash_detection?.resolved_clashes ?? 0)}
                 </div>
@@ -186,7 +188,7 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
           </div>
 
           <div className="rounded-lg border border-slate-200 bg-white p-3">
-            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Compliance por módulo</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.fed_compliance_module')}</div>
             <div className="mt-3 space-y-2">
               {complianceEntries.map(([moduleId, payload]) => (
                 <div key={moduleId} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-sm text-slate-700">
@@ -197,13 +199,13 @@ export const FederationVisibilityPanel: React.FC<FederationVisibilityPanelProps>
                     </span>
                   </div>
                   <div className="mt-2 text-xs text-slate-500">
-                    ABNT {payload.abnt_rules_applied?.length ?? 0} | ISO {payload.iso_rules_applied?.length ?? 0}
+                    {t('aurion.fed_rules_template', undefined, { abnt: payload.abnt_rules_applied?.length ?? 0, iso: payload.iso_rules_applied?.length ?? 0 })}
                   </div>
                 </div>
               ))}
               {!complianceEntries.length ? (
                 <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 px-3 py-4 text-sm text-slate-500">
-                  Compliance ainda nao consolidado para esta federação.
+                  {t('aurion.fed_compliance_empty_plain')}
                 </div>
               ) : null}
             </div>

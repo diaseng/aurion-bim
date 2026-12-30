@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button } from '@/components/ui'
 import { apiClient } from '@/api/client'
 import { DisciplineWorkspace, type DisciplineResourceConfig } from './shared/DisciplineWorkspace'
@@ -16,28 +17,29 @@ function withNaiadeLayer<T extends { properties?: Record<string, unknown>; layer
   }
 }
 
-const resources: DisciplineResourceConfig[] = [
+function buildResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'pools',
-    label: 'Piscinas',
+    label: t('aurion.nai_pools'),
     endpoint: '/naiade/pools',
     idPrefix: 'POOL',
-    description: 'Piscinas com tipo, deck, impermeabilizacao e ganchos para Netuno, Jupiter e Saturno.',
+    description: t('aurion.nai_pools_desc'),
     allowDelete: true,
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'length_m', label: 'Comprimento', type: 'number', step: '0.1', defaultValue: '8' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '3' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '1.4' },
-      { name: 'pool_type', label: 'Tipo piscina', defaultValue: 'rectangular_pool' },
-      { name: 'deck_integration', label: 'Deck', defaultValue: 'deck_molhado' },
-      { name: 'waterproofing_hint', label: 'Impermeabilizacao', defaultValue: 'manta_flexivel' },
-      { name: 'hydraulic_hook_id', label: 'Hook Netuno', placeholder: 'pump or connection id' },
-      { name: 'electrical_hook_id', label: 'Hook Jupiter', placeholder: 'panel or light id' },
+      { name: 'length_m', label: t('aurion.field_length'), type: 'number', step: '0.1', defaultValue: '8' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '3' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '1.4' },
+      { name: 'pool_type', label: t('aurion.nai_pool_type'), defaultValue: 'rectangular_pool' },
+      { name: 'deck_integration', label: t('aurion.nai_deck'), defaultValue: 'deck_molhado' },
+      { name: 'waterproofing_hint', label: t('aurion.nai_waterproofing_plain'), defaultValue: 'manta_flexivel' },
+      { name: 'hydraulic_hook_id', label: t('aurion.nai_hook_netuno'), placeholder: t('aurion.nai_placeholder_pump') },
+      { name: 'electrical_hook_id', label: t('aurion.nai_hook_jupiter'), placeholder: t('aurion.nai_placeholder_panel') },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -61,25 +63,25 @@ const resources: DisciplineResourceConfig[] = [
   },
   {
     key: 'spas',
-    label: 'Spas',
+    label: t('aurion.tree_spas'),
     endpoint: '/naiade/spas',
     idPrefix: 'SPA',
-    description: 'Spas com tipologia, deck e integracao hidraulica/eletrica mais explicita.',
+    description: t('aurion.nai_spas_desc'),
     allowDelete: true,
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'diameter_m', label: 'Diametro', type: 'number', step: '0.1', defaultValue: '2.4' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '0.9' },
-      { name: 'seats', label: 'Assentos', type: 'number', step: '1', defaultValue: '6' },
-      { name: 'spa_type', label: 'Tipo spa', defaultValue: 'heated_spa' },
-      { name: 'deck_integration', label: 'Deck', defaultValue: 'deck_integrado' },
-      { name: 'waterproofing_hint', label: 'Impermeabilizacao', defaultValue: 'argamassa_polimerica' },
-      { name: 'hydraulic_hook_id', label: 'Hook Netuno', placeholder: 'pump or connection id' },
-      { name: 'electrical_hook_id', label: 'Hook Jupiter', placeholder: 'panel or light id' },
+      { name: 'diameter_m', label: t('aurion.nai_diameter_plain'), type: 'number', step: '0.1', defaultValue: '2.4' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '0.9' },
+      { name: 'seats', label: t('aurion.nai_seats'), type: 'number', step: '1', defaultValue: '6' },
+      { name: 'spa_type', label: t('aurion.nai_spa_type'), defaultValue: 'heated_spa' },
+      { name: 'deck_integration', label: t('aurion.nai_deck'), defaultValue: 'deck_integrado' },
+      { name: 'waterproofing_hint', label: t('aurion.nai_waterproofing_plain'), defaultValue: 'argamassa_polimerica' },
+      { name: 'hydraulic_hook_id', label: t('aurion.nai_hook_netuno'), placeholder: t('aurion.nai_placeholder_pump') },
+      { name: 'electrical_hook_id', label: t('aurion.nai_hook_jupiter'), placeholder: t('aurion.nai_placeholder_panel') },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -98,30 +100,30 @@ const resources: DisciplineResourceConfig[] = [
       saturno_category: 'spa',
     }),
     itemSummary: (item) =>
-      `${item.spa_type || 'spa'} | diam ${item.diameter_m}m | ${item.seats} assentos`,
+      t('aurion.nai_spa_summary_template', undefined, { type: String(item.spa_type || 'spa'), diameter: String(item.diameter_m), seats: String(item.seats) }),
   },
   {
     key: 'waterFeatures',
-    label: 'Lagos e Espelhos',
+    label: t('aurion.nai_lakes_mirrors'),
     endpoint: '/naiade/water-features',
     idPrefix: 'WF',
-    description: 'Lagos, fontes e espelhos com papel paisagistico e pistas de impermeabilizacao/deck.',
+    description: t('aurion.nai_lakes_desc'),
     allowDelete: true,
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'kind', label: 'Tipo', defaultValue: 'lake' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'L1' },
+      { name: 'kind', label: t('aurion.type'), defaultValue: 'lake' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'L1' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'length_m', label: 'Comprimento', type: 'number', step: '0.1', defaultValue: '6' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '0.5' },
-      { name: 'deck_integration', label: 'Deck', defaultValue: 'borda_seca' },
-      { name: 'waterproofing_hint', label: 'Impermeabilizacao', defaultValue: 'aditivo_cristalizante' },
-      { name: 'landscape_role', label: 'Papel paisagistico', defaultValue: 'ornamental_focus' },
-      { name: 'hydraulic_hook_id', label: 'Hook Netuno', placeholder: 'pump or connection id' },
-      { name: 'electrical_hook_id', label: 'Hook Jupiter', placeholder: 'panel or light id' },
+      { name: 'length_m', label: t('aurion.field_length'), type: 'number', step: '0.1', defaultValue: '6' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '0.5' },
+      { name: 'deck_integration', label: t('aurion.nai_deck'), defaultValue: 'borda_seca' },
+      { name: 'waterproofing_hint', label: t('aurion.nai_waterproofing_plain'), defaultValue: 'aditivo_cristalizante' },
+      { name: 'landscape_role', label: t('aurion.nai_landscape_role_plain'), defaultValue: 'ornamental_focus' },
+      { name: 'hydraulic_hook_id', label: t('aurion.nai_hook_netuno'), placeholder: t('aurion.nai_placeholder_pump') },
+      { name: 'electrical_hook_id', label: t('aurion.nai_hook_jupiter'), placeholder: t('aurion.nai_placeholder_panel') },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -143,7 +145,8 @@ const resources: DisciplineResourceConfig[] = [
     itemSummary: (item) =>
       `${item.kind} | ${item.length_m} x ${item.width_m} x ${item.depth_m}m | ${item.landscape_role || '-'}`,
   },
-]
+  ]
+}
 
 function metrics(summary: any, itemsByResource: Record<string, any[]>) {
   const counts = summary?.counts ?? {}
@@ -153,11 +156,11 @@ function metrics(summary: any, itemsByResource: Record<string, any[]>) {
       .filter((item) => item.hydraulic_hook_id || item.electrical_hook_id).length
 
   return [
-    { label: 'Piscinas', value: String(counts.pools ?? itemsByResource.pools?.length ?? 0) },
-    { label: 'Spas', value: String(counts.spas ?? itemsByResource.spas?.length ?? 0) },
-    { label: 'Lagos/Espelhos', value: String(counts.water_features ?? itemsByResource.waterFeatures?.length ?? 0) },
-    { label: 'Volume', value: `${Number((quantities.pool_volume_m3 ?? 0) + (quantities.spa_volume_m3 ?? 0) + (quantities.water_feature_volume_m3 ?? 0)).toFixed(1)} m3` },
-    { label: 'Links infra', value: String(linkedItems) },
+    { label: t('aurion.nai_pools'), value: String(counts.pools ?? itemsByResource.pools?.length ?? 0) },
+    { label: t('aurion.tree_spas'), value: String(counts.spas ?? itemsByResource.spas?.length ?? 0) },
+    { label: t('aurion.nai_lakes_mirrors_short'), value: String(counts.water_features ?? itemsByResource.waterFeatures?.length ?? 0) },
+    { label: t('aurion.str_volume'), value: `${Number((quantities.pool_volume_m3 ?? 0) + (quantities.spa_volume_m3 ?? 0) + (quantities.water_feature_volume_m3 ?? 0)).toFixed(1)} m3` },
+    { label: t('aurion.nai_links_infra'), value: String(linkedItems) },
   ]
 }
 
@@ -228,9 +231,10 @@ function buildScene(itemsByResource: Record<string, any[]>) {
 }
 
 export const NaiadeModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [toolBusy, setToolBusy] = React.useState(false)
   const [toolMessage, setToolMessage] = React.useState(
-    'Use o water tool para iniciar rapidamente espelhos d agua, fontes e bordas de piscina.'
+    t('aurion.nai_tool_initial')
   )
 
   const createWaterTool = async (reloadWorkspace: () => Promise<void>) => {
@@ -255,33 +259,33 @@ export const NaiadeModule: React.FC = () => {
       return
     }
     await reloadWorkspace()
-    setToolMessage('Water tool criou um espelho d agua inicial pronto para viewer e integracao outdoor.')
+    setToolMessage(t('aurion.nai_tool_created'))
   }
 
   return (
     <DisciplineWorkspace
       title="Naiade"
-      subtitle="Fluxo minimo para piscinas, spas e lagos/espelhos d agua com tipos, deck, impermeabilizacao e ganchos de infraestrutura."
+      subtitle={t('aurion.nai_subtitle')}
       summaryEndpoint="/naiade/water/summary"
       uiMode="minimal"
-      resources={resources}
+      resources={buildResources()}
       authoringKit={{
-        createTools: ['Piscina', 'Spa', 'Espelho d agua'],
-        modifyTools: ['Mover bacia', 'Snap no deck', 'Ajustar profundidade', 'Refinar hook tecnico'],
-        analyzeTools: ['Impermeabilizacao', 'Hooks Netuno/Jupiter', 'Volume', 'Warnings'],
-        defaultMode: 'editar bacias e bordas com infraestrutura visivel',
-        spatialEditingHint: 'Naiade passa a tratar piscina, spa e espelho d agua como authoring espacial com deck, waterproofing e hooks tecnicos legiveis no viewer.',
+        createTools: [t('aurion.nai_tool_pool'), t('aurion.toolbar_spa'), t('aurion.nai_tool_mirror_plain')],
+        modifyTools: [t('aurion.nai_tool_move_basin'), t('aurion.nai_tool_snap_deck'), t('aurion.nai_tool_adjust_depth'), t('aurion.nai_tool_refine_hook_plain')],
+        analyzeTools: [t('aurion.nai_waterproofing_plain'), t('aurion.nai_hooks_both'), t('aurion.str_volume'), t('aurion.warnings')],
+        defaultMode: t('aurion.nai_default_mode'),
+        spatialEditingHint: t('aurion.nai_spatial_hint'),
       }}
       buildScene={buildScene}
       getMetrics={metrics}
       renderAuxPanel={({ itemsByResource, reloadWorkspace, selectedViewerElement, summaryPayload }) => (
         <div className="space-y-4 text-sm text-slate-600">
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <div className="font-medium text-slate-900">Outdoor tools</div>
-            <div className="mt-1">Water tool rapido para authoring de espelhos d agua, fontes e bordas molhadas.</div>
+            <div className="font-medium text-slate-900">{t('aurion.nai_outdoor_tools')}</div>
+            <div className="mt-1">{t('aurion.nai_tool_desc_plain')}</div>
             <div className="mt-3 flex flex-wrap gap-2">
               <Button type="button" onClick={() => void createWaterTool(reloadWorkspace)} disabled={toolBusy}>
-                {toolBusy ? 'Criando water feature...' : 'Water tool'}
+                {toolBusy ? t('aurion.nai_creating_water') : t('aurion.nai_water_tool')}
               </Button>
             </div>
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
@@ -289,34 +293,24 @@ export const NaiadeModule: React.FC = () => {
             </div>
           </div>
           <div className="rounded-xl border border-slate-200 bg-white p-4">
-            <div className="font-medium text-slate-900">Confianca de authoring</div>
+            <div className="font-medium text-slate-900">{t('aurion.nai_authoring_confidence_plain')}</div>
             <div className="mt-2">
-              Selecao ativa: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || 'elemento')}` : 'nenhuma'}.
+              {t('aurion.disc_active_selection_plain')}: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || t('aurion.disc_element_lower'))}` : t('aurion.disc_none_fem')}.
             </div>
             <div className="mt-2">
-              Volume total: {Number(
-                (summaryPayload?.quantities?.pool_volume_m3 ?? 0) +
-                (summaryPayload?.quantities?.spa_volume_m3 ?? 0) +
-                (summaryPayload?.quantities?.water_feature_volume_m3 ?? 0)
-              ).toFixed(1)} m3
+              {t('aurion.nai_total_volume_template', undefined, { volume: Number((summaryPayload?.quantities?.pool_volume_m3 ?? 0) + (summaryPayload?.quantities?.spa_volume_m3 ?? 0) + (summaryPayload?.quantities?.water_feature_volume_m3 ?? 0)).toFixed(1) })}
             </div>
             <div className="mt-2">
-              Hooks ativos: {[
-                ...(itemsByResource.pools ?? []),
-                ...(itemsByResource.spas ?? []),
-                ...(itemsByResource.waterFeatures ?? []),
-              ].filter((item) => item.hydraulic_hook_id || item.electrical_hook_id).length}
+              {t('aurion.nai_active_hooks_template', undefined, { count: [...(itemsByResource.pools ?? []), ...(itemsByResource.spas ?? []), ...(itemsByResource.waterFeatures ?? [])].filter((item) => item.hydraulic_hook_id || item.electrical_hook_id).length })}
             </div>
           </div>
           <div className="space-y-2 text-sm text-slate-600">
-            <div className="font-medium text-slate-900">Outdoor schema Naiade</div>
+            <div className="font-medium text-slate-900">{t('aurion.nai_schema_title')}</div>
             <div>
-              Piscinas, spas e elementos d agua agora carregam `pool_type/spa_type`, integracao com deck,
-              hints de impermeabilizacao e hooks multiplos para Netuno e Jupiter.
+              {t('aurion.nai_note')}
             </div>
             <div>
-              Itens carregados: {itemsByResource.pools?.length ?? 0} piscinas, {itemsByResource.spas?.length ?? 0} spas e{' '}
-              {itemsByResource.waterFeatures?.length ?? 0} elementos aquaticos.
+              {t('aurion.nai_loaded_template', undefined, { pools: itemsByResource.pools?.length ?? 0, spas: itemsByResource.spas?.length ?? 0, water: itemsByResource.waterFeatures?.length ?? 0 })}
             </div>
           </div>
         </div>

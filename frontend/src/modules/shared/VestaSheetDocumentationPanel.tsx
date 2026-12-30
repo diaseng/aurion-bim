@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button } from '@/components/ui'
 import {
   addViewToSheet,
@@ -35,12 +36,12 @@ function primitiveStyle(
 }
 
 function viewTypeLabel(type: AurionDocumentationView['type']): string {
-  if (type === 'plan') return 'Planta'
-  if (type === 'section') return 'Corte'
-  if (type === 'elevation') return 'Fachada'
+  if (type === 'plan') return t('aurion.plan_view')
+  if (type === 'section') return t('aurion.section')
+  if (type === 'elevation') return t('aurion.sheet_elevation')
   if (type === '3d') return '3D'
-  if (type === 'schedule') return 'Tabela'
-  return 'Quantitativo'
+  if (type === 'schedule') return t('aurion.sheet_schedule')
+  return t('aurion.sheet_quantity')
 }
 
 export function VestaSheetDocumentationPanel({
@@ -49,6 +50,7 @@ export function VestaSheetDocumentationPanel({
   projectName = 'Aurion BIM',
   onStatus,
 }: VestaSheetDocumentationPanelProps) {
+  useI18nTick() // re-render ao trocar idioma/país
   const signature = React.useMemo(
     () => `${modelRevision}:${documentation.views.length}:${documentation.sheets.length}`,
     [documentation.sheets.length, documentation.views.length, modelRevision]
@@ -98,14 +100,14 @@ export function VestaSheetDocumentationPanel({
     })
     setSheets((current) => [...current, nextSheet])
     setActiveSheetId(nextSheet.id)
-    onStatus?.(`Nova prancha ${nextSheet.titleBlock.sheetNumber} criada sem copiar geometria.`)
+    onStatus?.(t('aurion.sheet_created_template', undefined, { sheet: nextSheet.titleBlock.sheetNumber }))
   }, [documentation.views, modelRevision, onStatus, orientation, paperSize, projectName, sheets.length])
 
   const handleAddView = React.useCallback(() => {
     if (!activeSheet || !selectedView) return
     const nextSheet = addViewToSheet(activeSheet, selectedView, { scale })
     setSheets((current) => current.map((sheet) => (sheet.id === activeSheet.id ? nextSheet : sheet)))
-    onStatus?.(`View ${selectedView.name} adicionada a prancha por referencia.`)
+    onStatus?.(t('aurion.sheet_view_added_template', undefined, { view: selectedView.name }))
   }, [activeSheet, onStatus, scale, selectedView])
 
   if (!documentation.views.length || !activeSheet || !renderedSheet) {
@@ -119,9 +121,9 @@ export function VestaSheetDocumentationPanel({
     >
       <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">Documentacao</h3>
+          <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.platform_documentation')}</h3>
           <p className="mt-1 text-sm text-slate-600">
-            Views derivadas do modelo central e pranchas compostas por viewports.
+            {t('aurion.sheet_desc')}
           </p>
         </div>
         <span
@@ -132,14 +134,14 @@ export function VestaSheetDocumentationPanel({
           }`}
           data-testid="sprint121-sheet-consistency-status"
         >
-          {consistency.valid ? 'Consistente' : `${consistency.errors.length} issue(s)`}
+          {consistency.valid ? t('aurion.sheet_consistent') : t('aurion.sheet_issues_template', undefined, { count: consistency.errors.length })}
         </span>
       </div>
 
       <div className="mt-4 grid gap-3 xl:grid-cols-[1fr_1.2fr]">
         <div className="space-y-3">
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-            <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Views</div>
+            <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.sidebar_views')}</div>
             <div className="mt-2 grid gap-1.5">
               {documentation.views.slice(0, 8).map((view) => (
                 <button
@@ -162,7 +164,7 @@ export function VestaSheetDocumentationPanel({
           </div>
 
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-            <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Pranchas</div>
+            <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.sheet_sheets')}</div>
             <div className="mt-2 flex flex-wrap gap-2">
               {sheets.map((sheet) => (
                 <button
@@ -183,7 +185,7 @@ export function VestaSheetDocumentationPanel({
 
           <div className="grid gap-2 sm:grid-cols-2">
             <label className="text-xs font-medium text-slate-600">
-              Formato
+              {t('aurion.sheet_format')}
               <select
                 className="mt-1 h-9 w-full rounded-md border border-slate-200 bg-white px-2 text-sm"
                 value={paperSize}
@@ -198,7 +200,7 @@ export function VestaSheetDocumentationPanel({
               </select>
             </label>
             <label className="text-xs font-medium text-slate-600">
-              Escala
+              {t('aurion.scale')}
               <select
                 className="mt-1 h-9 w-full rounded-md border border-slate-200 bg-white px-2 text-sm"
                 value={scale}
@@ -213,18 +215,18 @@ export function VestaSheetDocumentationPanel({
               </select>
             </label>
             <label className="text-xs font-medium text-slate-600">
-              Orientacao
+              {t('aurion.sheet_orientation_plain')}
               <select
                 className="mt-1 h-9 w-full rounded-md border border-slate-200 bg-white px-2 text-sm"
                 value={orientation}
                 onChange={(event) => setOrientation(event.target.value as AurionSheetOrientation)}
               >
-                <option value="landscape">landscape</option>
-                <option value="portrait">portrait</option>
+                <option value="landscape">{t('aurion.sheet_landscape')}</option>
+                <option value="portrait">{t('aurion.sheet_portrait')}</option>
               </select>
             </label>
             <label className="text-xs font-medium text-slate-600">
-              View
+              {t('aurion.sheet_view')}
               <select
                 className="mt-1 h-9 w-full rounded-md border border-slate-200 bg-white px-2 text-sm"
                 value={selectedViewId}
@@ -242,10 +244,10 @@ export function VestaSheetDocumentationPanel({
 
           <div className="flex flex-wrap gap-2">
             <Button type="button" size="sm" variant="outline" onClick={handleCreateSheet} data-testid="sprint121-new-sheet">
-              Nova prancha
+              {t('aurion.sheet_new_sheet')}
             </Button>
             <Button type="button" size="sm" onClick={handleAddView} data-testid="sprint121-add-view">
-              Adicionar view a prancha
+              {t('aurion.sheet_add_view')}
             </Button>
           </div>
         </div>
@@ -269,7 +271,7 @@ export function VestaSheetDocumentationPanel({
                   <div className="flex h-full flex-col justify-between p-2 text-[10px] text-slate-600">
                     <div>
                       <div className="font-semibold text-slate-900">{viewport.text}</div>
-                      <div>{viewport.viewType ? viewTypeLabel(viewport.viewType) : 'View'}</div>
+                      <div>{viewport.viewType ? viewTypeLabel(viewport.viewType) : t('aurion.sheet_view')}</div>
                     </div>
                     {preview?.summary ? (
                       <div className="rounded border border-slate-200 bg-white/90 px-2 py-1">
@@ -298,7 +300,7 @@ export function VestaSheetDocumentationPanel({
             ) : null}
           </div>
           <div className="mt-2 text-xs text-slate-500">
-            {activeSheet.paperSize} {activeSheet.orientation} | {activeSheet.viewports.length} viewport(s) | revisao {modelRevision}
+            {t('aurion.sheet_footer_template', undefined, { paper: activeSheet.paperSize, orientation: activeSheet.orientation, viewports: activeSheet.viewports.length, revision: modelRevision })}
           </div>
         </div>
       </div>

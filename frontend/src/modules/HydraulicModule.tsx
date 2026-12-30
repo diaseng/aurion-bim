@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { disciplineEnginesAPI } from '@/api'
 import { Button, Input } from '@/components/ui'
 import { useAppStore } from '@/state/appStore'
@@ -19,27 +20,27 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
   return [
     {
       key: 'networks',
-      label: 'Redes',
+      label: t('aurion.hyd_networks'),
       endpoint,
       idPrefix: 'HYD',
-      description: 'Rede hidráulica revision-aware com trechos, reservatório, bomba e ponto de consumo em um payload coeso para cálculo e revisão.',
+      description: t('aurion.hyd_networks_desc'),
       allowDelete: false,
       extractItems: (payload) => payload?.networks ?? [],
       fields: [
         { name: 'id', label: 'ID' },
-        { name: 'floor', label: 'Pavimento', defaultValue: 'L1' },
-        { name: 'network_type', label: 'Sistema', defaultValue: 'cold_water' },
+        { name: 'floor', label: t('aurion.disc_floor'), defaultValue: 'L1' },
+        { name: 'network_type', label: t('aurion.netuno_field_system'), defaultValue: 'cold_water' },
         { name: 'start_x', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'start_y', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'start_z', label: 'Z1', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'end_x', label: 'X2', type: 'number', step: '0.1', defaultValue: '5' },
         { name: 'end_y', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
         { name: 'end_z', label: 'Z2', type: 'number', step: '0.1', defaultValue: '0' },
-        { name: 'diameter_mm', label: 'Diametro mm', type: 'number', step: '1', defaultValue: '32' },
-        { name: 'fixture_flow_lpm', label: 'Vazao ponto lpm', type: 'number', step: '0.1', defaultValue: '6' },
-        { name: 'pump_head_m', label: 'Altura bomba m', type: 'number', step: '0.1', defaultValue: '12' },
-        { name: 'reservoir_capacity_l', label: 'Reservatorio L', type: 'number', step: '10', defaultValue: '1500' },
-        { name: 'architecture_element_id', label: 'Elemento arquitetura', defaultValue: '' },
+        { name: 'diameter_mm', label: t('aurion.hyd_diameter_mm_plain'), type: 'number', step: '1', defaultValue: '32' },
+        { name: 'fixture_flow_lpm', label: t('aurion.hyd_fixture_flow'), type: 'number', step: '0.1', defaultValue: '6' },
+        { name: 'pump_head_m', label: t('aurion.hyd_pump_head'), type: 'number', step: '0.1', defaultValue: '12' },
+        { name: 'reservoir_capacity_l', label: t('aurion.hyd_reservoir_l'), type: 'number', step: '10', defaultValue: '1500' },
+        { name: 'architecture_element_id', label: t('aurion.disc_architecture_element'), defaultValue: '' },
       ],
       buildPayload: (values) => ({
         id: textValue(values, 'id'),
@@ -82,7 +83,7 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
         ],
       }),
       itemSummary: (item) =>
-        `${item.network_type || 'cold_water'} | demanda ${item.analysis?.demand_lpm ?? 0} lpm | pressao ${item.analysis?.available_pressure_m ?? 0} m`,
+        t('aurion.hyd_network_summary_template', undefined, { type: String(item.network_type || 'cold_water'), demand: String(item.analysis?.demand_lpm ?? 0), pressure: String(item.analysis?.available_pressure_m ?? 0) }),
     },
   ]
 }
@@ -90,13 +91,13 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
 function metrics(summary: any, itemsByResource: Record<string, any[]>) {
   const verticalLogic = summary?.summary?.vertical_logic ?? {}
   return [
-    { label: 'Redes', value: String(summary?.summary?.count ?? itemsByResource.networks?.length ?? 0) },
-    { label: 'Demanda', value: `${Number(summary?.summary?.demand_lpm ?? 0).toFixed(1)} lpm` },
-    { label: 'Pressao disponivel', value: `${Number(summary?.summary?.available_pressure_m ?? 0).toFixed(1)} m` },
-    { label: 'Pressao requerida', value: `${Number(summary?.summary?.required_pressure_m ?? 0).toFixed(1)} m` },
-    { label: 'Arquitetura', value: String(summary?.summary?.architecture_available_count ?? 0) },
-    { label: 'Trechos verticais', value: String(verticalLogic.vertical_segment_count ?? 0) },
-    { label: 'Lógica vertical', value: String(verticalLogic.status ?? 'pending') },
+    { label: t('aurion.hyd_networks'), value: String(summary?.summary?.count ?? itemsByResource.networks?.length ?? 0) },
+    { label: t('aurion.hyd_demand'), value: `${Number(summary?.summary?.demand_lpm ?? 0).toFixed(1)} lpm` },
+    { label: t('aurion.hyd_available_pressure_plain'), value: `${Number(summary?.summary?.available_pressure_m ?? 0).toFixed(1)} m` },
+    { label: t('aurion.hyd_required_pressure_plain'), value: `${Number(summary?.summary?.required_pressure_m ?? 0).toFixed(1)} m` },
+    { label: t('aurion.architecture'), value: String(summary?.summary?.architecture_available_count ?? 0) },
+    { label: t('aurion.hyd_vertical_segments'), value: String(verticalLogic.vertical_segment_count ?? 0) },
+    { label: t('aurion.hyd_vertical_logic'), value: String(verticalLogic.status ?? 'pending') },
   ]
 }
 
@@ -159,13 +160,14 @@ function buildScene(itemsByResource: Record<string, any[]>) {
 }
 
 export const HydraulicModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
   const [projectId, setProjectId] = React.useState(currentProject?.id || '')
   const [revisionId, setRevisionId] = React.useState('')
   const [latestRevision, setLatestRevision] = React.useState<RevisionSummary | null>(null)
   const [statusMessage, setStatusMessage] = React.useState(
-    'Use uma revisão real para abrir Netuno com pipe path authoring, fixtures, scheme vertical e feedback de pressão na revisão ativa.'
+    t('aurion.hyd_initial_status')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
   const [loadingRevision, setLoadingRevision] = React.useState(false)
@@ -187,7 +189,7 @@ export const HydraulicModule: React.FC = () => {
     if (result.error) {
       setLatestRevision(null)
       setRevisionId('')
-      setErrorMessage(result.error || 'Nao foi possivel resolver a revisao ativa do projeto.')
+      setErrorMessage(result.error || t('aurion.disc_resolve_revision_error'))
       return
     }
 
@@ -217,7 +219,7 @@ export const HydraulicModule: React.FC = () => {
       })
     }
     setErrorMessage('')
-    setStatusMessage(`Revisao ${nextRevisionId} aplicada ao workspace de Netuno.`)
+    setStatusMessage(t('aurion.disc_revision_applied_template', undefined, { revision: nextRevisionId, module: 'Netuno' }))
   }, [currentProject, latestRevision?.revision_id, projectId, setProject])
 
   React.useEffect(() => {
@@ -234,7 +236,7 @@ export const HydraulicModule: React.FC = () => {
   }, [currentProject, projectId, revisionId, setProject])
 
   const workspaceReady = Boolean(projectId && revisionId)
-  const resources = React.useMemo(() => createResources(projectId, revisionId), [projectId, revisionId])
+  const resources = React.useMemo(() => createResources(projectId, revisionId), [projectId, revisionId, i18nTick])
   const workspaceState = React.useMemo(
     () =>
       resolveRevisionWorkspaceState({
@@ -244,13 +246,13 @@ export const HydraulicModule: React.FC = () => {
         latestRevision,
         loadingRevision,
         errorMessage,
-        missingProjectDetail: 'Informe ou abra um project_id real antes de dimensionar redes, fixtures, reservatorios e bombas.',
+        missingProjectDetail: t('aurion.hyd_missing_project'),
         missingRevisionDetail:
-          'Publique uma revisao valida da arquitetura antes de calcular ou editar a disciplina hidraulica.',
+          t('aurion.hyd_missing_revision'),
         onRefresh: () => void refreshProjectContext(),
         onUseLatestRevision: latestRevision ? applyLatestRevision : undefined,
       }),
-    [applyLatestRevision, errorMessage, latestRevision, loadingRevision, projectId, refreshProjectContext, revisionId]
+    [applyLatestRevision, errorMessage, i18nTick, latestRevision, loadingRevision, projectId, refreshProjectContext, revisionId]
   )
 
   return (
@@ -260,21 +262,21 @@ export const HydraulicModule: React.FC = () => {
           <div>
             <h2 className="text-xl font-semibold text-slate-900">Netuno</h2>
             <p className="text-sm text-slate-600">
-              Authoring revision-aware de hidráulica com pipe path, fixtures, colunas, schemes verticais e leitura de confiança por rede.
+              {t('aurion.hyd_header_desc')}
             </p>
           </div>
           <div className="grid gap-2 md:grid-cols-[180px_160px_auto]">
             <Input value={projectId} placeholder="project_id" onChange={(event) => setProjectId(event.target.value)} />
             <Input value={revisionId} placeholder="revision_id" onChange={(event) => setRevisionId(event.target.value)} />
             <Button type="button" variant="outline" onClick={() => void refreshProjectContext()} disabled={loadingRevision}>
-              {loadingRevision ? 'Atualizando...' : 'Atualizar revisao'}
+              {loadingRevision ? t('aurion.cat_updating') : t('aurion.disc_update_revision_plain')}
             </Button>
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-3 text-xs text-slate-500">
-          <span>Projeto: {projectId || 'n/a'}</span>
-          <span>Revisao ativa: {revisionId || latestRevision?.revision_id || 'n/a'}</span>
-          <span>Ultima revisao publicada: {latestRevision?.revision_id || 'n/a'}</span>
+          <span>{t('aurion.disc_project_label')} {projectId || 'n/a'}</span>
+          <span>{t('aurion.disc_active_revision_plain_label')} {revisionId || latestRevision?.revision_id || 'n/a'}</span>
+          <span>{t('aurion.disc_last_published_revision_plain_label')} {latestRevision?.revision_id || 'n/a'}</span>
         </div>
         {statusMessage ? <p className="mt-2 text-sm text-sky-700">{statusMessage}</p> : null}
         {errorMessage ? <p className="mt-2 text-sm text-rose-700">{errorMessage}</p> : null}
@@ -283,21 +285,21 @@ export const HydraulicModule: React.FC = () => {
       <div className="min-h-0 flex-1">
         <DisciplineWorkspace
           title="Netuno"
-          subtitle="Cada rede nasce vinculada a project_id, revision_id e discipline = hydraulic, pronta para authoring espacial, comentários, aprovação e rastreio por shared element."
+          subtitle={t('aurion.hyd_subtitle')}
           projectId={projectId}
           revisionId={revisionId}
           summaryEndpoint={workspaceReady ? `/hydraulic/project/${projectId}/summary?revision_id=${encodeURIComponent(revisionId)}` : undefined}
           uiMode="minimal"
           workspaceReady={workspaceReady}
-          workspaceDisabledReason="Informe um project_id valido e uma revisao existente antes de calcular a disciplina hidraulica."
+          workspaceDisabledReason={t('aurion.hyd_disabled_reason')}
           workspaceState={workspaceState}
           resources={resources}
           authoringKit={{
-            createTools: ['Trecho', 'Fixture', 'Reservatório', 'Bomba'],
-            modifyTools: ['Mover trecho', 'Snap vertical', 'Ajustar diâmetro', 'Reencaminhar rede'],
-            analyzeTools: ['Schemes', 'Pressão', 'Dimensionamento', 'Warnings'],
-            defaultMode: 'editar pipe path e fixtures com scheme visível',
-            spatialEditingHint: 'Netuno usa seleção, move e snap para refinar a rede no espaço antes do recálculo, deixando a leitura vertical e os conflitos visíveis no próprio authoring.',
+            createTools: [t('aurion.hyd_tool_segment'), t('aurion.hyd_tool_fixture'), t('aurion.hyd_tool_reservoir'), t('aurion.netuno_tool_pump')],
+            modifyTools: [t('aurion.netuno_tool_move_segment'), t('aurion.hyd_tool_snap_vertical'), t('aurion.hyd_tool_adjust_diameter'), t('aurion.hyd_tool_reroute')],
+            analyzeTools: [t('aurion.hyd_tool_schemes'), t('aurion.hyd_tool_pressure'), t('aurion.disc_dimensioning'), t('aurion.warnings')],
+            defaultMode: t('aurion.hyd_default_mode'),
+            spatialEditingHint: t('aurion.hyd_spatial_hint'),
           }}
           buildScene={buildScene}
           getMetrics={metrics}
@@ -307,7 +309,7 @@ export const HydraulicModule: React.FC = () => {
           renderAuxPanel={({ summaryPayload, reloadWorkspace, itemsByResource, selectedViewerElement }) => (
             <div className="space-y-3 text-sm text-slate-600">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <div className="font-medium text-slate-900">Fluxo de rede e scheme vertical</div>
+                <div className="font-medium text-slate-900">{t('aurion.hyd_flow_title')}</div>
                 <div className="flex flex-wrap gap-2">
                   <Button
                     type="button"
@@ -315,7 +317,7 @@ export const HydraulicModule: React.FC = () => {
                     variant="outline"
                     onClick={async () => {
                       if (!workspaceReady) {
-                        setErrorMessage('Resolva project_id e revision_id antes de iniciar a hidraulica.')
+                        setErrorMessage(t('aurion.hyd_resolve_before_start'))
                         return
                       }
                       const response = await disciplineEnginesAPI.createHydraulicProject(projectId, revisionId, { level_id: 'L1' })
@@ -323,19 +325,19 @@ export const HydraulicModule: React.FC = () => {
                         setErrorMessage(response.error)
                         return
                       }
-                      setStatusMessage('Projeto hidraulico inicial criado na revisao ativa.')
+                      setStatusMessage(t('aurion.hyd_project_created'))
                       setErrorMessage('')
                       await reloadWorkspace()
                     }}
                   >
-                    Criar base
+                    {t('aurion.disc_create_base')}
                   </Button>
                   <Button
                     type="button"
                     size="sm"
                     onClick={async () => {
                       if (!workspaceReady) {
-                        setErrorMessage('Resolva project_id e revision_id antes de dimensionar a rede.')
+                        setErrorMessage(t('aurion.hyd_resolve_before_sizing'))
                         return
                       }
                       const response = await disciplineEnginesAPI.dimensionHydraulicProject(projectId, revisionId)
@@ -343,31 +345,26 @@ export const HydraulicModule: React.FC = () => {
                         setErrorMessage(response.error)
                         return
                       }
-                      setStatusMessage('Resumo hidraulico recalculado com schemes e material list.')
+                      setStatusMessage(t('aurion.hyd_summary_recalculated'))
                       setErrorMessage('')
                       await reloadWorkspace()
                     }}
                   >
-                    Dimensionar
+                    {t('aurion.dimension')}
                   </Button>
                 </div>
               </div>
               <div>
-                Seleção ativa: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || 'elemento')}` : 'nenhuma'}.
+                {t('aurion.disc_active_selection')}: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || t('aurion.disc_element_lower'))}` : t('aurion.disc_none_fem')}.
               </div>
               <div>
-                Pressao disponivel: {Number(summaryPayload?.summary?.available_pressure_m ?? 0).toFixed(1)} m | requerida:{' '}
-                {Number(summaryPayload?.summary?.required_pressure_m ?? 0).toFixed(1)} m
+                {t('aurion.hyd_pressure_template', undefined, { available: Number(summaryPayload?.summary?.available_pressure_m ?? 0).toFixed(1), required: Number(summaryPayload?.summary?.required_pressure_m ?? 0).toFixed(1) })}
               </div>
               <div>
-                Redes: {itemsByResource.networks?.length ?? 0} | colunas: {Number(summaryPayload?.summary?.column_count ?? 0)} | schemes:{' '}
-                {Number(summaryPayload?.summary?.scheme_count ?? 0)}
+                {t('aurion.hyd_counts_template', undefined, { networks: itemsByResource.networks?.length ?? 0, columns: Number(summaryPayload?.summary?.column_count ?? 0), schemes: Number(summaryPayload?.summary?.scheme_count ?? 0) })}
               </div>
               <div>
-                Vertical: {String(summaryPayload?.summary?.vertical_logic?.status || 'pending')} | trechos verticais:{' '}
-                {Number(summaryPayload?.summary?.vertical_logic?.vertical_segment_count ?? 0)} | fixtures ligados:{' '}
-                {Number(summaryPayload?.summary?.vertical_logic?.connected_fixture_count ?? 0)}/
-                {Number(summaryPayload?.summary?.vertical_logic?.fixture_count ?? 0)}
+                {t('aurion.hyd_vertical_template', undefined, { status: String(summaryPayload?.summary?.vertical_logic?.status || 'pending'), segments: Number(summaryPayload?.summary?.vertical_logic?.vertical_segment_count ?? 0), connected: Number(summaryPayload?.summary?.vertical_logic?.connected_fixture_count ?? 0), fixtures: Number(summaryPayload?.summary?.vertical_logic?.fixture_count ?? 0) })}
               </div>
               <div
                 className={`rounded-lg border px-3 py-2 text-xs ${
@@ -376,10 +373,10 @@ export const HydraulicModule: React.FC = () => {
                     : 'border-amber-200 bg-amber-50 text-amber-800'
                 }`}
               >
-                {String(summaryPayload?.summary?.dimensioning_message || 'Recalcule a rede para validar pressao e diametros.')}
+                {String(summaryPayload?.summary?.dimensioning_message || t('aurion.hyd_recalculate_hint'))}
               </div>
               <div>
-                A análise fica registrada na revisão ativa e pode receber comentários por trecho, reservatório, bomba ou fixture, reforçando a confiança de edição fora de Vesta.
+                {t('aurion.hyd_analysis_note')}
               </div>
             </div>
           )}
