@@ -1,0 +1,178 @@
+"""Painéis mínimos por produto (continuação 2, 30/12/2026).
+
+Regra: nenhum botão falso — cada botão tem data-rota apontando para uma
+rota real de reversa.api e dispara fetch POST com o JSON editável do
+cartão. Os payloads de exemplo são os mesmos exercitados nos testes E2E.
+"""
+import html, json
+
+_CUBE_V = [[0,0,0],[1,0,0],[1,1,0],[0,1,0],[0,0,1],[1,0,1],[1,1,1],[0,1,1]]
+_CUBE_F = [[0,3,2,1],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]]
+_ELEMENTS = [
+    {"id": "V1", "type": "viga", "discipline": "EST",
+     "bbox": [0, 0, 2.5, 2, 1, 3], "footprint": [[0,0],[2,0],[2,1],[0,1]],
+     "z": [2.5, 3], "props": {"material": "concreto"}},
+    {"id": "D1", "type": "duto", "discipline": "HID",
+     "bbox": [1, 0.2, 2.6, 3, 0.6, 2.9],
+     "footprint": [[1,0.2],[3,0.2],[3,0.6],[1,0.6]], "z": [2.6, 2.9],
+     "props": {}},
+]
+_PLIES = [{"angle_deg": a, "thickness_mm": 0.25, "density_kg_m3": 1600,
+           "area_m2": 0.5} for a in (0, 90, 90, 0)]
+_MATERIAL = {"e1_pa": 120e9, "e2_pa": 10e9, "g12_pa": 5e9, "nu12": 0.3}
+
+SAMPLES = {
+    "aurion": [
+        ("Coordenar modelo (clash → CDE → gate → viewer → IFC/DXF)",
+         "/api/aurion/coordenar",
+         {"project_id": "casa-lavras", "elements": _ELEMENTS,
+          "secret": "trocar-em-producao", "min_clearance": 0.05}),
+        ("Clash por caixa envolvente", "/api/aurion/clash",
+         {"elements": _ELEMENTS, "min_clearance": 0.05}),
+        ("Clash sólido de malha (BVH, esfera × caixa)",
+         "/api/aurion/clash-solido",
+         {"resolution": 14, "min_clearance": 0.05,
+          "elements": [
+              {"id": "ESF", "discipline": "EST",
+               "solid": {"type": "sphere", "center": [0, 0, 0], "radius": 0.6}},
+              {"id": "CX", "discipline": "HID",
+               "solid": {"type": "box", "center": [0.8, 0, 0],
+                         "half": [0.5, 0.5, 0.5]}}]}),
+        ("IFC faceted B-rep (casca fechada do sólido CSG)",
+         "/api/aurion/ifc-brep",
+         {"project_name": "casa-lavras", "resolution": 12,
+          "elements": [{"id": "V1", "type": "viga",
+                        "props": {"material": "concreto"},
+                        "solid": {"op": "subtract",
+                                  "a": {"type": "box", "half": [1, 0.3, 0.3]},
+                                  "b": {"type": "cylinder", "radius": 0.12,
+                                        "height": 2}}}]}),
+        ("IFC geométrico (extrusão + propriedades)",
+         "/api/aurion/ifc-geometrico",
+         {"project_name": "casa-lavras", "elements": _ELEMENTS}),
+    ],
+    "harpya": [
+        ("Avaliar peça (forma, planificação, laminado, chicote, custo)",
+         "/api/harpya/avaliar-peca",
+         {"material_source": "cotação declarada 30/12",
+          "part": {"id": "PAINEL-1", "vertices": _CUBE_V, "faces": _CUBE_F,
+                   "legs_m": [0.2, 0.1], "bends": [[90, 0.005, 0.002, 0.4]],
+                   "plies": _PLIES, "material": _MATERIAL,
+                   "harness_segments": [{"from": "BAT", "to": "MOTOR",
+                       "length_m": 2, "resistivity_ohm_m_mm2": 0.0175,
+                       "area_mm2": 2.5, "current_a": 10}],
+                   "beam": {"load_n": 1000, "length_m": 3, "e_pa": 200e9,
+                            "i_m4": 1e-6},
+                   "mass_kg": 2, "material_brl_kg": 50, "process_hours": 1,
+                   "rate_brl_h": 80}}),
+        ("Laminado ABD completo + falha (resistências declaradas)",
+         "/api/harpya/laminado",
+         {"plies": _PLIES, "material": _MATERIAL,
+          "loads": {"Nx": 100000},
+          "strengths": {"xt": 1500e6, "xc": 1200e6, "yt": 50e6,
+                        "yc": 200e6, "s": 70e6}}),
+        ("Nesting irregular (peça em L + quadrado no entalhe)",
+         "/api/harpya/nesting-irregular",
+         {"sheet_w": 2, "sheet_d": 2, "spacing": 0,
+          "parts": [{"name": "L", "polygon": [[0,0],[2,0],[2,1],[1,1],[1,2],[0,2]]},
+                    {"name": "Q", "polygon": [[0,0],[1,0],[1,1],[0,1]]}]}),
+        ("SubD: convergência, curvatura e OBJ", "/api/harpya/subd",
+         {"vertices": _CUBE_V, "faces": _CUBE_F, "levels": 2}),
+        ("Kernel sólido SDF/CSG (caixa − furo cilíndrico + corte)",
+         "/api/harpya/kernel-solido",
+         {"resolution": 20, "section": {"axis": 2, "value": 0},
+          "solid": {"op": "subtract",
+                    "a": {"type": "box", "half": [1, 1, 0.5]},
+                    "b": {"type": "cylinder", "radius": 0.4, "height": 2}}}),
+        ("Superfície NURBS (rede 4×4 com elevação central)",
+         "/api/harpya/nurbs",
+         {"degree_u": 3, "degree_v": 3, "samples": 9,
+          "control_net": [[[i/3, j/3, 0.3 if i in (1, 2) and j in (1, 2) else 0]
+                           for j in range(4)] for i in range(4)]}),
+        ("Nesting ângulo livre (barra diagonal 45°)",
+         "/api/harpya/nesting-angulo",
+         {"sheet_w": 1.5, "sheet_d": 1.5, "spacing": 0,
+          "parts": [{"name": "barra",
+                     "polygon": [[0, 0], [1.8, 0], [1.8, 0.2], [0, 0.2]]}]}),
+        ("Dossiê de configuração (BOM/serial)", "/api/harpya/dossie",
+         {"parts": [["HB", "aeronave", "A", 0], ["ASA", "asa", "A", 10]],
+          "bom": [["HB", "ASA", 2, None, None, None]], "assembly": "HB"}),
+    ],
+    "verilastro": [
+        ("Fluxo documental (CDE + mudança com aprovador) — lançamento segurado",
+         "/api/verilastro/fluxo-documental",
+         {"documents": [["PET-1", "Petição"]],
+          "changes": [["ECO-1", "PET-1", "2", "correção", "aprovador-nomeado"]]}),
+        ("Integridade documental (hash encadeado) — lançamento segurado",
+         "/api/verilastro/integridade",
+         {"documents": [["PET-1", "Petição"]],
+          "changes": [["ECO-1", "PET-1", "2", "correção", "aprovador-nomeado"],
+                      ["ECO-2", "PET-1", "3", "revisão", "aprovador-nomeado"]]}),
+    ],
+}
+
+_TITLES = {"aurion": "Aurion — coordenação reversa",
+           "harpya": "Harpya — peça, laminado, nesting, SubD",
+           "verilastro": "Verilastro — fluxo documental (segurado)"}
+_NOTES = {
+    "aurion": "DWG binário e B-rep analítico seguem lacuna; kernel é SDF/CSG amostrado + IFC facetado.",
+    "harpya": "Ferramenta de cálculo; veredito/certificação é do fabricante/autoridade.",
+    "verilastro": "Lançamento segurado até 31/12: sem campanha, dado real ou billing.",
+}
+
+def render_panel(product):
+    if product not in SAMPLES:
+        raise ValueError(f"produto desconhecido: {product}")
+    cards = []
+    for i, (title, route, payload) in enumerate(SAMPLES[product]):
+        cards.append(f"""
+<section class="card">
+  <h2>{html.escape(title)}</h2>
+  <p class="route">POST {html.escape(route)}</p>
+  <textarea id="payload-{i}" rows="10" spellcheck="false">{html.escape(json.dumps(payload, ensure_ascii=False, indent=1))}</textarea>
+  <button data-rota="{html.escape(route)}" data-alvo="{i}">Executar</button>
+  <pre id="result-{i}" aria-live="polite"></pre>
+</section>""")
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>{html.escape(_TITLES[product])}</title>
+<style>
+body{{font-family:system-ui,sans-serif;background:#23272e;color:#e8eaed;margin:2rem auto;max-width:56rem;padding:0 1rem}}
+.card{{background:#2d323a;border:1px solid #454c57;border-radius:8px;padding:1rem;margin:1rem 0}}
+textarea{{width:100%;box-sizing:border-box;background:#1b1f24;color:#e8eaed;border:1px solid #454c57;border-radius:4px;font-family:monospace}}
+button{{background:#c8a24a;color:#1b1f24;border:0;border-radius:4px;padding:.5rem 1.2rem;font-weight:600;cursor:pointer;margin-top:.5rem}}
+pre{{white-space:pre-wrap;word-break:break-word;background:#1b1f24;border-radius:4px;padding:.75rem;max-height:24rem;overflow:auto}}
+.route{{color:#9aa3ad;font-family:monospace}} .note{{color:#c8a24a}}
+</style></head><body>
+<h1>{html.escape(_TITLES[product])}</h1>
+<p class="note">{html.escape(_NOTES[product])}</p>
+{''.join(cards)}
+<script>
+document.querySelectorAll('button[data-rota]').forEach(function (btn) {{
+  btn.addEventListener('click', async function () {{
+    var i = btn.dataset.alvo;
+    var out = document.getElementById('result-' + i);
+    out.textContent = 'executando…';
+    try {{
+      var payload = JSON.parse(document.getElementById('payload-' + i).value);
+      var resp = await fetch(btn.dataset.rota, {{
+        method: 'POST', headers: {{'Content-Type': 'application/json'}},
+        body: JSON.stringify(payload)}});
+      var data = await resp.json();
+      out.textContent = 'HTTP ' + resp.status + '\\n' +
+        JSON.stringify(data, null, 1).slice(0, 6000);
+    }} catch (err) {{ out.textContent = 'erro: ' + err; }}
+  }});
+}});
+</script></body></html>"""
+
+def render_index():
+    links = "".join(
+        f'<li><a href="/painel/{p}">{html.escape(_TITLES[p])}</a></li>'
+        for p in SAMPLES)
+    return ("<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
+            "<title>Reversa — painéis</title></head><body>"
+            "<h1>Reversa limpa — painéis por produto</h1>"
+            f"<ul>{links}</ul>"
+            "<p>API: <a href=\"/api/routes\">/api/routes</a> · "
+            "<a href=\"/api/health\">/api/health</a></p></body></html>")
