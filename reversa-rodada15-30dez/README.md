@@ -1,0 +1,3 @@
+# Reversa rodada 15 (continuação 16) — 30/12/2026
+
+Pacote clean-room original em branch sem merge/PR. Kernel rodada 15 em reversa/kernel_rodada15.py (841 linhas stdlib): escritor DXF ASCII com round-trip certificado (DWG binário recusado nomeado), catálogo dependências/revogação/licença efetiva, atlas UV multi-carta bleed/mip, clash exato triângulo×triângulo, SSI superfície×superfície NURBS, Classe-A interativa HTML/JS arrastável, nesting com retalhos reutilizáveis, casca NURBS fechada volume/Euler duas resoluções. Testes: 252/252. Rotas/botões: 99/92 reais, zero falso. Parcial nunca paridade; Autodesk/CATIA/SolidWorks/Alias à frente nos gaps nomeados. Nada publicado; deploy/lançamento/Kaggle/LetsCloud intocados.
