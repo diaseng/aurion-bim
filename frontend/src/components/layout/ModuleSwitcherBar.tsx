@@ -4,6 +4,7 @@ import { switchWorkspaceModule } from '@/app/workspaceModuleSwitch'
 import { useAppStore } from '@/state/appStore'
 import type { ModuleType } from '@/types'
 import { DEMO_MODULES, isDemoMode } from '@/app/appMode'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 
 const WORKSPACE_MODULES: ModuleType[] = [
   'vesta',
@@ -27,10 +28,11 @@ function isModuleActive(activeModule: ModuleType, moduleId: ModuleType): boolean
 export const ModuleSwitcherBar: React.FC = () => {
   const activeModule = useAppStore((state) => state.activeModule)
   const modules = isDemoMode() ? DEMO_MODULES : WORKSPACE_MODULES
+  useI18nTick() // re-render ao trocar idioma/país no seletor
 
   return (
     <nav
-      aria-label="Seletor de modulos do workspace"
+      aria-label={t('aurion.workspace_module_selector_aria')}
       data-testid="module-selector"
       className="z-30 shrink-0 border-b border-slate-200 bg-white/95 px-2 py-1 shadow-sm backdrop-blur"
     >

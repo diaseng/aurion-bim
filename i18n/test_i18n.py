@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, translate_server_l
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 1384, len(ref)  # meta: 1132+252 continuação 10
+assert len(ref) >= 1459, len(ref)  # meta: 1384+75 continuação 11
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -66,5 +66,10 @@ assert t("aurion.cmd_modelo_editar_parametro", "pt-PT") == "Editar parâmetro"
 assert t("aurion.user_file_quarantine_template", "en", {"index": 1, "hash": "h", "missing": "x"}).startswith("User file in quarantine")
 assert load_country("US")["paper_size"] == "Letter" and load_country("BR")["paper_size"] == "A4"
 assert load_country("PT")["week_start"] == "monday" and load_country("MX")["week_start"] == "sunday"
+assert translate_server_label("Cadastra um cliente no escritório (persistência durável).", "en").startswith("Registers a client")  # catálogo skills
+assert translate_server_label("escritorio", "en") == "office"  # categoria exata do servidor
+assert translate_server_label("listagem do acervo do tenant demo", "es").startswith("listado del acervo")  # rota dedicada
+assert t("aurion.workspace_module_selector_aria", "en") == "Workspace module selector"
+assert t("aurion.console_selected_items_template", "en", {"count": 3}) == "3 item(s)"
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")
