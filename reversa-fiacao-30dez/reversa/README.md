@@ -1,0 +1,62 @@
+# reversa/ — módulos originais clean-room (30/12/2026)
+
+Código novo, isolado, só conceitos públicos genéricos. Sem código, asset,
+UI ou nome de ferramenta de terceiros. Protótipos demonstrados com testes
+próprios — **não** é paridade com incumbentes, não está integrado aos
+produtos, nada publicado.
+
+## Rodar os testes (só este código)
+
+```bash
+cd workspace/your_files/reversa-i18n-30dez
+python3 -m unittest discover -s reversa/tests -v
+```
+
+Python 3, só biblioteca padrão. 18 testes.
+
+## Módulos × sprint do inventário
+
+| Módulo | Sprints | Núcleo demonstrado |
+|---|---|---|
+| `viewer.py` | APS-1/2/3 | link só-leitura assinado com expiração, manifesto, webhook assinado, configurador validado |
+| `cde.py` | FM-2, ME-4 | estados WIP→compartilhado→publicado→arquivado, revisão, issues com dono/prazo, auditoria, quadro de produção |
+| `clash.py` | NV-1, NV-2, CT-6 | interferência por caixa envolvente, folga mínima, envelope de movimento, 4D por dependências |
+| `interop.py` | DWG/IFC, PL-1, ME-1 | DXF ASCII ida-e-volta, IFC STEP mínimo ida-e-volta, GeoJSON, manifesto glTF, CSV de locação |
+| `contexto.py` | IW-1..6, VT-1 | camada com proveniência, propostas comparáveis, perfil de via, corte/aterro, escoamento racional, visada, storyboard, vagas, raio de giro |
+| `ambiente.py` | FM-1 | posição solar, sombra, horas de sol por fachada, pressão dinâmica do vento, carbono com fator+fonte |
+| `captura.py` | RC-1, PI-1, AL-3 | escala por referência de trena, desvio RMS/máximo, estatística de nuvem, conferência de medidas |
+| `benchmarks.py` | RB-1, CF-1, SW-6 | viga analítica × FE 1D próprio com convergência, placa plana Blasius, escada de simulação |
+| `config_plm.py` | CT-1, PLM-1, SW-5 | BOM com efetividade por variante, onde-usado, massa, ECO com aprovador, dossiê por configuração |
+| `forma.py` | AL-1, AL-2, AL-4, CT-4, SW-4 | subdivisão Catmull-Clark própria, continuidade por ângulo de normais, folgas, stack-up, checker de regras |
+| `fabricacao.py` | SW-1/2/3, FU-1, NF-1, FB-1, AS-1 | planificação com K-factor + DXF, lista de corte, custo de peça com fonte, G-code de bolso, aditivo, duto, conexão indicativa, nesting 1D |
+| `sistemas.py` | CT-2, CT-3, FU-2, IN-1 | laminado (massa/simetria), chicote (queda de tensão), caixa p/ PCB, layout por área |
+| `receitas.py` | DY-1, FU-3, TD-1, ED-1/2, ME-2, CT-5 | receitas DAG, variantes com restrição, dossiê vivo, trilho maker/estudante, multidão leve, regras versionadas |
+
+## Limites honestos
+
+- Caixa envolvente ≠ geometria exata; DXF/IFC são subconjuntos mínimos;
+  DWG binário proprietário não implementado.
+- SubD demonstrado; conversão SubD→NURBS/Classe-A é lacuna.
+- Fotogrametria (SfM) em si roda no celular/Colab; aqui está a matemática
+  de escala/erro que acompanha a nuvem.
+- Simulação é ferramenta; veredito é do RT/autoridade. Fator/taxa sem
+  fonte declarada é recusado pelo código.
+
+## Continuação 2 (30/12/2026): fiação UI/API + profundidade
+
+- `api.py`: 16 rotas reais (WSGI stdlib) — Aurion coordenar/clash/IFC
+  geométrico, Harpya avaliar-peça/laminado/nesting-irregular/SubD/dossiê,
+  Verilastro fluxo documental + status segurado, health/routes/painéis.
+- `painel.py`: tela mínima por produto; cada botão dispara a rota real
+  com o JSON editável do cartão (sem botão falso, conferido por teste).
+- `server.py`: `python3 -m reversa.server [porta]` serve em 127.0.0.1.
+- `profundidade.py`: laminado ABD completo (A/B/D) + falha com
+  resistências declaradas; IFC geométrico extrudado (perfil retangular/
+  poligonal, placement, relação de propriedades, refs conferidas);
+  nesting irregular côncavo com rotação 90° e folga; SubD curvatura
+  discreta, convergência e OBJ ida-e-volta.
+- Testes: 38/38 (`test_continuacao2.py` inclui E2E: painel → botão →
+  rota → resultado, via dispatch, WSGI e HTTP real em porta efêmera).
+- Lacunas nomeadas: DWG binário, B-rep livre, merge dentro do código de
+  cada produto, autenticação/persistência de produção, lançamento
+  segurado (Verilastro 31/12 não antecipado).
