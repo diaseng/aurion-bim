@@ -1,5 +1,6 @@
 import React from 'react'
 import { Layers3 } from 'lucide-react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 
 export interface ProjectBrowserAction {
   id: string
@@ -60,12 +61,13 @@ export const ProjectBrowser: React.FC<ProjectBrowserProps> = ({
   sections,
   className = '',
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   return (
     <div className={`rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-sm ${className}`} data-testid="project-browser">
       <div className="flex items-center gap-2">
         <Layers3 className="h-4 w-4 text-slate-500" />
         <div>
-          <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">Navigation Tree</div>
+          <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.browser_navigation_tree')}</div>
           <div className="text-sm font-semibold text-slate-900">{title}</div>
         </div>
       </div>
@@ -151,7 +153,7 @@ export const ProjectBrowser: React.FC<ProjectBrowserProps> = ({
                 ))
               ) : (
                 <div className="rounded-xl border border-dashed border-slate-200 bg-white px-3 py-3 text-xs text-slate-500">
-                  {section.emptyLabel || 'Sem itens disponiveis.'}
+                  {section.emptyLabel || t('aurion.browser_no_items')}
                 </div>
               )}
             </div>

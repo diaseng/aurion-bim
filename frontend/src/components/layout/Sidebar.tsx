@@ -11,6 +11,7 @@ import {
   type LayoutPresetId,
 } from '@/app/modulePresentation'
 import { ProjectBrowser, type ProjectBrowserItem, type ProjectBrowserSection } from './ProjectBrowser'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 
 function canonicalModuleId(moduleId: string): ModuleType {
   return resolveModulePresentationId(moduleId as ModuleType)
@@ -48,7 +49,7 @@ function moduleTreeItems(
       meta,
       detail,
       indent: 1,
-      badge: 'ativo',
+      badge: t('aurion.badge_active'),
       active: Boolean(options.selectionLabel || options.catalogFamily),
     })
   }
@@ -56,16 +57,16 @@ function moduleTreeItems(
   switch (moduleId) {
     case 'vesta': {
       const items: ProjectBrowserItem[] = [
-        { id: 'vesta-levels', label: 'Levels', meta: 'L1 | L2 | rooms | grids', badge: 'tree' },
-        { id: 'vesta-families', label: 'Families', meta: 'walls | doors | windows | slabs', badge: 'catalog' },
-        { id: 'vesta-envelope', label: 'Envelope', meta: 'roofs | stairs | ramps | massa', badge: 'model' },
-        { id: 'vesta-revisions', label: 'Revisions', meta: options.revisionId || 'draft', detail: 'Publish manual antes do handoff.', badge: 'manual' },
+        { id: 'vesta-levels', label: t('aurion.tree_levels'), meta: t('aurion.tree_meta_levels'), badge: t('aurion.badge_tree') },
+        { id: 'vesta-families', label: t('aurion.tree_families'), meta: t('aurion.tree_meta_families'), badge: t('aurion.badge_catalog') },
+        { id: 'vesta-envelope', label: t('aurion.tree_envelope'), meta: t('aurion.tree_meta_envelope'), badge: t('aurion.badge_model') },
+        { id: 'vesta-revisions', label: t('aurion.tree_revisions'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.publish_before_handoff'), badge: t('aurion.badge_manual') },
       ]
       if (options.catalogFamily || options.selectionLabel) {
         pushSelection(
           items,
-          options.catalogFamily || options.selectionLabel || 'Parede canonica',
-          options.catalogFamily ? 'family/type armado' : 'selecao ativa',
+          options.catalogFamily || options.selectionLabel || t('aurion.sidebar_canonical_wall'),
+          options.catalogFamily ? t('aurion.sidebar_family_type_armed') : 'selecao ativa',
           'Catalog-first authoring e edicao parametricamente rastreavel.'
         )
       }
@@ -73,108 +74,109 @@ function moduleTreeItems(
     }
     case 'vulcano':
       return [
-        { id: 'vulcano-grids', label: 'Grids', meta: 'eixos | niveis | lancamento', badge: 'tree' },
-        { id: 'vulcano-columns', label: 'Columns', meta: 'pilares | secoes | apoios', badge: 'real' },
-        { id: 'vulcano-beams', label: 'Beams', meta: 'vigas | vaos | ligacoes', badge: 'real' },
-        { id: 'vulcano-foundations', label: 'Foundations', meta: 'sapatas | blocos | arrancos', badge: 'real' },
-        { id: 'vulcano-review', label: 'Review', meta: 'precheck | cargas | shared model', detail: `escala ${options.activeScaleLabel}`, badge: 'review' },
+        { id: 'vulcano-grids', label: t('aurion.tree_grids'), meta: t('aurion.tree_meta_grids'), badge: t('aurion.badge_tree') },
+        { id: 'vulcano-columns', label: t('aurion.tree_columns'), meta: t('aurion.tree_meta_columns'), badge: t('aurion.badge_real') },
+        { id: 'vulcano-beams', label: t('aurion.tree_beams'), meta: t('aurion.tree_meta_beams'), badge: t('aurion.badge_real') },
+        { id: 'vulcano-foundations', label: t('aurion.tree_foundations'), meta: t('aurion.tree_meta_foundations'), badge: t('aurion.badge_real') },
+        { id: 'vulcano-review', label: t('aurion.tree_review'), meta: t('aurion.tree_meta_review'), detail: t('aurion.tree_scale_template', undefined, { scale: options.activeScaleLabel }), badge: t('aurion.badge_review') },
       ]
     case 'jupiter':
       return [
-        { id: 'jupiter-circuits', label: 'Circuits', meta: 'circuitos | cargas | paines', badge: 'tree' },
-        { id: 'jupiter-devices', label: 'Devices', meta: 'tomadas | luminarias | SPDA', badge: 'real' },
-        { id: 'jupiter-panels', label: 'Panels', meta: 'quadros | breakers | feeders', badge: 'real' },
-        { id: 'jupiter-conduits', label: 'Conduits', meta: 'condutos | trajetos | arquitetura', badge: 'route' },
-        { id: 'jupiter-revision', label: 'Revision context', meta: options.revisionId || 'draft', detail: 'Publish manual para closeout e federation.', badge: 'manual' },
+        { id: 'jupiter-circuits', label: t('aurion.tree_circuits'), meta: t('aurion.tree_meta_circuits'), badge: t('aurion.badge_tree') },
+        { id: 'jupiter-devices', label: t('aurion.tree_devices'), meta: t('aurion.tree_meta_devices'), badge: t('aurion.badge_real') },
+        { id: 'jupiter-panels', label: t('aurion.tree_panels'), meta: t('aurion.tree_meta_panels'), badge: t('aurion.badge_real') },
+        { id: 'jupiter-conduits', label: t('aurion.tree_conduits'), meta: t('aurion.tree_meta_conduits'), badge: t('aurion.badge_route') },
+        { id: 'jupiter-revision', label: t('aurion.tree_revision_context'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.tree_detail_jupiter_rev'), badge: t('aurion.badge_manual') },
       ]
     case 'netuno':
       return [
-        { id: 'netuno-networks', label: 'Networks', meta: 'agua fria | quente | esgoto | pluvial', badge: 'tree' },
-        { id: 'netuno-pipes', label: 'Pipes', meta: 'trechos | diametros | slopes', badge: 'real' },
-        { id: 'netuno-fixtures', label: 'Fixtures', meta: 'fixtures | reservatorios | bombas', badge: 'real' },
-        { id: 'netuno-risers', label: 'Vertical logic', meta: 'prumadas | schemes | pressao', badge: 'review' },
-        { id: 'netuno-revision', label: 'Revision context', meta: options.revisionId || 'draft', detail: 'Rede authoring -> publish manual -> Saturno / Mercurio.', badge: 'manual' },
+        { id: 'netuno-networks', label: t('aurion.tree_networks'), meta: t('aurion.tree_meta_networks'), badge: t('aurion.badge_tree') },
+        { id: 'netuno-pipes', label: t('aurion.tree_pipes'), meta: t('aurion.tree_meta_pipes'), badge: t('aurion.badge_real') },
+        { id: 'netuno-fixtures', label: t('aurion.tree_fixtures'), meta: t('aurion.tree_meta_fixtures'), badge: t('aurion.badge_real') },
+        { id: 'netuno-risers', label: t('aurion.tree_vertical_logic'), meta: t('aurion.tree_meta_risers'), badge: t('aurion.badge_review') },
+        { id: 'netuno-revision', label: t('aurion.tree_revision_context'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.tree_detail_netuno_rev'), badge: t('aurion.badge_manual') },
       ]
     case 'lares':
       return [
-        { id: 'lares-rooms', label: 'Rooms', meta: 'ambientes | layouts | zones', badge: 'tree' },
-        { id: 'lares-furniture', label: 'Furniture', meta: 'moveis | familias | blocos', badge: 'catalog' },
-        { id: 'lares-cabinetry', label: 'Cabinetry', meta: 'modulos | marcenaria | cozinhas', badge: 'real' },
-        { id: 'lares-finishes', label: 'Finishes', meta: 'acabamentos | palettes | materiais', badge: 'spec' },
-        { id: 'lares-revision', label: 'Revision context', meta: options.revisionId || 'draft', detail: 'Interiores com closeout e custo por ambiente.', badge: 'manual' },
+        { id: 'lares-rooms', label: t('aurion.tree_rooms'), meta: t('aurion.tree_meta_rooms'), badge: t('aurion.badge_tree') },
+        { id: 'lares-furniture', label: t('aurion.tree_furniture'), meta: t('aurion.tree_meta_furniture'), badge: t('aurion.badge_catalog') },
+        { id: 'lares-cabinetry', label: t('aurion.tree_cabinetry'), meta: t('aurion.tree_meta_cabinetry'), badge: t('aurion.badge_real') },
+        { id: 'lares-finishes', label: t('aurion.tree_finishes'), meta: t('aurion.tree_meta_finishes'), badge: t('aurion.badge_spec') },
+        { id: 'lares-revision', label: t('aurion.tree_revision_context'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.tree_detail_lares_rev'), badge: t('aurion.badge_manual') },
       ]
     case 'flora':
       return [
-        { id: 'flora-zones', label: 'Landscape', meta: 'zonas | canteiros | implantacao', badge: 'tree' },
-        { id: 'flora-plants', label: 'Plants', meta: 'arvores | especies | familias', badge: 'catalog' },
-        { id: 'flora-hardscape', label: 'Hardscape', meta: 'pisos | decks | mobiliario outdoor', badge: 'real' },
-        { id: 'flora-irrigation', label: 'Irrigation', meta: 'gotejo | aspersao | coverage', badge: 'systems' },
-        { id: 'flora-revision', label: 'Revision context', meta: options.revisionId || 'draft', detail: 'Paisagismo authoring -> publish -> custo / viewer.', badge: 'manual' },
+        { id: 'flora-zones', label: t('aurion.tree_landscape'), meta: t('aurion.tree_meta_landscape'), badge: t('aurion.badge_tree') },
+        { id: 'flora-plants', label: t('aurion.tree_plants'), meta: t('aurion.tree_meta_plants'), badge: t('aurion.badge_catalog') },
+        { id: 'flora-hardscape', label: t('aurion.tree_hardscape'), meta: t('aurion.tree_meta_hardscape'), badge: t('aurion.badge_real') },
+        { id: 'flora-irrigation', label: t('aurion.tree_irrigation'), meta: t('aurion.tree_meta_irrigation'), badge: t('aurion.badge_systems') },
+        { id: 'flora-revision', label: t('aurion.tree_revision_context'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.tree_detail_flora_rev'), badge: t('aurion.badge_manual') },
       ]
     case 'topos':
       return [
-        { id: 'topos-terrain', label: 'Terrain', meta: 'SRTM | MDT | patamares | taludes', badge: 'tree' },
-        { id: 'topos-context', label: 'Context', meta: 'OSM | satelite | Bing | Google', badge: 'real' },
-        { id: 'topos-survey', label: 'Survey', meta: 'north | facade axis | geosession', badge: 'survey' },
-        { id: 'topos-cutfill', label: 'Cut-Fill', meta: 'corte | aterro | net volume', badge: 'review' },
-        { id: 'topos-solar', label: 'Solar', meta: 'shadow preview | orientation | report', badge: 'study' },
+        { id: 'topos-terrain', label: t('aurion.tree_terrain'), meta: t('aurion.tree_meta_terrain'), badge: t('aurion.badge_tree') },
+        { id: 'topos-context', label: t('aurion.tree_context'), meta: t('aurion.tree_meta_context'), badge: t('aurion.badge_real') },
+        { id: 'topos-survey', label: t('aurion.tree_survey'), meta: t('aurion.tree_meta_survey'), badge: t('aurion.badge_survey') },
+        { id: 'topos-cutfill', label: t('aurion.tree_cut_fill'), meta: t('aurion.tree_meta_cutfill'), badge: t('aurion.badge_review') },
+        { id: 'topos-solar', label: t('aurion.tree_solar'), meta: t('aurion.tree_meta_solar_topos'), badge: t('aurion.badge_study') },
       ]
     case 'naiade':
       return [
-        { id: 'naiade-pools', label: 'Pools', meta: 'piscinas | borda infinita | deck', badge: 'tree' },
-        { id: 'naiade-spas', label: 'Spas', meta: 'spas | hidros | aquecimento', badge: 'real' },
-        { id: 'naiade-water', label: 'Water features', meta: 'lagos | espelhos | cascatas', badge: 'real' },
-        { id: 'naiade-waterproofing', label: 'Waterproofing', meta: 'revestimento | impermeabilizacao', badge: 'spec' },
-        { id: 'naiade-systems', label: 'Systems', meta: 'bombas | hidraulica | eletrica', badge: 'systems' },
+        { id: 'naiade-pools', label: t('aurion.tree_pools'), meta: t('aurion.tree_meta_pools'), badge: t('aurion.badge_tree') },
+        { id: 'naiade-spas', label: t('aurion.tree_spas'), meta: t('aurion.tree_meta_spas'), badge: t('aurion.badge_real') },
+        { id: 'naiade-water', label: t('aurion.tree_water_features'), meta: t('aurion.tree_meta_water'), badge: t('aurion.badge_real') },
+        { id: 'naiade-waterproofing', label: t('aurion.tree_waterproofing'), meta: t('aurion.tree_meta_waterproofing'), badge: t('aurion.badge_spec') },
+        { id: 'naiade-systems', label: t('aurion.tree_systems'), meta: t('aurion.tree_meta_pool_systems'), badge: t('aurion.badge_systems') },
       ]
     case 'stadium':
       return [
-        { id: 'stadium-courts', label: 'Courts', meta: 'quadras | campos | marcacoes', badge: 'tree' },
-        { id: 'stadium-equipment', label: 'Equipment', meta: 'traves | redes | aparelhos', badge: 'catalog' },
-        { id: 'stadium-lighting', label: 'Lighting', meta: 'postes | refletores | night study', badge: 'real' },
-        { id: 'stadium-support', label: 'Support zones', meta: 'apoios | sinalizacao | assets', badge: 'review' },
-        { id: 'stadium-revision', label: 'Revision context', meta: options.revisionId || 'draft', detail: 'Esportivo com publish manual e closeout.', badge: 'manual' },
+        { id: 'stadium-courts', label: t('aurion.tree_courts'), meta: t('aurion.tree_meta_courts'), badge: t('aurion.badge_tree') },
+        { id: 'stadium-equipment', label: t('aurion.tree_equipment'), meta: t('aurion.tree_meta_equipment'), badge: t('aurion.badge_catalog') },
+        { id: 'stadium-lighting', label: t('aurion.tree_lighting'), meta: t('aurion.tree_meta_lighting'), badge: t('aurion.badge_real') },
+        { id: 'stadium-support', label: t('aurion.tree_support_zones'), meta: t('aurion.tree_meta_support'), badge: t('aurion.badge_review') },
+        { id: 'stadium-revision', label: t('aurion.tree_revision_context'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.tree_detail_stadium_rev'), badge: t('aurion.badge_manual') },
       ]
     case 'apolo':
       return [
-        { id: 'apolo-roofs', label: 'Solar', meta: 'cobertura | tilt | azimute', badge: 'tree' },
-        { id: 'apolo-panels', label: 'Panels', meta: 'paineis | arrays | fixacao', badge: 'catalog' },
-        { id: 'apolo-strings', label: 'Strings', meta: 'strings | grouping | topology', badge: 'real' },
-        { id: 'apolo-inverters', label: 'Inverters', meta: 'inversores | MPPT | feeders', badge: 'real' },
-        { id: 'apolo-yield', label: 'Yield / Cost', meta: 'geracao | payback | Saturno', detail: 'Solar authoring com handoff de custo.', badge: 'closeout' },
+        { id: 'apolo-roofs', label: t('aurion.tree_solar'), meta: t('aurion.tree_meta_apolo_roofs'), badge: t('aurion.badge_tree') },
+        { id: 'apolo-panels', label: t('aurion.tree_panels'), meta: t('aurion.tree_meta_apolo_panels'), badge: t('aurion.badge_catalog') },
+        { id: 'apolo-strings', label: t('aurion.tree_strings'), meta: t('aurion.tree_meta_apolo_strings'), badge: t('aurion.badge_real') },
+        { id: 'apolo-inverters', label: t('aurion.tree_inverters'), meta: t('aurion.tree_meta_inverters'), badge: t('aurion.badge_real') },
+        { id: 'apolo-yield', label: t('aurion.tree_yield_cost'), meta: t('aurion.tree_meta_yield'), detail: t('aurion.tree_detail_apolo_yield'), badge: t('aurion.badge_closeout') },
       ]
     case 'saturno':
       return [
-        { id: 'saturno-snapshots', label: 'Estimate snapshots', meta: 'orcamentos | revisoes | package', badge: 'tree' },
-        { id: 'saturno-sinapi', label: 'SINAPI refs', meta: 'UF | mes | composicoes | coverage', badge: 'real' },
-        { id: 'saturno-quantities', label: 'Quantities', meta: 'disciplinas | familias | binds', badge: 'cost' },
-        { id: 'saturno-scenarios', label: 'Scenarios', meta: 'regional | fallback | alt 01', badge: 'review' },
-        { id: 'saturno-closeout', label: 'Closeout', meta: 'report | package | custo hooks', detail: 'Fechamento tecnico-comercial do projeto.', badge: 'manual' },
+        { id: 'saturno-snapshots', label: t('aurion.tree_estimate_snapshots'), meta: t('aurion.tree_meta_snapshots'), badge: t('aurion.badge_tree') },
+        { id: 'saturno-sinapi', label: t('aurion.tree_sinapi_refs'), meta: t('aurion.tree_meta_sinapi'), badge: t('aurion.badge_real') },
+        { id: 'saturno-quantities', label: t('aurion.tree_quantities'), meta: t('aurion.tree_meta_quantities'), badge: t('aurion.badge_cost') },
+        { id: 'saturno-scenarios', label: t('aurion.tree_scenarios'), meta: t('aurion.tree_meta_scenarios'), badge: t('aurion.badge_review') },
+        { id: 'saturno-closeout', label: t('aurion.tree_closeout'), meta: t('aurion.tree_meta_closeout'), detail: t('aurion.tree_detail_saturno_closeout'), badge: t('aurion.badge_manual') },
       ]
     case 'mercurio':
       return [
-        { id: 'mercurio-imports', label: 'Imports', meta: 'IFC | DWG | DXF | RVT | SKP', badge: 'tree' },
-        { id: 'mercurio-mapping', label: 'Mappings', meta: 'IFC class | bindings | readiness', badge: 'real' },
-        { id: 'mercurio-federation', label: 'Federation', meta: 'load | refresh | overlays', badge: 'manual' },
-        { id: 'mercurio-manifests', label: 'Export manifests', meta: 'IFC | GLB | provenance', badge: 'handoff' },
-        { id: 'mercurio-handoff', label: 'Revision handoff', meta: options.revisionId || 'draft', detail: 'Sem live-sync oculto; handoff sempre explicito.', badge: 'manual' },
+        { id: 'mercurio-imports', label: t('aurion.tree_imports'), meta: t('aurion.tree_meta_imports'), badge: t('aurion.badge_tree') },
+        { id: 'mercurio-mapping', label: t('aurion.tree_mappings'), meta: t('aurion.tree_meta_mappings'), badge: t('aurion.badge_real') },
+        { id: 'mercurio-federation', label: t('aurion.tree_federation'), meta: t('aurion.tree_meta_federation'), badge: t('aurion.badge_manual') },
+        { id: 'mercurio-manifests', label: t('aurion.tree_export_manifests'), meta: t('aurion.tree_meta_manifests'), badge: t('aurion.badge_handoff') },
+        { id: 'mercurio-handoff', label: t('aurion.tree_revision_handoff'), meta: options.revisionId || t('aurion.badge_draft'), detail: t('aurion.tree_detail_mercurio_handoff'), badge: t('aurion.badge_manual') },
       ]
     case 'minerva':
       return [
-        { id: 'minerva-review', label: 'Review state', meta: 'issues | warnings | approvals', badge: 'tree' },
-        { id: 'minerva-suggestions', label: 'Suggestions', meta: 'acoes | apply | trace', badge: 'real' },
-        { id: 'minerva-issues', label: 'Issues', meta: 'alto | medio | baixo | assigned', badge: 'review' },
-        { id: 'minerva-actions', label: 'Next actions', meta: 'import | publish | federation guidance', badge: 'ops' },
+        { id: 'minerva-review', label: t('aurion.tree_review_state'), meta: t('aurion.tree_meta_review_state'), badge: t('aurion.badge_tree') },
+        { id: 'minerva-suggestions', label: t('aurion.tree_suggestions'), meta: t('aurion.tree_meta_suggestions'), badge: t('aurion.badge_real') },
+        { id: 'minerva-issues', label: t('aurion.tree_issues'), meta: t('aurion.tree_meta_issues'), badge: t('aurion.badge_review') },
+        { id: 'minerva-actions', label: t('aurion.tree_next_actions'), meta: t('aurion.tree_meta_next_actions'), badge: t('aurion.badge_ops') },
       ]
     default:
       return [
-        { id: `${moduleId}:workspace`, label: 'Workspace', meta: 'surface honesta em SAFE MODE', badge: 'minimal' },
-        { id: `${moduleId}:selection`, label: options.selectionLabel || 'Selecao', meta: options.selectionLabel ? 'ativo no viewer' : 'sem foco', badge: options.selectionLabel ? 'ready' : 'pending' },
+        { id: `${moduleId}:workspace`, label: t('aurion.workspace'), meta: t('aurion.sidebar_safe_mode_surface'), badge: t('aurion.badge_minimal') },
+        { id: `${moduleId}:selection`, label: options.selectionLabel || t('aurion.sidebar_selection'), meta: options.selectionLabel ? t('aurion.active_in_viewer') : t('aurion.no_focus'), badge: options.selectionLabel ? t('aurion.badge_ready') : t('aurion.badge_pending') },
       ]
   }
 }
 
 export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetChange }) => {
+  const i18nTick = useI18nTick() // re-render/rebuild ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const activeModule = useAppStore((state) => state.activeModule)
   const workspaceViews = useAppStore((state) => state.workspaceViews)
@@ -215,35 +217,35 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
     const contextItems: ProjectBrowserItem[] = [
       {
         id: currentProject ? `project:${currentProject.id}` : 'project:none',
-        label: currentProject?.name || 'Projeto local',
-        meta: currentProject?.id || 'crie ou abra um projeto',
+        label: currentProject?.name || t('aurion.local_project'),
+        meta: currentProject?.id || t('aurion.create_or_open_project'),
         detail: `${currentPresentation.publicName} | ${currentPresentation.publicSubtitle}`,
         iconSrc: currentPresentation.brandIconPath,
         onClick: () => switchWorkspaceModule(currentProject ? 'vesta' : 'hub'),
       },
       {
         id: 'context:revision',
-        label: 'Revisao ativa',
-        meta: currentProject?.revisionId || 'draft',
-        detail: 'Publish manual preserva a federacao honesta.',
-        badge: currentProject?.revisionId ? 'ready' : 'manual',
+        label: t('aurion.sidebar_active_revision'),
+        meta: currentProject?.revisionId || t('aurion.badge_draft'),
+        detail: t('aurion.sidebar_detail_revision'),
+        badge: currentProject?.revisionId ? t('aurion.badge_ready') : t('aurion.badge_manual'),
       },
       {
         id: 'context:view',
-        label: 'Vista e escala',
+        label: t('aurion.view_scale'),
         meta: `${activeWorkspaceViewKind} | ${activeScaleLabel}`,
-        detail: 'Header, browser e palette compartilham o mesmo contexto.',
-        badge: 'view',
+        detail: t('aurion.sidebar_detail_view'),
+        badge: t('aurion.badge_view'),
       },
     ]
 
     if (selectionSummary?.title) {
       contextItems.push({
         id: 'context:selection',
-        label: 'Selecao atual',
+        label: t('aurion.sidebar_current_selection'),
         meta: selectionSummary.title,
-        detail: selectionSummary.subtitle || 'Properties prontas para editar a selecao.',
-        badge: 'edit',
+        detail: selectionSummary.subtitle || t('aurion.sidebar_detail_selection'),
+        badge: t('aurion.badge_edit'),
         active: true,
       })
     }
@@ -251,10 +253,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
     if (catalogArmedForModule) {
       contextItems.push({
         id: 'context:catalog',
-        label: 'Catalog-first armado',
+        label: t('aurion.sidebar_catalog_first_armed'),
         meta: `${catalogArmedForModule.familyLabel} | ${catalogArmedForModule.typeLabel}`,
-        detail: catalogArmedForModule.placementHint || 'Selecione o tipo e continue no canvas.',
-        badge: catalogArmedForModule.readyToDraw ? 'ready' : 'catalog',
+        detail: catalogArmedForModule.placementHint || t('aurion.select_type_hint'),
+        badge: catalogArmedForModule.readyToDraw ? t('aurion.badge_ready') : t('aurion.badge_catalog'),
         active: catalogArmedForModule.readyToDraw,
       })
     }
@@ -262,17 +264,17 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
     return [
       {
         id: 'project-context',
-        title: 'Contexto de projeto',
+        title: t('aurion.project_context'),
         items: contextItems,
       },
       {
         id: 'views',
-        title: 'Views',
+        title: t('aurion.sidebar_views'),
         items: workspaceViewItems,
       },
       {
         id: 'module-tree',
-        title: `${currentPresentation.publicName} Browser`,
+        title: t('aurion.sidebar_module_browser_template', undefined, { name: currentPresentation.publicName }),
         items: moduleTreeItems(activeCanonicalModule, {
           revisionId: currentProject?.revisionId || '',
           selectionLabel: selectionSummary?.title || null,
@@ -282,40 +284,40 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
       },
       {
         id: 'publish-flow',
-        title: 'Publish / Federation',
+        title: t('aurion.sidebar_publish_federation'),
         items: [
           {
             id: 'publish:vesta',
-            label: 'Publish manual',
-            meta: currentProject?.revisionId || 'draft',
-            detail: 'Authoring na disciplina -> publish manual -> revisao.',
+            label: t('aurion.manual_publish'),
+            meta: currentProject?.revisionId || t('aurion.badge_draft'),
+            detail: t('aurion.sidebar_detail_publish_vesta'),
             iconSrc: getModulePresentation('vesta').brandIconPath,
             active: activeCanonicalModule === 'vesta',
             onClick: () => switchWorkspaceModule('vesta'),
           },
           {
             id: 'publish:mercurio',
-            label: 'Mercurio handoff',
-            meta: 'import | mapping | export IFC',
-            detail: 'Federacao por load/refresh explicitos.',
+            label: t('aurion.sidebar_mercurio_handoff'),
+            meta: t('aurion.sidebar_meta_mercurio'),
+            detail: t('aurion.sidebar_detail_publish_mercurio'),
             iconSrc: getModulePresentation('mercurio').brandIconPath,
             active: activeCanonicalModule === 'mercurio',
             onClick: () => switchWorkspaceModule('mercurio'),
           },
           {
             id: 'publish:saturno',
-            label: 'Saturno closeout',
-            meta: 'SINAPI | quantities | reports',
-            detail: 'Fechamento com custo e classificacao BIM.',
+            label: t('aurion.sidebar_saturno_closeout'),
+            meta: t('aurion.sidebar_meta_saturno'),
+            detail: t('aurion.sidebar_detail_publish_saturno'),
             iconSrc: getModulePresentation('saturno').brandIconPath,
             active: activeCanonicalModule === 'saturno',
             onClick: () => switchWorkspaceModule('saturno'),
           },
           {
             id: 'publish:minerva',
-            label: 'Minerva guidance',
-            meta: 'review | issues | next actions',
-            detail: 'Copiloto operacional sem prometer live authority.',
+            label: t('aurion.sidebar_minerva_guidance'),
+            meta: t('aurion.sidebar_meta_minerva'),
+            detail: t('aurion.copilot_no_live_authority'),
             iconSrc: getModulePresentation('minerva').brandIconPath,
             active: activeCanonicalModule === 'minerva',
             onClick: () => switchWorkspaceModule('minerva'),
@@ -324,7 +326,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
       },
       {
         id: 'active-suite',
-        title: 'Suite ativa',
+        title: t('aurion.active_suite'),
         items: activePreset.modules.map((moduleId) => {
           const presentation = getModulePresentation(moduleId)
           return {
@@ -353,6 +355,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
     setActiveWorkspaceViewKind,
     setViewMode,
     workspaceViews,
+    i18nTick,
   ])
 
   return (
@@ -363,9 +366,9 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
             <Layers3 className="h-4 w-4" />
           </div>
           <div>
-            <h2 className="text-sm font-semibold text-slate-950">Project Browser</h2>
+            <h2 className="text-sm font-semibold text-slate-950">{t('aurion.sidebar_project_browser')}</h2>
             <p className="text-xs text-slate-500">
-              Projeto, vistas, arvores disciplinares e handoff manual.
+              {t('aurion.sidebar_project_browser_desc')}
             </p>
           </div>
         </div>
@@ -375,12 +378,12 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
         <div className="mb-2 flex items-center justify-between">
           <div>
             <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-              Layout preset
+              {t('aurion.sidebar_layout_preset')}
             </div>
             <div className="text-sm font-semibold text-slate-900">{activePreset.label}</div>
           </div>
           <div className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-[11px] text-slate-600">
-            {activePreset.modules.length} modulos
+            {t('aurion.sidebar_modules_count_template', undefined, { count: activePreset.modules.length })}
           </div>
         </div>
 
@@ -408,8 +411,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
           title={currentProject?.name || currentPresentation.publicName}
           subtitle={
             currentProject?.id
-              ? `Projeto ${currentProject.id} | browser-first workstation`
-              : 'Projeto > views > module tree > publish / federation'
+              ? t('aurion.sidebar_project_workstation_template', undefined, { id: currentProject.id })
+              : t('aurion.sidebar_browser_subtitle_empty')
           }
           sections={browserSections}
           className="border-none bg-transparent p-0 shadow-none"
@@ -423,21 +426,19 @@ export const Sidebar: React.FC<SidebarProps> = ({ layoutPreset, onLayoutPresetCh
         >
           <div className="mb-2 flex items-center gap-2">
             <PackageOpen className="h-4 w-4 text-slate-600" />
-            <div className="text-sm font-semibold text-slate-900">Estado do workstation</div>
+            <div className="text-sm font-semibold text-slate-900">{t('aurion.sidebar_workstation_state')}</div>
           </div>
           <div className="text-xs text-slate-600">
-            Fluxo: <span className="font-medium text-slate-900">Projeto {'->'} disciplina {'->'} publish manual {'->'} Mercurio / Saturno</span>
+            {t('aurion.sidebar_flow_label')} <span className="font-medium text-slate-900">{t('aurion.sidebar_flow_template', undefined, { arrow: '->' })}</span>
           </div>
           <div className="mt-2 text-xs text-slate-600">
-            Preset: <span className="font-medium text-slate-900">{activePreset.label}</span> | ativo:{' '}
-            <span className="font-medium text-slate-900">{currentPresentation.publicName}</span>
+            {t('aurion.sidebar_preset_active_template', undefined, { preset: activePreset.label, name: currentPresentation.publicName })}
           </div>
           <div className="mt-2 text-xs text-slate-600">
-            Sessao: <span className="font-medium text-slate-900">{currentProject?.id || 'sem projeto ativo'}</span>
+            Sessao: <span className="font-medium text-slate-900">{currentProject?.id || t('aurion.no_active_project')}</span>
           </div>
           <div className="mt-2 text-xs text-slate-600">
-            Escala: <span className="font-medium text-slate-900">{activeScaleLabel}</span> | vista:{' '}
-            <span className="font-medium text-slate-900">{activeWorkspaceViewKind}</span>
+            {t('aurion.sidebar_scale_view_template', undefined, { scale: activeScaleLabel, view: activeWorkspaceViewKind })}
           </div>
         </div>
       </div>

@@ -8,7 +8,7 @@ import { applyTranslations, translator, interpolate, observeTranslations, transl
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 1459, ref.length); // meta continuação 11 (1384+75)
+assert.ok(ref.length >= 1655, ref.length); // meta continuação 12 (1459+196)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -109,4 +109,8 @@ assert.equal(pack("US").paper_size, "Letter"); assert.equal(pack("GB").week_star
 assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Cadastra um processo e o vincula a um cliente."), "Registers a case and links it to a client.");
 assert.equal(serverLabel(dict("es"), dict("pt-BR"), "pesquisa"), "investigación");
 assert.equal(translator(dict("en"))("aurion.console_workspace_status"), "Workspace status");
+assert.equal(translator(dict("en"))("aurion.tree_foundations"), "Foundations");
+assert.equal(translator(dict("es"))("aurion.pipeline_workflow_desc").startsWith("Flujo entre"), true);
+assert.equal(translator(dict("pt-PT"))("aurion.sidebar_project_browser"), "Navegador de projeto");
+assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Sem itens disponiveis."), "No items available.");
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

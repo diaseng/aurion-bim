@@ -1,6 +1,7 @@
 import React from 'react'
 import { AlertCircle, ArrowRight, CheckCircle2, LoaderCircle, MousePointerClick } from 'lucide-react'
 import { cn } from '@/utils/cn'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 
 export type PipelineStageStatus = 'idle' | 'running' | 'success' | 'error'
 
@@ -35,10 +36,10 @@ function statusClasses(status: PipelineStageStatus): string {
 }
 
 function statusLabel(status: PipelineStageStatus): string {
-  if (status === 'running') return 'running'
-  if (status === 'success') return 'success'
-  if (status === 'error') return 'error'
-  return 'idle'
+  if (status === 'running') return t('aurion.pipeline_status_running')
+  if (status === 'success') return t('aurion.pipeline_status_success')
+  if (status === 'error') return t('aurion.pipeline_status_error')
+  return t('aurion.pipeline_status_idle')
 }
 
 function statusIcon(status: PipelineStageStatus) {
@@ -59,6 +60,7 @@ export const PipelineBar: React.FC<PipelineBarProps> = ({
   activeStageId,
   className,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [hoveredStageId, setHoveredStageId] = React.useState<string | null>(null)
   const activeStage = stages.find((stage) => stage.id === (hoveredStageId || activeStageId)) || stages[0]
 
@@ -71,11 +73,11 @@ export const PipelineBar: React.FC<PipelineBarProps> = ({
       <div className="flex flex-col gap-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">Workflow</div>
-            <div className="mt-1 text-sm font-semibold text-slate-900">Fluxo entre authoring, coordenacao, execucao e custo.</div>
+            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.pipeline_workflow')}</div>
+            <div className="mt-1 text-sm font-semibold text-slate-900">{t('aurion.pipeline_workflow_desc')}</div>
           </div>
           <div className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-600">
-            etapa: {activeStage?.label || 'n/a'}
+            {t('aurion.pipeline_stage_template', undefined, { label: activeStage?.label || t('aurion.pipeline_na') })}
           </div>
         </div>
 
@@ -135,21 +137,21 @@ export const PipelineBar: React.FC<PipelineBarProps> = ({
         {activeStage ? (
           <div className="grid gap-3 rounded-xl border border-slate-200 bg-slate-50/90 p-3 lg:grid-cols-[1.1fr_1fr_1.2fr_auto]">
             <div>
-              <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">Upstream</div>
-              <div className="mt-1 text-sm text-slate-700">{activeStage.upstream.join(' -> ') || 'Entrada direta'}</div>
+              <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">{t('aurion.pipeline_upstream')}</div>
+              <div className="mt-1 text-sm text-slate-700">{activeStage.upstream.join(' -> ') || t('aurion.pipeline_direct_entry')}</div>
             </div>
             <div>
-              <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">Downstream</div>
-              <div className="mt-1 text-sm text-slate-700">{activeStage.downstream.join(' -> ') || 'Fechamento atual'}</div>
+              <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">{t('aurion.pipeline_downstream')}</div>
+              <div className="mt-1 text-sm text-slate-700">{activeStage.downstream.join(' -> ') || t('aurion.pipeline_current_closeout')}</div>
             </div>
             <div>
-              <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">Impacto</div>
+              <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">{t('aurion.pipeline_impact')}</div>
               <div className="mt-1 text-sm text-slate-700">{activeStage.impact}</div>
             </div>
             <div className="flex items-start lg:justify-end">
               <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[11px] font-medium text-slate-600">
                 <MousePointerClick className="h-3.5 w-3.5" />
-                clique abre contexto
+                {t('aurion.pipeline_click_opens_context')}
               </div>
             </div>
           </div>
