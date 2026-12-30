@@ -21,5 +21,7 @@
     "FIEBDC-3"
   ],
   "tax_note": "Impostos/BDI declarados pelo usuário/RT; software não presume alíquota",
-  "review_status": "revisão nativa pendente"
+  "review_status": "revisão nativa pendente",
+  "paper_size": "A4",
+  "week_start": "sunday"
 }

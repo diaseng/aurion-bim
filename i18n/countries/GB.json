@@ -20,5 +20,7 @@
     "PDF"
   ],
   "tax_note": "VAT/regime declarados pelo usuário",
-  "review_status": "native review pending"
+  "review_status": "native review pending",
+  "paper_size": "A4",
+  "week_start": "monday"
 }

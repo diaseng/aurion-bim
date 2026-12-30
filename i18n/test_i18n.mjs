@@ -3,12 +3,12 @@ import assert from "node:assert";
 import { readFileSync } from "node:fs";
 import { resolveLocale, localeForCountry } from "./selector.js";
 import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
-import { applyTranslations, translator, interpolate, observeTranslations, translate, parseI18nParams } from "./loader.js";
+import { applyTranslations, translator, interpolate, observeTranslations, translate, parseI18nParams, serverLabel, reverseIndex } from "./loader.js";
 
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 1132, ref.length); // meta continuação 9 (1081+51)
+assert.ok(ref.length >= 1384, ref.length); // meta continuação 10 (1132+252)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -97,4 +97,13 @@ assert.equal(translate("aurion.gesture_drag", { id: "P1", dx: "1.00", dy: "2.00"
 assert.equal(translator(dict("en"))("verilastro.ai_suggestion_badge"), "AI SUGGESTION");
 assert.equal(translator(dict("es"))("harpya.no_sizing_suffix"), ", sin dimensionamiento.");
 assert.equal(translator(dict("en"))("aurion.electrical_star_trunk_template",{star:1,trunk:2,saving:3,recorded:"x"}).startsWith("Electrical: star 1"), true);
+// server/API labels: reverse lookup from pt-BR base, unknown stays as sent
+assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Editar parâmetro"), "Edit parameter");
+assert.equal(serverLabel(dict("es"), dict("pt-BR"), "Catálogo: buscar/filtrar famílias"), "Catálogo: buscar/filtrar familias");
+assert.equal(serverLabel(dict("en"), dict("pt-BR"), "rótulo desconhecido"), "rótulo desconhecido");
+assert.equal(reverseIndex(dict("pt-BR")).get("Desfazer"), "aurion.cmd_ger_desfazer");
+const srv = mk({ i18nServer: "Nova planta" });
+applyTranslations({ querySelectorAll: (sel) => sel === "[data-i18n-server]" ? [srv] : [] }, dict("en"), pack("US"), dict("pt-BR"));
+assert.equal(srv.textContent, "New floor plan");
+assert.equal(pack("US").paper_size, "Letter"); assert.equal(pack("GB").week_start, "monday");
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

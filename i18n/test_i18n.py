@@ -1,18 +1,18 @@
 import json, os, sys
 from datetime import date
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from loader import load_locale, load_country, t, interpolate, LOCALES, COUNTRIES
+from loader import load_locale, load_country, t, interpolate, translate_server_label, LOCALES, COUNTRIES
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 1132, len(ref)  # meta: 1081+51 continuação 9
+assert len(ref) >= 1384, len(ref)  # meta: 1132+252 continuação 10
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
     assert all(isinstance(v, str) and v.strip() for v in d.values()), loc
 REQ = {"country","locale","currency","currency_symbol","units","length_unit","decimal_separator",
        "thousands_separator","date_format","number_locale","price_base","norms",
-       "authority_aviation","authority_legal","formats","tax_note","review_status"}
+       "authority_aviation","authority_legal","formats","tax_note","review_status","paper_size","week_start"}
 for c in COUNTRIES:
     p = load_country(c)
     assert REQ <= set(p) and p["country"] == c, c
@@ -59,5 +59,12 @@ assert t("verilastro.fact_from_crm_badge", "es") == "FACT_FROM_CRM"  # badge inv
 assert t("harpya.viewer_intro_pre", "en") == "This viewer draws a"
 assert t("aurion.undo_redo_available_template", "en", {"undo": 2, "redo": 1}) == "undo available: 2 · redo: 1"
 assert t("aurion.previous_autosave_found_template", "pt-PT", {"when": "x"}).startswith("Autosave anterior")
+assert translate_server_label("Editar parâmetro", "en") == "Edit parameter"  # rótulo servidor/API
+assert translate_server_label("Mapas: buscar camada temática", "es") == "Mapas: buscar capa temática"
+assert translate_server_label("rótulo desconhecido do servidor", "en") == "rótulo desconhecido do servidor"  # fica como veio
+assert t("aurion.cmd_modelo_editar_parametro", "pt-PT") == "Editar parâmetro"
+assert t("aurion.user_file_quarantine_template", "en", {"index": 1, "hash": "h", "missing": "x"}).startswith("User file in quarantine")
+assert load_country("US")["paper_size"] == "Letter" and load_country("BR")["paper_size"] == "A4"
+assert load_country("PT")["week_start"] == "monday" and load_country("MX")["week_start"] == "sunday"
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")

@@ -5,6 +5,10 @@
 // values with data-format-currency|date|length|area|mass="<raw value>".
 // Dynamic nodes added after init are translated via MutationObserver
 // (observeTranslations); translator() interpolates {name} params for JS templates.
+// Server/API labels: data-i18n-server="<original pt-BR label>" retranslates by
+// reverse lookup in the pt-BR base dict; unknown labels stay as sent (honest).
+// initI18n dispatches "i18n:change" {locale,country} after each apply so
+// canvas/imperative screens redraw in the new locale.
 // If packs cannot be fetched, original screen text stays (honest fallback).
 import { createLanguageSelector, createCountrySelector, resolveLocale, localeForCountry } from "./selector.js";
 import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
@@ -65,13 +69,32 @@ function resolveParams(raw, dict) {
   }
   return params;
 }
-export function applyTranslations(root, dict, pack) {
+const reverseCache = new WeakMap();
+export function reverseIndex(baseDict) {
+  if (!baseDict) return new Map();
+  let idx = reverseCache.get(baseDict);
+  if (!idx) {
+    idx = new Map();
+    for (const [key, value] of Object.entries(baseDict)) {
+      if (!idx.has(value)) idx.set(value, key); // first key wins, declared
+    }
+    reverseCache.set(baseDict, idx);
+  }
+  return idx;
+}
+export function serverLabel(dict, baseDict, label) {
+  const key = reverseIndex(baseDict).get(label);
+  return key && dict && key in dict ? dict[key] : label;
+}
+export function applyTranslations(root, dict, pack, baseDict) {
   const t = translator(dict);
   collect(root, "[data-i18n-template]").forEach((el) => {
     el.textContent = t(el.dataset.i18nTemplate, resolveParams(el.dataset.i18nParams, dict)); });
   collect(root, "[data-i18n-aria-template]").forEach((el) =>
     el.setAttribute("aria-label", t(el.dataset.i18nAriaTemplate, resolveParams(el.dataset.i18nParams, dict))));
   collect(root, "[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  collect(root, "[data-i18n-server]").forEach((el) => {
+    el.textContent = serverLabel(dict, baseDict, el.dataset.i18nServer); });
   collect(root, "[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
   collect(root, "[data-i18n-placeholder]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder)));
   collect(root, "[data-i18n-content]").forEach((el) => el.setAttribute("content", t(el.dataset.i18nContent)));
@@ -103,7 +126,7 @@ export function observeTranslations(root, getState, ObserverCtor) {
       for (const m of mutations) {
         for (const node of m.addedNodes || []) {
           if (node && typeof node.querySelectorAll === "function") {
-            applyTranslations(node, state.dict, state.pack);
+            applyTranslations(node, state.dict, state.pack, state.baseDict);
           }
         }
       }
@@ -125,14 +148,21 @@ export async function initI18n({ base = "./i18n", mount, root = document } = {})
     ...(navigator.languages || [navigator.language])]);
   let current = null;
   const observer = observeTranslations(root, () => current);
+  let baseDict = null;
   const apply = async () => {
     const [dict, pack] = await Promise.all([loadLocale(locale, base), loadCountry(country, base)]);
+    if (!baseDict) baseDict = locale === "pt-BR" ? dict : await loadLocale("pt-BR", base).catch(() => null);
     document.documentElement.lang = locale;
-    current = { locale, country, dict, pack, observer, t: translator(dict) };
+    current = { locale, country, dict, pack, baseDict, observer, t: translator(dict),
+      serverLabel: (label) => serverLabel(dict, baseDict, label) };
     activeDict = dict;
     globalThis.__i18nT = translate;
     globalThis.__i18nState = current;
-    applyTranslations(root, dict, pack);
+    applyTranslations(root, dict, pack, baseDict);
+    try {
+      const target = root.dispatchEvent ? root : document;
+      target.dispatchEvent(new CustomEvent("i18n:change", { detail: { locale, country } }));
+    } catch { /* non-DOM root in tests */ }
     return current;
   };
   const langSel = createLanguageSelector({ onChange: (l) => { locale = l; apply().catch(() => {}); } });

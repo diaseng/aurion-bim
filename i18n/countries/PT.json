@@ -21,5 +21,7 @@
     "FIEBDC-3"
   ],
   "tax_note": "IVA/regime declarados pelo usuário",
-  "review_status": "revisão nativa pendente"
+  "review_status": "revisão nativa pendente",
+  "paper_size": "A4",
+  "week_start": "monday"
 }
