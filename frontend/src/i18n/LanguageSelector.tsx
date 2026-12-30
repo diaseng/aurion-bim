@@ -24,8 +24,17 @@ export function currentCountry(): CountryCode {
   const s = stored('i18n.country')
   return s && (COUNTRIES as string[]).includes(s) ? (s as CountryCode) : 'BR'
 }
-export function t(key: MessageKey, locale: Locale = currentLocale()): string {
-  return MESSAGES[locale][key] ?? MESSAGES['pt-BR'][key] ?? key
+export function interpolate(text: string, params?: Record<string, string | number>): string {
+  if (!params) return text
+  return text.replace(/\{(\w+)\}/g, (m, name) =>
+    params[name] === undefined ? m : String(params[name]))
+}
+export function t(
+  key: MessageKey,
+  locale: Locale = currentLocale(),
+  params?: Record<string, string | number>,
+): string {
+  return interpolate(MESSAGES[locale][key] ?? MESSAGES['pt-BR'][key] ?? key, params)
 }
 export function useI18nTick(): number {
   const [tick, setTick] = React.useState(0)

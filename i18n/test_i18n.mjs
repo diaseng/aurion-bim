@@ -3,12 +3,12 @@ import assert from "node:assert";
 import { readFileSync } from "node:fs";
 import { resolveLocale, localeForCountry } from "./selector.js";
 import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
-import { applyTranslations, translator, interpolate, observeTranslations } from "./loader.js";
+import { applyTranslations, translator, interpolate, observeTranslations, translate } from "./loader.js";
 
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 885, ref.length); // meta continuação 6
+assert.ok(ref.length >= 993, ref.length); // meta continuação 7 (885+108)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -77,4 +77,9 @@ assert.ok(obs);
 cb([{ addedNodes: [dyn, { nodeType: 3 }] }]);
 assert.equal(dyn.textContent, "Discipline");
 assert.deepEqual(seen, ["observe", "disconnect", "observe"]);
+// translate() before initI18n: honest fallback to original screen text
+assert.equal(translate("verilastro.ai_active_chain", { chain: "a→b" }, "IA ativa · {chain}"), "IA ativa · a→b");
+assert.equal(translate("chave.inexistente"), "chave.inexistente");
+assert.equal(translator(dict("en"))("verilastro.ai_active_chain", { chain: "a→b" }), "AI active · a→b");
+assert.equal(translator(dict("es"))("harpya.premise_template", { material: "mixto", wing: 1, fuselage: 2, tail: 3 }).includes("mixto"), true);
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

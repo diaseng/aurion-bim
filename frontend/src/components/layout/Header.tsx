@@ -7,6 +7,7 @@ import type { ModuleType, RevisionSummary } from '@/types'
 import { loadLatestPublishedRevision } from '@/modules/shared/revisionContext'
 import { isPublicDemoMode } from '@/app/publicDemoMode'
 import { LanguageSelector, t, useI18nTick } from '@/i18n/LanguageSelector'
+import type { MessageKey } from '@/i18n/messages'
 
 interface HeaderProps {
   immersive: boolean
@@ -16,6 +17,7 @@ interface HeaderProps {
 interface ModuleTabGroup {
   id: string
   label: string
+  labelKey: MessageKey
   modules: ModuleType[]
 }
 
@@ -23,16 +25,19 @@ const MODULE_TAB_GROUPS: ModuleTabGroup[] = [
   {
     id: 'core',
     label: 'NÚCLEO',
+    labelKey: 'aurion.core',
     modules: ['core', 'kernel', 'editor'],
   },
   {
     id: 'disciplines',
     label: 'DISCIPLINAS',
+    labelKey: 'aurion.disciplines_caps',
     modules: ['vesta', 'vulcano', 'jupiter', 'netuno', 'saturno', 'mercurio', 'flora', 'topos', 'lares', 'naiade', 'stadium', 'apolo'],
   },
   {
     id: 'platform',
     label: 'PLATAFORMA / IA',
+    labelKey: 'aurion.platform_ai',
     modules: ['minerva', 'athena', 'hephaestus', 'atlas', 'chronos', 'hermes', 'gaia', 'ai', 'urban', 'plugins'],
   },
 ]
@@ -133,7 +138,7 @@ export const Header: React.FC<HeaderProps> = ({ immersive, canvasDominant }) => 
     {
       label: t('app.project'),
       value: currentProject?.name || t('aurion.no_project'),
-      detail: currentProject?.id || 'novo projeto',
+      detail: currentProject?.id || t('aurion.new_project_lower'),
       emphasis: true,
     },
     {
@@ -229,11 +234,13 @@ export const Header: React.FC<HeaderProps> = ({ immersive, canvasDominant }) => 
         </div>
 
         {!publicDemo && !canvasDominant ? (
-          <nav className="-mx-1 hidden overflow-x-auto pb-0.5 lg:block" aria-label="Aurion modules">
+          <nav className="-mx-1 hidden overflow-x-auto pb-0.5 lg:block" aria-label={t('aurion.modules_aria')}>
             <div className="flex min-w-max gap-2 px-1">
               {MODULE_TAB_GROUPS.map((group) => (
                 <div
                   key={group.id}
+                  role="group"
+                  aria-label={t(group.labelKey)}
                   className="hidden min-w-fit rounded-lg border border-white/10 bg-white/5 px-2 py-0.5 backdrop-blur xl:block"
                 >
                   <div className="flex flex-wrap gap-1">

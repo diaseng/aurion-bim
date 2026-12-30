@@ -29,6 +29,17 @@ export function interpolate(text, params) {
 export function translator(dict, fallback = {}) {
   return (key, params) => interpolate(dict?.[key] ?? fallback?.[key] ?? key, params);
 }
+// Active dict from the last initI18n apply; classic (non-module) screen scripts
+// reach it via globalThis.__i18nT(key, params, fallbackText). Before packs load
+// (or if they fail) the original screen text (fallback) is returned unchanged,
+// so dynamic innerHTML/template strings degrade honestly to the source text.
+let activeDict = null;
+export function translate(key, params, fallback) {
+  if (!activeDict || !(key in activeDict)) {
+    return fallback === undefined ? key : interpolate(fallback, params);
+  }
+  return interpolate(activeDict[key], params);
+}
 // querySelectorAll misses the root itself; include it when it matches.
 function collect(root, selector) {
   const found = [...root.querySelectorAll(selector)];
@@ -95,6 +106,9 @@ export async function initI18n({ base = "./i18n", mount, root = document } = {})
     const [dict, pack] = await Promise.all([loadLocale(locale, base), loadCountry(country, base)]);
     document.documentElement.lang = locale;
     current = { locale, country, dict, pack, observer, t: translator(dict) };
+    activeDict = dict;
+    globalThis.__i18nT = translate;
+    globalThis.__i18nState = current;
     applyTranslations(root, dict, pack);
     return current;
   };

@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, LOCALES, COUNTRIES
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 885, len(ref)  # meta: 742+143 continuação 6
+assert len(ref) >= 993, len(ref)  # meta: 885+108 continuação 7
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -48,5 +48,8 @@ assert interpolate("Olá {nome}", {}) == "Olá {nome}"  # param ausente fica vis
 assert t("aurion.discipline", "en") == "Discipline"
 assert t("verilastro.tour_done_message", "es").startswith("Guion recorrido")
 assert t("harpya.no_solver_desc", "en").startswith("No solver is connected")
+assert t("verilastro.ai_active_chain", "en", {"chain": "a→b"}) == "AI active · a→b"
+assert t("harpya.live_total_mass", "es", {"mass": "500"}).startswith("Masa total estimada 500")
+assert t("aurion.command_not_found_template", "pt-PT", {"text": "x"}) == "Comando não encontrado: x"
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")
