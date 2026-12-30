@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 
 type WorkspaceNoticeTone = 'success' | 'warning' | 'error' | 'info'
 
@@ -29,6 +30,7 @@ export const WorkspaceNoticeStrip: React.FC<WorkspaceNoticeStripProps> = ({
   items,
   className = '',
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const visibleItems = items.filter((item) => String(item.message || '').trim().length > 0)
 
   if (!visibleItems.length) {
@@ -39,10 +41,10 @@ export const WorkspaceNoticeStrip: React.FC<WorkspaceNoticeStripProps> = ({
     <div className={`grid gap-2 ${className}`.trim()}>
       {visibleItems.map((item, index) => (
         <div
-          key={`${item.tone}-${index}-${item.message}`}
+          key={`${item.tone}-${index}-${translateServerLabel(item.message)}`}
           className={`rounded-lg border px-3 py-2 text-sm ${toneClasses(item.tone)}`}
         >
-          {item.message}
+          {translateServerLabel(item.message)}
         </div>
       ))}
     </div>

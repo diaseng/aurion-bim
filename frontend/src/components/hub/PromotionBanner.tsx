@@ -1,4 +1,5 @@
 import React from 'react'
+import { translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 
 export interface PromotionBannerProps {
   title: string
@@ -22,18 +23,19 @@ export const PromotionBanner: React.FC<PromotionBannerProps> = ({
   tone,
   onAction,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   return (
     <div className={`border rounded-lg p-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3 ${toneClasses[tone]}`}>
       <div>
-        <h3 className="text-sm font-semibold">{title}</h3>
-        <p className="text-xs opacity-90 mt-1">{description}</p>
+        <h3 className="text-sm font-semibold">{translateServerLabel(title)}</h3>
+        <p className="text-xs opacity-90 mt-1">{translateServerLabel(description)}</p>
       </div>
       <button
         type="button"
         className="h-9 px-3 rounded-md border border-current text-sm font-medium hover:bg-white/50"
         onClick={onAction}
       >
-        {cta}
+        {translateServerLabel(cta)}
       </button>
     </div>
   )

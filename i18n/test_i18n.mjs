@@ -8,7 +8,7 @@ import { applyTranslations, translator, interpolate, observeTranslations, transl
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 1844, ref.length); // meta continuação 13 (1655+189)
+assert.ok(ref.length >= 2002, ref.length); // meta continuação 14 (1844+158)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);

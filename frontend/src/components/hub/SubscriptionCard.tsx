@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { aurionBrand } from '@/theme/aurionBrand'
 
 export interface SubscriptionCardProps {
@@ -24,6 +25,7 @@ export const SubscriptionCard: React.FC<SubscriptionCardProps> = ({
   disabled = false,
   onAction,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   return (
     <article
       className={`rounded-lg border p-4 flex flex-col gap-3 ${
@@ -33,30 +35,30 @@ export const SubscriptionCard: React.FC<SubscriptionCardProps> = ({
     >
       <div>
         <div className="flex items-center justify-between">
-          <h3 className="text-base font-semibold text-gray-900">{title}</h3>
+          <h3 className="text-base font-semibold text-gray-900">{translateServerLabel(title)}</h3>
           {current ? (
             <span
               className="text-[11px] px-2 py-1 rounded text-white"
               style={{ backgroundColor: '#059669' }}
             >
-              Atual
+              {t('aurion.hub_current')}
             </span>
           ) : featured ? (
             <span
               className="text-[11px] px-2 py-1 rounded text-white"
               style={{ backgroundColor: aurionBrand.colors.primary }}
             >
-              Destaque
+              {t('aurion.hub_featured')}
             </span>
           ) : null}
         </div>
         <p className="text-2xl font-bold text-gray-900 mt-2">{priceLabel}</p>
-        <p className="text-xs text-gray-600 mt-1">{subtitle}</p>
+        <p className="text-xs text-gray-600 mt-1">{translateServerLabel(subtitle)}</p>
       </div>
 
       <ul className="text-sm text-gray-700 space-y-1">
         {highlights.map((item) => (
-          <li key={item}>- {item}</li>
+          <li key={item}>- {translateServerLabel(item)}</li>
         ))}
       </ul>
 
@@ -85,7 +87,7 @@ export const SubscriptionCard: React.FC<SubscriptionCardProps> = ({
         onClick={onAction}
         disabled={disabled}
       >
-        {cta}
+        {translateServerLabel(cta)}
       </button>
     </article>
   )

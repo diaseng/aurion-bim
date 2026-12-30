@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import {
   AdminApiError,
   adminAPI,
@@ -26,6 +27,7 @@ function isUnauthorizedError(error: unknown): boolean {
 }
 
 export const AdminModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [token, setToken] = React.useState<string | null>(() => getAdminSessionToken())
   const [activeView, setActiveView] = React.useState<AdminView>('dashboard')
   const [authError, setAuthError] = React.useState<string>('')
@@ -46,7 +48,7 @@ export const AdminModule: React.FC = () => {
   const handleUnauthorized = React.useCallback(() => {
     clearAdminSessionToken()
     setToken(null)
-    setAuthError('Sessao administrativa expirada. Faça login novamente.')
+    setAuthError(t('aurion.admin_session_expired'))
   }, [])
 
   const loadDashboard = React.useCallback(
@@ -65,7 +67,7 @@ export const AdminModule: React.FC = () => {
           handleUnauthorized()
           return
         }
-        setDashboardError('Nao foi possivel carregar o dashboard administrativo.')
+        setDashboardError(t('aurion.admin_err_dashboard'))
       } finally {
         setDashboardLoading(false)
       }
@@ -85,7 +87,7 @@ export const AdminModule: React.FC = () => {
           handleUnauthorized()
           return
         }
-        setEnginesError('Nao foi possivel carregar os engines.')
+        setEnginesError(t('aurion.admin_err_engines'))
       } finally {
         setEnginesLoading(false)
       }
@@ -105,7 +107,7 @@ export const AdminModule: React.FC = () => {
           handleUnauthorized()
           return
         }
-        setProjectsError('Nao foi possivel carregar os projetos.')
+        setProjectsError(t('aurion.admin_err_projects'))
       } finally {
         setProjectsLoading(false)
       }
@@ -132,9 +134,9 @@ export const AdminModule: React.FC = () => {
     } catch (error) {
       clearAdminSessionToken()
       if (isUnauthorizedError(error)) {
-        setAuthError('Token administrativo invalido.')
+        setAuthError(t('aurion.admin_token_invalid'))
       } else {
-        setAuthError('Nao foi possivel validar o token administrativo.')
+        setAuthError(t('aurion.admin_token_validate_err'))
       }
     } finally {
       setIsLoginLoading(false)
@@ -161,9 +163,9 @@ export const AdminModule: React.FC = () => {
     <div className="h-full w-full p-5 space-y-5 bg-gray-100 overflow-auto">
       <header className="bg-white border border-gray-200 rounded-lg p-4 flex items-start justify-between">
         <div>
-          <h2 className="text-xl font-semibold text-gray-900">Aurion Admin Panel</h2>
+          <h2 className="text-xl font-semibold text-gray-900">{t('aurion.admin_panel_title')}</h2>
           <p className="text-sm text-gray-600">
-            Camada administrativa segura consumindo endpoints /admin/*.
+            {t('aurion.admin_panel_desc')}
           </p>
         </div>
         <button
@@ -171,7 +173,7 @@ export const AdminModule: React.FC = () => {
           onClick={handleLogout}
           className="h-9 px-3 rounded-md border border-gray-300 text-sm text-gray-700 hover:bg-gray-50"
         >
-          Sair
+          {t('aurion.admin_logout')}
         </button>
       </header>
 
@@ -185,7 +187,7 @@ export const AdminModule: React.FC = () => {
               : 'bg-white text-gray-700 border-gray-300'
           }`}
         >
-          Dashboard
+          {t('aurion.admin_dashboard')}
         </button>
         <button
           type="button"
@@ -196,7 +198,7 @@ export const AdminModule: React.FC = () => {
               : 'bg-white text-gray-700 border-gray-300'
           }`}
         >
-          Engines
+          {t('aurion.admin_engines')}
         </button>
         <button
           type="button"
@@ -207,7 +209,7 @@ export const AdminModule: React.FC = () => {
               : 'bg-white text-gray-700 border-gray-300'
           }`}
         >
-          Projects
+          {t('aurion.admin_projects')}
         </button>
       </nav>
 

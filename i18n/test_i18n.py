@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, translate_server_l
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 1844, len(ref)  # meta: 1655+189 continuação 13
+assert len(ref) >= 2002, len(ref)  # meta: 1844+158 continuação 14
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -82,5 +82,11 @@ assert t("aurion.props_title", "es") == "Propiedades Contextuales"
 assert t("aurion.main_fullscreen", "pt-PT") == "Ecrã inteiro"
 assert t("aurion.main_stage_open_template", "en", {"label": "Vesta"}) == "Vesta opened from the main pipeline."
 assert translate_server_label("Parede", "en") == "Wall"  # ribbon action display, contrato intacto
+assert t("aurion.ob_welcome_title", "en") == "Welcome to Aurion BIM"
+assert t("aurion.mp_installed_ok_template", "es", {"plugin": "x"}) == "Plugin x instalado con éxito."
+assert t("aurion.admin_dashboard", "pt-PT") == "Painel"
+assert t("aurion.cat_synced_template", "en", {"count": 3}).startswith("Catalog synced with 3")
+assert t("aurion.ws_action_needed", "en") == "action needed"
+assert translate_server_label("Atual", "en") == "Current"  # hub badge display
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")

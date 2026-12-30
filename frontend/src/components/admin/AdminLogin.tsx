@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 
 interface AdminLoginProps {
   errorMessage?: string
@@ -11,6 +12,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({
   isSubmitting = false,
   onLogin,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [token, setToken] = React.useState('')
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -26,9 +28,9 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({
   return (
     <div className="h-full w-full flex items-center justify-center p-8 bg-gray-50">
       <div className="w-full max-w-md bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
-        <h2 className="text-xl font-semibold text-gray-900">Admin Login</h2>
+        <h2 className="text-xl font-semibold text-gray-900">{t('aurion.admin_login_title')}</h2>
         <p className="text-sm text-gray-600 mt-1">
-          Informe o token administrativo para acessar o painel.
+          {t('aurion.admin_login_desc')}
         </p>
 
         <form
@@ -38,7 +40,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({
         >
           <div>
             <label htmlFor="admin-token" className="block text-sm font-medium text-gray-700 mb-1">
-              Token administrativo
+              {t('aurion.admin_token_label')}
             </label>
             <input
               id="admin-token"
@@ -64,7 +66,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({
             disabled={isSubmitting}
             className="w-full h-10 rounded-md bg-blue-600 text-white font-medium hover:bg-blue-700 disabled:opacity-50"
           >
-            {isSubmitting ? 'Validando...' : 'Entrar no Admin'}
+            {isSubmitting ? t('aurion.admin_validating') : t('aurion.admin_enter')}
           </button>
         </form>
       </div>

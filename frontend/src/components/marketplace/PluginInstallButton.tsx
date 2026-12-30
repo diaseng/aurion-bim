@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 
 interface PluginInstallButtonProps {
   pluginName: string
@@ -13,10 +14,11 @@ export const PluginInstallButton: React.FC<PluginInstallButtonProps> = ({
   loading = false,
   onInstall,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   if (installed) {
     return (
       <span className="inline-flex h-8 items-center px-3 rounded-md border border-emerald-300 bg-emerald-50 text-emerald-700 text-sm">
-        Installed
+        {t('aurion.mp_installed')}
       </span>
     )
   }
@@ -28,7 +30,7 @@ export const PluginInstallButton: React.FC<PluginInstallButtonProps> = ({
       disabled={loading}
       onClick={() => onInstall(pluginName)}
     >
-      {loading ? 'Instalando...' : 'Install'}
+      {loading ? t('aurion.mp_installing') : t('aurion.mp_install')}
     </button>
   )
 }

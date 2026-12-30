@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import {
   pluginsAPI,
   type ListPluginsResponse,
@@ -11,6 +12,7 @@ import {
 } from '../components/marketplace'
 
 export const MarketplaceModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const [plugins, setPlugins] = React.useState<MarketplacePlugin[]>([])
   const [selectedPlugin, setSelectedPlugin] = React.useState<MarketplacePlugin | null>(null)
   const [source, setSource] = React.useState<ListPluginsResponse['source']>('fallback')
@@ -56,10 +58,10 @@ export const MarketplaceModule: React.FC = () => {
       setSource(payload.source)
       syncSelection(payload.plugins)
       if (payload.source === 'fallback') {
-        setStatusMessage((current) => current || 'Plugin marketplace em modo fallback local.')
+        setStatusMessage((current) => current || t('aurion.mp_fallback_mode'))
       }
     } catch {
-      setErrorMessage('Nao foi possivel carregar os plugins.')
+      setErrorMessage(t('aurion.mp_err_load'))
     } finally {
       setLoading(false)
     }
@@ -78,19 +80,19 @@ export const MarketplaceModule: React.FC = () => {
         const result: PluginOperationResponse = await pluginsAPI.installPlugin(pluginName)
         if (!result.ok) {
           updatePluginStatus(pluginName, 'error')
-          setErrorMessage(result.message ?? 'Falha ao instalar plugin.')
+          setErrorMessage(result.message ?? t('aurion.mp_err_install'))
           return
         }
 
       updatePluginStatus(pluginName, result.status)
       setStatusMessage(
         result.source === 'api'
-          ? `Plugin ${result.plugin} instalado com sucesso.`
-          : `Plugin ${result.plugin} marcado como instalado (fallback).`
+          ? t('aurion.mp_installed_ok_template', undefined, { plugin: result.plugin })
+          : t('aurion.mp_installed_fallback_template', undefined, { plugin: result.plugin })
       )
       await loadPlugins()
       } catch {
-        setErrorMessage('Falha ao instalar plugin.')
+        setErrorMessage(t('aurion.mp_err_install'))
       } finally {
         setInstallingPlugin('')
       }
@@ -108,19 +110,19 @@ export const MarketplaceModule: React.FC = () => {
       })
       if (!result.ok) {
         updatePluginStatus(pluginName, 'error')
-        setErrorMessage(result.message ?? 'Falha ao executar plugin.')
+        setErrorMessage(result.message ?? t('aurion.mp_err_execute'))
         return
       }
 
       updatePluginStatus(pluginName, result.status)
       setStatusMessage(
         result.source === 'api'
-          ? `Plugin ${result.plugin} executado com sucesso.`
-          : `Execucao simulada para plugin ${result.plugin} (fallback).`
+          ? t('aurion.mp_executed_ok_template', undefined, { plugin: result.plugin })
+          : t('aurion.mp_executed_fallback_template', undefined, { plugin: result.plugin })
       )
     } catch {
       updatePluginStatus(pluginName, 'error')
-      setErrorMessage('Falha ao executar plugin.')
+      setErrorMessage(t('aurion.mp_err_execute'))
     } finally {
       setExecutingPlugin('')
     }
@@ -130,9 +132,9 @@ export const MarketplaceModule: React.FC = () => {
     <div className="h-full w-full p-5 space-y-4 bg-gray-100 overflow-auto">
       <header className="bg-white border border-gray-200 rounded-lg p-4 flex items-start justify-between">
         <div>
-          <h2 className="text-xl font-semibold text-gray-900">Plugins</h2>
+          <h2 className="text-xl font-semibold text-gray-900">{t('aurion.mp_plugins')}</h2>
           <p className="text-sm text-gray-600">
-            Descoberta, instalacao e execucao de plugins com fallback seguro e naming canonico consolidado.
+            {t('aurion.mp_subtitle')}
           </p>
         </div>
         <button
@@ -142,12 +144,12 @@ export const MarketplaceModule: React.FC = () => {
             void loadPlugins()
           }}
         >
-          Atualizar
+          {t('aurion.update')}
         </button>
       </header>
 
       <div className="text-xs text-gray-500" data-testid="marketplace-source">
-        source: {source}
+        {t('aurion.mp_source_template', undefined, { source })}
       </div>
 
       {errorMessage ? <div className="text-sm text-red-600">{errorMessage}</div> : null}
@@ -155,7 +157,7 @@ export const MarketplaceModule: React.FC = () => {
 
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
         <section className="space-y-2">
-          <h3 className="text-sm font-semibold text-gray-700">Plugins</h3>
+          <h3 className="text-sm font-semibold text-gray-700">{t('aurion.mp_plugins')}</h3>
           <PluginList
             plugins={plugins}
             selectedPluginName={selectedPlugin?.name}
@@ -166,7 +168,7 @@ export const MarketplaceModule: React.FC = () => {
         </section>
 
         <section className="space-y-2">
-          <h3 className="text-sm font-semibold text-gray-700">Detalhes</h3>
+          <h3 className="text-sm font-semibold text-gray-700">{t('aurion.mp_details')}</h3>
           <PluginDetails
             plugin={selectedPlugin}
             executionLoading={executingPlugin.length > 0}

@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import type { MarketplacePlugin } from '../../api/plugins'
 import { PluginCard } from './PluginCard'
 
@@ -17,10 +18,11 @@ export const PluginList: React.FC<PluginListProps> = ({
   onSelect,
   onInstall,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   if (!plugins.length) {
     return (
       <div className="bg-white border border-gray-200 rounded-lg p-4 text-sm text-gray-600">
-        Nenhum plugin disponivel.
+        {t('aurion.mp_none_available')}
       </div>
     )
   }

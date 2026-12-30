@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { aurionBrand } from '@/theme/aurionBrand'
 
 export interface DisciplineCardProps {
@@ -26,6 +27,7 @@ export const DisciplineCard: React.FC<DisciplineCardProps> = ({
   actionDisabled = false,
   onAction,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   return (
     <article
       data-testid={`discipline-card-${id}`}
@@ -41,8 +43,8 @@ export const DisciplineCard: React.FC<DisciplineCardProps> = ({
             />
           ) : null}
           <div>
-            <h3 className="text-base font-semibold text-gray-900">{name}</h3>
-            <p className="text-sm text-gray-600 mt-1">{description}</p>
+            <h3 className="text-base font-semibold text-gray-900">{translateServerLabel(name)}</h3>
+            <p className="text-sm text-gray-600 mt-1">{translateServerLabel(description)}</p>
           </div>
         </div>
         <span
@@ -50,12 +52,12 @@ export const DisciplineCard: React.FC<DisciplineCardProps> = ({
             available ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-700'
           }`}
         >
-          {status}
+          {translateServerLabel(status)}
         </span>
       </div>
 
       <div className="text-xs text-gray-500">
-        Disponibilidade no plano: <span className="font-medium text-gray-700">{planAvailability}</span>
+        {t('aurion.hub_plan_availability')} <span className="font-medium text-gray-700">{translateServerLabel(planAvailability)}</span>
       </div>
 
       <button
@@ -83,7 +85,7 @@ export const DisciplineCard: React.FC<DisciplineCardProps> = ({
         onClick={onAction}
         disabled={actionDisabled}
       >
-        {actionLabel}
+        {translateServerLabel(actionLabel)}
       </button>
     </article>
   )

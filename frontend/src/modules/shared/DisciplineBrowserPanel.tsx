@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 
 export interface DisciplineBrowserItem {
   id: string
@@ -59,13 +60,13 @@ export function buildDefaultBrowserSections(options: {
 }): DisciplineBrowserSection[] {
   const resourceSection: DisciplineBrowserSection = {
     id: 'resources',
-    label: 'Recursos',
-    description: 'Colecoes reais do modulo no contexto atual.',
+    label: t('aurion.browser_resources'),
+    description: t('aurion.browser_resources_desc'),
     items: options.resources.map((resource) => ({
       id: `resource:${resource.key}`,
       label: resource.label,
-      meta: `${(options.itemsByResource[resource.key] ?? []).length} itens`,
-      badge: resource.key === options.activeResourceKey ? 'ativo' : undefined,
+      meta: t('aurion.browser_items_template', undefined, { count: (options.itemsByResource[resource.key] ?? []).length }),
+      badge: resource.key === options.activeResourceKey ? t('aurion.badge_active') : undefined,
       tone: resource.key === options.activeResourceKey ? 'info' : 'neutral',
       resourceKey: resource.key,
     })),
@@ -73,16 +74,16 @@ export function buildDefaultBrowserSections(options: {
 
   const selectedSection: DisciplineBrowserSection = {
     id: 'selection',
-    label: 'Selecao',
-    description: 'Elemento atualmente em foco no viewer.',
+    label: t('aurion.sidebar_selection'),
+    description: t('aurion.browser_selection_desc'),
     items: options.selectedViewerElement?.id
       ? [
           {
             id: `selected:${String(options.selectedViewerElement.id)}`,
             label: String(options.selectedViewerElement.type || options.title),
             meta: String(options.selectedViewerElement.id),
-            detail: 'Elemento sincronizado com inspector e formulario.',
-            badge: 'viewer',
+            detail: t('aurion.browser_selected_detail'),
+            badge: t('aurion.browser_viewer'),
             tone: 'ready',
             elementId: String(options.selectedViewerElement.id),
           },
@@ -90,8 +91,8 @@ export function buildDefaultBrowserSections(options: {
       : [
           {
             id: 'selected:none',
-            label: 'Nenhum elemento selecionado',
-            detail: 'Clique em um item do viewer ou da lista para abrir o inspector.',
+            label: t('aurion.browser_none_selected'),
+            detail: t('aurion.browser_none_detail'),
             tone: 'neutral',
           },
         ],
@@ -101,19 +102,20 @@ export function buildDefaultBrowserSections(options: {
 }
 
 export const DisciplineBrowserPanel: React.FC<DisciplineBrowserPanelProps> = ({
-  title = 'Browser',
-  subtitle = 'Estrutura contextual unificada para navegar por recurso, elemento e readiness.',
+  title,
+  subtitle,
   sections,
   selectedItemId,
   onSelectItem,
-  emptyMessage = 'Nenhum contexto de browser disponivel.',
+  emptyMessage,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const nonEmptySections = sections.filter((section) => section.items.length > 0)
 
   if (!nonEmptySections.length) {
     return (
       <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-500">
-        {emptyMessage}
+        {emptyMessage ? translateServerLabel(emptyMessage) : t('aurion.browser_empty')}
       </div>
     )
   }
@@ -122,11 +124,11 @@ export const DisciplineBrowserPanel: React.FC<DisciplineBrowserPanelProps> = ({
     <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <div className="text-sm font-semibold text-slate-900">{title}</div>
-          <div className="mt-1 text-xs text-slate-500">{subtitle}</div>
+          <div className="text-sm font-semibold text-slate-900">{title ? translateServerLabel(title) : t('aurion.browser_title')}</div>
+          <div className="mt-1 text-xs text-slate-500">{subtitle ? translateServerLabel(subtitle) : t('aurion.browser_subtitle')}</div>
         </div>
         <div className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-[11px] uppercase tracking-wide text-slate-500">
-          {nonEmptySections.length} secoes
+          {t('aurion.browser_sections_template', undefined, { count: nonEmptySections.length })}
         </div>
       </div>
 
@@ -135,13 +137,13 @@ export const DisciplineBrowserPanel: React.FC<DisciplineBrowserPanelProps> = ({
           <div key={section.id} className="rounded-xl border border-slate-200 bg-slate-50/70 p-3">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{section.label}</div>
+                <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{translateServerLabel(section.label)}</div>
                 {section.description ? (
-                  <div className="mt-1 text-xs text-slate-500">{section.description}</div>
+                  <div className="mt-1 text-xs text-slate-500">{translateServerLabel(section.description)}</div>
                 ) : null}
               </div>
               <div className="rounded-full border border-slate-200 bg-white px-2 py-1 text-[11px] text-slate-500">
-                {section.items.length} itens
+                {t('aurion.browser_items_template', undefined, { count: section.items.length })}
               </div>
             </div>
 
@@ -153,16 +155,16 @@ export const DisciplineBrowserPanel: React.FC<DisciplineBrowserPanelProps> = ({
                   <>
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <div className="text-sm font-medium">{item.label}</div>
-                        {item.meta ? <div className="mt-1 text-xs opacity-80">{item.meta}</div> : null}
+                        <div className="text-sm font-medium">{translateServerLabel(item.label)}</div>
+                        {item.meta ? <div className="mt-1 text-xs opacity-80">{translateServerLabel(item.meta)}</div> : null}
                       </div>
                       {item.badge ? (
                         <span className={`rounded-full border px-2 py-1 text-[11px] font-medium ${badgeClasses(item.tone)}`}>
-                          {item.badge}
+                          {translateServerLabel(item.badge)}
                         </span>
                       ) : null}
                     </div>
-                    {item.detail ? <div className="mt-2 text-xs opacity-80">{item.detail}</div> : null}
+                    {item.detail ? <div className="mt-2 text-xs opacity-80">{translateServerLabel(item.detail)}</div> : null}
                   </>
                 )
 

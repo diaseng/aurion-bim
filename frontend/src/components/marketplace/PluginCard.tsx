@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import type { MarketplacePlugin } from '../../api/plugins'
 import { PluginInstallButton } from './PluginInstallButton'
 
@@ -17,6 +18,7 @@ export const PluginCard: React.FC<PluginCardProps> = ({
   onSelect,
   onInstall,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   return (
     <article
       className={`border rounded-lg p-3 space-y-2 cursor-pointer ${
@@ -48,11 +50,11 @@ export const PluginCard: React.FC<PluginCardProps> = ({
                   : 'bg-gray-100 text-gray-700'
           }`}
         >
-          {plugin.status}
+          {translateServerLabel(plugin.status)}
         </span>
       </div>
 
-      <p className="text-sm text-gray-600">{plugin.description ?? 'Sem descricao.'}</p>
+      <p className="text-sm text-gray-600">{plugin.description ? translateServerLabel(plugin.description) : t('aurion.mp_no_description')}</p>
 
       <div className="flex justify-end">
         <PluginInstallButton

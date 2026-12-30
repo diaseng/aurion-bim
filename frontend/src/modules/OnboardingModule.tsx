@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { onboardingAPI } from '../api/onboarding'
 import {
   loadOnboardingState,
@@ -16,6 +17,7 @@ import { clearForcedPanelParam } from '@/app/shellNavigation'
 import { useWorkspaceShellStore } from '@/state/workspaceShellStore'
 
 export const OnboardingModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const setActiveModule = useAppStore((state) => state.setActiveModule)
   const setProject = useAppStore((state) => state.setProject)
   const setViewMode = useAppStore((state) => state.setViewMode)
@@ -58,8 +60,8 @@ export const OnboardingModule: React.FC = () => {
       setProjectId(project.project_id)
       setProject({
         id: project.project_id,
-        name: project.name || name || 'Meu Primeiro Projeto',
-        description: 'Projeto inicial criado pelo onboarding.',
+        name: project.name || name || t('aurion.ob_my_first_project'),
+        description: t('aurion.ob_initial_description'),
         createdAt: project.created_at || new Date().toISOString(),
         updatedAt: project.created_at || new Date().toISOString(),
         tenantId: 'local',
@@ -72,7 +74,7 @@ export const OnboardingModule: React.FC = () => {
         currentStep: 'import_sample',
       })
     } catch {
-      setCreateError('Nao foi possivel criar o projeto inicial.')
+      setCreateError(t('aurion.ob_err_create'))
     } finally {
       setCreateLoading(false)
     }
@@ -89,7 +91,7 @@ export const OnboardingModule: React.FC = () => {
         currentStep: 'open_editor',
       })
     } catch {
-      setImportError('Nao foi possivel importar o modelo exemplo.')
+      setImportError(t('aurion.ob_err_import'))
     } finally {
       setImportLoading(false)
     }
@@ -119,7 +121,7 @@ export const OnboardingModule: React.FC = () => {
       shell.setInteractionState('idle')
       shell.setFocusMode(true)
     } catch {
-      setOpenError('Nao foi possivel abrir o modelo no editor.')
+      setOpenError(t('aurion.ob_err_open'))
     } finally {
       setOpenLoading(false)
     }
@@ -129,9 +131,9 @@ export const OnboardingModule: React.FC = () => {
     return (
       <div className="h-full w-full flex items-center justify-center p-8 bg-gray-50">
         <div className="bg-white border border-gray-200 rounded-lg p-6 text-center max-w-md">
-          <h2 className="text-xl font-semibold text-gray-900">Onboarding concluido</h2>
+          <h2 className="text-xl font-semibold text-gray-900">{t('aurion.ob_done_title')}</h2>
           <p className="text-sm text-gray-600 mt-2">
-            Seu workspace inicial esta pronto. Vamos para o editor.
+            {t('aurion.ob_done_desc')}
           </p>
           <button
             type="button"
@@ -147,7 +149,7 @@ export const OnboardingModule: React.FC = () => {
               shell.setFocusMode(true)
             }}
           >
-            Ir para editor
+            {t('aurion.ob_go_editor')}
           </button>
         </div>
       </div>
@@ -158,9 +160,9 @@ export const OnboardingModule: React.FC = () => {
     <div className="h-full w-full p-6 bg-gray-100 overflow-auto">
       <div className="max-w-4xl mx-auto space-y-4">
         <div className="bg-white border border-gray-200 rounded-lg p-4">
-          <h1 className="text-2xl font-semibold text-gray-900">User Onboarding</h1>
+          <h1 className="text-2xl font-semibold text-gray-900">{t('aurion.ob_title')}</h1>
           <p className="text-sm text-gray-600 mt-1">
-            Primeira execucao: criar workspace, projeto inicial, importar IFC e abrir editor.
+            {t('aurion.ob_subtitle')}
           </p>
         </div>
 

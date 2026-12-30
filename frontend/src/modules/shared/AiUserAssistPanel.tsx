@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button } from '@/components/ui'
 
 export interface AiAssistContextItem {
@@ -63,7 +64,7 @@ function findingToneClasses(severity?: 'info' | 'low' | 'medium' | 'high'): stri
 }
 
 export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
-  eyebrow = 'AI assist',
+  eyebrow,
   title,
   message,
   suggestions,
@@ -71,8 +72,9 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
   contextItems = [],
   findings = [],
   actions = [],
-  emptyLabel = 'Sem alertas ativos no contexto atual.',
+  emptyLabel,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const visibleContextItems = contextItems.filter(
     (item) => String(item.value || '').trim().length > 0
   )
@@ -89,13 +91,13 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-sky-700">
-            {eyebrow}
+            {eyebrow ? translateServerLabel(eyebrow) : t('aurion.ai_eyebrow')}
           </div>
-          <div className="mt-1 text-sm font-semibold text-slate-900">{title}</div>
+          <div className="mt-1 text-sm font-semibold text-slate-900">{translateServerLabel(title)}</div>
         </div>
         {statusLabel ? (
           <span className="rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-[11px] font-medium text-sky-700">
-            {statusLabel}
+            {translateServerLabel(statusLabel)}
           </span>
         ) : null}
       </div>
@@ -104,30 +106,30 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <div className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
-              Next step
+              {t('aurion.ai_next_step')}
             </div>
-            <div className="mt-1 text-sm font-semibold text-slate-900">{nextStep}</div>
+            <div className="mt-1 text-sm font-semibold text-slate-900">{translateServerLabel(nextStep)}</div>
           </div>
           {visibleSuggestions.length > 1 ? (
             <span className="rounded-full border border-sky-200 bg-white px-2 py-1 text-[11px] font-medium text-sky-700">
-              +{visibleSuggestions.length - 1} sugestao(oes)
+              {t('aurion.ai_suggestions_template', undefined, { count: visibleSuggestions.length - 1 })}
             </span>
           ) : null}
         </div>
-        <p className="mt-2 text-sm text-slate-700">{message}</p>
+        <p className="mt-2 text-sm text-slate-700">{translateServerLabel(message)}</p>
       </div>
 
       {visibleContextItems.length ? (
         <div className="mt-3 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
           {visibleContextItems.map((item) => (
             <div
-              key={`${item.label}-${item.value}`}
+              key={`${translateServerLabel(item.label)}-${translateServerLabel(item.value)}`}
               className={`rounded-lg border px-3 py-2 text-sm ${contextToneClasses(item.tone)}`}
             >
               <div className="text-[11px] font-medium uppercase tracking-[0.16em] opacity-70">
-                {item.label}
+                {translateServerLabel(item.label)}
               </div>
-              <div className="mt-1 font-semibold">{item.value}</div>
+              <div className="mt-1 font-semibold">{translateServerLabel(item.value)}</div>
             </div>
           ))}
         </div>
@@ -137,14 +139,14 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
         <div className="mt-3 grid gap-2">
           {visibleFindings.map((finding, index) => (
             <div
-              key={`${finding.title}-${index}`}
+              key={`${translateServerLabel(finding.title)}-${index}`}
               className={`rounded-xl border px-3 py-3 text-sm ${findingToneClasses(finding.severity)}`}
             >
-              <div className="font-semibold">{finding.title}</div>
-              <div className="mt-1">{finding.detail}</div>
+              <div className="font-semibold">{translateServerLabel(finding.title)}</div>
+              <div className="mt-1">{translateServerLabel(finding.detail)}</div>
               {finding.impact ? (
                 <div className="mt-2 rounded-md border border-white/70 bg-white/70 px-3 py-2 text-xs">
-                  Impacto: {finding.impact}
+                  {t('aurion.ai_impact_template', undefined, { impact: translateServerLabel(finding.impact) })}
                 </div>
               ) : null}
               {finding.actionLabel && finding.onAction ? (
@@ -156,7 +158,7 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
                     disabled={finding.actionDisabled}
                     onClick={finding.onAction}
                   >
-                    {finding.actionLabel}
+                    {translateServerLabel(finding.actionLabel)}
                   </Button>
                 </div>
               ) : null}
@@ -165,7 +167,7 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
         </div>
       ) : (
         <div className="mt-3 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-600">
-          {emptyLabel}
+          {emptyLabel ? translateServerLabel(emptyLabel) : t('aurion.ai_empty')}
         </div>
       )}
 
@@ -173,10 +175,10 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
         <div className="mt-3 flex flex-wrap gap-2">
           {visibleSuggestions.map((suggestion) => (
             <span
-              key={suggestion}
+              key={translateServerLabel(suggestion)}
               className="rounded-full border border-sky-100 bg-sky-50 px-3 py-1.5 text-sm text-slate-700"
             >
-              {suggestion}
+              {translateServerLabel(suggestion)}
             </span>
           ))}
         </div>
@@ -186,14 +188,14 @@ export const AiUserAssistPanel: React.FC<AiUserAssistPanelProps> = ({
         <div className="mt-3 flex flex-wrap gap-2">
           {actions.map((action) => (
             <Button
-              key={action.label}
+              key={translateServerLabel(action.label)}
               type="button"
               size="sm"
               variant={action.variant ?? 'outline'}
               disabled={action.disabled}
               onClick={action.onClick}
             >
-              {action.label}
+              {translateServerLabel(action.label)}
             </Button>
           ))}
         </div>

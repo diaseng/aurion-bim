@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button } from '@/components/ui'
 
 export type WorkspaceStateKind =
@@ -88,16 +89,16 @@ const WORKSPACE_STATE_STYLES: Record<
   },
 }
 
-const WORKSPACE_STATE_LABELS: Record<WorkspaceStateKind, string> = {
-  loading: 'carregando',
-  ready_to_author: 'pronto',
-  needs_publish_revision: 'recuperacao',
-  needs_catalog_selection: 'catalogo',
-  no_selection: 'selecao',
-  backend_unavailable: 'indisponivel',
-  validation_warning: 'revisar',
-  real_error: 'acao necessaria',
-}
+const WORKSPACE_STATE_LABEL_KEYS = {
+  loading: 'aurion.ws_loading',
+  ready_to_author: 'aurion.ws_ready',
+  needs_publish_revision: 'aurion.ws_recovery',
+  needs_catalog_selection: 'aurion.ws_catalog',
+  no_selection: 'aurion.ws_selection',
+  backend_unavailable: 'aurion.ws_unavailable',
+  validation_warning: 'aurion.ws_review',
+  real_error: 'aurion.ws_action_needed',
+} as const
 
 function surfacePadding(surface: WorkspaceStateSurface): string {
   if (surface === 'canvas') {
@@ -143,17 +144,17 @@ export function classifyWorkspaceError(title: string, message: string): Workspac
   if (isBackendUnavailableMessage(message)) {
     return {
       kind: 'backend_unavailable',
-      title: `${title} indisponivel no momento`,
+      title: t('aurion.ws_unavailable_title_template', undefined, { title }),
       detail: message,
-      emphasis: 'Tente novamente em instantes ou siga pelo fluxo anterior para continuar.',
+      emphasis: t('aurion.ws_unavailable_emphasis'),
     }
   }
 
   return {
     kind: 'real_error',
-    title: `${title} precisa de atencao`,
+    title: t('aurion.ws_attention_title_template', undefined, { title }),
     detail: message,
-    emphasis: 'Atualize o contexto e tente novamente sem sair do fluxo principal.',
+    emphasis: t('aurion.ws_attention_emphasis'),
   }
 }
 
@@ -166,6 +167,7 @@ export const WorkspaceStatePanel: React.FC<WorkspaceStatePanelProps> = ({
   state,
   surface = 'workflow',
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const styles = WORKSPACE_STATE_STYLES[state.kind]
   const compact = surface === 'canvas'
 
@@ -174,17 +176,17 @@ export const WorkspaceStatePanel: React.FC<WorkspaceStatePanelProps> = ({
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className={compact ? 'space-y-1' : 'space-y-2'}>
           <span className={`inline-flex rounded-full border px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] ${styles.badge}`}>
-            {WORKSPACE_STATE_LABELS[state.kind]}
+            {t(WORKSPACE_STATE_LABEL_KEYS[state.kind])}
           </span>
-          <div className={`text-sm font-semibold ${styles.title}`}>{state.title}</div>
-          {!compact ? <div className={`text-sm ${styles.detail}`}>{state.detail}</div> : null}
-          {state.emphasis && !compact ? <div className={`text-xs ${styles.detail}`}>{state.emphasis}</div> : null}
+          <div className={`text-sm font-semibold ${styles.title}`}>{translateServerLabel(state.title)}</div>
+          {!compact ? <div className={`text-sm ${styles.detail}`}>{translateServerLabel(state.detail)}</div> : null}
+          {state.emphasis && !compact ? <div className={`text-xs ${styles.detail}`}>{translateServerLabel(state.emphasis)}</div> : null}
         </div>
         {state.actions?.length && !compact ? (
           <div className="flex flex-wrap gap-2">
             {state.actions.map((action) => (
               <Button
-                key={action.label}
+                key={translateServerLabel(action.label)}
                 type="button"
                 size="sm"
                 variant={action.variant ?? 'outline'}
@@ -192,7 +194,7 @@ export const WorkspaceStatePanel: React.FC<WorkspaceStatePanelProps> = ({
                 data-testid={action.testId}
                 onClick={action.onClick}
               >
-                {action.label}
+                {translateServerLabel(action.label)}
               </Button>
             ))}
           </div>
