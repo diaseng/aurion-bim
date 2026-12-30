@@ -9,7 +9,7 @@ DWG binário e B-rep analítico livre seguem lacuna declarada.
 
 ## Feito (prova)
 
-### Kernel geométrico aproximado declarado (`reversa/kernel.py`, ~820 linhas)
+### Kernel geométrico aproximado declarado (`reversa/kernel.py`, 839 linhas)
 - **SDF/CSG:** primitivas analíticas (esfera, caixa com arredondamento,
   cilindro, toro, semi-espaço) e árvore união/interseção/subtração;
   isosuperfície por marching tetrahedra com vértices soldados.
@@ -82,12 +82,25 @@ e payload de exemplo exercitado no E2E. Erros nomeados mantidos
   NURBS (plano exato/elevação/pesos), IFC B-rep sem referência
   pendente, nesting diagonal, adaptadores dos 3 produtos com kernel,
   E2E painel→botão→rota→resultado de todos os 15 cartões e erros
-  nomeados das rotas novas. Código novo: ~820 linhas de kernel +
+  nomeados das rotas novas. Código novo: 839 linhas de kernel +
   ~110 de fiação/adaptadores + 228 de testes.
 
 ## Push sem merge (lido de volta)
 
-PUSH_PENDENTE
+Método das rodadas anteriores (snapshot `push-files`, pasta nova,
+nenhum arquivo existente tocado, sem merge/PR), branch nova
+`feat/reversa-kernel-30dez` nos três repos `diaseng` — branch e pasta
+`reversa-kernel-30dez/` conferidas ausentes antes; 30 arquivos novos
+cada; testes 54/54 rodados também no pacote de push:
+
+| Repo | Commit | Leitura de volta |
+|---|---|---|
+| `diaseng/aurion-bim` | `17f97a2da72ac5941a45df4e4829cffd73f91733` | `reversa/kernel.py` na branch |
+| `diaseng/harpya` | `dd44ea8de8c36eaaf0fb60b21cfc68a0a9abefe8` | `reversa/kernel.py` na branch |
+| `diaseng/themis-ai` (Verilastro) | `bb3fad2c1bdd6e3eb2ea94ed47957c39e2fec59c` | README na branch |
+
+Pacotes locais em `~/workspace/reversa-push3-30dez/`. A branch da
+rodada 2 (`feat/reversa-fiacao-30dez`) não foi tocada.
 
 ## % honesto
 
