@@ -3,12 +3,12 @@ import assert from "node:assert";
 import { readFileSync } from "node:fs";
 import { resolveLocale, localeForCountry } from "./selector.js";
 import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
-import { applyTranslations, translator, interpolate, observeTranslations, translate } from "./loader.js";
+import { applyTranslations, translator, interpolate, observeTranslations, translate, parseI18nParams } from "./loader.js";
 
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 1081, ref.length); // meta continuação 8 (993+88)
+assert.ok(ref.length >= 1132, ref.length); // meta continuação 9 (1081+51)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -33,6 +33,8 @@ const mk = (dataset, attrs = {}) => ({
 });
 const els = {
   "[data-i18n]": [mk({ i18n: "harpya.wing" })],
+  "[data-i18n-template]": [mk({ i18nTemplate: "aurion.undo_redo_available_template", i18nParams: "{\"undo\":2,\"redo\":1}" })],
+  "[data-i18n-aria-template]": [mk({ i18nAriaTemplate: "harpya.numeric_value_label", i18nParams: "{\"label\":\"Wingspan\"}" })],
   "[data-i18n-aria]": [mk({ i18nAria: "app.language_selector" })],
   "[data-i18n-placeholder]": [mk({ i18nPlaceholder: "verilastro.ask_placeholder" })],
   "[data-i18n-title]": [],
@@ -45,6 +47,13 @@ const els = {
 const root = { querySelectorAll: (s) => els[s] || [] };
 applyTranslations(root, dict("en"), pack("US"));
 assert.equal(els["[data-i18n]"][0].textContent, "Wing");
+assert.equal(els["[data-i18n-template]"][0].textContent, "undo available: 2 · redo: 1");
+assert.equal(els["[data-i18n-aria-template]"][0]._attrs["aria-label"], "Wingspan (numeric value)");
+assert.deepEqual(parseI18nParams("not json"), {});
+const nested = mk({ i18nTemplate: "verilastro.tour_milestone",
+  i18nParams: JSON.stringify({ minute: 2, step: 1, total: 13, label: { key: "verilastro.assign_internal_task", fallback: "atribuir tarefa interna (preview → confirmar)" } }) });
+applyTranslations({ querySelectorAll: (sel) => sel === "[data-i18n-template]" ? [nested] : [] }, dict("en"), pack("US"));
+assert.match(nested.textContent, /assign internal task/);
 assert.equal(els["[data-i18n-aria]"][0]._attrs["aria-label"], "Select language");
 assert.match(els["[data-i18n-placeholder]"][0]._attrs.placeholder, /Type your question/);
 assert.match(els["[data-format-currency]"][0].textContent, /\$1,234\.56/);
@@ -85,4 +94,7 @@ assert.equal(translator(dict("es"))("harpya.premise_template", { material: "mixt
 assert.equal(translator(dict("en"))("verilastro.gateway_compatible_key", { fingerprint: "••••1234" }), "compatible gateway on · key ••••1234");
 assert.equal(translator(dict("es"))("harpya.empennage_note"), "empenaje");
 assert.equal(translate("aurion.gesture_drag", { id: "P1", dx: "1.00", dy: "2.00", inference: "" }, "arrastar {id}: Δx {dx} m · Δy {dy} m{inference}"), "arrastar P1: Δx 1.00 m · Δy 2.00 m");
+assert.equal(translator(dict("en"))("verilastro.ai_suggestion_badge"), "AI SUGGESTION");
+assert.equal(translator(dict("es"))("harpya.no_sizing_suffix"), ", sin dimensionamiento.");
+assert.equal(translator(dict("en"))("aurion.electrical_star_trunk_template",{star:1,trunk:2,saving:3,recorded:"x"}).startsWith("Electrical: star 1"), true);
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

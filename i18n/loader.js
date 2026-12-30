@@ -1,5 +1,7 @@
 // i18n loader + screen wiring (browser/node): fetch JSON packs, fallback pt-BR.
-// Screens mark strings with data-i18n / data-i18n-aria / data-i18n-placeholder and
+// Screens mark strings with data-i18n / data-i18n-aria / data-i18n-placeholder,
+// dynamic templates with data-i18n-template / data-i18n-aria-template plus
+// data-i18n-params='{"name":value}' (retranslated on locale change), and
 // values with data-format-currency|date|length|area|mass="<raw value>".
 // Dynamic nodes added after init are translated via MutationObserver
 // (observeTranslations); translator() interpolates {name} params for JS templates.
@@ -46,8 +48,29 @@ function collect(root, selector) {
   if (typeof root.matches === "function" && root.matches(selector)) found.unshift(root);
   return found;
 }
+export function parseI18nParams(raw) {
+  if (!raw) return {};
+  try { const v = JSON.parse(raw); return v && typeof v === "object" ? v : {}; }
+  catch { return {}; } // invalid params: placeholders stay visible, never invented
+}
+// Param values may be {key, fallback} for a nested translated label (e.g. tour
+// milestone label, material name): resolved in the current dict on re-apply,
+// so locale change retranslates the nested part too, not only the template.
+function resolveParams(raw, dict) {
+  const params = parseI18nParams(raw);
+  for (const [name, v] of Object.entries(params)) {
+    if (v && typeof v === "object" && typeof v.key === "string") {
+      params[name] = dict && v.key in dict ? dict[v.key] : (v.fallback ?? v.key);
+    }
+  }
+  return params;
+}
 export function applyTranslations(root, dict, pack) {
   const t = translator(dict);
+  collect(root, "[data-i18n-template]").forEach((el) => {
+    el.textContent = t(el.dataset.i18nTemplate, resolveParams(el.dataset.i18nParams, dict)); });
+  collect(root, "[data-i18n-aria-template]").forEach((el) =>
+    el.setAttribute("aria-label", t(el.dataset.i18nAriaTemplate, resolveParams(el.dataset.i18nParams, dict))));
   collect(root, "[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   collect(root, "[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
   collect(root, "[data-i18n-placeholder]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder)));
