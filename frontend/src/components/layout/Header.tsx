@@ -6,6 +6,7 @@ import { useWorkspaceShellStore } from '@/state/workspaceShellStore'
 import type { ModuleType, RevisionSummary } from '@/types'
 import { loadLatestPublishedRevision } from '@/modules/shared/revisionContext'
 import { isPublicDemoMode } from '@/app/publicDemoMode'
+import { LanguageSelector, t, useI18nTick } from '@/i18n/LanguageSelector'
 
 interface HeaderProps {
   immersive: boolean
@@ -75,6 +76,7 @@ export const Header: React.FC<HeaderProps> = ({ immersive, canvasDominant }) => 
   const [latestRevision, setLatestRevision] = React.useState<RevisionSummary | null>(null)
   const [loadingRevision, setLoadingRevision] = React.useState(false)
   const publicDemo = isPublicDemoMode()
+  useI18nTick() // re-render ao trocar idioma/país no seletor
 
   React.useEffect(() => {
     if (!currentProject?.id) {
@@ -129,20 +131,20 @@ export const Header: React.FC<HeaderProps> = ({ immersive, canvasDominant }) => 
 
   const minimalContextCards = [
     {
-      label: 'Projeto',
-      value: currentProject?.name || 'Sem projeto',
+      label: t('app.project'),
+      value: currentProject?.name || t('aurion.no_project'),
       detail: currentProject?.id || 'novo projeto',
       emphasis: true,
     },
     {
-      label: 'Escala',
+      label: t('aurion.scale'),
       value: activeScaleLabel,
       detail: activeWorkspaceViewKind,
     },
     ...(!canvasDominant
       ? [
           {
-            label: 'Ferramenta',
+            label: t('aurion.tool'),
             value: hud.toolLabel,
             detail: workflowMode,
           },
@@ -171,9 +173,10 @@ export const Header: React.FC<HeaderProps> = ({ immersive, canvasDominant }) => 
             </span>
           </div>
           <div className="hidden min-w-0 items-center gap-1 text-[8px] text-slate-400 sm:flex">
-            <span className="max-w-[132px] truncate">{currentProject?.name || 'Novo projeto'}</span>
+            <span className="max-w-[132px] truncate">{currentProject?.name || t('aurion.new_project')}</span>
             {activeRevisionId ? <span className="text-slate-500">/</span> : null}
             {activeRevisionId ? <span className="max-w-[76px] truncate">{activeRevisionId}</span> : null}
+            <LanguageSelector />
           </div>
         </div>
       </header>
@@ -202,12 +205,13 @@ export const Header: React.FC<HeaderProps> = ({ immersive, canvasDominant }) => 
                 {presentation.publicName}
               </div>
               <div className={`font-semibold text-white hidden xl:block truncate ${canvasDominant ? 'text-[11px]' : 'text-xs'}`}>
-                {currentProject?.name || 'Novo projeto'}
+                {currentProject?.name || t('aurion.new_project')}
               </div>
             </div>
           </div>
 
           <div className={`flex flex-wrap items-center justify-start xl:justify-end ${canvasDominant ? 'gap-1' : 'gap-1.5'}`}>
+            <LanguageSelector />
             {minimalContextCards.map((card) => (
               <div
                 key={card.label}

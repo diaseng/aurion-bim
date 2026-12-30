@@ -45,3 +45,26 @@ export function createLanguageSelector({ labels = {}, onChange, storage } = {}) 
   wrap.appendChild(select);
   return { element: wrap, select, locale: initial };
 }
+
+export const COUNTRY_STORAGE_KEY = "i18n.country";
+export function createCountrySelector({ initial = "BR", labels = {}, onChange, storage } = {}) {
+  if (typeof document === "undefined") throw new Error("createCountrySelector requires a DOM");
+  const store = storage || (typeof localStorage !== "undefined" ? localStorage : null);
+  const current = COUNTRIES.includes(initial) ? initial : "BR";
+  const wrap = document.createElement("label");
+  const select = document.createElement("select");
+  select.setAttribute("aria-label", labels["app.country_selector"] || "Selecionar país");
+  for (const code of COUNTRIES) {
+    const opt = document.createElement("option");
+    opt.value = code; opt.textContent = code; opt.selected = code === current;
+    select.appendChild(opt);
+  }
+  select.addEventListener("change", () => {
+    const code = COUNTRIES.includes(select.value) ? select.value : "BR";
+    store?.setItem(COUNTRY_STORAGE_KEY, code);
+    store?.setItem(STORAGE_KEY, localeForCountry(code));
+    onChange?.(code);
+  });
+  wrap.appendChild(select);
+  return { element: wrap, select, country: current };
+}

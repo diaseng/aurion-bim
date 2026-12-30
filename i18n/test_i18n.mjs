@@ -1,0 +1,52 @@
+// Node tests for selector/format/apply (pure parts + fake DOM). Run: node test_i18n.mjs
+import assert from "node:assert";
+import { readFileSync } from "node:fs";
+import { resolveLocale, localeForCountry } from "./selector.js";
+import { formatCurrency, formatDate, formatLength, formatArea, formatMass } from "./format.js";
+import { applyTranslations, translator } from "./loader.js";
+
+const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
+const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
+const ref = Object.keys(dict("pt-BR"));
+assert.ok(ref.length >= 176, ref.length);
+for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
+  assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
+  assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
+}
+assert.equal(resolveLocale(["pt-PT"]), "pt-PT");
+assert.equal(resolveLocale(["fr-FR"]), "pt-BR");
+assert.equal(localeForCountry("MX"), "es");
+assert.equal(translator(dict("en"))("harpya.wingspan"), "Wingspan");
+assert.match(formatCurrency(1234.56, pack("BR")), /1\.234,56/);
+assert.match(formatCurrency(1234.56, pack("US")), /\$1,234\.56/);
+assert.equal(formatDate("2026-12-30T12:00:00", pack("BR")), "30/12/2026");
+assert.equal(formatDate("2026-12-30T12:00:00", pack("US")), "12/30/2026");
+assert.equal(formatLength(10, pack("BR")), "10,00 m");
+assert.equal(formatLength(10, pack("US")), "10.00 m (32.81 ft)");
+assert.ok(formatArea(72, pack("US")).includes("ft²"));
+assert.ok(formatMass(100, pack("US")).includes("lb"));
+// applyTranslations with a minimal fake DOM
+const mk = (dataset, attrs = {}) => ({
+  dataset, textContent: "", _attrs: { ...attrs },
+  setAttribute(k, v) { this._attrs[k] = v; },
+  getAttribute(k) { return this._attrs[k]; },
+});
+const els = {
+  "[data-i18n]": [mk({ i18n: "harpya.wing" })],
+  "[data-i18n-aria]": [mk({ i18nAria: "app.language_selector" })],
+  "[data-i18n-placeholder]": [mk({ i18nPlaceholder: "verilastro.ask_placeholder" })],
+  "[data-i18n-title]": [],
+  "[data-format-currency]": [mk({}, { "data-format-currency": "1234.56" })],
+  "[data-format-date]": [mk({}, { "data-format-date": "2026-12-30T12:00:00" })],
+  "[data-format-length]": [mk({}, { "data-format-length": "10" })],
+  "[data-format-area]": [], "[data-format-mass]": [],
+};
+const root = { querySelectorAll: (s) => els[s] || [] };
+applyTranslations(root, dict("en"), pack("US"));
+assert.equal(els["[data-i18n]"][0].textContent, "Wing");
+assert.equal(els["[data-i18n-aria]"][0]._attrs["aria-label"], "Select language");
+assert.match(els["[data-i18n-placeholder]"][0]._attrs.placeholder, /Type your question/);
+assert.match(els["[data-format-currency]"][0].textContent, /\$1,234\.56/);
+assert.equal(els["[data-format-date]"][0].textContent, "12/30/2026");
+assert.equal(els["[data-format-length]"][0].textContent, "10.00 m (32.81 ft)");
+console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply OK`);

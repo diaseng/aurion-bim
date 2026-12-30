@@ -1,25 +1,47 @@
 import json, os, sys
+from datetime import date
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from loader import load_locale, load_country, t, LOCALES, COUNTRIES
 from selector import resolve_locale, locale_for_country
+from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 88, len(ref)
+assert len(ref) >= 176, len(ref)  # meta: dobrar as 88
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
     assert all(isinstance(v, str) and v.strip() for v in d.values()), loc
-REQ = {"locale","currency","currency_symbol","units","length_unit","decimal_separator",
+REQ = {"country","locale","currency","currency_symbol","units","length_unit","decimal_separator",
        "thousands_separator","date_format","number_locale","price_base","norms",
        "authority_aviation","authority_legal","formats","tax_note","review_status"}
 for c in COUNTRIES:
     p = load_country(c)
-    assert REQ <= set(p), (c, REQ - set(p))
+    assert REQ <= set(p) and p["country"] == c, c
     assert p["locale"] in LOCALES and p["currency"] and p["formats"]
     assert locale_for_country(c) == p["locale"], c
 assert t("app.save", "en") == "Save"
 assert t("harpya.conceptual_not_certified", "en") == "CONCEPTUAL — NOT CERTIFIED"
+assert t("harpya.material_note", "es").startswith("Afecta solo")
+assert t("verilastro.procedural_deadlines", "pt-PT") == "Prazos processuais"
 assert t("chave.inexistente", "es") == "chave.inexistente"
 assert resolve_locale(["pt-PT,pt;q=0.9"]) == "pt-PT"
 assert resolve_locale(["en-US"]) == "en" and resolve_locale(["es-MX"]) == "es"
 assert resolve_locale(["fr-FR"]) == "pt-BR" and resolve_locale([]) == "pt-BR"
-print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES), "countries, selector OK")
+# formatação por pacote país
+br, pt, es, mx, us, gb = (load_country(c) for c in ["BR","PT","ES","MX","US","GB"])
+assert format_currency(1234.56, br) == "R$ 1.234,56", format_currency(1234.56, br)
+assert format_currency(1234.56, pt) == "€ 1.234,56"
+assert format_currency(1234.56, us) == "$1,234.56"
+assert format_currency(1234.56, gb) == "£1,234.56"
+assert format_currency(1234.56, mx) == "$ 1,234.56"  # es-MX: separadores US, símbolo antes
+assert format_number(1234567.89, br) == "1.234.567,89"
+assert format_number(1234567.89, us) == "1,234,567.89"
+d = date(2026, 12, 30)
+assert format_date(d, br) == "30/12/2026" and format_date(d, pt) == "30/12/2026"
+assert format_date(d, us) == "12/30/2026" and format_date(d, gb) == "30/12/2026"
+assert format_length(10, br) == "10,00 m"
+assert format_length(10, us) == "10.00 m (32.81 ft)"  # dual declarado, métrico primeiro
+assert format_area(72, br) == "72,00 m²" and "ft²" in format_area(72, us)
+assert format_mass(100, br) == "100,0 kg" and "lb" in format_mass(100, us)
+assert "ft" not in format_length(10, gb)  # GB métrico no pacote
+print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
+      "countries, selector+format OK")
