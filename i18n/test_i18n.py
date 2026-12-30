@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, LOCALES, COUNTRIES
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 993, len(ref)  # meta: 885+108 continuação 7
+assert len(ref) >= 1081, len(ref)  # meta: 993+88 continuação 8
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -51,5 +51,9 @@ assert t("harpya.no_solver_desc", "en").startswith("No solver is connected")
 assert t("verilastro.ai_active_chain", "en", {"chain": "a→b"}) == "AI active · a→b"
 assert t("harpya.live_total_mass", "es", {"mass": "500"}).startswith("Masa total estimada 500")
 assert t("aurion.command_not_found_template", "pt-PT", {"text": "x"}) == "Comando não encontrado: x"
+assert t("verilastro.measured_tokens_chip", "en", {"count": 42}) == "AI: 42 measured tokens"
+assert t("harpya.no_result_shown", "es") == "no se muestra ningún resultado"
+assert t("aurion.render_local_done", "en", {"elements": 3, "faces": 4, "bytes": 5, "hash": "h"}).startswith("Local render executed: 3")
+assert t("verilastro.confirm_word_code", "en") == "confirmo"  # palavra digitada, igual em todos
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")

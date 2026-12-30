@@ -6,7 +6,7 @@ import { useWorkspaceShellStore } from '@/state/workspaceShellStore'
 import type { ModuleType, RevisionSummary } from '@/types'
 import { loadLatestPublishedRevision } from '@/modules/shared/revisionContext'
 import { isPublicDemoMode } from '@/app/publicDemoMode'
-import { LanguageSelector, t, useI18nTick } from '@/i18n/LanguageSelector'
+import { LanguageSelector, currentLocale, t, useI18nTick } from '@/i18n/LanguageSelector'
 import type { MessageKey } from '@/i18n/messages'
 
 interface HeaderProps {
@@ -56,7 +56,7 @@ function formatTimestamp(value?: string | null): string {
   if (Number.isNaN(date.getTime())) {
     return value
   }
-  return new Intl.DateTimeFormat('pt-BR', {
+  return new Intl.DateTimeFormat(currentLocale(), {
     day: '2-digit',
     month: '2-digit',
     hour: '2-digit',

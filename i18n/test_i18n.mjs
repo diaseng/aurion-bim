@@ -8,7 +8,7 @@ import { applyTranslations, translator, interpolate, observeTranslations, transl
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 993, ref.length); // meta continuação 7 (885+108)
+assert.ok(ref.length >= 1081, ref.length); // meta continuação 8 (993+88)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -82,4 +82,7 @@ assert.equal(translate("verilastro.ai_active_chain", { chain: "a→b" }, "IA ati
 assert.equal(translate("chave.inexistente"), "chave.inexistente");
 assert.equal(translator(dict("en"))("verilastro.ai_active_chain", { chain: "a→b" }), "AI active · a→b");
 assert.equal(translator(dict("es"))("harpya.premise_template", { material: "mixto", wing: 1, fuselage: 2, tail: 3 }).includes("mixto"), true);
+assert.equal(translator(dict("en"))("verilastro.gateway_compatible_key", { fingerprint: "••••1234" }), "compatible gateway on · key ••••1234");
+assert.equal(translator(dict("es"))("harpya.empennage_note"), "empenaje");
+assert.equal(translate("aurion.gesture_drag", { id: "P1", dx: "1.00", dy: "2.00", inference: "" }, "arrastar {id}: Δx {dx} m · Δy {dy} m{inference}"), "arrastar P1: Δx 1.00 m · Δy 2.00 m");
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);
