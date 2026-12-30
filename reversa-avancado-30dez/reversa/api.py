@@ -1,0 +1,303 @@
+"""Fiação UI/API dos módulos reversa (continuação 2, 30/12/2026).
+
+Rotas/handlers reais sobre os adaptadores e a profundidade — nenhum
+handler decorativo: cada rota executa código dos módulos e devolve o
+resultado. WSGI puro (stdlib), sem framework; `reversa.server` serve
+localmente. Lançamento segurado; Verilastro não antecipado (status
+declara segurado, sem billing/dado real); nada publicado.
+"""
+import io, json
+from . import (clash, forma, interop, kernel, kernel_avancado,
+               painel, profundidade)
+from .integracao import aurion, harpya, verilastro
+
+def _req(body, *fields):
+    missing = [f for f in fields if body.get(f) is None]
+    if missing:
+        raise ValueError("campo(s) ausente(s): " + ", ".join(missing))
+    return [body[f] for f in fields]
+
+def _aurion_coordenar(body):
+    project_id, elements, secret = _req(body, "project_id", "elements", "secret")
+    return aurion.coordenar_modelo(
+        project_id, elements, secret,
+        base_url=body.get("base_url", "https://viewer.local"),
+        min_clearance=body.get("min_clearance", 0.05))
+
+def _aurion_clash(body):
+    (elements,) = _req(body, "elements")
+    report = clash.clash_report(elements, body.get("min_clearance", 0.0))
+    fp = [e for e in elements if e.get("footprint") and e.get("z")]
+    return {"clash": report, "groups": clash.group_clashes(report),
+            "clash_footprint": clash.clash_footprints(fp, body.get("min_clearance", 0.0))
+            if len(fp) > 1 else None, "dwg": interop.dwg_status()}
+
+def _aurion_ifc(body):
+    project_name, elements = _req(body, "project_name", "elements")
+    text = profundidade.write_ifc_geometric(project_name, elements)
+    return {"ifc": text, "leitura": profundidade.read_ifc_geometric(text),
+            "validacao": interop.validate_step(text),
+            "propriedades": interop.read_ifc_properties(text),
+            "dwg": interop.dwg_status()}
+
+def _harpya_avaliar(body):
+    part, source = _req(body, "part", "material_source")
+    result = harpya.avaliar_peca(part, source)
+    if part.get("plies") and part.get("material"):
+        result["laminate_abd_full"] = profundidade.laminate_abd_full(
+            part["plies"], **part["material"])
+    return result
+
+def _harpya_laminado(body):
+    plies, material = _req(body, "plies", "material")
+    result = {"abd_full": profundidade.laminate_abd_full(plies, **material)}
+    if body.get("loads") is not None or body.get("strengths") is not None:
+        loads, strengths = _req(body, "loads", "strengths")
+        result["failure"] = profundidade.laminate_failure(
+            plies, loads=loads, strengths=strengths, **material)
+    return result
+
+def _harpya_nesting(body):
+    parts, sheet_w, sheet_d = _req(body, "parts", "sheet_w", "sheet_d")
+    return profundidade.nesting_irregular(
+        parts, sheet_w, sheet_d, spacing=body.get("spacing", 0.0),
+        allow_rotate=body.get("allow_rotate", True))
+
+def _harpya_subd(body):
+    vertices, faces = _req(body, "vertices", "faces")
+    levels = int(body.get("levels", 1))
+    if not 0 <= levels <= 4:
+        raise ValueError("levels entre 0 e 4")
+    v, f = forma.subdivide([tuple(p) for p in vertices],
+                           [tuple(x) for x in faces], levels)
+    obj = profundidade.write_obj(v, f, name=body.get("name", "reversa"))
+    back_v, back_f = profundidade.read_obj(obj)
+    return {"convergence": profundidade.subd_convergence(vertices, faces, levels),
+            "mesh": forma.mesh_stats(v, f),
+            "continuity": forma.continuity_report(v, f),
+            "curvature": profundidade.curvature_report(v, f),
+            "obj": obj, "obj_roundtrip_ok": len(back_v) == len(v)
+            and len(back_f) == len(f)}
+
+def _harpya_dossie(body):
+    parts, bom, assembly = _req(body, "parts", "bom", "assembly")
+    return harpya.dossie_configuracao(parts, bom, assembly,
+                                      variant=body.get("variant"),
+                                      serial=body.get("serial"))
+
+def _verilastro_fluxo(body):
+    documents, changes = _req(body, "documents", "changes")
+    return verilastro.fluxo_documental(documents, changes)
+
+
+def _aurion_clash_solido(body):
+    (elements,) = _req(body, "elements")
+    return kernel.clash_solids(elements, int(body.get("resolution", 16)),
+                               body.get("min_clearance", 0.0))
+
+def _aurion_ifc_brep(body):
+    project_name, elements = _req(body, "project_name", "elements")
+    text = kernel.write_ifc_brep(project_name, elements,
+                                 int(body.get("resolution", 14)))
+    return {"ifc": text, "leitura": kernel.read_ifc_brep(text),
+            "validacao": interop.validate_step(text),
+            "propriedades": interop.read_ifc_properties(text),
+            "dwg": interop.dwg_status()}
+
+def _harpya_kernel_solido(body):
+    (solid,) = _req(body, "solid")
+    verts, faces, report = kernel.solid_to_mesh(
+        solid, int(body.get("resolution", 20)))
+    result = {"report": report,
+              "mesh": {"vertices": [list(v) for v in verts],
+                       "faces": [list(f) for f in faces]}}
+    if body.get("section") is not None:
+        sec = body["section"]
+        section = kernel.section_plane(verts, faces, int(sec.get("axis", 2)),
+                                       float(sec.get("value", 0.0)))
+        section.pop("segment_list", None)
+        result["section"] = section
+    return result
+
+def _harpya_nurbs(body):
+    (control_net,) = _req(body, "control_net")
+    return kernel.nurbs_report(control_net, int(body.get("degree_u", 3)),
+                               int(body.get("degree_v", 3)),
+                               body.get("weights"),
+                               int(body.get("samples", 9)))
+
+def _harpya_nesting_angulo(body):
+    parts, sheet_w, sheet_d = _req(body, "parts", "sheet_w", "sheet_d")
+    return kernel.nesting_angulo_livre(
+        parts, sheet_w, sheet_d, spacing=body.get("spacing", 0.0),
+        angles_deg=body.get("angles_deg"))
+
+def _verilastro_integridade(body):
+    documents, changes = _req(body, "documents", "changes")
+    chain = verilastro.cadeia_integridade(changes)
+    return {"fluxo": verilastro.fluxo_documental(documents, changes),
+            "cadeia": chain, "verificacao": verilastro.verificar_cadeia(chain)}
+
+
+def _aurion_penetracao(body):
+    a, b = _req(body, "a", "b")
+    return kernel_avancado.penetration_estimate(
+        a, b, int(body.get("coarse", 20)), int(body.get("fine", 40)))
+
+def _camera(spec):
+    if isinstance(spec, list):
+        return spec
+    return kernel_avancado.make_camera(
+        float(spec["focal_px"]), float(spec.get("cx", 0)),
+        float(spec.get("cy", 0)), spec.get("rotation"),
+        tuple(spec.get("translation", (0, 0, 0))))
+
+def _aurion_sfm(body):
+    p1, p2, c1, c2 = _req(body, "points1", "points2", "camera1", "camera2")
+    return kernel_avancado.sfm_partial(
+        [tuple(p) for p in p1], [tuple(p) for p in p2],
+        _camera(c1), _camera(c2), body.get("tape_reference"))
+
+def _harpya_nesting_multi(body):
+    parts, sheet_w, sheet_d = _req(body, "parts", "sheet_w", "sheet_d")
+    return kernel_avancado.nesting_multistart(
+        parts, sheet_w, sheet_d, spacing=body.get("spacing", 0.0),
+        angles_deg=body.get("angles_deg"),
+        shuffles=int(body.get("shuffles", 12)),
+        seed=int(body.get("seed", 30)))
+
+def _harpya_casca(body):
+    vertices, faces = _req(body, "vertices", "faces")
+    return kernel_avancado.repair_shell(
+        vertices, faces, float(body.get("weld_tol", 1e-9)),
+        bool(body.get("fill_holes", False)))
+
+# (método, caminho, produto, descrição, handler|None p/ páginas)
+ROUTES = [
+    ("GET", "/", None, "índice dos painéis", None),
+    ("GET", "/api/health", None, "saúde + limites declarados", None),
+    ("GET", "/api/routes", None, "lista de rotas reais", None),
+    ("GET", "/painel/aurion", "aurion", "painel Aurion", None),
+    ("GET", "/painel/harpya", "harpya", "painel Harpya", None),
+    ("GET", "/painel/verilastro", "verilastro", "painel Verilastro", None),
+    ("POST", "/api/aurion/coordenar", "aurion",
+     "clash→CDE→gate→viewer→IFC/DXF", _aurion_coordenar),
+    ("POST", "/api/aurion/clash", "aurion", "clash bbox+footprint", _aurion_clash),
+    ("POST", "/api/aurion/ifc-geometrico", "aurion",
+     "IFC extrudado + leitura", _aurion_ifc),
+    ("POST", "/api/harpya/avaliar-peca", "harpya",
+     "forma/fabricação/sistemas/custo + ABD", _harpya_avaliar),
+    ("POST", "/api/harpya/laminado", "harpya",
+     "ABD completo + falha declarada", _harpya_laminado),
+    ("POST", "/api/harpya/nesting-irregular", "harpya",
+     "nesting poligonal côncavo", _harpya_nesting),
+    ("POST", "/api/harpya/subd", "harpya",
+     "SubD convergência/curvatura/OBJ", _harpya_subd),
+    ("POST", "/api/harpya/dossie", "harpya", "BOM/dossiê por configuração",
+     _harpya_dossie),
+    ("POST", "/api/verilastro/fluxo-documental", "verilastro",
+     "CDE + mudança com aprovador (segurado)", _verilastro_fluxo),
+    ("POST", "/api/aurion/clash-solido", "aurion",
+     "clash sólido de malha BVH (mesh/solid CSG)", _aurion_clash_solido),
+    ("POST", "/api/aurion/ifc-brep", "aurion",
+     "IFC faceted B-rep (casca fechada) + leitura", _aurion_ifc_brep),
+    ("POST", "/api/harpya/kernel-solido", "harpya",
+     "SDF/CSG -> malha, volume/área/Euler, corte", _harpya_kernel_solido),
+    ("POST", "/api/harpya/nurbs", "harpya",
+     "B-spline/NURBS: área, desvio, curvatura", _harpya_nurbs),
+    ("POST", "/api/harpya/nesting-angulo", "harpya",
+     "nesting poligonal com ângulos livres", _harpya_nesting_angulo),
+    ("POST", "/api/verilastro/integridade", "verilastro",
+     "cadeia de integridade documental (segurado)", _verilastro_integridade),
+    ("POST", "/api/aurion/penetracao", "aurion",
+     "penetração volumétrica estimada (voxel/SDF, 2 resoluções)",
+     _aurion_penetracao),
+    ("POST", "/api/aurion/sfm-parcial", "aurion",
+     "SfM parcial: F 8 pontos + triangulação + escala trena", _aurion_sfm),
+    ("POST", "/api/harpya/nesting-multistart", "harpya",
+     "nesting multi-start determinístico + fibra + retalho",
+     _harpya_nesting_multi),
+    ("POST", "/api/harpya/casca-facetada", "harpya",
+     "validar/reparar casca facetada (orientação, borda)", _harpya_casca),
+    ("GET", "/api/verilastro/status", "verilastro",
+     "lançamento segurado, sem billing/dado real", None),
+]
+
+def routes_listing():
+    return [{"method": m, "path": p, "product": prod, "description": d}
+            for m, p, prod, d, _ in ROUTES]
+
+def dispatch(method, path, body=None):
+    """Retorna (status, content_type, corpo_str)."""
+    path = path.split("?", 1)[0].rstrip("/") or "/"
+    known_paths = {p for _, p, _, _, _ in ROUTES}
+    match = [r for r in ROUTES if r[0] == method and r[1] == path]
+    if not match:
+        if path in known_paths:
+            return 405, "application/json", json.dumps(
+                {"erro": f"método {method} não aceito em {path}"})
+        return 404, "application/json", json.dumps(
+            {"erro": f"rota inexistente: {method} {path}"})
+    _, _, product, _, handler = match[0]
+    try:
+        if path == "/":
+            return 200, "text/html; charset=utf-8", painel.render_index()
+        if path.startswith("/painel/"):
+            return 200, "text/html; charset=utf-8", painel.render_panel(product)
+        if path == "/api/health":
+            payload = {"ok": True, "lancamento_segurado": True,
+                       "verilastro_segurado": verilastro.LANCAMENTO_SEGURADO,
+                       "dwg": interop.dwg_status(),
+                       "routes": len(ROUTES)}
+        elif path == "/api/routes":
+            payload = {"routes": routes_listing()}
+        elif path == "/api/verilastro/status":
+            payload = {"lancamento_segurado": verilastro.LANCAMENTO_SEGURADO,
+                       "billing": False, "dado_real": False,
+                       "note": "não antecipar 31/12"}
+        else:
+            if not isinstance(body, dict):
+                raise ValueError("corpo JSON (objeto) é obrigatório")
+            payload = handler(body)
+        return 200, "application/json", json.dumps(payload, ensure_ascii=False)
+    except (ValueError, KeyError, TypeError, IndexError) as exc:
+        return 400, "application/json", json.dumps(
+            {"erro": f"{type(exc).__name__}: {exc}"}, ensure_ascii=False)
+
+def wsgi_app(environ, start_response):
+    method = environ.get("REQUEST_METHOD", "GET")
+    path = environ.get("PATH_INFO", "/")
+    body = None
+    if method == "POST":
+        try:
+            length = int(environ.get("CONTENT_LENGTH") or 0)
+        except ValueError:
+            length = 0
+        raw = environ["wsgi.input"].read(length) if length else b""
+        try:
+            body = json.loads(raw.decode("utf-8")) if raw else None
+        except (ValueError, UnicodeDecodeError):
+            status, ctype, text = 400, "application/json", \
+                json.dumps({"erro": "JSON inválido"})
+            start_response("400 Bad Request",
+                           [("Content-Type", ctype),
+                            ("Content-Length", str(len(text.encode())))])
+            return [text.encode()]
+    status, ctype, text = dispatch(method, path, body)
+    data = text.encode("utf-8")
+    reasons = {200: "OK", 400: "Bad Request", 404: "Not Found",
+               405: "Method Not Allowed"}
+    start_response(f"{status} {reasons.get(status, 'Error')}",
+                   [("Content-Type", ctype),
+                    ("Content-Length", str(len(data)))])
+    return [data]
+
+def call_wsgi(method, path, payload=None):
+    """Cliente WSGI em processo (testes E2E sem socket)."""
+    raw = json.dumps(payload).encode() if payload is not None else b""
+    environ = {"REQUEST_METHOD": method, "PATH_INFO": path,
+               "CONTENT_LENGTH": str(len(raw)),
+               "wsgi.input": io.BytesIO(raw)}
+    captured = {}
+    chunks = wsgi_app(environ, lambda s, h: captured.update(status=s, headers=h))
+    return int(captured["status"].split()[0]), b"".join(chunks).decode()
