@@ -8,7 +8,7 @@ import { applyTranslations, translator } from "./loader.js";
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 430, ref.length); // meta continuação 3
+assert.ok(ref.length >= 587, ref.length); // meta continuação 4
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -36,6 +36,7 @@ const els = {
   "[data-i18n-aria]": [mk({ i18nAria: "app.language_selector" })],
   "[data-i18n-placeholder]": [mk({ i18nPlaceholder: "verilastro.ask_placeholder" })],
   "[data-i18n-title]": [],
+  "[data-i18n-content]": [mk({ i18nContent: "harpya.viewer_meta_description" })],
   "[data-format-currency]": [mk({}, { "data-format-currency": "1234.56" })],
   "[data-format-date]": [mk({}, { "data-format-date": "2026-12-30T12:00:00" })],
   "[data-format-length]": [mk({}, { "data-format-length": "10" })],
@@ -49,4 +50,5 @@ assert.match(els["[data-i18n-placeholder]"][0]._attrs.placeholder, /Type your qu
 assert.match(els["[data-format-currency]"][0].textContent, /\$1,234\.56/);
 assert.equal(els["[data-format-date]"][0].textContent, "12/30/2026");
 assert.equal(els["[data-format-length]"][0].textContent, "10.00 m (32.81 ft)");
+assert.match(els["[data-i18n-content]"][0]._attrs.content, /conceptual parametric viewer/);
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply OK`);
