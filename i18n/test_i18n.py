@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, translate_server_l
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 1655, len(ref)  # meta: 1459+196 continuação 12
+assert len(ref) >= 1844, len(ref)  # meta: 1655+189 continuação 13
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -77,5 +77,10 @@ assert t("aurion.sidebar_modules_count_template", "en", {"count": 7}) == "7 modu
 assert t("aurion.pipeline_stage_template", "es", {"label": "Vesta"}) == "etapa: Vesta"
 assert t("aurion.browser_no_items", "en") == "No items available."
 assert translate_server_label("Revision context", "pt-PT") == "Contexto de revisão"
+assert t("aurion.toolbar_column", "en") == "Column" and t("aurion.toolbar_column", "pt-PT") == "Pilar"
+assert t("aurion.props_title", "es") == "Propiedades Contextuales"
+assert t("aurion.main_fullscreen", "pt-PT") == "Ecrã inteiro"
+assert t("aurion.main_stage_open_template", "en", {"label": "Vesta"}) == "Vesta opened from the main pipeline."
+assert translate_server_label("Parede", "en") == "Wall"  # ribbon action display, contrato intacto
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")

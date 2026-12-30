@@ -8,7 +8,7 @@ import { applyTranslations, translator, interpolate, observeTranslations, transl
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 1655, ref.length); // meta continuação 12 (1459+196)
+assert.ok(ref.length >= 1844, ref.length); // meta continuação 13 (1655+189)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -113,4 +113,7 @@ assert.equal(translator(dict("en"))("aurion.tree_foundations"), "Foundations");
 assert.equal(translator(dict("es"))("aurion.pipeline_workflow_desc").startsWith("Flujo entre"), true);
 assert.equal(translator(dict("pt-PT"))("aurion.sidebar_project_browser"), "Navegador de projeto");
 assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Sem itens disponiveis."), "No items available.");
+assert.equal(translator(dict("en"))("aurion.toolbar_hint_wall").startsWith("Build walls"), true);
+assert.equal(translator(dict("es"))("aurion.props_quick_actions"), "Acciones Rápidas");
+assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Parede"), "Wall");
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

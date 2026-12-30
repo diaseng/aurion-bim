@@ -10,6 +10,7 @@ import {
 import { resolveWorkspaceActionIntent } from '@/app/workspaceTooling'
 import { applyWorkspaceRibbonAction, normalizeActionTestId } from '@/app/workspaceCommands'
 import { useWorkspaceShellStore } from '@/state/workspaceShellStore'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 
 interface PropertiesPanelProps {
   layoutPreset: LayoutPresetId
@@ -17,10 +18,10 @@ interface PropertiesPanelProps {
 }
 
 const VIEW_CHOICES = [
-  { kind: 'floor_plan', label: 'Planta baixa' },
-  { kind: '3d', label: '3D' },
-  { kind: 'section', label: 'Corte' },
-  { kind: 'elevation', label: 'Elevação' },
+  { kind: 'floor_plan', labelKey: 'aurion.floor_plan' },
+  { kind: '3d', labelKey: null },
+  { kind: 'section', labelKey: 'aurion.section' },
+  { kind: 'elevation', labelKey: 'aurion.elevation' },
 ] as const
 
 const SCALE_PRESETS = [
@@ -72,7 +73,8 @@ function InspectorField(props: {
 }
 
 function displayViewLabel(kind: string): string {
-  return VIEW_CHOICES.find((item) => item.kind === kind)?.label || kind
+  const choice = VIEW_CHOICES.find((item) => item.kind === kind)
+  return choice ? (choice.labelKey ? t(choice.labelKey) : '3D') : kind
 }
 
 function recordValue(value: unknown): Record<string, unknown> | null {
@@ -134,6 +136,7 @@ function resolveQuickActions(presentation: ReturnType<typeof getModulePresentati
 }
 
 export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, immersive }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const {
     selectedElements,
     activeModule,
@@ -205,98 +208,98 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
 
   const geometryFields = [
     {
-      label: 'Tipo',
-      value: selectionFieldValue('Tipo', 'Elemento livre'),
+      label: t('aurion.type'),
+      value: selectionFieldValue('Tipo', t('aurion.props_free_element')),
       tone: 'neutral' as const,
     },
     {
-      label: 'Vista',
+      label: t('aurion.view'),
       value: displayViewLabel(activeWorkspaceViewKind),
       tone: 'info' as const,
     },
     {
-      label: 'Escala',
+      label: t('aurion.scale'),
       value: activeScaleLabel,
       tone: 'info' as const,
     },
     {
-      label: 'Ferramenta',
+      label: t('aurion.tool'),
       value: hud.toolLabel,
       tone: 'info' as const,
     },
     {
-      label: 'Medida',
-      value: hud.measurement || 'sem cota ativa',
+      label: t('aurion.console_measure'),
+      value: hud.measurement || t('aurion.console_no_active_dimension'),
       tone: hud.measurement ? ('ready' as const) : ('neutral' as const),
     },
     {
-      label: 'Revisao',
-      value: currentProject?.revisionId || 'draft',
+      label: t('aurion.props_revision'),
+      value: currentProject?.revisionId || t('aurion.badge_draft'),
       tone: currentProject?.revisionId ? ('ready' as const) : ('attention' as const),
     },
   ]
 
   const materialFields = [
     {
-      label: 'Material',
+      label: t('aurion.material'),
       value: selectionFieldValue('Material', firstTextValue(snapshotMaterial?.label, snapshotMaterial?.material_id, catalogAuthoringSelection?.materialLabel) || 'n/a'),
       tone: 'neutral' as const,
     },
     {
-      label: 'Preset',
+      label: t('aurion.preset'),
       value: preset.label,
       tone: 'neutral' as const,
     },
     {
-      label: 'Familia',
+      label: t('aurion.family'),
       value: selectionFieldValue('Familia', catalogAuthoringSelection?.familyLabel || 'n/a'),
       tone: selectionFieldValue('Familia', '') !== 'n/a' ? ('ready' as const) : ('neutral' as const),
     },
     {
-      label: 'Tipo',
+      label: t('aurion.type'),
       value: catalogAuthoringSelection?.typeLabel || selectionFieldValue('Tipo', 'n/a'),
       tone: catalogAuthoringSelection?.typeLabel ? ('info' as const) : ('neutral' as const),
     },
     {
-      label: 'Categoria',
+      label: t('aurion.category'),
       value: catalogAuthoringSelection?.categoryLabel || 'n/a',
       tone: catalogAuthoringSelection?.categoryLabel ? ('info' as const) : ('neutral' as const),
     },
     {
-      label: 'Origem',
-      value: catalogAuthoringSelection?.sourceLabel || 'workspace',
+      label: t('aurion.origin'),
+      value: catalogAuthoringSelection?.sourceLabel || t('aurion.workspace_lower'),
       tone: 'neutral' as const,
     },
   ]
 
   const standardsFields = [
     {
-      label: 'IFC',
+      label: t('aurion.ifc'),
       value: selectionFieldValue('IFC', catalogAuthoringSelection?.ifcClass || 'n/a'),
       tone: selectionFieldValue('IFC', catalogAuthoringSelection?.ifcClass || '') !== 'n/a' ? ('info' as const) : ('neutral' as const),
     },
     {
-      label: 'SINAPI',
+      label: t('aurion.sinapi'),
       value: selectionFieldValue('SINAPI', catalogAuthoringSelection?.sinapiCode || 'n/a'),
       tone: selectionFieldValue('SINAPI', catalogAuthoringSelection?.sinapiCode || '') !== 'n/a' ? ('ready' as const) : ('neutral' as const),
     },
     {
-      label: 'LOD',
+      label: t('aurion.lod'),
       value: selectionFieldValue('LOD', catalogAuthoringSelection?.lodLabel || 'n/a'),
       tone: selectionFieldValue('LOD', catalogAuthoringSelection?.lodLabel || '') !== 'n/a' ? ('info' as const) : ('neutral' as const),
     },
     {
-      label: 'ABNT',
+      label: t('aurion.abnt'),
       value: abntLabel,
       tone: abntLabel !== 'n/a' ? ('info' as const) : ('neutral' as const),
     },
     {
-      label: 'Custo',
+      label: t('aurion.cost'),
       value: costHookLabel,
       tone: costHookLabel !== 'n/a' ? ('ready' as const) : ('neutral' as const),
     },
     {
-      label: 'Manutencao',
+      label: t('aurion.maintenance'),
       value: maintenanceLabel,
       tone: maintenanceLabel !== 'n/a' ? ('info' as const) : ('neutral' as const),
     },
@@ -304,56 +307,56 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
 
   const constraintFields = [
     {
-      label: 'Constraint',
-      value: selectionFieldValue('Constraint', hud.constraint || 'livre'),
+      label: t('aurion.console_constraint'),
+      value: selectionFieldValue('Constraint', hud.constraint || t('aurion.console_free')),
       tone: selectionFieldTone('Constraint') || 'neutral',
     },
     {
-      label: 'Compliance',
-      value: selectionFieldValue('Compliance', 'guarded'),
+      label: t('aurion.props_compliance'),
+      value: selectionFieldValue('Compliance', t('aurion.props_guarded')),
       tone: selectionFieldTone('Compliance') || 'attention',
     },
     {
-      label: 'Snap',
-      value: hud.snap || 'contextual',
+      label: t('aurion.console_snap'),
+      value: hud.snap || t('aurion.console_contextual'),
       tone: 'info' as const,
     },
     {
-      label: 'Shell',
-      value: immersive ? interactionState : 'full',
+      label: t('aurion.shell'),
+      value: immersive ? interactionState : t('aurion.props_full'),
       tone: immersive ? ('info' as const) : ('neutral' as const),
     },
   ]
 
   const publicationFields = [
     {
-      label: 'Disciplina',
+      label: t('aurion.discipline'),
       value: selectionFieldValue('Disciplina', workflowMode),
       tone: 'info' as const,
     },
     {
-      label: 'Projeto',
-      value: currentProject?.name || 'Sem projeto ativo',
+      label: t('app.project'),
+      value: currentProject?.name || t('aurion.props_no_active_project'),
       tone: currentProject?.id ? ('ready' as const) : ('neutral' as const),
     },
     {
-      label: 'Revisao',
-      value: currentProject?.revisionId || 'draft',
+      label: t('aurion.props_revision'),
+      value: currentProject?.revisionId || t('aurion.badge_draft'),
       tone: currentProject?.revisionId ? ('ready' as const) : ('attention' as const),
     },
     {
-      label: 'Publish',
-      value: 'manual',
+      label: t('aurion.publish'),
+      value: t('aurion.badge_manual'),
       tone: 'attention' as const,
     },
     {
-      label: 'Federacao',
-      value: activeModule === 'mercurio' ? 'Mercurio ativo' : 'via Mercurio',
+      label: t('aurion.federation'),
+      value: activeModule === 'mercurio' ? t('aurion.props_mercurio_active') : t('aurion.props_via_mercurio'),
       tone: activeModule === 'mercurio' ? ('ready' as const) : ('info' as const),
     },
     {
-      label: 'Selecao',
-      value: shellSelection?.title || `${selectedElements.length} item(ns)`,
+      label: t('aurion.sidebar_selection'),
+      value: shellSelection?.title || t('aurion.console_selected_items_template', undefined, { count: selectedElements.length }),
       tone: hasSelectionContext ? ('ready' as const) : ('neutral' as const),
     },
   ]
@@ -396,13 +399,13 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
               className="h-10 w-10 rounded-xl border border-slate-200 bg-slate-50 p-1 object-contain"
             />
             <div>
-              <h2 className="text-sm font-semibold text-slate-950">Contextual Properties</h2>
+              <h2 className="text-sm font-semibold text-slate-950">{t('aurion.props_title')}</h2>
               <p className="text-xs text-slate-500">
                 {hasSelectionContext
-                  ? shellSelection?.subtitle || 'Edicao sincronizada do elemento.'
+                  ? shellSelection?.subtitle || t('aurion.props_synced_edit')
                   : showToolConfiguration
-                    ? `Ferramenta ${activeRibbonAction} pronta para configuracao antes do desenho.`
-                    : 'O painel aparece somente com selecao ativa ou ferramenta que exige parametros.'}
+                    ? t('aurion.props_tool_ready_template', undefined, { action: translateServerLabel(activeRibbonAction) })
+                    : t('aurion.props_panel_hint')}
               </p>
             </div>
           </div>
@@ -415,17 +418,17 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
       <div className="flex-1 space-y-4 overflow-y-auto p-4">
         {(hasSelectionContext || showToolConfiguration) ? (
           <InspectorGroup
-            label={hasSelectionContext ? 'Selection' : 'Tool State'}
-            description={hasSelectionContext ? 'Elemento ativo e estado do workspace para edicao.' : 'Ferramenta armada e pronta para continuar no canvas.'}
+            label={hasSelectionContext ? t('aurion.props_selection') : t('aurion.props_tool_state')}
+            description={hasSelectionContext ? t('aurion.props_selection_desc') : t('aurion.props_tool_armed_desc')}
           >
             <div className="grid gap-3">
               <InspectorField
-                label={hasSelectionContext ? 'Elemento' : 'Ferramenta'}
-                value={hasSelectionContext ? shellSelection?.title || 'Nenhum elemento selecionado' : activeRibbonAction}
+                label={hasSelectionContext ? t('aurion.element') : t('aurion.tool')}
+                value={hasSelectionContext ? shellSelection?.title || t('aurion.props_no_element_selected') : activeRibbonAction}
                 tone={hasSelectionContext ? 'ready' : 'info'}
               />
               <div className="rounded-xl border border-dashed border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-                {hud.hint || 'Selecione um elemento no canvas para abrir geometria, materiais, constraints e relacionamentos.'}
+                {hud.hint || t('aurion.props_select_hint')}
               </div>
             </div>
           </InspectorGroup>
@@ -433,14 +436,14 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
 
         {(catalogAuthoringSelection || showToolConfiguration) ? (
           <InspectorGroup
-            label="Type Selector"
-            description="Catalog-first authoring com familia/tipo ativo antes do desenho ou da insercao."
+            label={t('aurion.props_type_selector')}
+            description={t('aurion.props_type_selector_desc')}
           >
             {catalogAuthoringSelection ? (
               <div className="space-y-3">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-[11px] text-slate-600">
-                    item {catalogAuthoringSelection.itemLabel}
+                    {t('aurion.props_item_template', undefined, { label: catalogAuthoringSelection.itemLabel })}
                   </span>
                   <span
                     className={`rounded-full border px-2 py-1 text-[11px] ${
@@ -449,30 +452,30 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
                         : 'border-amber-200 bg-amber-50 text-amber-700'
                     }`}
                   >
-                    {catalogAuthoringSelection.readyToDraw ? 'ready to draw' : 'selection only'}
+                    {catalogAuthoringSelection.readyToDraw ? t('aurion.props_ready_to_draw') : t('aurion.props_selection_only')}
                   </span>
                 </div>
                 <div className="grid gap-3 sm:grid-cols-2">
-                  <InspectorField label="Familia" value={catalogAuthoringSelection.familyLabel} tone="ready" />
-                  <InspectorField label="Tipo" value={catalogAuthoringSelection.typeLabel} tone="info" />
-                  <InspectorField label="Categoria" value={catalogAuthoringSelection.categoryLabel || 'n/a'} />
-                  <InspectorField label="Origem" value={catalogAuthoringSelection.sourceLabel || 'catalog'} />
+                  <InspectorField label={t('aurion.family')} value={catalogAuthoringSelection.familyLabel} tone="ready" />
+                  <InspectorField label={t('aurion.type')} value={catalogAuthoringSelection.typeLabel} tone="info" />
+                  <InspectorField label={t('aurion.category')} value={catalogAuthoringSelection.categoryLabel || t('aurion.pipeline_na')} />
+                  <InspectorField label={t('aurion.origin')} value={catalogAuthoringSelection.sourceLabel || t('aurion.badge_catalog')} />
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-                  {catalogAuthoringSelection.placementHint || 'Escolha o tipo no catalogo e continue no canvas.'}
+                  {catalogAuthoringSelection.placementHint || t('aurion.props_choose_type_hint')}
                 </div>
               </div>
             ) : (
               <div className="rounded-xl border border-dashed border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-                A ferramenta atual pode exigir parametros adicionais. Arme uma familia/tipo no catalogo para seguir com previsibilidade.
+                {t('aurion.props_tool_params_hint')}
               </div>
             )}
           </InspectorGroup>
         ) : null}
 
         <InspectorGroup
-          label="View Properties"
-          description="Controle de vista e escala do workspace BIM."
+          label={t('aurion.props_view_properties')}
+          description={t('aurion.props_view_desc')}
         >
           <div className="grid gap-3">
             <div className="grid gap-2 sm:grid-cols-2">
@@ -485,14 +488,14 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
                   data-testid={`inspector-view-${choice.kind}`}
                   onClick={() => setActiveWorkspaceViewKind(choice.kind)}
                 >
-                  {choice.label}
+                  {choice.labelKey ? t(choice.labelKey) : '3D'}
                 </Button>
               ))}
             </div>
             <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-              Vista ativa: <span className="font-semibold text-slate-900">{activeWorkspaceView?.name || displayViewLabel(activeWorkspaceViewKind)}</span>
-              {' | '}source {activeWorkspaceView?.source || 'default'}
-              {' | '}escala {activeScaleLabel}
+              {t('aurion.props_active_view')} <span className="font-semibold text-slate-900">{activeWorkspaceView?.name || displayViewLabel(activeWorkspaceViewKind)}</span>
+              {' | '}{t('aurion.props_source')} {activeWorkspaceView?.source || t('aurion.props_default')}
+              {' | '}{t('aurion.scale_lower')} {activeScaleLabel}
             </div>
             <div className="flex flex-wrap gap-2">
               {SCALE_PRESETS.map((presetScale) => (
@@ -522,7 +525,7 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
                 data-testid="inspector-custom-scale-apply"
                 onClick={handleCustomScaleApply}
               >
-                Custom
+                {t('aurion.props_custom')}
               </Button>
             </div>
           </div>
@@ -531,8 +534,8 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
         {showElementSections ? (
           <>
             <InspectorGroup
-              label="Geometria"
-              description="Forma, vista, escala e contexto do editor."
+              label={t('aurion.geometry')}
+              description={t('aurion.props_geometry_desc')}
             >
               <div className="grid gap-3 sm:grid-cols-2">
                 {geometryFields.map((field) => (
@@ -542,8 +545,8 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
             </InspectorGroup>
 
             <InspectorGroup
-              label="BIM Metadata"
-              description="Material, classificacao tecnica e profundidade comercial do objeto."
+              label={t('aurion.props_bim_metadata')}
+              description={t('aurion.props_bim_metadata_desc')}
             >
               <div className="grid gap-3 sm:grid-cols-2">
                 {materialFields.map((field) => (
@@ -553,8 +556,8 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
             </InspectorGroup>
 
             <InspectorGroup
-              label="Standards & Cost"
-              description="IFC, SINAPI, LOD, ABNT e hooks reais de closeout."
+              label={t('aurion.props_standards_cost')}
+              description={t('aurion.props_standards_cost_desc')}
             >
               <div className="grid gap-3 sm:grid-cols-2">
                 {standardsFields.map((field) => (
@@ -564,8 +567,8 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
             </InspectorGroup>
 
             <InspectorGroup
-              label="Constraints"
-              description="Guard rails, compliance e estabilidade da edicao."
+              label={t('aurion.props_constraints')}
+              description={t('aurion.props_constraints_desc')}
             >
               <div className="grid gap-3 sm:grid-cols-2">
                 {constraintFields.map((field) => (
@@ -575,8 +578,8 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
             </InspectorGroup>
 
             <InspectorGroup
-              label="Publish / Federation"
-              description="Projeto, disciplina e handoff manual preservados em SAFE MODE."
+              label={t('aurion.sidebar_publish_federation')}
+              description={t('aurion.props_publish_desc')}
             >
               <div className="grid gap-3 sm:grid-cols-2">
                 {publicationFields.map((field) => (
@@ -584,15 +587,15 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
                 ))}
               </div>
               <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-                Federacao segue fluxo manual por publish/export. A palette mostra a revisao atual, mas nao implica sync live entre disciplinas.
+                {t('aurion.props_federation_note')}
               </div>
             </InspectorGroup>
           </>
         ) : null}
 
         <InspectorGroup
-          label="Workspace"
-          description="Controles rapidos para manter o fluxo de edicao."
+          label={t('aurion.workspace')}
+          description={t('aurion.props_workspace_desc')}
         >
           <div className="flex flex-wrap gap-2">
             <Button
@@ -617,7 +620,7 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
               variant={editMode === 'select' ? 'default' : 'outline'}
               onClick={() => setEditMode('select')}
             >
-              Select
+              {t('aurion.props_select')}
             </Button>
             <Button
               type="button"
@@ -625,21 +628,21 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
               variant={editMode === 'move' ? 'default' : 'outline'}
               onClick={() => setEditMode('move')}
             >
-              Move
+              {t('aurion.props_move')}
             </Button>
           </div>
           <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-            Grid {showGrid ? 'on' : 'off'} | snap grid {snapToGrid ? 'on' : 'off'} | snap vertices {snapToVertices ? 'on' : 'off'}
+            {t('aurion.grid')} {showGrid ? t('aurion.on') : t('aurion.off')} | {t('aurion.props_snap_grid')} {snapToGrid ? t('aurion.on') : t('aurion.off')} | {t('aurion.props_snap_vertices')} {snapToVertices ? t('aurion.on') : t('aurion.off')}
           </div>
         </InspectorGroup>
 
         <InspectorGroup
-          label="Quick Actions"
-          description="Atalhos da disciplina ativa para continuar o fluxo."
+          label={t('aurion.props_quick_actions')}
+          description={t('aurion.props_quick_actions_desc')}
         >
           <div className="mb-3 flex items-center gap-2">
             <Sparkles className="h-4 w-4 text-slate-600" />
-            <div className="text-sm font-semibold text-slate-900">Acoes rapidas</div>
+            <div className="text-sm font-semibold text-slate-900">{t('aurion.props_quick_actions_title')}</div>
           </div>
           <div className="flex flex-wrap gap-2">
             {quickActions.map(({ action, section }) => {
@@ -657,15 +660,15 @@ export const PropertiesPanel: React.FC<PropertiesPanelProps> = ({ layoutPreset, 
                   data-testid={`inspector-quick-action-${normalizeActionTestId(action)}`}
                 >
                   <span className="mr-2 rounded-full border border-current/20 px-1.5 py-0.5 text-[10px] uppercase tracking-[0.18em]">
-                    {section.label}
+                    {translateServerLabel(section.label)}
                   </span>
-                  {action}
+                  {translateServerLabel(action)}
                 </button>
               )
             })}
           </div>
           <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-600">
-            Ribbon e palette agora compartilham a mesma acao ativa: <span className="font-semibold text-slate-900">{activeRibbonAction}</span> em <span className="font-semibold text-slate-900">{presentation.publicName}</span>.
+            {t('aurion.props_shared_action_pre')} <span className="font-semibold text-slate-900">{translateServerLabel(activeRibbonAction)}</span> {t('aurion.in_preposition')} <span className="font-semibold text-slate-900">{presentation.publicName}</span>.
           </div>
         </InspectorGroup>
       </div>

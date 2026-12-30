@@ -36,6 +36,20 @@ export function t(
 ): string {
   return interpolate(MESSAGES[locale][key] ?? MESSAGES['pt-BR'][key] ?? key, params)
 }
+let reverseIndex: Map<string, MessageKey> | null = null
+export function translateServerLabel(label: string, locale: Locale = currentLocale()): string {
+  // Rótulo vindo de dados/servidor em pt-BR (ex. ação do ribbon): traduz só a
+  // exibição via lookup reverso; o valor de contrato fica intacto e
+  // desconhecido permanece como veio.
+  if (!reverseIndex) {
+    reverseIndex = new Map()
+    for (const [key, value] of Object.entries(MESSAGES['pt-BR'])) {
+      if (!reverseIndex.has(value)) reverseIndex.set(value, key as MessageKey)
+    }
+  }
+  const key = reverseIndex.get(label)
+  return key ? t(key, locale) : label
+}
 export function useI18nTick(): number {
   const [tick, setTick] = React.useState(0)
   React.useEffect(() => {

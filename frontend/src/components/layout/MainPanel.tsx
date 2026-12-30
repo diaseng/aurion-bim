@@ -16,6 +16,7 @@ import { switchWorkspaceModule } from '@/app/workspaceModuleSwitch'
 import type { ModuleType } from '@/types'
 import { useWorkspaceShellStore } from '@/state/workspaceShellStore'
 import { PipelineBar, type PipelineStage, type PipelineStageStatus } from './PipelineBar'
+import { t, translateServerLabel, useI18nTick } from '@/i18n/LanguageSelector'
 
 interface MainPanelProps {
   children: React.ReactNode
@@ -30,7 +31,7 @@ interface MainPanelProps {
   onToggleProperties: () => void
 }
 
-const PIPELINE_STAGES: Array<{
+interface PipelineStageDef {
   id: string
   moduleId: ModuleType
   label: string
@@ -38,15 +39,18 @@ const PIPELINE_STAGES: Array<{
   upstream: string[]
   downstream: string[]
   impact: string
-}> = [
+}
+
+function buildPipelineStages(): PipelineStageDef[] {
+  return [
   {
     id: 'entry',
     moduleId: 'hub',
-    label: 'Entry',
+    label: t('aurion.main_entry'),
     aliases: ['hub', 'product hub', 'product-hub', 'novo projeto', 'abrir projeto', 'template', 'ifc import'],
-    upstream: ['new project', 'template', 'ifc import', 'existing project'],
+    upstream: [t('aurion.main_upstream_new_project'), t('aurion.main_upstream_template'), t('aurion.main_upstream_ifc_import'), t('aurion.main_upstream_existing_project')],
     downstream: ['Vesta'],
-    impact: 'Entrada canonica do projeto antes do authoring, template ou federacao.',
+    impact: t('aurion.main_impact_entry'),
   },
   {
     id: 'vesta',
@@ -55,7 +59,7 @@ const PIPELINE_STAGES: Array<{
     aliases: ['vesta', 'wall', 'scene loaded', 'project loaded'],
     upstream: ['Entry'],
     downstream: ['Vulcano', 'Jupiter', 'Netuno'],
-    impact: 'Authoring arquitetonico real: paredes, aberturas, slabs, roofs, stairs e rooms.',
+    impact: t('aurion.main_impact_vesta'),
   },
   {
     id: 'vulcano',
@@ -64,7 +68,7 @@ const PIPELINE_STAGES: Array<{
     aliases: ['vulcano', 'structural', 'column', 'beam', 'foundation'],
     upstream: ['Vesta'],
     downstream: ['Jupiter'],
-    impact: 'Estrutural sobre o modelo base com pilares, vigas e fundacoes compartilhando o modelo central.',
+    impact: t('aurion.main_impact_vulcano'),
   },
   {
     id: 'jupiter',
@@ -73,7 +77,7 @@ const PIPELINE_STAGES: Array<{
     aliases: ['jupiter', 'electrical', 'panel', 'circuit', 'conduit'],
     upstream: ['Vulcano'],
     downstream: ['Netuno'],
-    impact: 'Eletrica e SPDA com circuitos, condutos e quadros vinculados ao projeto.',
+    impact: t('aurion.main_impact_jupiter'),
   },
   {
     id: 'netuno',
@@ -82,7 +86,7 @@ const PIPELINE_STAGES: Array<{
     aliases: ['netuno', 'hydraulic', 'pipe', 'reservoir', 'pump'],
     upstream: ['Jupiter'],
     downstream: ['Saturno'],
-    impact: 'MEP hidraulico com tubos, reservatorios e conexoes antes do custo e documentacao.',
+    impact: t('aurion.main_impact_netuno'),
   },
   {
     id: 'saturno',
@@ -90,28 +94,29 @@ const PIPELINE_STAGES: Array<{
     label: 'Saturno',
     aliases: ['saturno', 'budget', 'cost', 'orcamento'],
     upstream: ['Netuno'],
-    downstream: ['Documentation'],
-    impact: 'Quantitativos, custo e fechamento tecnico-comercial baseados no modelo compartilhado.',
+    downstream: [t('aurion.main_documentation')],
+    impact: t('aurion.main_impact_saturno'),
   },
   {
     id: 'documentation',
     moduleId: 'core',
-    label: 'Documentation',
+    label: t('aurion.main_documentation'),
     aliases: ['documentation', 'sheet', 'prancha', 'elevation', 'section', 'pdf'],
     upstream: ['Saturno'],
-    downstream: ['Federation'],
-    impact: 'Pranchas, cortes, fachadas e pacote tecnico antes do handoff interoperavel.',
+    downstream: [t('aurion.tree_federation')],
+    impact: t('aurion.main_impact_documentation'),
   },
   {
     id: 'federation',
     moduleId: 'mercurio',
-    label: 'Federation',
+    label: t('aurion.tree_federation'),
     aliases: ['mercurio', 'federation', 'clash', 'viewer federado', 'ifc export'],
-    upstream: ['Documentation'],
-    downstream: ['IFC / RVT workflow'],
-    impact: 'Federacao, import/export IFC e handoff interoperavel para workflows Revit.',
+    upstream: [t('aurion.main_documentation')],
+    downstream: [t('aurion.main_downstream_ifc_rvt')],
+    impact: t('aurion.main_impact_federation'),
   },
-]
+  ]
+}
 
 function resolvePipelineStageId(moduleId: string): string {
   const normalized = resolveModulePresentationId(moduleId as ModuleType)
@@ -144,13 +149,13 @@ function resolvePipelineStageId(moduleId: string): string {
   return 'entry'
 }
 
-function matchesStageSignal(stage: (typeof PIPELINE_STAGES)[number], value: string): boolean {
+function matchesStageSignal(stage: PipelineStageDef, value: string): boolean {
   const normalizedValue = value.toLowerCase()
   return stage.aliases.some((alias) => normalizedValue.includes(alias))
 }
 
 function deriveStageStatus(
-  stage: (typeof PIPELINE_STAGES)[number],
+  stage: PipelineStageDef,
   stageIndex: number,
   activeStageIndex: number,
   hasProject: boolean,
@@ -187,11 +192,11 @@ function actionClasses(active: boolean): string {
 
 function workflowStepLabel(section: RibbonSection, index: number): string {
   const orderedLabels: Record<string, string> = {
-    create: 'Modelar',
-    modify: 'Ajustar',
-    analyze: 'Validar',
-    annotate: 'Documentar',
-    view: 'Revisar',
+    create: t('aurion.main_step_model'),
+    modify: t('aurion.main_step_adjust'),
+    analyze: t('aurion.main_step_validate'),
+    annotate: t('aurion.main_step_document'),
+    view: t('aurion.main_step_review'),
   }
   return `${index + 1}. ${orderedLabels[section.id] || section.label}`
 }
@@ -208,6 +213,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
   onToggleSidebar,
   onToggleProperties,
 }) => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const {
     activeModule,
     currentProject,
@@ -245,7 +251,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
 
   const activePipelineStageId = React.useMemo(() => resolvePipelineStageId(activeModule), [activeModule])
   const activePipelineStageIndex = React.useMemo(
-    () => PIPELINE_STAGES.findIndex((stage) => stage.id === activePipelineStageId),
+    () => buildPipelineStages().findIndex((stage) => stage.id === activePipelineStageId),
     [activePipelineStageId]
   )
   const ribbonSections = React.useMemo(() => presentation.ribbonSections, [presentation.ribbonSections])
@@ -266,7 +272,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
 
   const pipeline = React.useMemo<PipelineStage[]>(
     () =>
-      PIPELINE_STAGES.map((stage, index) => {
+      buildPipelineStages().map((stage, index) => {
         const stagePresentation = getModulePresentation(stage.moduleId)
         return {
           id: stage.id,
@@ -280,15 +286,15 @@ export const MainPanel: React.FC<MainPanelProps> = ({
             setHud({
               hint:
                 stage.id === 'saturno' && selectionSummary?.title
-                  ? `Saturno aberto para leitura de custo do contexto ${selectionSummary.title}.`
-                  : `${stage.label} aberto a partir do pipeline principal.`,
+                  ? t('aurion.main_saturno_open_template', undefined, { title: selectionSummary.title })
+                  : t('aurion.main_stage_open_template', undefined, { label: stage.label }),
             })
             setInteractionState('idle')
             switchWorkspaceModule(stage.moduleId)
           },
         }
       }),
-    [activePipelineStageIndex, currentProject?.id, logs, selectionSummary?.title, setHud, setInteractionState]
+    [activePipelineStageIndex, currentProject?.id, i18nTick, logs, selectionSummary?.title, setHud, setInteractionState]
   )
 
   const applyRibbonAction = React.useCallback(
@@ -312,7 +318,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
       action: defaultAction,
       section: defaultSection?.id ?? 'create',
       tool: showLeftToolbar ? 'Selecionar' : defaultAction,
-      mode: `${presentation.publicName} pronto`,
+      mode: t('aurion.main_ready_template', undefined, { name: presentation.publicName }),
       hint: presentation.description,
     })
   }, [presentation.description, presentation.moduleId, presentation.publicName, presentation.ribbonSections, resetModuleContext, ribbonSections, showLeftToolbar])
@@ -340,7 +346,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                     </div>
                     {!quietInitialChrome ? (
                       <div className="hidden truncate text-[9px] text-slate-100 sm:block">
-                        {activeSection?.label || workflowMode}
+                        {activeSection ? translateServerLabel(activeSection.label) : workflowMode}
                       </div>
                     ) : null}
                   </div>
@@ -373,7 +379,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                       }
                       data-testid={`ribbon-section-${section.id}`}
                     >
-                      {section.label}
+                      {translateServerLabel(section.label)}
                     </button>
                   )
                 })
@@ -392,12 +398,12 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 </span>
               ) : (
                 <span className="rounded-full border border-white/10 bg-white/8 px-2 py-0.5 text-[10px] text-slate-200">
-                  escala <span className="font-semibold text-white">{activeScaleLabel}</span>
+                  {t('aurion.scale_lower')} <span className="font-semibold text-white">{activeScaleLabel}</span>
                 </span>
               )}
               {!quietInitialChrome ? (
                 <span className="rounded-full border border-white/10 bg-white/8 px-2 py-0.5 text-[10px] text-slate-200">
-                  snap {hud.snap || (snapToGrid || snapToVertices ? 'safe' : 'manual')}
+                  {t('aurion.snap_lower')} {hud.snap || (snapToGrid || snapToVertices ? t('aurion.main_safe') : t('aurion.badge_manual'))}
                 </span>
               ) : null}
               {!compactCanvasChrome ? (
@@ -413,7 +419,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 data-testid="workspace-toggle-browser"
               >
                 <Layers3 className="mr-2 inline h-3.5 w-3.5" />
-                Catálogo
+                {t('aurion.catalog')}
               </button>
               <button
                 type="button"
@@ -430,7 +436,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 ) : (
                   <PanelRightOpen className="mr-2 inline h-3.5 w-3.5" />
                 )}
-                Info
+                {t('aurion.main_info')}
               </button>
               <button
                 type="button"
@@ -443,7 +449,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 data-testid="workspace-focus-toggle"
               >
                 <Crosshair className="mr-2 inline h-3.5 w-3.5" />
-                {focusMode ? 'Canvas' : 'Tela cheia'}
+                {focusMode ? t('aurion.main_canvas') : t('aurion.main_fullscreen')}
               </button>
                 </>
               ) : null}
@@ -457,7 +463,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                   key={action}
                   className="rounded-full border border-white/10 bg-white/6 px-2.5 py-1"
                 >
-                  {action}
+                  {translateServerLabel(action)}
                 </span>
               ))}
             </div>
@@ -485,7 +491,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                     onClick={() => applyRibbonAction(action, activeSection)}
                     data-testid={`ribbon-action-${normalizeActionTestId(action)}`}
                   >
-                    {action}
+                    {translateServerLabel(action)}
                   </button>
                 )
               })}
@@ -505,33 +511,33 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                   />
                   <div className="min-w-0">
                     <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-slate-400">
-                      {focusMode ? 'Canvas Mode' : 'Workspace'}
+                      {focusMode ? t('aurion.main_canvas_mode') : t('aurion.workspace')}
                     </div>
                     <div className="truncate text-sm font-semibold text-slate-950">
                       {presentation.publicName} | {presentation.publicSubtitle}
                     </div>
                     <div className="hidden truncate text-xs text-slate-500 xl:block">
-                      {isHubSurface ? 'entrada comercial' : canvasDominant ? 'canvas dominante em safe mode' : preset.description}
+                      {isHubSurface ? t('aurion.console_stage_hub_detail') : canvasDominant ? t('aurion.main_canvas_dominant_safe') : preset.description}
                     </div>
                   </div>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-600">
-                    projeto: {currentProject?.id || 'local'}
+                    {t('aurion.main_project_prefix')} {currentProject?.id || t('aurion.main_local')}
                   </span>
                   <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-600">
-                    revisao: {currentProject?.revisionId || 'draft'}
+                    {t('aurion.main_revision_prefix')} {currentProject?.revisionId || t('aurion.badge_draft')}
                   </span>
                   <span className="rounded-full border border-sky-200 bg-sky-50 px-2.5 py-1 text-[11px] text-sky-700">
-                    ferramenta: {activeRibbonAction}
+                    {t('aurion.main_tool_prefix')} {translateServerLabel(activeRibbonAction)}
                   </span>
                   <span className="rounded-full border border-cyan-200 bg-cyan-50 px-2.5 py-1 text-[11px] text-cyan-700">
-                    vista: {activeWorkspaceViewKind}
+                    {t('aurion.main_view_prefix')} {activeWorkspaceViewKind}
                   </span>
                   {selectionSummary?.title ? (
                     <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] text-emerald-700">
-                      selecao: {selectionSummary.title}
+                      {t('aurion.main_selection_prefix')} {selectionSummary.title}
                     </span>
                   ) : null}
                 </div>
@@ -550,7 +556,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 data-testid="workspace-toggle-browser"
               >
                 <Layers3 className="mr-2 inline h-3.5 w-3.5" />
-                Catálogo
+                {t('aurion.catalog')}
               </button>
               <button
                 type="button"
@@ -567,7 +573,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 ) : (
                   <PanelRightOpen className="mr-2 inline h-3.5 w-3.5" />
                 )}
-                Info
+                {t('aurion.main_info')}
               </button>
               <button
                 type="button"
@@ -580,7 +586,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                 data-testid="workspace-focus-toggle"
               >
                 <Crosshair className="mr-2 inline h-3.5 w-3.5" />
-                {focusMode ? 'Canvas' : 'Tela cheia'}
+                {focusMode ? t('aurion.main_canvas') : t('aurion.main_fullscreen')}
               </button>
             </div>
           </div>
@@ -590,24 +596,24 @@ export const MainPanel: React.FC<MainPanelProps> = ({
               <div className="flex flex-col gap-2 lg:flex-row lg:items-center lg:justify-between">
                 <div>
                   <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-slate-500">
-                    Launch surface
+                    {t('aurion.main_launch_surface')}
                   </div>
                   <div className="mt-1 text-sm font-semibold text-slate-900">
-                    Entrada clara para criar projeto, importar ou abrir um workspace real
+                    {t('aurion.main_hub_title')}
                   </div>
                   <div className="mt-1 text-xs text-slate-500">
-                    O hub continua comercial; o shell authoring fica mais limpo assim que o usuario entra em trabalho real.
+                    {t('aurion.main_hub_desc')}
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-2 text-xs">
                   <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-600">
-                    onboarding
+                    {t('aurion.main_onboarding')}
                   </span>
                   <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-600">
-                    demo guiada
+                    {t('aurion.main_guided_demo')}
                   </span>
                   <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-600">
-                    canvas-first na entrada Vesta
+                    {t('aurion.main_canvas_first_vesta')}
                   </span>
                 </div>
               </div>
@@ -642,7 +648,7 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                           }
                           data-testid={`ribbon-section-${section.id}`}
                         >
-                          {section.label}
+                          {translateServerLabel(section.label)}
                         </button>
                       )
                     })}
@@ -650,20 +656,20 @@ export const MainPanel: React.FC<MainPanelProps> = ({
 
                   <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600">
                     <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5">
-                      modo: <span className="font-semibold text-slate-900">{workflowMode}</span>
+                      {t('aurion.main_mode_prefix')} <span className="font-semibold text-slate-900">{workflowMode}</span>
                     </span>
                     <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5">
-                      escala: <span className="font-semibold text-slate-900">{activeScaleLabel}</span>
+                      {t('aurion.main_scale_prefix')} <span className="font-semibold text-slate-900">{activeScaleLabel}</span>
                     </span>
                     <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5">
-                      grid {showGrid ? 'on' : 'off'} | snap {hud.snap || (snapToGrid || snapToVertices ? 'safe' : 'manual')}
+                      {t('aurion.grid_lower')} {showGrid ? t('aurion.on') : t('aurion.off')} | {t('aurion.snap_lower')} {hud.snap || (snapToGrid || snapToVertices ? t('aurion.main_safe') : t('aurion.badge_manual'))}
                     </span>
                   </div>
                 </div>
 
                 {showLeftToolbar ? (
                   <div className="rounded-xl border border-dashed border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
-                    Toolbar lateral ativa: a ferramenta principal do modulo, acoes secundarias e gestos globais agora controlam o fluxo principal do canvas.
+                    {t('aurion.main_left_toolbar_note')}
                   </div>
                 ) : !focusMode ? (
                   <div className="flex flex-wrap items-center gap-2">
@@ -685,14 +691,14 @@ export const MainPanel: React.FC<MainPanelProps> = ({
                           onClick={() => applyRibbonAction(action, activeSection)}
                           data-testid={`ribbon-action-${normalizeActionTestId(action)}`}
                         >
-                          {action}
+                          {translateServerLabel(action)}
                         </button>
                       )
                     })}
                   </div>
                 ) : (
                   <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
-                    Shell simplificado para priorizar o canvas. Ferramenta ativa: <span className="font-semibold text-slate-900">{activeRibbonAction}</span>.
+                    {t('aurion.main_simplified_shell_pre')} <span className="font-semibold text-slate-900">{translateServerLabel(activeRibbonAction)}</span>.
                   </div>
                 )}
               </div>
