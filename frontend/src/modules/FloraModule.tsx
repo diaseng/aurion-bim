@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { apiClient } from '@/api/client'
 import { Button } from '@/components/ui'
 import { DisciplineWorkspace, type DisciplineResourceConfig } from './shared/DisciplineWorkspace'
@@ -23,37 +24,40 @@ function isPermeableTerrain(type: unknown): boolean {
   )
 }
 
-const landscapeTemplates = [
+function createLandscapeTemplates() {
+  return [
   {
     id: 'residential_garden',
-    title: 'Jardim residencial',
-    scope: 'canteiros, gramado, irrigacao, deck e iluminacao externa leve',
+    title: t('aurion.flora_residential_garden'),
+    scope: t('aurion.flora_planting_beds_lawn_irrigation_deck_and_light_outdoor'),
   },
   {
     id: 'plaza',
-    title: 'Praca',
-    scope: 'caminhos, areas permeaveis, arborizacao urbana, mobiliario e playground',
+    title: t('aurion.flora_plaza'),
+    scope: t('aurion.flora_paths_permeable_areas_urban_tree_planting_furniture_and'),
   },
   {
     id: 'park',
-    title: 'Parque linear',
-    scope: 'trilhas, bosques, mobiliario urbano, drenagem superficial e lagos ornamentais',
+    title: t('aurion.flora_linear_park'),
+    scope: t('aurion.flora_trails_groves_urban_furniture_surface_drainage_and_ornamental'),
   },
   {
     id: 'campus_club',
-    title: 'Campus / clube',
-    scope: 'pergolados, decks, acessos, entorno esportivo e irrigacao setorizada',
+    title: t('aurion.flora_campus_club'),
+    scope: t('aurion.flora_pergolas_decks_access_routes_sports_surroundings_and_zoned'),
   },
 ]
+}
 
-const resources: DisciplineResourceConfig[] = [
+function createResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'plants',
-    label: 'Vegetacao e arborizacao',
+    label: t('aurion.flora_vegetation_and_tree_planting'),
     endpoint: '/flora/plants',
     idPrefix: 'PLANT',
     description:
-      'Arvores, macicos e arborizacao com especie, posicao, altura e raio de copa usando o backend real de Flora.',
+      t('aurion.flora_trees_clusters_and_tree_planting_with_species_position'),
     allowDelete: true,
     extractItems: (payload) => payload?.plants ?? [],
     buildFormValues: (item) => ({
@@ -72,19 +76,19 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: String(item?.sinapi_code || ''),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'species', label: 'Especie', defaultValue: 'ipe_amarelo' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'species', label: t('aurion.flora_species'), defaultValue: 'ipe_amarelo' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'height', label: 'Altura', type: 'number', step: '0.1', defaultValue: '4.5' },
-      { name: 'canopy_radius', label: 'Raio copa', type: 'number', step: '0.1', defaultValue: '1.8' },
-      { name: 'zone_id', label: 'Planting zone', defaultValue: 'PLANTING_01' },
-      { name: 'species_group', label: 'Grupo', defaultValue: 'arborizacao_urbana' },
-      { name: 'biome', label: 'Bioma', defaultValue: 'mata_atlantica' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'poda_semestral' },
-      { name: 'shading_hint', label: 'Sombreamento', defaultValue: 'sombra_parcial' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'height', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '4.5' },
+      { name: 'canopy_radius', label: t('aurion.flora_canopy_radius'), type: 'number', step: '0.1', defaultValue: '1.8' },
+      { name: 'zone_id', label: t('aurion.flora_planting_zone'), defaultValue: 'PLANTING_01' },
+      { name: 'species_group', label: t('aurion.stad_group'), defaultValue: 'arborizacao_urbana' },
+      { name: 'biome', label: t('aurion.flora_biome'), defaultValue: 'mata_atlantica' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'poda_semestral' },
+      { name: 'shading_hint', label: t('aurion.flora_shading'), defaultValue: 'sombra_parcial' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -100,15 +104,15 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: textValue(values, 'sinapi_code'),
     }),
     itemSummary: (item) =>
-      `${item.species} | h ${item.height} m | zona ${item.zone_id || '-'} | copa ${item.canopy_radius} m`,
+      t('aurion.flora_species_h_height_m_zone_zone_canopy_template', undefined, { species: item.species, height: item.height, zone: item.zone_id || '-', canopy: item.canopy_radius }),
   },
   {
     key: 'zones',
-    label: 'Zones outdoor',
+    label: t('aurion.flora_outdoor_zones'),
     endpoint: '/flora/zones',
     idPrefix: 'ZONE',
     description:
-      'Planting zones, hardscape zones e irrigation zones persistentes com hints de manutencao, permeabilidade e sombra.',
+      t('aurion.flora_persistent_planting_zones_hardscape_zones_and_irrigation_zones'),
     allowDelete: true,
     extractItems: (payload) => payload?.items ?? [],
     buildFormValues: (item) => ({
@@ -124,16 +128,16 @@ const resources: DisciplineResourceConfig[] = [
       irrigation_hint: String(item?.irrigation_hint || 'setor_a'),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'name', label: 'Nome', defaultValue: 'Zona outdoor' },
-      { name: 'zone_type', label: 'Tipo', defaultValue: 'planting_zone' },
-      { name: 'points', label: 'Pontos JSON', defaultValue: '[[0,0],[6,0],[6,4],[0,4]]' },
-      { name: 'preset', label: 'Preset', defaultValue: 'park_zone' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'poda_semestral' },
-      { name: 'permeability_hint', label: 'Permeabilidade', defaultValue: 'semi_permeavel' },
-      { name: 'shading_hint', label: 'Sombra', defaultValue: 'sombra_parcial' },
-      { name: 'species_grouping', label: 'Agrupamento', defaultValue: 'arborizacao_brasileira' },
-      { name: 'irrigation_hint', label: 'Irrigacao', defaultValue: 'setor_a' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'name', label: t('aurion.stad_name'), defaultValue: 'Zona outdoor' },
+      { name: 'zone_type', label: t('aurion.type'), defaultValue: 'planting_zone' },
+      { name: 'points', label: t('aurion.stad_points_json'), defaultValue: '[[0,0],[6,0],[6,4],[0,4]]' },
+      { name: 'preset', label: t('aurion.preset'), defaultValue: 'park_zone' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'poda_semestral' },
+      { name: 'permeability_hint', label: t('aurion.flora_permeability'), defaultValue: 'semi_permeavel' },
+      { name: 'shading_hint', label: t('aurion.flora_shade'), defaultValue: 'sombra_parcial' },
+      { name: 'species_grouping', label: t('aurion.flora_grouping'), defaultValue: 'arborizacao_brasileira' },
+      { name: 'irrigation_hint', label: t('aurion.flora_irrigation'), defaultValue: 'setor_a' },
     ],
     buildPayload: (values) => {
       let points: Array<Array<number>> = [[0, 0], [6, 0], [6, 4], [0, 4]]
@@ -160,15 +164,15 @@ const resources: DisciplineResourceConfig[] = [
       }
     },
     itemSummary: (item) =>
-      `${item.zone_type} | ${item.name} | ${(item.points ?? []).length} ponto(s)`,
+      t('aurion.flora_type_name_count_points_template', undefined, { type: item.zone_type, name: item.name, count: (item.points ?? []).length }),
   },
   {
     key: 'hardscape',
-    label: 'Hardscape authoring',
+    label: t('aurion.flora_hardscape_authoring'),
     endpoint: '/flora/hardscape',
     idPrefix: 'HARD',
     description:
-      'Insercao de caminhos, calcadas, decks, pergolados, playgrounds, drenagem e outros elementos de implantacao com posicao real.',
+      t('aurion.flora_insertion_of_paths_sidewalks_decks_pergolas_playgrounds_drainage'),
     allowDelete: true,
     extractItems: (payload) => payload?.items ?? [],
     buildFormValues: (item) => ({
@@ -190,22 +194,22 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: String(item?.sinapi_code || ''),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'sidewalk' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'sidewalk' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '2.4' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.01', defaultValue: '0.12' },
-      { name: 'rotation_deg', label: 'Rotacao', type: 'number', step: '1', defaultValue: '0' },
-      { name: 'zone_id', label: 'Zone', defaultValue: 'HARDSCAPE_01' },
-      { name: 'group_id', label: 'Grupo', defaultValue: 'OUTDOOR_SET_01' },
-      { name: 'align_to_terrain', label: 'Terreno', defaultValue: 'true' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'limpeza_mensal' },
-      { name: 'permeability_hint', label: 'Permeabilidade', defaultValue: 'semi_permeavel' },
-      { name: 'shading_hint', label: 'Sombra', defaultValue: 'sol_pleno' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '2.4' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.01', defaultValue: '0.12' },
+      { name: 'rotation_deg', label: t('aurion.stad_rotation_plain'), type: 'number', step: '1', defaultValue: '0' },
+      { name: 'zone_id', label: t('aurion.flora_zone'), defaultValue: 'HARDSCAPE_01' },
+      { name: 'group_id', label: t('aurion.stad_group'), defaultValue: 'OUTDOOR_SET_01' },
+      { name: 'align_to_terrain', label: t('aurion.terrain'), defaultValue: 'true' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'limpeza_mensal' },
+      { name: 'permeability_hint', label: t('aurion.flora_permeability'), defaultValue: 'semi_permeavel' },
+      { name: 'shading_hint', label: t('aurion.flora_shade'), defaultValue: 'sol_pleno' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -224,15 +228,15 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: textValue(values, 'sinapi_code'),
     }),
     itemSummary: (item) =>
-      `${item.type} | zona ${item.zone_id || '-'} | ${item.width_m} x ${item.depth_m} m`,
+      t('aurion.flora_type_zone_zone_width_depth_template', undefined, { type: item.type, zone: item.zone_id || '-', width: item.width_m, depth: item.depth_m }),
   },
   {
     key: 'furniture',
-    label: 'Mobiliario outdoor',
+    label: t('aurion.flora_outdoor_furniture'),
     endpoint: '/flora/furniture',
     idPrefix: 'FURN',
     description:
-      'Insercao de bancos, floreiras, postes, sinalizacao e outros apoios urbanos com rotacao e agrupamento simples.',
+      t('aurion.flora_insertion_of_benches_planters_posts_signage_and_other'),
     allowDelete: true,
     extractItems: (payload) => payload?.items ?? [],
     buildFormValues: (item) => ({
@@ -251,19 +255,19 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: String(item?.sinapi_code || ''),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'bench' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'bench' },
       { name: 'position_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'position_z', label: 'Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '1.6' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '0.8' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '1' },
-      { name: 'rotation_deg', label: 'Rotacao', type: 'number', step: '1', defaultValue: '0' },
-      { name: 'zone_id', label: 'Zone', defaultValue: 'FURNITURE_01' },
-      { name: 'group_id', label: 'Grupo', defaultValue: 'OUTDOOR_SET_01' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'inspecao_semestral' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '1.6' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '0.8' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '1' },
+      { name: 'rotation_deg', label: t('aurion.stad_rotation_plain'), type: 'number', step: '1', defaultValue: '0' },
+      { name: 'zone_id', label: t('aurion.flora_zone'), defaultValue: 'FURNITURE_01' },
+      { name: 'group_id', label: t('aurion.stad_group'), defaultValue: 'OUTDOOR_SET_01' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'inspecao_semestral' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -279,15 +283,15 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: textValue(values, 'sinapi_code'),
     }),
     itemSummary: (item) =>
-      `${item.type} | grupo ${item.group_id || '-'} | ${item.width_m} x ${item.depth_m} m`,
+      t('aurion.flora_type_group_group_width_depth_template', undefined, { type: item.type, group: item.group_id || '-', width: item.width_m, depth: item.depth_m }),
   },
   {
     key: 'irrigation',
-    label: 'Irrigacao e drenagem leve',
+    label: t('aurion.flora_irrigation_and_light_drainage'),
     endpoint: '/flora/irrigation',
     idPrefix: 'IRR',
     description:
-      'Setores de irrigacao, apoio para drenagem superficial e cobertura de areas externas sem alterar o contrato backend.',
+      t('aurion.flora_irrigation_sectors_support_for_surface_drainage_and_outdoor'),
     allowDelete: true,
     extractItems: (payload) => payload?.systems ?? [],
     buildFormValues: (item) => ({
@@ -303,16 +307,16 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: String(item?.sinapi_code || ''),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'sprinkler_park' },
-      { name: 'coverage_area', label: 'Cobertura m2', type: 'number', step: '0.1', defaultValue: '64' },
-      { name: 'flow_rate', label: 'Vazao', type: 'number', step: '0.1', defaultValue: '1.5' },
-      { name: 'zone_id', label: 'Irrigation zone', defaultValue: 'IRR_01' },
-      { name: 'network_type', label: 'Rede', defaultValue: 'setorizada' },
-      { name: 'schedule_hint', label: 'Horario', defaultValue: 'manha_e_tarde' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'limpeza_trimestral' },
-      { name: 'permeability_hint', label: 'Permeabilidade', defaultValue: 'captacao_infiltracao' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'sprinkler_park' },
+      { name: 'coverage_area', label: t('aurion.flora_coverage_m2'), type: 'number', step: '0.1', defaultValue: '64' },
+      { name: 'flow_rate', label: t('aurion.flora_flow_rate'), type: 'number', step: '0.1', defaultValue: '1.5' },
+      { name: 'zone_id', label: t('aurion.flora_irrigation_zone'), defaultValue: 'IRR_01' },
+      { name: 'network_type', label: t('aurion.flora_network'), defaultValue: 'setorizada' },
+      { name: 'schedule_hint', label: t('aurion.flora_schedule'), defaultValue: 'manha_e_tarde' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'limpeza_trimestral' },
+      { name: 'permeability_hint', label: t('aurion.flora_permeability'), defaultValue: 'captacao_infiltracao' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -327,15 +331,15 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: textValue(values, 'sinapi_code'),
     }),
     itemSummary: (item) =>
-      `${item.type} | zona ${item.zone_id || '-'} | cobertura ${item.coverage_area} m2`,
+      t('aurion.flora_type_zone_zone_coverage_template', undefined, { type: item.type, zone: item.zone_id || '-', coverage: item.coverage_area }),
   },
   {
     key: 'terrain',
-    label: 'Solo, caminhos e implantacao',
+    label: t('aurion.flora_ground_paths_and_site_layout'),
     endpoint: '/flora/terrain',
     idPrefix: 'LAND',
     description:
-      'Pisos externos, canteiros, decks, caminhos, playgrounds, pergolados e hardscape usando o campo `type` do contrato atual.',
+      t('aurion.flora_outdoor_floors_planting_beds_decks_paths_playgrounds_pergolas'),
     allowDelete: true,
     extractItems: (payload) => payload?.elements ?? [],
     buildFormValues: (item) => ({
@@ -353,18 +357,18 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: String(item?.sinapi_code || ''),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'type', label: 'Tipo', defaultValue: 'plaza_path' },
-      { name: 'area', label: 'Area m2', type: 'number', step: '0.1', defaultValue: '36' },
-      { name: 'thickness', label: 'Espessura', type: 'number', step: '0.01', defaultValue: '0.12' },
-      { name: 'zone_id', label: 'Zone', defaultValue: 'HARDSCAPE_01' },
-      { name: 'preset', label: 'Preset', defaultValue: 'plaza_preset' },
-      { name: 'permeability_class', label: 'Permeabilidade', defaultValue: 'semi_permeavel' },
-      { name: 'maintenance_hint', label: 'Manutencao', defaultValue: 'limpeza_mensal' },
-      { name: 'shading_hint', label: 'Sombreamento', defaultValue: 'sol_pleno' },
-      { name: 'drainage_role', label: 'Drenagem', defaultValue: 'surface_runoff' },
-      { name: 'hardscape_family', label: 'Familia', defaultValue: 'calcada_intertravada' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'type', label: t('aurion.type'), defaultValue: 'plaza_path' },
+      { name: 'area', label: t('aurion.flora_area_m2'), type: 'number', step: '0.1', defaultValue: '36' },
+      { name: 'thickness', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', defaultValue: '0.12' },
+      { name: 'zone_id', label: t('aurion.flora_zone'), defaultValue: 'HARDSCAPE_01' },
+      { name: 'preset', label: t('aurion.preset'), defaultValue: 'plaza_preset' },
+      { name: 'permeability_class', label: t('aurion.flora_permeability'), defaultValue: 'semi_permeavel' },
+      { name: 'maintenance_hint', label: t('aurion.maintenance'), defaultValue: 'limpeza_mensal' },
+      { name: 'shading_hint', label: t('aurion.flora_shading'), defaultValue: 'sol_pleno' },
+      { name: 'drainage_role', label: t('aurion.flora_drainage'), defaultValue: 'surface_runoff' },
+      { name: 'hardscape_family', label: t('aurion.family'), defaultValue: 'calcada_intertravada' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -381,9 +385,10 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: textValue(values, 'sinapi_code'),
     }),
     itemSummary: (item) =>
-      `${item.type} | zona ${item.zone_id || '-'} | area ${item.area} m2 | esp ${item.thickness} m`,
+      t('aurion.flora_type_zone_zone_area_thickness_template', undefined, { type: item.type, zone: item.zone_id || '-', area: item.area, thickness: item.thickness }),
   },
 ]
+}
 
 function metrics(_: any, itemsByResource: Record<string, any[]>) {
   const plants = itemsByResource.plants ?? []
@@ -409,22 +414,24 @@ function metrics(_: any, itemsByResource: Record<string, any[]>) {
   )
 
   return [
-    { label: 'Vegetacao', value: String(plants.length) },
-    { label: 'Zones', value: String(zones.length) },
-    { label: 'Hardscape', value: String(hardscape.length) },
-    { label: 'Mobiliario', value: String(furniture.length) },
-    { label: 'Cobertura verde', value: `${plantedArea.toFixed(1)} m2` },
-    { label: 'Irrigacao', value: `${irrigationCoverage.toFixed(1)} m2` },
-    { label: 'Implantacao', value: `${terrainArea.toFixed(1)} m2` },
-    { label: 'Area permeavel', value: `${permeableArea.toFixed(1)} m2` },
+    { label: t('aurion.flora_vegetation_2'), value: String(plants.length) },
+    { label: t('aurion.flora_zones'), value: String(zones.length) },
+    { label: t('aurion.tree_hardscape'), value: String(hardscape.length) },
+    { label: t('aurion.flora_furniture'), value: String(furniture.length) },
+    { label: t('aurion.flora_green_coverage'), value: `${plantedArea.toFixed(1)} m2` },
+    { label: t('aurion.flora_irrigation'), value: `${irrigationCoverage.toFixed(1)} m2` },
+    { label: t('aurion.flora_site_layout'), value: `${terrainArea.toFixed(1)} m2` },
+    { label: t('aurion.flora_permeable_area'), value: `${permeableArea.toFixed(1)} m2` },
   ]
 }
 
 export const FloraModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
+  const resources = React.useMemo(() => createResources(), [i18nTick])
   const [plantDatabase, setPlantDatabase] = React.useState<any[]>([])
   const [toolBusy, setToolBusy] = React.useState('')
   const [toolMessage, setToolMessage] = React.useState(
-    'Use os atalhos de authoring para pintar vegetacao, criar trilhas e definir zones outdoor.'
+    t('aurion.flora_use_the_authoring_shortcuts_to_paint_vegetation_create')
   )
 
   React.useEffect(() => {
@@ -466,7 +473,7 @@ export const FloraModule: React.FC = () => {
     }
     setToolBusy('')
     await reloadWorkspace()
-    setToolMessage('Paint vegetation aplicou um cluster vegetal inicial com especies brasileiras.')
+    setToolMessage(t('aurion.flora_paint_vegetation_applied_an_initial_vegetation_cluster_with'))
   }
 
   const createPathTool = async (reloadWorkspace: () => Promise<void>) => {
@@ -492,7 +499,7 @@ export const FloraModule: React.FC = () => {
       return
     }
     await reloadWorkspace()
-    setToolMessage('Path tool criou uma trilha/calcada inicial pronta para viewer, custo e documentacao.')
+    setToolMessage(t('aurion.flora_path_tool_created_an_initial_trail_sidewalk_ready'))
   }
 
   const paintZone = async (reloadWorkspace: () => Promise<void>) => {
@@ -516,21 +523,21 @@ export const FloraModule: React.FC = () => {
       return
     }
     await reloadWorkspace()
-    setToolMessage('Zone painting registrou uma zona outdoor persistente para o fluxo de paisagismo.')
+    setToolMessage(t('aurion.flora_zone_painting_registered_a_persistent_outdoor_zone_for'))
   }
 
   return (
     <DisciplineWorkspace
       title="Flora"
-      subtitle="Flora Pro em SAFE MODE: paisagismo, implantacao e urbanismo leve com zones, hardscape, mobiliario outdoor, vegetacao, irrigacao e handoff real para viewer, catalogo e custo."
+      subtitle={t('aurion.flora_flora_pro_in_safe_mode_landscaping_site_layout')}
       uiMode="minimal"
       resources={resources}
       authoringKit={{
-        createTools: ['Vegetacao', 'Zone outdoor', 'Hardscape', 'Mobiliario'],
-        modifyTools: ['Mover asset', 'Agrupar outdoor', 'Alinhar ao terreno'],
-        analyzeTools: ['Sombra', 'Drenagem', 'Manutencao'],
-        defaultMode: 'implantar ambiente externo',
-        spatialEditingHint: 'Flora explicita authoring espacial no viewer para reduzir a leitura de formulario e reforcar implantacao em contexto.',
+        createTools: [t('aurion.flora_vegetation_2'), t('aurion.flora_outdoor_zone'), t('aurion.tree_hardscape'), t('aurion.flora_furniture')],
+        modifyTools: [t('aurion.flora_move_asset'), t('aurion.flora_group_outdoor'), t('aurion.flora_align_to_terrain')],
+        analyzeTools: [t('aurion.flora_shade'), t('aurion.flora_drainage'), t('aurion.maintenance')],
+        defaultMode: t('aurion.flora_lay_out_outdoor_environment'),
+        spatialEditingHint: t('aurion.flora_flora_makes_spatial_authoring_explicit_in_the_viewer'),
       }}
       buildScene={(itemsByResource) =>
         buildFloraViewerScene(
@@ -561,32 +568,30 @@ export const FloraModule: React.FC = () => {
           costReady: costReadyCount > 0,
         }
         const nextStep = !workflowStatus.zonesReady
-          ? 'Defina uma zone outdoor antes de pintar vegetacao e distribuir mobiliario.'
+          ? t('aurion.flora_define_an_outdoor_zone_before_painting_vegetation_and')
           : !workflowStatus.vegetationReady
-            ? 'Aplique paint vegetation para iniciar massa vegetal e sombra.'
+            ? t('aurion.flora_apply_paint_vegetation_to_start_vegetation_mass_and')
             : !workflowStatus.furnitureReady
-              ? 'Insira hardscape e mobiliario para fechar o uso do espaco.'
+              ? t('aurion.flora_insert_hardscape_and_furniture_to_complete_the_use')
               : !workflowStatus.lightingReady
-                ? 'Adicione postes ou luminarias para fechar o workflow outdoor noturno.'
+                ? t('aurion.flora_add_posts_or_luminaires_to_complete_the_night')
                 : !workflowStatus.costReady
-                  ? 'Ligue familias outdoor ao custo com bindings SINAPI quando houver.'
-                  : 'Fluxo outdoor completo para seguir a viewer, custo e documentacao.'
+                  ? t('aurion.flora_link_outdoor_families_to_cost_with_sinapi_bindings')
+                  : t('aurion.flora_complete_outdoor_flow_to_proceed_to_viewer_cost')
         return (
         <div className="space-y-4 text-sm text-slate-600">
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <div className="font-medium text-slate-900">Outdoor tools</div>
-            <div className="mt-1">
-              Ferramentas reais para authoring outdoor rapido no frontend: paint vegetation, path tool e zone painting.
-            </div>
+            <div className="font-medium text-slate-900">{t('aurion.nai_outdoor_tools')}</div>
+            <div className="mt-1">{t('aurion.flora_real_tools_for_fast_outdoor_authoring_in_the')}</div>
             <div className="mt-3 flex flex-wrap gap-2">
               <Button type="button" onClick={() => void paintVegetation(reloadWorkspace)} disabled={toolBusy === 'vegetation'}>
-                {toolBusy === 'vegetation' ? 'Pintando vegetacao...' : 'Paint vegetation'}
+                {toolBusy === 'vegetation' ? t('aurion.flora_painting_vegetation') : t('aurion.flora_paint_vegetation')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void createPathTool(reloadWorkspace)} disabled={toolBusy === 'path'}>
-                {toolBusy === 'path' ? 'Criando trilha...' : 'Path tool'}
+                {toolBusy === 'path' ? t('aurion.flora_creating_trail') : t('aurion.flora_path_tool')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void paintZone(reloadWorkspace)} disabled={toolBusy === 'zone'}>
-                {toolBusy === 'zone' ? 'Pintando zone...' : 'Zone painting'}
+                {toolBusy === 'zone' ? t('aurion.flora_painting_zone') : t('aurion.flora_zone_painting')}
               </Button>
             </div>
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
@@ -597,10 +602,8 @@ export const FloraModule: React.FC = () => {
           <div className="rounded-xl border border-slate-200 bg-white p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <div className="font-medium text-slate-900">Outdoor workflow closure</div>
-                  <div className="mt-1 text-sm text-slate-600">
-                  Fechamento seguro do fluxo zones para vegetation, furniture, lighting e cost.
-                  </div>
+                  <div className="font-medium text-slate-900">{t('aurion.flora_outdoor_workflow_closure')}</div>
+                  <div className="mt-1 text-sm text-slate-600">{t('aurion.flora_safe_closure_of_the_zones_flow_to_vegetation')}</div>
                 </div>
               <span
                 className={`rounded-full px-3 py-1 text-xs font-medium ${
@@ -609,16 +612,16 @@ export const FloraModule: React.FC = () => {
                     : 'border border-amber-200 bg-amber-50 text-amber-700'
                 }`}
               >
-                {workflowStatus.costReady ? 'workflow pronto' : 'workflow em consolidacao'}
+                {workflowStatus.costReady ? t('aurion.flora_workflow_ready') : t('aurion.flora_workflow_consolidating')}
               </span>
             </div>
             <div className="mt-3 grid gap-2 lg:grid-cols-5">
               {[
-                ['Zones', workflowStatus.zonesReady, `${zones.length} zone(s)`],
-                ['Vegetation', workflowStatus.vegetationReady, `${plants.length} planta(s)`],
-                ['Furniture', workflowStatus.furnitureReady, `${furniture.length + hardscape.length} item(ns)`],
-                ['Lighting', workflowStatus.lightingReady, `${lightingCount} ponto(s)`],
-                ['Cost', workflowStatus.costReady, `${costReadyCount} binding(s)`],
+                [t('aurion.flora_zones'), workflowStatus.zonesReady, t('aurion.flora_count_zones_template', undefined, { count: zones.length })],
+                [t('aurion.flora_vegetation'), workflowStatus.vegetationReady, t('aurion.flora_count_plants_template', undefined, { count: plants.length })],
+                [t('aurion.tree_furniture'), workflowStatus.furnitureReady, t('aurion.flora_count_items_template', undefined, { count: furniture.length + hardscape.length })],
+                [t('aurion.tree_lighting'), workflowStatus.lightingReady, t('aurion.flora_count_points_template', undefined, { count: lightingCount })],
+                [t('aurion.flora_cost'), workflowStatus.costReady, t('aurion.flora_count_bindings_template', undefined, { count: costReadyCount })],
               ].map(([label, ready, detail]) => (
                 <div
                   key={String(label)}
@@ -629,7 +632,7 @@ export const FloraModule: React.FC = () => {
                   }`}
                 >
                   <div className="uppercase tracking-wide">{label}</div>
-                  <div className="mt-1 font-semibold">{String(ready ? 'ok' : 'pendente')}</div>
+                  <div className="mt-1 font-semibold">{String(ready ? t('aurion.flora_ok') : 'pendente')}</div>
                   <div className="mt-1">{String(detail)}</div>
                 </div>
               ))}
@@ -640,19 +643,14 @@ export const FloraModule: React.FC = () => {
           </div>
 
           <div>
-            <div className="font-medium text-slate-900">Flora Pro scope</div>
-            <div className="mt-1">
-              O modulo agora assume explicitamente jardins residenciais, condominios, pracas, parques,
-              campus, clubes e entorno de equipamentos esportivos sem quebrar os contratos reais do backend.
-            </div>
+            <div className="font-medium text-slate-900">{t('aurion.flora_flora_pro_scope')}</div>
+            <div className="mt-1">{t('aurion.flora_the_module_now_explicitly_covers_residential_gardens_condominiums')}</div>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-              Biblioteca vegetal brasileira
-            </div>
+            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.flora_brazilian_plant_library')}</div>
             <div className="mt-2 text-sm text-slate-900">
-              {plantDatabase.length} especies carregadas em `/flora/plant-database`
+              {t('aurion.flora_count_species_loaded_template', undefined, { count: plantDatabase.length })}
             </div>
             <div className="mt-2 flex flex-wrap gap-2">
               {plantDatabase.slice(0, 6).map((plant) => (
@@ -667,11 +665,9 @@ export const FloraModule: React.FC = () => {
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-3">
-            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-              Templates de implantacao
-            </div>
+            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.flora_site_layout_templates')}</div>
             <div className="mt-2 space-y-2">
-              {landscapeTemplates.map((template) => (
+              {createLandscapeTemplates().map((template) => (
                 <div key={template.id} className="rounded-lg border border-slate-200 bg-slate-50 p-3">
                   <div className="font-medium text-slate-900">{template.title}</div>
                   <div className="mt-1 text-xs text-slate-500">{template.scope}</div>
@@ -681,38 +677,31 @@ export const FloraModule: React.FC = () => {
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-3">
-            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-              Cobertura funcional
-            </div>
+            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.flora_functional_coverage')}</div>
             <div className="mt-2 grid gap-2 text-xs text-slate-600">
-              <div>Zones: planting, hardscape e irrigation zones persistentes via `/flora/zones`.</div>
-              <div>Hardscape: caminhos, calcadas, decks, pergolados, playgrounds e drenagem via `/flora/hardscape`.</div>
-              <div>Mobiliario: bancos, floreiras, postes e sinalizacao via `/flora/furniture`.</div>
-              <div>Vegetacao: arvore urbana, bosque, macicos e arborizacao brasileira via `/flora/plants`.</div>
-              <div>Irrigacao: setores, cobertura e drenagem superficial leve via `/flora/irrigation`.</div>
-            <div>Integracoes: Topos, Urban, Stadium, Naiade e Saturno continuam por handoff seguro.</div>
+              <div>{t('aurion.flora_zones_persistent_planting_hardscape_and_irrigation_zones_via')}</div>
+              <div>{t('aurion.flora_hardscape_paths_sidewalks_decks_pergolas_playgrounds_and_drainage')}</div>
+              <div>{t('aurion.flora_furniture_benches_planters_posts_and_signage_via_flora')}</div>
+              <div>{t('aurion.flora_vegetation_urban_tree_grove_clusters_and_brazilian_tree')}</div>
+              <div>{t('aurion.flora_irrigation_sectors_coverage_and_light_surface_drainage_via')}</div>
+            <div>{t('aurion.flora_integrations_topos_urban_stadium_naiade_and_saturno_continue')}</div>
           </div>
           </div>
 
           <AiUserAssistPanel
-            title="Sugestoes guiadas para o outdoor"
-            message="A UX assistiva agora ajuda a fechar o loop de paisagismo sem depender so do formulario."
-            statusLabel={workflowStatus.costReady ? 'fluxo outdoor completo' : 'proximo passo guiado'}
+            title={t('aurion.flora_guided_suggestions_for_the_outdoors')}
+            message={t('aurion.flora_the_assistive_ux_now_helps_close_the_landscaping')}
+            statusLabel={workflowStatus.costReady ? t('aurion.flora_complete_outdoor_flow') : t('aurion.flora_guided_next_step')}
             suggestions={[
-              workflowStatus.zonesReady ? 'As zones outdoor ja permitem controlar plantio, hardscape e irrigacao por area.' : 'Crie uma zone de implantacao primeiro para organizar plantio e percurso.',
-              workflowStatus.vegetationReady ? 'A vegetacao ja cria leitura espacial; distribua sombra e manutencao por grupo.' : 'Use paint vegetation para iniciar arborizacao e macicos rapidamente.',
-              workflowStatus.furnitureReady ? 'Com hardscape e mobiliario presentes, feche a leitura de uso e permanencia.' : 'Insira trilhas, decks, bancos ou floreiras para dar uso real ao espaco.',
-              workflowStatus.lightingReady ? 'Os pontos de iluminacao ja ajudam viewer e narrativa noturna do projeto.' : 'Adicione postes ou luminarias externas para fechar o uso noturno e aproximar custo.',
+              workflowStatus.zonesReady ? t('aurion.flora_outdoor_zones_already_allow_controlling_planting_hardscape_and') : t('aurion.flora_create_a_site_layout_zone_first_to_organize'),
+              workflowStatus.vegetationReady ? t('aurion.flora_vegetation_already_creates_spatial_reading_distribute_shade_and') : t('aurion.flora_use_paint_vegetation_to_start_tree_planting_and'),
+              workflowStatus.furnitureReady ? t('aurion.flora_with_hardscape_and_furniture_present_complete_the_reading') : t('aurion.flora_insert_trails_decks_benches_or_planters_to_give'),
+              workflowStatus.lightingReady ? t('aurion.flora_lighting_points_already_help_the_viewer_and_the') : t('aurion.flora_add_outdoor_posts_or_luminaires_to_complete_night'),
             ]}
           />
 
           <div>
-            Itens carregados: {itemsByResource.zones?.length ?? 0} zones,{' '}
-            {itemsByResource.hardscape?.length ?? 0} hardscapes,{' '}
-            {itemsByResource.furniture?.length ?? 0} itens de mobiliario,{' '}
-            {itemsByResource.plants?.length ?? 0} plantas,{' '}
-            {itemsByResource.irrigation?.length ?? 0} sistemas de irrigacao e{' '}
-            {itemsByResource.terrain?.length ?? 0} elementos de solo/implantacao.
+            {t('aurion.flora_loaded_items_zones_zones_hardscape_hardscapes_furniture_furniture_template', undefined, { zones: itemsByResource.zones?.length ?? 0, hardscape: itemsByResource.hardscape?.length ?? 0, furniture: itemsByResource.furniture?.length ?? 0, plants: itemsByResource.plants?.length ?? 0, irrigation: itemsByResource.irrigation?.length ?? 0, terrain: itemsByResource.terrain?.length ?? 0 })}
           </div>
         </div>
       )}}

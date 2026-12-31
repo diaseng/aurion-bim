@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, translate_server_l
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 3107, len(ref)  # meta: 2647+460 continuação 18
+assert len(ref) >= 3418, len(ref)  # meta: 3107+311 continuação 19
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))

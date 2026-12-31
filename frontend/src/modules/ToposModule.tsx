@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button, Input } from '@/components/ui'
 import { apiClient } from '@/api/client'
 import { toposAPI } from '@/api/topos'
@@ -97,36 +98,37 @@ function terrainMeshFormValues(mesh: any): Record<string, string> {
   }
 }
 
-const resources: DisciplineResourceConfig[] = [
+function createResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'terrain',
-    label: 'Terrenos',
+    label: t('aurion.topos_terrains'),
     endpoint: '/topos/terrain',
     idPrefix: 'TOPO',
-    description: 'Malha topografica parametrica segura no contrato real de Topos.',
+    description: t('aurion.topos_safe_parametric_topographic_mesh_in_the_real_topos'),
     allowDelete: false,
     extractItems: (payload) => payload?.terrain ?? [],
     buildFormValues: terrainMeshFormValues,
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'origin_x', label: 'Origem X', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'origin_y', label: 'Origem Y', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'cell_size', label: 'Cell m', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'cols', label: 'Colunas', type: 'number', step: '1', defaultValue: '4' },
-      { name: 'rows', label: 'Linhas', type: 'number', step: '1', defaultValue: '4' },
-      { name: 'base_elevation', label: 'Cota base', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'slope_x', label: 'Slope X', type: 'number', step: '0.01', defaultValue: '0.08' },
-      { name: 'slope_y', label: 'Slope Y', type: 'number', step: '0.01', defaultValue: '0.04' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'origin_x', label: t('aurion.lares_field_origin_x'), type: 'number', step: '0.1', defaultValue: '0' },
+      { name: 'origin_y', label: t('aurion.lares_field_origin_y'), type: 'number', step: '0.1', defaultValue: '0' },
+      { name: 'cell_size', label: t('aurion.topos_cell_m'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'cols', label: t('aurion.topos_columns'), type: 'number', step: '1', defaultValue: '4' },
+      { name: 'rows', label: t('aurion.topos_rows'), type: 'number', step: '1', defaultValue: '4' },
+      { name: 'base_elevation', label: t('aurion.topos_base_elevation'), type: 'number', step: '0.1', defaultValue: '0' },
+      { name: 'slope_x', label: t('aurion.topos_slope_x'), type: 'number', step: '0.01', defaultValue: '0.08' },
+      { name: 'slope_y', label: t('aurion.topos_slope_y'), type: 'number', step: '0.01', defaultValue: '0.04' },
     ],
     buildPayload: (values) => buildTerrainMesh(values),
-    itemSummary: (item) => `${item.points?.length ?? 0} pts | ${item.triangles?.length ?? 0} tris`,
+    itemSummary: (item) => t('aurion.topos_points_triangles_template', undefined, { points: item.points?.length ?? 0, triangles: item.triangles?.length ?? 0 }),
   },
   {
     key: 'excavation',
-    label: 'Escavacoes',
+    label: t('aurion.topos_excavations'),
     endpoint: '/topos/excavation',
     idPrefix: 'EXC',
-    description: 'Planos de corte/aterro no fluxo canonico.',
+    description: t('aurion.topos_cut_fill_plans_in_the_canonical_flow'),
     allowDelete: false,
     extractItems: (payload) => payload?.plans ?? [],
     buildFormValues: (item) => ({
@@ -136,28 +138,29 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: String(item?.sinapi_code || ''),
     }),
     fields: [
-      { name: 'id', label: 'ID' },
-      { name: 'cut_volume', label: 'Cut m3', type: 'number', step: '0.1', defaultValue: '24' },
-      { name: 'fill_volume', label: 'Fill m3', type: 'number', step: '0.1', defaultValue: '8' },
-      { name: 'sinapi_code', label: 'SINAPI', defaultValue: '' },
+      { name: 'id', label: t('aurion.lares_id') },
+      { name: 'cut_volume', label: t('aurion.topos_cut_m3'), type: 'number', step: '0.1', defaultValue: '24' },
+      { name: 'fill_volume', label: t('aurion.topos_fill_m3'), type: 'number', step: '0.1', defaultValue: '8' },
+      { name: 'sinapi_code', label: t('aurion.sinapi'), defaultValue: '' },
     ],
     buildPayload: (values) => {
       const cutVolume = numberValue(values, 'cut_volume', 24)
       const fillVolume = numberValue(values, 'fill_volume', 8)
       return { id: textValue(values, 'id'), cut_volume: cutVolume, fill_volume: fillVolume, net_volume: Number((fillVolume - cutVolume).toFixed(3)), sinapi_code: textValue(values, 'sinapi_code') }
     },
-    itemSummary: (item) => `cut ${item.cut_volume} m3 | fill ${item.fill_volume} m3`,
+    itemSummary: (item) => t('aurion.topos_cut_fill_template', undefined, { cut: item.cut_volume, fill: item.fill_volume }),
   },
 ]
+}
 
 function metrics(_: any, itemsByResource: Record<string, any[]>) {
   const terrainItems = itemsByResource.terrain ?? []
   const excavationItems = itemsByResource.excavation ?? []
   return [
-    { label: 'Terrenos', value: String(terrainItems.length) },
-    { label: 'Area', value: `${terrainItems.reduce((sum, item) => sum + safeNumber(item?.area_m2, 0), 0).toFixed(1)} m2` },
-    { label: 'Pontos', value: String(terrainItems.reduce((sum, item) => sum + (Array.isArray(item?.points) ? item.points.length : 0), 0)) },
-    { label: 'Escavacoes', value: String(excavationItems.length) },
+    { label: t('aurion.topos_terrains'), value: String(terrainItems.length) },
+    { label: t('aurion.topos_area'), value: `${terrainItems.reduce((sum, item) => sum + safeNumber(item?.area_m2, 0), 0).toFixed(1)} m2` },
+    { label: t('aurion.elec_points'), value: String(terrainItems.reduce((sum, item) => sum + (Array.isArray(item?.points) ? item.points.length : 0), 0)) },
+    { label: t('aurion.topos_excavations'), value: String(excavationItems.length) },
   ]
 }
 
@@ -189,8 +192,8 @@ function buildSolarStudySummary(siteGeo: SiteGeoContext | null, editorState: {
   const dominantPeriod = morningShadowRatio >= afternoonShadowRatio ? 'manha' : 'tarde'
   const implantationImpact =
     dominantPeriod === 'manha'
-      ? 'Priorize aberturas principais e permanencia externa para a tarde; o entorno pesa mais no periodo da manha.'
-      : 'Priorize brises, arborizacao e protecao solar na fachada mais exposta da tarde.'
+      ? t('aurion.topos_prioritize_main_openings_and_outdoor_staying_for_the')
+      : t('aurion.topos_prioritize_brise_soleils_tree_planting_and_solar_protection')
 
   return {
     enabled: shadowPreview?.enabled !== false,
@@ -207,24 +210,26 @@ function buildSolarStudySummary(siteGeo: SiteGeoContext | null, editorState: {
     recommendedFacade: String(
       shadowPreview?.recommendedFacade ||
       orientationHint.preferred_facade_exposure ||
-      'pendente'
+      t('aurion.plat_pending')
     ),
     solarStrategy: String(
       shadowPreview?.solarStrategy ||
       orientationHint.solar_note ||
-      'Use o estudo solar para validar sombra, aberturas e implantacao.'
+      t('aurion.topos_use_the_solar_study_to_validate_shade_openings')
     ),
     orientationStory: String(
       shadowPreview?.orientationStory ||
       shadowPreview?.summary ||
       orientationHint.facade_strategy ||
-      'Orientacao ainda nao executada.'
+      t('aurion.topos_orientation_not_run_yet')
     ),
     implantationImpact,
   }
 }
 
 export const ToposModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
+  const resources = React.useMemo(() => createResources(), [i18nTick])
   const saved = React.useMemo(() => loadSiteGeoContext(), [])
   const [siteForm, setSiteForm] = React.useState({
     lat: String(saved?.lat ?? -23.5505),
@@ -243,7 +248,7 @@ export const ToposModule: React.FC = () => {
   })
   const [siteGeo, setSiteGeo] = React.useState<SiteGeoContext | null>(saved)
   const [geoBusy, setGeoBusy] = React.useState('')
-  const [geoMessage, setGeoMessage] = React.useState('Carregue contexto GEO para ver OSM, satelite, terreno e ambiente no viewer.')
+  const [geoMessage, setGeoMessage] = React.useState(t('aurion.topos_load_geo_context_to_see_osm_satellite_terrain'))
   const [geoError, setGeoError] = React.useState('')
 
   const siteNumbers = React.useMemo(
@@ -322,12 +327,12 @@ export const ToposModule: React.FC = () => {
     ]
     const editorElements = [
       boxElement('TOPO_PROJECT_ANCHOR', 'project-anchor', [Number(anchor[0] ?? 0), Number(anchor[1] ?? 0), 0.22], [0.7, 0.7, 0.45], 0, {
-        label: 'Project anchor',
+        label: t('aurion.topos_project_anchor'),
         projectRotationDeg: rotationDeg,
         layer: 'topos-editor',
       }),
       segmentElement('TOPO_PROJECT_AXIS', 'guide', [Number(anchor[0] ?? 0), Number(anchor[1] ?? 0), 0.08], axisEnd, 0.05, 0.1, {
-        label: 'Project axis',
+        label: t('aurion.topos_project_axis'),
         projectRotationDeg: rotationDeg,
         layer: 'topos-editor',
       }),
@@ -335,17 +340,17 @@ export const ToposModule: React.FC = () => {
         ? []
         : [
             segmentElement('TOPO_SHADOW_AXIS', 'shadow-axis', [Number(anchor[0] ?? 0), Number(anchor[1] ?? 0), 0.08], shadowEnd, 0.04, 0.08, {
-              label: 'Shadow preview',
+              label: t('aurion.topos_shadow_preview'),
               studyHour: siteGeo.shadowPreview?.studyHour ?? 15,
               layer: 'topos-editor',
             }),
             segmentElement('TOPO_MORNING_SHADOW_AXIS', 'shadow-axis', [Number(anchor[0] ?? 0), Number(anchor[1] ?? 0), 0.08], morningShadowEnd, 0.03, 0.06, {
-              label: 'Morning shadow',
+              label: t('aurion.topos_morning_shadow'),
               studyHour: 9,
               layer: 'topos-editor',
             }),
             segmentElement('TOPO_AFTERNOON_SHADOW_AXIS', 'shadow-axis', [Number(anchor[0] ?? 0), Number(anchor[1] ?? 0), 0.08], afternoonShadowEnd, 0.03, 0.06, {
-              label: 'Afternoon shadow',
+              label: t('aurion.topos_afternoon_shadow'),
               studyHour: 15,
               layer: 'topos-editor',
             }),
@@ -359,7 +364,7 @@ export const ToposModule: React.FC = () => {
       viewerGeo: buildViewerGeoContext({
         lat: siteGeo.lat,
         lon: siteGeo.lon,
-        note: `Topos GEO integration layer ativa | rotacao ${rotationDeg.toFixed(1)} graus | ancora [${Number(anchor[0] ?? 0).toFixed(1)}, ${Number(anchor[1] ?? 0).toFixed(1)}]`,
+        note: t('aurion.topos_geo_layer_note_template', undefined, { rotation: rotationDeg.toFixed(1), x: Number(anchor[0] ?? 0).toFixed(1), y: Number(anchor[1] ?? 0).toFixed(1) }),
         tileUrl: toposAPI.buildTileUrl({ provider: siteGeo.tileProvider, z: siteGeo.tileZoom, x: tile.x, y: tile.y }),
         tileProvider: siteGeo.tileProvider,
         tileZoom: siteGeo.tileZoom,
@@ -369,7 +374,7 @@ export const ToposModule: React.FC = () => {
         hasWater: Boolean(siteGeo.environmentDetection?.water_bodies?.length),
       }),
       }
-  }, [siteGeo])
+  }, [siteGeo, i18nTick])
 
   const applyProjectEditorState = () => {
     persistGeo({
@@ -389,7 +394,7 @@ export const ToposModule: React.FC = () => {
           String(((siteGeo?.environmentDetection?.orientation_hint as Record<string, unknown> | undefined)?.solar_note as string | undefined) || ''),
       },
     })
-    setGeoMessage('Rotacao do projeto e ancora de implantacao aplicadas ao editor de Topos.')
+    setGeoMessage(t('aurion.topos_project_rotation_and_site_layout_anchor_applied_to'))
   }
 
   const refreshShadowPreview = async () => {
@@ -403,7 +408,7 @@ export const ToposModule: React.FC = () => {
     if (response.error) return setGeoError(response.error)
     const summary =
       String(response.data?.orientation_story || response.data?.shadow_context_summary?.shadow_note || response.data?.shadow_context_summary?.alignment_note || '').trim() ||
-      'Sombra basica atualizada para o projeto.'
+      t('aurion.topos_basic_shadow_updated_for_the_project')
     persistGeo({
       shadowPreview: {
         enabled: editorState.shadowEnabled,
@@ -425,10 +430,10 @@ export const ToposModule: React.FC = () => {
     if (response.error) return setGeoError(response.error)
     persistGeo({ osmContext: response.data ?? null })
     if (response.data?.status === 'fallback') {
-      setGeoMessage(`OSM degradado em fallback: ${response.data.reason || 'camadas minimas carregadas'}.`)
+      setGeoMessage(t('aurion.topos_osm_fallback_template', undefined, { reason: response.data.reason || t('aurion.topos_minimal_layers_loaded') }))
       return
     }
-    setGeoMessage('OSM carregado com vias, edificacoes e limites.')
+    setGeoMessage(t('aurion.topos_osm_loaded_with_roads_buildings_and_boundaries'))
   }
 
   const importTerrain = async () => {
@@ -438,10 +443,10 @@ export const ToposModule: React.FC = () => {
     if (response.error) return setGeoError(response.error)
     persistGeo({ terrainImport: response.data ?? null })
     if (response.data?.status === 'fallback') {
-      setGeoMessage(`Terreno em fallback: ${response.data.reason || 'malha procedural segura ativa'}.`)
+      setGeoMessage(t('aurion.topos_terrain_fallback_template', undefined, { reason: response.data.reason || t('aurion.topos_safe_procedural_mesh_active') }))
       return
     }
-    setGeoMessage('Terreno importado para visualizacao com opacity e wireframe.')
+    setGeoMessage(t('aurion.topos_terrain_imported_for_visualization_with_opacity_and_wireframe'))
   }
 
   const detectEnvironment = async () => {
@@ -454,14 +459,14 @@ export const ToposModule: React.FC = () => {
     const facadeStrategy = (response.data?.orientation_hint as Record<string, unknown> | undefined)?.facade_strategy
     const summaryNote = String(guidance || facadeStrategy || '').trim()
     if (response.data?.status === 'fallback') {
-      setGeoMessage(`Ambiente detectado com degradacao controlada: ${response.data.reason || response.data.note || 'resultado parcial'}.${summaryNote ? ` ${summaryNote}` : ''}`)
+      setGeoMessage(t('aurion.topos_environment_fallback_template', undefined, { reason: response.data.reason || response.data.note || t('aurion.topos_partial_result'), note: summaryNote ? ` ${summaryNote}` : '' }))
       return
     }
-    setGeoMessage(summaryNote ? `Ambiente detectado e pronto para conversao em Flora/Naiade. ${summaryNote}` : 'Ambiente detectado e pronto para conversao em Flora/Naiade.')
+    setGeoMessage(summaryNote ? t('aurion.topos_environment_ready_note_template', undefined, { note: summaryNote }) : t('aurion.topos_environment_detected_and_ready_for_conversion_in_flora'))
   }
 
   const convertTrees = async (reloadWorkspace: () => Promise<void>) => {
-    if (!siteGeo?.environmentDetection?.trees?.length) return setGeoError('Nenhuma arvore detectada.')
+    if (!siteGeo?.environmentDetection?.trees?.length) return setGeoError(t('aurion.topos_no_tree_detected'))
     setGeoBusy('flora'); setGeoError('')
     for (const [index, tree] of siteGeo.environmentDetection.trees.slice(0, 24).entries()) {
       const [x, y] = lonLatToLocalPosition(safeNumber(tree.position?.[0], siteGeo.lon), safeNumber(tree.position?.[1], siteGeo.lat), siteGeo.lat, siteGeo.lon, 0)
@@ -475,11 +480,11 @@ export const ToposModule: React.FC = () => {
       })
       if (response.error) { setGeoBusy(''); return setGeoError(response.error) }
     }
-    setGeoBusy(''); await reloadWorkspace(); setGeoMessage('Arvores detectadas convertidas em paisagismo basico.')
+    setGeoBusy(''); await reloadWorkspace(); setGeoMessage(t('aurion.topos_detected_trees_converted_into_basic_landscaping'))
   }
 
   const convertWater = async (reloadWorkspace: () => Promise<void>) => {
-    if (!siteGeo?.environmentDetection?.water_bodies?.length) return setGeoError('Nenhum corpo d agua detectado.')
+    if (!siteGeo?.environmentDetection?.water_bodies?.length) return setGeoError(t('aurion.topos_no_water_body_detected'))
     setGeoBusy('naiade'); setGeoError('')
     for (const [index, body] of siteGeo.environmentDetection.water_bodies.slice(0, 8).entries()) {
       const local = (body.polygon ?? []).map((point) => {
@@ -503,21 +508,21 @@ export const ToposModule: React.FC = () => {
       })
       if (response.error) { setGeoBusy(''); return setGeoError(response.error) }
     }
-    setGeoBusy(''); await reloadWorkspace(); setGeoMessage('Corpos d agua detectados convertidos em sugestoes para Naiade.')
+    setGeoBusy(''); await reloadWorkspace(); setGeoMessage(t('aurion.topos_detected_water_bodies_converted_into_suggestions_for_naiade'))
   }
 
   return (
     <DisciplineWorkspace
       title="Topos"
-      subtitle="Terreno, contexto OSM, satelite, deteccao ambiental e escavacao em extensao segura sobre a base GEO existente."
+      subtitle={t('aurion.topos_terrain_osm_context_satellite_environmental_detection_and_excavation')}
       uiMode="minimal"
       resources={resources}
       authoringKit={{
-        createTools: ['Terreno', 'Escavacao', 'Patamar'],
-        modifyTools: ['Cut/Fill', 'Anchor', 'Section box'],
-        analyzeTools: ['Slope', 'Solar', 'Hydrology'],
-        defaultMode: 'editar terreno',
-        spatialEditingHint: 'Topos passa a expor claramente create/modify/analyze para posicionar o modulo como editor de terreno e nao apenas coletor de dados GEO.',
+        createTools: [t('aurion.terrain'), t('aurion.topos_excavation'), t('aurion.topos_terrace')],
+        modifyTools: [t('aurion.toolbar_cutfill'), t('aurion.topos_anchor'), t('aurion.topos_section_box')],
+        analyzeTools: [t('aurion.insp_slope'), t('aurion.tree_solar'), t('aurion.topos_hydrology')],
+        defaultMode: t('aurion.topos_edit_terrain'),
+        spatialEditingHint: t('aurion.topos_topos_now_clearly_exposes_create_modify_analyze_to'),
       }}
       buildScene={buildScene}
       getMetrics={metrics}
@@ -526,83 +531,76 @@ export const ToposModule: React.FC = () => {
         return (
         <div className="space-y-4">
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <div className="text-sm font-semibold uppercase tracking-wide text-slate-700">GEO integration layer</div>
-            <p className="mt-1 text-sm text-slate-600">Carrega OSM, satelite, terreno importado e deteccao ambiental sem quebrar o fluxo base de Topos.</p>
+            <div className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.topos_geo_integration_layer')}</div>
+            <p className="mt-1 text-sm text-slate-600">{t('aurion.topos_loads_osm_satellite_imported_terrain_and_environmental_detection')}</p>
             <div className="mt-3 grid gap-2 lg:grid-cols-5">
-              <Input value={siteForm.lat} onChange={(event) => setSiteForm((current) => ({ ...current, lat: event.target.value }))} placeholder="Latitude" />
-              <Input value={siteForm.lon} onChange={(event) => setSiteForm((current) => ({ ...current, lon: event.target.value }))} placeholder="Longitude" />
-              <Input value={siteForm.radius} onChange={(event) => setSiteForm((current) => ({ ...current, radius: event.target.value }))} placeholder="Raio m" />
-              <Input value={siteForm.zoom} onChange={(event) => setSiteForm((current) => ({ ...current, zoom: event.target.value }))} placeholder="Zoom" />
-              <Input value={siteForm.provider} onChange={(event) => setSiteForm((current) => ({ ...current, provider: event.target.value }))} placeholder="Provider" />
+              <Input value={siteForm.lat} onChange={(event) => setSiteForm((current) => ({ ...current, lat: event.target.value }))} placeholder={t('aurion.topos_latitude')} />
+              <Input value={siteForm.lon} onChange={(event) => setSiteForm((current) => ({ ...current, lon: event.target.value }))} placeholder={t('aurion.topos_longitude')} />
+              <Input value={siteForm.radius} onChange={(event) => setSiteForm((current) => ({ ...current, radius: event.target.value }))} placeholder={t('aurion.topos_radius_m')} />
+              <Input value={siteForm.zoom} onChange={(event) => setSiteForm((current) => ({ ...current, zoom: event.target.value }))} placeholder={t('aurion.topos_zoom')} />
+              <Input value={siteForm.provider} onChange={(event) => setSiteForm((current) => ({ ...current, provider: event.target.value }))} placeholder={t('aurion.topos_provider')} />
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
-              <Button type="button" variant="outline" onClick={() => void loadOsm()} disabled={geoBusy === 'osm'}>{geoBusy === 'osm' ? 'Carregando OSM...' : 'Carregar OSM'}</Button>
-              <Button type="button" variant="outline" onClick={() => void importTerrain()} disabled={geoBusy === 'terrain'}>{geoBusy === 'terrain' ? 'Importando terreno...' : 'Importar terreno'}</Button>
-              <Button type="button" variant="outline" onClick={() => void detectEnvironment()} disabled={geoBusy === 'environment'}>{geoBusy === 'environment' ? 'Detectando ambiente...' : 'Detectar ambiente'}</Button>
+              <Button type="button" variant="outline" onClick={() => void loadOsm()} disabled={geoBusy === 'osm'}>{geoBusy === 'osm' ? t('aurion.topos_loading_osm') : t('aurion.topos_load_osm')}</Button>
+              <Button type="button" variant="outline" onClick={() => void importTerrain()} disabled={geoBusy === 'terrain'}>{geoBusy === 'terrain' ? t('aurion.topos_importing_terrain') : t('aurion.topos_import_terrain')}</Button>
+              <Button type="button" variant="outline" onClick={() => void detectEnvironment()} disabled={geoBusy === 'environment'}>{geoBusy === 'environment' ? t('aurion.topos_detecting_environment') : t('aurion.topos_detect_environment')}</Button>
             </div>
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-              <div>OSM: {siteGeo?.osmContext ? 'ativo' : 'nao carregado'}</div>
-              <div>Terreno importado: {siteGeo?.terrainImport?.terrain_mesh ? 'ativo' : 'nao carregado'}</div>
-              <div>Arvores detectadas: {siteGeo?.environmentDetection?.trees?.length ?? 0}</div>
-              <div>Corpos d agua detectados: {siteGeo?.environmentDetection?.water_bodies?.length ?? 0}</div>
-              <div>Massas construidas detectadas: {siteGeo?.environmentDetection?.built_masses?.length ?? 0}</div>
+              <div>OSM: {siteGeo?.osmContext ? t('aurion.badge_active') : t('aurion.topos_not_loaded')}</div>
+              <div>{t('aurion.topos_imported_terrain_status_template', undefined, { status: siteGeo?.terrainImport?.terrain_mesh ? t('aurion.badge_active') : t('aurion.topos_not_loaded') })}</div>
+              <div>{t('aurion.topos_detected_trees_count_template', undefined, { count: siteGeo?.environmentDetection?.trees?.length ?? 0 })}</div>
+              <div>{t('aurion.topos_detected_water_bodies_count_template', undefined, { count: siteGeo?.environmentDetection?.water_bodies?.length ?? 0 })}</div>
+              <div>{t('aurion.topos_detected_built_masses_count_template', undefined, { count: siteGeo?.environmentDetection?.built_masses?.length ?? 0 })}</div>
               <div>
-                Fachada recomendada:{' '}
-                {String(((siteGeo?.environmentDetection?.orientation_hint as Record<string, unknown> | undefined)?.preferred_facade_exposure as string | undefined) || 'pendente')}
+                {t('aurion.topos_recommended_facade')}{' '}
+                {String(((siteGeo?.environmentDetection?.orientation_hint as Record<string, unknown> | undefined)?.preferred_facade_exposure as string | undefined) || t('aurion.plat_pending'))}
               </div>
               <div>
-                Implantacao:{' '}
-                {String(((siteGeo?.environmentDetection?.site_guidance as Record<string, unknown> | undefined)?.implantation_strategy as string | undefined) || 'pendente')}
+                {t('aurion.topos_site_layout')}{' '}
+                {String(((siteGeo?.environmentDetection?.site_guidance as Record<string, unknown> | undefined)?.implantation_strategy as string | undefined) || t('aurion.plat_pending'))}
               </div>
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
-              <Button type="button" onClick={() => void convertTrees(reloadWorkspace)} disabled={!siteGeo?.environmentDetection?.trees?.length || geoBusy === 'flora'}>{geoBusy === 'flora' ? 'Convertendo...' : 'Converter arvores detectadas em paisagismo'}</Button>
-              <Button type="button" variant="outline" onClick={() => void convertWater(reloadWorkspace)} disabled={!siteGeo?.environmentDetection?.water_bodies?.length || geoBusy === 'naiade'}>{geoBusy === 'naiade' ? 'Convertendo...' : 'Usar corpo d agua como base do projeto Naiade'}</Button>
+              <Button type="button" onClick={() => void convertTrees(reloadWorkspace)} disabled={!siteGeo?.environmentDetection?.trees?.length || geoBusy === 'flora'}>{geoBusy === 'flora' ? t('aurion.merc_converting') : t('aurion.topos_convert_detected_trees_into_landscaping')}</Button>
+              <Button type="button" variant="outline" onClick={() => void convertWater(reloadWorkspace)} disabled={!siteGeo?.environmentDetection?.water_bodies?.length || geoBusy === 'naiade'}>{geoBusy === 'naiade' ? t('aurion.merc_converting') : t('aurion.topos_use_water_body_as_the_naiade_project_base')}</Button>
             </div>
             <div className="mt-3 text-sm text-slate-600">{geoMessage}</div>
             {geoError ? <div className="mt-1 text-sm text-rose-700">{geoError}</div> : null}
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <div className="text-sm font-semibold uppercase tracking-wide text-slate-700">Topos editor</div>
-            <p className="mt-1 text-sm text-slate-600">
-              Rotacione o projeto, reposicione a ancora no terreno e rode uma sombra basica para orientar implantacao.
-            </p>
+            <div className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.topos_topos_editor')}</div>
+            <p className="mt-1 text-sm text-slate-600">{t('aurion.topos_rotate_the_project_reposition_the_anchor_on_the')}</p>
             <div className="mt-3 grid gap-2 lg:grid-cols-5">
-              <Input value={editorState.projectId} onChange={(event) => setEditorState((current) => ({ ...current, projectId: event.target.value }))} placeholder="Project ID" />
-              <Input value={editorState.rotationDeg} onChange={(event) => setEditorState((current) => ({ ...current, rotationDeg: event.target.value }))} placeholder="Rotacao deg" />
-              <Input value={editorState.anchorX} onChange={(event) => setEditorState((current) => ({ ...current, anchorX: event.target.value }))} placeholder="Anchor X" />
-              <Input value={editorState.anchorY} onChange={(event) => setEditorState((current) => ({ ...current, anchorY: event.target.value }))} placeholder="Anchor Y" />
-              <Input value={editorState.studyHour} onChange={(event) => setEditorState((current) => ({ ...current, studyHour: event.target.value }))} placeholder="Hora sombra" />
+              <Input value={editorState.projectId} onChange={(event) => setEditorState((current) => ({ ...current, projectId: event.target.value }))} placeholder={t('aurion.topos_project_id')} />
+              <Input value={editorState.rotationDeg} onChange={(event) => setEditorState((current) => ({ ...current, rotationDeg: event.target.value }))} placeholder={t('aurion.topos_rotation_deg')} />
+              <Input value={editorState.anchorX} onChange={(event) => setEditorState((current) => ({ ...current, anchorX: event.target.value }))} placeholder={t('aurion.topos_anchor_x')} />
+              <Input value={editorState.anchorY} onChange={(event) => setEditorState((current) => ({ ...current, anchorY: event.target.value }))} placeholder={t('aurion.topos_anchor_y')} />
+              <Input value={editorState.studyHour} onChange={(event) => setEditorState((current) => ({ ...current, studyHour: event.target.value }))} placeholder={t('aurion.topos_shadow_hour')} />
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
-              <Button type="button" onClick={applyProjectEditorState}>
-                Aplicar rotacao e posicionamento
-              </Button>
+              <Button type="button" onClick={applyProjectEditorState}>{t('aurion.topos_apply_rotation_and_positioning')}</Button>
               <Button type="button" variant={editorState.shadowEnabled ? 'default' : 'outline'} onClick={() => setEditorState((current) => ({ ...current, shadowEnabled: !current.shadowEnabled }))}>
-                {editorState.shadowEnabled ? 'Sombra ligada' : 'Sombra desligada'}
+                {editorState.shadowEnabled ? t('aurion.topos_shadow_on') : t('aurion.topos_shadow_off')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void refreshShadowPreview()} disabled={geoBusy === 'shadow'}>
-                {geoBusy === 'shadow' ? 'Atualizando sombra...' : 'Atualizar sombra basica'}
+                {geoBusy === 'shadow' ? t('aurion.topos_updating_shadow') : t('aurion.topos_update_basic_shadow')}
               </Button>
             </div>
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-              <div>Rotacao atual: {Number(siteGeo?.projectRotationDeg ?? safeNumber(editorState.rotationDeg, 0)).toFixed(1)} graus</div>
+              <div>{t('aurion.topos_current_rotation_degrees_degrees_template', undefined, { degrees: Number(siteGeo?.projectRotationDeg ?? safeNumber(editorState.rotationDeg, 0)).toFixed(1) })}</div>
               <div>
-                Ancora: [{Number(siteGeo?.projectAnchor?.[0] ?? safeNumber(editorState.anchorX, 0)).toFixed(1)},{' '}
-                {Number(siteGeo?.projectAnchor?.[1] ?? safeNumber(editorState.anchorY, 0)).toFixed(1)}]
+                {t('aurion.topos_anchor_x_y_template', undefined, { x: Number(siteGeo?.projectAnchor?.[0] ?? safeNumber(editorState.anchorX, 0)).toFixed(1), y: Number(siteGeo?.projectAnchor?.[1] ?? safeNumber(editorState.anchorY, 0)).toFixed(1) })}
               </div>
-              <div>Sombra: {siteGeo?.shadowPreview?.summary || 'ainda nao calculada'}</div>
+              <div>{t('aurion.topos_shadow_summary_template', undefined, { summary: siteGeo?.shadowPreview?.summary || t('aurion.topos_not_calculated_yet') })}</div>
             </div>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-white p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <div className="text-sm font-semibold uppercase tracking-wide text-slate-700">Estudo solar simples</div>
-                <p className="mt-1 text-sm text-slate-600">
-                  Feedback visual seguro para orientar fachada principal, sombra basica e posicao do projeto.
-                </p>
+                <div className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.topos_simple_solar_study')}</div>
+                <p className="mt-1 text-sm text-slate-600">{t('aurion.topos_safe_visual_feedback_to_guide_main_facade_basic')}</p>
               </div>
               <span
                 className={`rounded-full px-3 py-1 text-xs font-medium ${
@@ -611,40 +609,40 @@ export const ToposModule: React.FC = () => {
                     : 'border border-slate-200 bg-slate-50 text-slate-600'
                 }`}
               >
-                {solarStudy.enabled ? 'solar ativo' : 'solar pausado'}
+                {solarStudy.enabled ? t('aurion.topos_solar_active') : t('aurion.topos_solar_paused')}
               </span>
             </div>
             <div className="mt-3 grid gap-2 lg:grid-cols-3">
               <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Hora do estudo</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.topos_study_hour')}</div>
                 <div className="mt-1 font-semibold text-slate-900">{solarStudy.studyHour}:00</div>
-                <div className="mt-1 text-xs text-slate-500">Azimute {solarStudy.solarAzimuthDeg.toFixed(1)} graus</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.topos_azimuth_degrees_degrees_template', undefined, { degrees: solarStudy.solarAzimuthDeg.toFixed(1) })}</div>
               </div>
               <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Fachada sugerida</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.topos_suggested_facade')}</div>
                 <div className="mt-1 font-semibold text-slate-900">{solarStudy.recommendedFacade}</div>
-                <div className="mt-1 text-xs text-slate-500">Rotacao atual {solarStudy.rotationDeg.toFixed(1)} graus</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.topos_current_rotation_degrees_degrees_template_2', undefined, { degrees: solarStudy.rotationDeg.toFixed(1) })}</div>
               </div>
               <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Estrategia</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.topos_strategy')}</div>
                 <div className="mt-1 text-xs text-slate-600">{solarStudy.solarStrategy}</div>
               </div>
             </div>
             <div className="mt-3 grid gap-2 lg:grid-cols-3">
               <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Manha</div>
-                <div className="mt-1 font-semibold text-slate-900">{solarStudy.shadowMap.morning}% sombra</div>
-                <div className="mt-1 text-xs text-slate-500">Azimute {solarStudy.morningAzimuthDeg.toFixed(1)} graus</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.topos_morning')}</div>
+                <div className="mt-1 font-semibold text-slate-900">{t('aurion.topos_percent_shade_template', undefined, { percent: solarStudy.shadowMap.morning })}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.topos_azimuth_degrees_degrees_template', undefined, { degrees: solarStudy.morningAzimuthDeg.toFixed(1) })}</div>
               </div>
               <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Tarde</div>
-                <div className="mt-1 font-semibold text-slate-900">{solarStudy.shadowMap.afternoon}% sombra</div>
-                <div className="mt-1 text-xs text-slate-500">Azimute {solarStudy.afternoonAzimuthDeg.toFixed(1)} graus</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.topos_afternoon')}</div>
+                <div className="mt-1 font-semibold text-slate-900">{t('aurion.topos_percent_shade_template', undefined, { percent: solarStudy.shadowMap.afternoon })}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.topos_azimuth_degrees_degrees_template', undefined, { degrees: solarStudy.afternoonAzimuthDeg.toFixed(1) })}</div>
               </div>
               <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Dominante</div>
-                <div className="mt-1 font-semibold text-slate-900">{solarStudy.shadowMap.dominantPeriod}</div>
-                <div className="mt-1 text-xs text-slate-500">Mapa simplificado de sombra para implantacao</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.topos_dominant')}</div>
+                <div className="mt-1 font-semibold text-slate-900">{solarStudy.shadowMap.dominantPeriod === 'manha' ? t('aurion.topos_morning') : t('aurion.topos_afternoon')}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.topos_simplified_shadow_map_for_site_layout')}</div>
               </div>
             </div>
             <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-sm text-slate-700">
@@ -656,22 +654,22 @@ export const ToposModule: React.FC = () => {
           </div>
 
           <AiUserAssistPanel
-            title="Sugestoes guiadas de implantacao"
-            message="A UX de Topos agora responde ao contexto do sitio, orientando proximo passo de implantacao sem tirar voce do fluxo."
-            statusLabel={solarStudy.enabled ? 'estudo solar ativo' : siteGeo?.environmentDetection ? 'contexto detectado' : 'aguardando GEO'}
+            title={t('aurion.topos_guided_site_layout_suggestions')}
+            message={t('aurion.topos_the_topos_ux_now_responds_to_the_site')}
+            statusLabel={solarStudy.enabled ? t('aurion.topos_solar_study_active') : siteGeo?.environmentDetection ? t('aurion.topos_context_detected') : t('aurion.topos_waiting_for_geo')}
             suggestions={[
-              siteGeo?.osmContext ? 'Use a ancora do projeto para alinhar a implantacao com o contexto urbano ja carregado.' : 'Carregue OSM antes de posicionar o projeto no terreno.',
-              siteGeo?.terrainImport?.terrain_mesh ? 'Aplique a rotacao do projeto depois de validar o relevo e o ponto de apoio principal.' : 'Importe o terreno para validar cortes, taludes e acessos.',
-              siteGeo?.environmentDetection?.built_masses?.length ? 'Revise sombra e afastamentos porque o entorno construido ja foi detectado.' : 'Com o entorno mais aberto, teste variacoes de implantacao e fachada principal.',
-              `Use ${solarStudy.recommendedFacade} como referencia de fachada principal e revise protecao solar com base no azimute ${solarStudy.solarAzimuthDeg.toFixed(0)}.`,
+              siteGeo?.osmContext ? t('aurion.topos_use_the_project_anchor_to_align_the_site') : t('aurion.topos_load_osm_before_positioning_the_project_on_the'),
+              siteGeo?.terrainImport?.terrain_mesh ? t('aurion.topos_apply_the_project_rotation_after_validating_the_relief') : t('aurion.topos_import_the_terrain_to_validate_cuts_slopes_and'),
+              siteGeo?.environmentDetection?.built_masses?.length ? t('aurion.topos_review_shade_and_setbacks_because_the_built_surroundings') : t('aurion.topos_with_more_open_surroundings_test_site_layout_and'),
+              t('aurion.topos_use_facade_reference_template', undefined, { facade: solarStudy.recommendedFacade, azimuth: solarStudy.solarAzimuthDeg.toFixed(0) }),
             ]}
           />
 
           <div className="space-y-2 text-sm text-slate-600">
-            <div className="font-medium text-slate-900">Notas do fluxo Topos</div>
-            <div>Terrenos e escavacoes continuam no contrato existente; OSM, satelite, terreno importado e ambiente entram como camada visual adicional.</div>
-            <div>Contexto GEO compartilhado salvo localmente para o Vesta reutilizar massa, documentacao e demo sobre o mesmo sitio.</div>
-            <div>Terrenos carregados: {itemsByResource.terrain?.length ?? 0} | escavacoes carregadas: {itemsByResource.excavation?.length ?? 0}</div>
+            <div className="font-medium text-slate-900">{t('aurion.topos_topos_flow_notes')}</div>
+            <div>{t('aurion.topos_terrains_and_excavations_remain_in_the_existing_contract')}</div>
+            <div>{t('aurion.topos_shared_geo_context_saved_locally_for_vesta_to')}</div>
+            <div>{t('aurion.topos_loaded_terrains_terrain_loaded_excavations_excavation_template', undefined, { terrain: itemsByResource.terrain?.length ?? 0, excavation: itemsByResource.excavation?.length ?? 0 })}</div>
           </div>
         </div>
       )}}
