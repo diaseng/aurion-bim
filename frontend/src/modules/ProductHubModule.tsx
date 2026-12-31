@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import type { BillingCycle, BillingPlan, LicensingPlan, LicensingShell } from '@/api/licensing'
 import { licensingAPI } from '@/api/licensing'
 import { useAppStore } from '@/state/appStore'
@@ -88,22 +89,22 @@ function isPlanEligible(currentPlan: LicensingPlan, minPlan: LicensingPlan): boo
 
 function statusText(status: DisciplineDefinition['status']): string {
   if (status === 'active') {
-    return 'Ativo'
+    return t('aurion.ph_ativo')
   }
   if (status === 'beta') {
-    return 'Beta'
+    return t('aurion.ph_beta')
   }
-  return 'Em preparacao'
+  return t('aurion.ph_em_preparacao')
 }
 
 function billingCycleLabel(cycle: BillingCycle): string {
   if (cycle === 'quarterly') {
-    return 'Trimestral'
+    return t('aurion.ph_trimestral')
   }
   if (cycle === 'yearly') {
-    return 'Anual'
+    return t('aurion.ph_anual')
   }
-  return 'Mensal'
+  return t('aurion.ph_mensal')
 }
 
 function formatCurrency(amount: number | null, currency = 'BRL'): string {
@@ -161,15 +162,15 @@ function disciplinePlanLabel(
   shell: LicensingShell
 ): string {
   if (isDisciplineAvailable(discipline, shell)) {
-    return 'modulo incluido no plano atual'
+    return t('aurion.ph_modulo_incluido_no_plano_atual')
   }
   if (!shell.trial_active && discipline.trialEligible) {
-    return 'trial disponivel para este modulo'
+    return t('aurion.ph_trial_disponivel_para_este_modulo')
   }
   if (discipline.status === 'coming_soon') {
-    return 'modulo premium em disponibilidade gradual'
+    return t('aurion.ph_modulo_premium_em_disponibilidade_gradual')
   }
-  return `upgrade para plano ${discipline.minPlan}`
+  return t('aurion.ph_upgrade_para_plano_template', undefined, { plan: discipline.minPlan })
 }
 
 function disciplineActionKind(
@@ -201,21 +202,21 @@ function disciplineActionLabel(
 ): string {
   const action = disciplineActionKind(discipline, shell)
   if (action === 'start_project') {
-    return 'Abrir modulo'
+    return t('aurion.ph_abrir_modulo')
   }
   if (action === 'start_trial') {
-    return 'Iniciar trial'
+    return t('aurion.ph_iniciar_trial')
   }
   if (action === 'included') {
-    return 'Modulo incluido'
+    return t('aurion.ph_modulo_incluido')
   }
   if (action === 'unavailable') {
-    return 'Modulo indisponivel'
+    return t('aurion.ph_modulo_indisponivel')
   }
   if (action === 'awaiting_payment') {
-    return 'Aguardando pagamento'
+    return t('aurion.ph_aguardando_pagamento')
   }
-  return 'Atualizar plano'
+  return t('aurion.ph_atualizar_plano')
 }
 
 function subscriptionCtaLabel(
@@ -225,48 +226,48 @@ function subscriptionCtaLabel(
   paymentStatus: LicensingShell['payment_status']
 ): string {
   if (paymentStatus === 'pending_payment') {
-    return 'Aguardando pagamento'
+    return t('aurion.ph_aguardando_pagamento')
   }
   if (paymentStatus === 'overdue') {
-    return subscriptionPlan === currentPlan ? 'Regularizar plano' : 'Trocar e regularizar'
+    return subscriptionPlan === currentPlan ? t('aurion.ph_regularizar_plano') : t('aurion.ph_trocar_e_regularizar')
   }
   if (paymentStatus === 'canceled') {
-    return subscriptionPlan === currentPlan ? 'Reativar plano' : 'Trocar plano'
+    return subscriptionPlan === currentPlan ? t('aurion.ph_reativar_plano') : t('aurion.ph_trocar_plano')
   }
   if (subscriptionPlan === currentPlan) {
-    return 'Plano atual'
+    return t('aurion.ph_plano_atual')
   }
   if (subscriptionPlan === 'trial' && trialActive) {
-    return 'Trial ativo'
+    return t('aurion.ph_trial_ativo')
   }
   if (PLAN_ORDER[currentPlan] > PLAN_ORDER[subscriptionPlan]) {
-    return 'Plano incluido'
+    return t('aurion.ph_plano_incluido')
   }
   if (subscriptionPlan === 'enterprise') {
-    return 'Solicitar contato'
+    return t('aurion.ph_solicitar_contato')
   }
-  return 'Atualizar plano'
+  return t('aurion.ph_atualizar_plano')
 }
 
 function commercialStatusLabel(status: LicensingShell['commercial_status']): string {
   const normalized = String(status || '').toLowerCase()
   if (normalized === 'dev') {
-    return 'modo dev local'
+    return t('aurion.ph_modo_dev_local')
   }
   if (normalized === 'active_subscription') {
-    return 'assinatura ativa'
+    return t('aurion.ph_assinatura_ativa')
   }
   if (normalized === 'pending_payment') {
-    return 'pagamento pendente'
+    return t('aurion.ph_pagamento_pendente')
   }
   if (normalized === 'overdue') {
-    return 'pagamento vencido'
+    return t('aurion.ph_pagamento_vencido')
   }
   if (normalized === 'canceled') {
-    return 'assinatura cancelada'
+    return t('aurion.ph_assinatura_cancelada')
   }
   if (normalized === 'inactive') {
-    return 'inativo'
+    return t('aurion.ph_inativo')
   }
   return 'trial'
 }
@@ -341,6 +342,7 @@ function upsertRecentProject(project: Project): Project[] {
 }
 
 export const ProductHubModule: React.FC = () => {
+  useI18nTick() // re-render ao trocar idioma/país
   const setActiveModule = useAppStore((state) => state.setActiveModule)
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
@@ -451,7 +453,7 @@ export const ProductHubModule: React.FC = () => {
   const refreshLicensingStatus = React.useCallback(async () => {
     setLicensingState((previous) => ({ ...previous, loading: true, error: null }))
     const result = await licensingAPI.getLicensingStatus()
-    applyEnvelope(result, 'Licensing API indisponivel. Fallback local aplicado.')
+    applyEnvelope(result, t('aurion.ph_licensing_api_indisponivel_fallback_local_aplicado'))
     return result
   }, [applyEnvelope])
 
@@ -478,26 +480,26 @@ export const ProductHubModule: React.FC = () => {
   const handleStartTrial = React.useCallback(async () => {
     setLicensingState((previous) => ({ ...previous, loading: true, error: null }))
     const startResult = await licensingAPI.startTrial()
-    applyEnvelope(startResult, 'Licensing API desabilitada. Trial aplicado em fallback local.')
+    applyEnvelope(startResult, t('aurion.ph_licensing_api_desabilitada_trial_aplicado_em_fallback_local'))
     const refreshed = await refreshLicensingStatus()
     if (refreshed.source === 'api') {
-      setStatusMessage('Trial iniciado via Licensing API.')
+      setStatusMessage(t('aurion.ph_trial_iniciado_via_licensing_api'))
       return
     }
-    setStatusMessage('Trial aplicado com contingencia local previsivel.')
+    setStatusMessage(t('aurion.ph_trial_aplicado_com_contingencia_local_previsivel'))
   }, [applyEnvelope, refreshLicensingStatus])
 
   const handlePlanUpdate = React.useCallback(
     async (plan: LicensingPlan) => {
       setLicensingState((previous) => ({ ...previous, loading: true, error: null }))
       const updateResult = await licensingAPI.updatePlan({ plan })
-      applyEnvelope(updateResult, 'Licensing API desabilitada. Upgrade aplicado em fallback local.')
+      applyEnvelope(updateResult, t('aurion.ph_licensing_api_desabilitada_upgrade_aplicado_em_fallback_local'))
       const refreshed = await refreshLicensingStatus()
       if (refreshed.source === 'api') {
-        setStatusMessage(`Plano atualizado para ${plan} via Licensing API.`)
+        setStatusMessage(t('aurion.ph_plano_atualizado_para_via_licensing_api_template', undefined, { plan }))
         return
       }
-      setStatusMessage(`Plano ${plan} aplicado em fallback local previsivel.`)
+      setStatusMessage(t('aurion.ph_plano_aplicado_em_fallback_local_previsivel_template', undefined, { plan }))
     },
     [applyEnvelope, refreshLicensingStatus]
   )
@@ -521,19 +523,19 @@ export const ProductHubModule: React.FC = () => {
           window.open(checkout.checkout_url, '_blank', 'noopener,noreferrer')
         }
         setStatusMessage(
-          `Checkout Asaas criado para ${billingCycleLabel(selectedBillingCycle).toLowerCase()}. Aguardando confirmacao de pagamento.`
+          t('aurion.ph_checkout_asaas_criado_para_aguardando_confirmacao_de_pagamento_template', undefined, { cycle: billingCycleLabel(selectedBillingCycle).toLowerCase() })
         )
         return
       }
 
       if (checkout.status === 'disabled') {
         await handlePlanUpdate(plan)
-        setStatusMessage('Billing Asaas desabilitado. Fallback de licensing aplicado.')
+        setStatusMessage(t('aurion.ph_billing_asaas_desabilitado_fallback_de_licensing_aplicado'))
         return
       }
 
       await handlePlanUpdate(plan)
-      setStatusMessage('Falha no checkout Asaas. Fallback de licensing aplicado.')
+      setStatusMessage(t('aurion.ph_falha_no_checkout_asaas_fallback_de_licensing_aplicado'))
     },
     [handlePlanUpdate, handleStartTrial, refreshLicensingStatus, selectedBillingCycle]
   )
@@ -543,14 +545,14 @@ export const ProductHubModule: React.FC = () => {
     const result = await licensingAPI.cancelSubscription()
     await refreshLicensingStatus()
     if (result.status === 'canceled') {
-      setStatusMessage('Assinatura cancelada em SAFE MODE e licensing atualizado.')
+      setStatusMessage(t('aurion.ph_assinatura_cancelada_em_safe_mode_e_licensing_atualizado'))
       return
     }
     if (result.status === 'disabled') {
-      setStatusMessage('Billing Asaas desabilitado. Nenhuma alteracao comercial aplicada.')
+      setStatusMessage(t('aurion.ph_billing_asaas_desabilitado_nenhuma_alteracao_comercial_aplicada'))
       return
     }
-    setStatusMessage(result.error || result.detail || 'Falha ao cancelar assinatura.')
+    setStatusMessage(result.error || result.detail || t('aurion.ph_falha_ao_cancelar_assinatura'))
   }, [refreshLicensingStatus])
 
   const loadProjectIntoVestaCanvas = React.useCallback(
@@ -561,7 +563,7 @@ export const ProductHubModule: React.FC = () => {
       if (!project.id) {
         return {
           ok: false,
-          detail: 'Projeto sem project_id valido para abrir o Vesta.',
+          detail: t('aurion.ph_projeto_sem_project_id_valido_para_abrir_o_vesta'),
         }
       }
 
@@ -570,7 +572,7 @@ export const ProductHubModule: React.FC = () => {
         if (revisionsResponse.error && !String(revisionsResponse.error).includes('404')) {
           return {
             ok: false,
-            detail: `Falha ao resolver revisoes do projeto: ${revisionsResponse.error}`,
+            detail: t('aurion.ph_falha_ao_resolver_revisoes_do_projeto_template', undefined, { error: revisionsResponse.error }),
           }
         }
 
@@ -581,7 +583,7 @@ export const ProductHubModule: React.FC = () => {
           if (loadResponse.error) {
             return {
               ok: false,
-              detail: `Falha ao carregar o modelo publicado do Vesta: ${loadResponse.error}`,
+              detail: t('aurion.ph_falha_ao_carregar_o_modelo_publicado_do_vesta_template', undefined, { error: loadResponse.error }),
             }
           }
 
@@ -601,7 +603,7 @@ export const ProductHubModule: React.FC = () => {
       if (sceneResponse.error) {
         return {
           ok: false,
-          detail: `Falha ao carregar a cena inicial do Vesta: ${sceneResponse.error}`,
+          detail: t('aurion.ph_falha_ao_carregar_a_cena_inicial_do_vesta_template', undefined, { error: sceneResponse.error }),
         }
       }
 
@@ -625,7 +627,7 @@ export const ProductHubModule: React.FC = () => {
           id: project.id,
           project_id: project.id,
           name: project.name,
-          description: seed ? `${seed.label} carregado pelo Product Hub.` : project.description || '',
+          description: seed ? t('aurion.ph_carregado_pelo_product_hub_template', undefined, { label: seed.label }) : project.description || '',
           revision_id: project.revisionId || '',
           metadata: seed
             ? {
@@ -658,7 +660,7 @@ export const ProductHubModule: React.FC = () => {
       pushLog({
         source: 'product-hub',
         level: 'info',
-        message: `project loaded: ${project.name}`,
+        message: t('aurion.ph_project_loaded_template', undefined, { name: project.name }),
       })
       pushToast({
         source: 'product-hub',
@@ -677,8 +679,8 @@ export const ProductHubModule: React.FC = () => {
       seed?: VestaSceneSeed | null
       message: string
     }) => {
-      setEntryFeedback('creating_project', 'criando projeto...', `${params.name} em preparacao no workspace.`)
-      beginCanvasEntryTransition('Entrando no projeto', `${params.name} -> canvas do Vesta`)
+      setEntryFeedback('creating_project', t('aurion.ph_criando_projeto'), t('aurion.ph_em_preparacao_no_workspace_template', undefined, { name: params.name }))
+      beginCanvasEntryTransition(t('aurion.ph_entrando_no_projeto'), t('aurion.ph_canvas_do_vesta_template', undefined, { name: params.name }))
       const createResponse = await projectsAPI.createProject({
         name: params.name,
         description: params.description,
@@ -697,8 +699,8 @@ export const ProductHubModule: React.FC = () => {
           : null)
 
       if (createResponse.error || !projectPayload) {
-        const detail = createResponse.error || 'Falha ao criar o projeto real antes de abrir o Vesta.'
-        setEntryFeedback('error', 'project creation failed', detail)
+        const detail = createResponse.error || t('aurion.ph_falha_ao_criar_o_projeto_real_antes_de_abrir_o_vesta')
+        setEntryFeedback('error', t('aurion.ph_project_creation_failed'), detail)
         setStatusMessage(detail)
         pushLog({
           source: 'product-hub',
@@ -715,20 +717,20 @@ export const ProductHubModule: React.FC = () => {
       }
 
       const project = mapProjectRecordToAppProject(projectPayload)
-      setEntryFeedback('opening_workspace', 'opening workspace...', `Projeto ${project.name} criado. Preparando handoff para o Vesta.`)
+      setEntryFeedback('opening_workspace', t('aurion.ph_opening_workspace'), t('aurion.ph_projeto_criado_preparando_handoff_para_o_vesta_template', undefined, { name: project.name }))
       pushLog({
         source: 'product-hub',
         level: 'success',
-        message: `project created: ${project.id}`,
+        message: t('aurion.ph_project_created_template', undefined, { id: project.id }),
       })
 
-      setEntryFeedback('loading_canvas', 'loading canvas...', `Cena inicial do Vesta para ${project.name}.`)
+      setEntryFeedback('loading_canvas', t('aurion.ph_loading_canvas'), t('aurion.ph_cena_inicial_do_vesta_para_template', undefined, { name: project.name }))
       const loadResult = await loadProjectIntoVestaCanvas(project, {
         resetExisting: true,
         preferPublishedRevision: false,
       })
       if (!loadResult.ok) {
-        setEntryFeedback('error', 'vesta scene unavailable', loadResult.detail)
+        setEntryFeedback('error', t('aurion.ph_vesta_scene_unavailable'), loadResult.detail)
         setStatusMessage(loadResult.detail)
         pushLog({
           source: 'product-hub',
@@ -748,7 +750,7 @@ export const ProductHubModule: React.FC = () => {
       pushLog({
         source: 'product-hub',
         level: 'success',
-        message: `scene loaded: ${project.id} | ${loadResult.mode}`,
+        message: t('aurion.ph_scene_loaded_template', undefined, { id: project.id, mode: loadResult.mode }),
       })
 
       const seed = params.seed
@@ -771,9 +773,9 @@ export const ProductHubModule: React.FC = () => {
 
   const reopenProjectInVesta = React.useCallback(
     async (project: Project, message: string) => {
-      setEntryFeedback('opening_workspace', 'opening workspace...', `${project.name} em reabertura segura.`)
-      beginCanvasEntryTransition('Reabrindo projeto', `${project.name} -> workspace ativo`)
-      setEntryFeedback('loading_canvas', 'loading canvas...', `Restaurando cena principal de ${project.name}.`)
+      setEntryFeedback('opening_workspace', t('aurion.ph_opening_workspace'), t('aurion.ph_em_reabertura_segura_template', undefined, { name: project.name }))
+      beginCanvasEntryTransition(t('aurion.ph_reabrindo_projeto'), t('aurion.ph_workspace_ativo_template', undefined, { name: project.name }))
+      setEntryFeedback('loading_canvas', t('aurion.ph_loading_canvas'), t('aurion.ph_restaurando_cena_principal_de_template', undefined, { name: project.name }))
       const loadResult = await loadProjectIntoVestaCanvas(mapProjectRecordToAppProject({
         id: project.id,
         project_id: project.id,
@@ -786,7 +788,7 @@ export const ProductHubModule: React.FC = () => {
       })
 
       if (!loadResult.ok) {
-        setEntryFeedback('error', 'vesta scene unavailable', loadResult.detail)
+        setEntryFeedback('error', t('aurion.ph_vesta_scene_unavailable'), loadResult.detail)
         setStatusMessage(loadResult.detail)
         pushLog({
           source: 'product-hub',
@@ -809,7 +811,7 @@ export const ProductHubModule: React.FC = () => {
       pushLog({
         source: 'product-hub',
         level: 'success',
-        message: `scene restored: ${project.id} | ${loadResult.mode}`,
+        message: t('aurion.ph_scene_restored_template', undefined, { id: project.id, mode: loadResult.mode }),
       })
 
       openProjectInVesta(nextProject, message)
@@ -833,7 +835,7 @@ export const ProductHubModule: React.FC = () => {
     const response = await templatesAPI.listExampleTemplates()
     if (response.error) {
       setExampleTemplates([])
-      setTemplatesError('Falha ao carregar templates reais do Product Hub.')
+      setTemplatesError(t('aurion.ph_falha_ao_carregar_templates_reais_do_product_hub'))
       setTemplatesLoading(false)
       return response
     }
@@ -845,11 +847,11 @@ export const ProductHubModule: React.FC = () => {
 
   const handleTemplateAction = React.useCallback(
     async (templateId: string) => {
-      setEntryFeedback('opening_workspace', 'opening workspace...', `Abrindo template ${templateId} no Vesta.`)
+      setEntryFeedback('opening_workspace', t('aurion.ph_opening_workspace'), t('aurion.ph_abrindo_template_no_vesta_template', undefined, { templateId }))
       const response = await templatesAPI.getExampleTemplate(templateId)
       if (response.error || !response.data?.item) {
-        const detail = `Falha ao carregar template ${templateId}.`
-        setEntryFeedback('error', 'failed to load template', detail)
+        const detail = t('aurion.ph_falha_ao_carregar_template_template', undefined, { templateId })
+        setEntryFeedback('error', t('aurion.ph_failed_to_load_template'), detail)
         setStatusMessage(detail)
         pushToast({
           source: 'product-hub',
@@ -861,7 +863,7 @@ export const ProductHubModule: React.FC = () => {
       const payload = response.data.item as VestaSceneSeed
       await prepareVestaEntry({
         name: payload.project?.name || payload.label,
-        description: `${payload.label} carregado como template real do Product Hub.`,
+        description: t('aurion.ph_carregado_como_template_real_do_product_hub_template', undefined, { label: payload.label }),
         metadata: {
           source: 'product_hub',
           entrypoint: 'template',
@@ -869,7 +871,7 @@ export const ProductHubModule: React.FC = () => {
           source_path: payload.source_path || '',
         },
         seed: payload,
-        message: `${payload.label} abriu o Vesta com projeto criado, seed pronta e cena carregada.`,
+        message: t('aurion.ph_abriu_o_vesta_com_projeto_criado_seed_pronta_e_cena_carregada_template', undefined, { label: payload.label }),
       })
     },
     [prepareVestaEntry, pushToast, setEntryFeedback]
@@ -885,12 +887,12 @@ export const ProductHubModule: React.FC = () => {
       if (action.id === 'create-project') {
         await prepareVestaEntry({
           name: 'Novo Projeto',
-          description: 'Projeto inicial criado pelo Product Hub com cena default do Vesta.',
+          description: t('aurion.ph_projeto_inicial_criado_pelo_product_hub_com_cena_default_do_vest'),
           metadata: {
             source: 'product_hub',
             entrypoint: 'novo_projeto',
           },
-          message: 'Novo Projeto criado. Vesta aberto com cena inicial e ferramenta parede pronta.',
+          message: t('aurion.ph_novo_projeto_criado_vesta_aberto_com_cena_inicial_e_ferramenta_p'),
         })
         return
       }
@@ -900,7 +902,7 @@ export const ProductHubModule: React.FC = () => {
         if (candidate) {
           await reopenProjectInVesta(
             candidate,
-            `Projeto ${candidate.name} reaberto. Vesta restaurado com cena e ferramenta parede prontas.`
+            t('aurion.ph_projeto_reaberto_vesta_restaurado_com_cena_e_ferramenta_parede_p_template', undefined, { name: candidate.name })
           )
           return
         }
@@ -908,16 +910,16 @@ export const ProductHubModule: React.FC = () => {
         pushToast({
           source: 'product-hub',
           level: 'warning',
-          message: 'Nenhum projeto recente encontrado. Um novo projeto real sera criado no Vesta.',
+          message: t('aurion.ph_nenhum_projeto_recente_encontrado_um_novo_projeto_real_sera_cria'),
         })
         await prepareVestaEntry({
           name: 'Projeto Recuperado',
-          description: 'Projeto real criado pelo Product Hub porque nao havia projeto recente disponivel.',
+          description: t('aurion.ph_projeto_real_criado_pelo_product_hub_porque_nao_havia_projeto_re'),
           metadata: {
             source: 'product_hub',
             entrypoint: 'abrir_projeto_fallback',
           },
-          message: 'Nenhum projeto recente encontrado. Novo Projeto criado e aberto no Vesta.',
+          message: t('aurion.ph_nenhum_projeto_recente_encontrado_novo_projeto_criado_e_aberto_n'),
         })
         return
       }
@@ -930,8 +932,8 @@ export const ProductHubModule: React.FC = () => {
 
         setEntryFeedback(
           templatesError ? 'error' : 'opening_workspace',
-          templatesError ? 'failed to load template' : 'loading templates...',
-          templatesError || 'Buscando templates reais antes de abrir o Vesta.'
+          templatesError ? t('aurion.ph_failed_to_load_template') : t('aurion.ph_loading_templates'),
+          templatesError || t('aurion.ph_buscando_templates_reais_antes_de_abrir_o_vesta')
         )
         const templateResponse = await loadExampleTemplates()
         const firstTemplate = templateResponse.data?.items?.[0]
@@ -941,8 +943,8 @@ export const ProductHubModule: React.FC = () => {
         }
         setEntryFeedback(
           'error',
-          'failed to load template',
-          templateResponse.error || 'Nenhum template valido foi encontrado para abrir no Vesta.'
+          t('aurion.ph_failed_to_load_template'),
+          templateResponse.error || t('aurion.ph_nenhum_template_valido_foi_encontrado_para_abrir_no_vesta')
         )
         return
       }
@@ -950,7 +952,7 @@ export const ProductHubModule: React.FC = () => {
       if (action.id === 'watch-demo') {
         await prepareVestaEntry({
           name: 'Demo Go-to-Market',
-          description: 'Demo controlada aberta pelo Product Hub com cena default do Vesta.',
+          description: t('aurion.ph_demo_controlada_aberta_pelo_product_hub_com_cena_default_do_vest'),
           metadata: {
             source: 'product_hub',
             entrypoint: 'demo',
@@ -964,7 +966,7 @@ export const ProductHubModule: React.FC = () => {
       if (action.targetModule) {
         openModuleFromHub(action.targetModule)
       }
-      setStatusMessage(`${action.label}: ${action.description}`)
+      setStatusMessage(t('aurion.ph_label_template', undefined, { label: action.label, description: action.description }))
     },
     [
       currentProject,
@@ -985,13 +987,13 @@ export const ProductHubModule: React.FC = () => {
     async (title: string, sourcePath: string) => {
       await prepareVestaEntry({
         name: title,
-        description: `${title} aberto pelo Product Hub com entrada direta no Vesta.`,
+        description: t('aurion.ph_aberto_pelo_product_hub_com_entrada_direta_no_vesta_template', undefined, { title }),
         metadata: {
           source: 'product_hub',
           entrypoint: 'demo_card',
           source_path: sourcePath,
         },
-        message: `${title} abriu o Vesta com projeto criado, cena carregada e canvas pronto para desenhar.`,
+        message: t('aurion.ph_abriu_o_vesta_com_projeto_criado_cena_carregada_e_canvas_pronto_template', undefined, { title }),
       })
     },
     [prepareVestaEntry]
@@ -1002,26 +1004,26 @@ export const ProductHubModule: React.FC = () => {
       const actionKind = disciplineActionKind(discipline, licensingState)
       if (actionKind === 'start_project' && discipline.targetModule) {
         openModuleFromHub(discipline.targetModule)
-        setStatusMessage(`${discipline.name} aberto no workspace canonico.`)
+        setStatusMessage(t('aurion.ph_aberto_no_workspace_canonico_template', undefined, { name: discipline.name }))
         return
       }
       if (actionKind === 'included') {
-        setStatusMessage('Modulo incluido para este tenant no plano atual.')
+        setStatusMessage(t('aurion.ph_modulo_incluido_para_este_tenant_no_plano_atual'))
         return
       }
       if (actionKind === 'awaiting_payment') {
-        setStatusMessage('Pagamento pendente. Entitlements serao ativados apos webhook de confirmacao.')
+        setStatusMessage(t('aurion.ph_pagamento_pendente_entitlements_serao_ativados_apos_webhook_de_c'))
         return
       }
       if (actionKind === 'unavailable') {
-        setStatusMessage('Modulo indisponivel nesta release comercial.')
+        setStatusMessage(t('aurion.ph_modulo_indisponivel_nesta_release_comercial'))
         return
       }
 
       const allowedNow = await checkEntitlement(discipline.moduleId)
       if (allowedNow && discipline.targetModule) {
         openModuleFromHub(discipline.targetModule)
-        setStatusMessage('Modulo liberado por entitlement atualizado.')
+        setStatusMessage(t('aurion.ph_modulo_liberado_por_entitlement_atualizado'))
         return
       }
 
@@ -1035,7 +1037,7 @@ export const ProductHubModule: React.FC = () => {
   )
 
   const linkStatusLabel = React.useCallback((status: LinkStatus): string => {
-    return status === 'confirmed' ? 'confirmado' : 'preparado'
+    return status === 'confirmed' ? t('aurion.ph_confirmado') : t('aurion.ph_preparado')
   }, [])
 
   React.useEffect(() => {
@@ -1047,7 +1049,7 @@ export const ProductHubModule: React.FC = () => {
       if (!mounted) {
         return
       }
-      applyEnvelope(result, 'Licensing shell em fallback local previsivel.')
+      applyEnvelope(result, t('aurion.ph_licensing_shell_em_fallback_local_previsivel'))
     }
 
     void loadStatus()
@@ -1128,7 +1130,7 @@ export const ProductHubModule: React.FC = () => {
                 {!iconError ? (
                   <img
                     src={aurionBrand.assets.iconMark}
-                    alt="Aurion BIM icon"
+                    alt={t('aurion.ph_aurion_bim_icon')}
                     className="h-11 w-11 rounded-md border bg-white/80 object-contain"
                     style={{ borderColor: aurionBrand.colors.border }}
                     onError={() => setIconError(true)}
@@ -1148,24 +1150,24 @@ export const ProductHubModule: React.FC = () => {
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <h1 className="text-2xl font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                        {aurionBrand.productName} Product Hub
+                        {aurionBrand.productName} {t('aurion.ph_product_hub')}
                       </h1>
                       <span className="rounded-full border border-slate-200 bg-white/85 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-slate-700">
-                        Launcher
+                        {t('aurion.ph_launcher')}
                       </span>
                       <span className="rounded-full border border-slate-200 bg-white/85 px-2.5 py-1 text-[11px] text-slate-600">
-                        {currentProject?.name || 'Nenhum projeto ativo'}
+                        {currentProject?.name || t('aurion.ph_nenhum_projeto_ativo')}
                       </span>
                     </div>
                     <p className="mt-1 text-sm max-w-2xl" style={{ color: aurionBrand.colors.textMuted }}>
-                      Criar, retomar, importar ou abrir um template para entrar direto no workspace.
+                      {t('aurion.ph_criar_retomar_importar_ou_abrir_um_template_para_entrar_direto_n')}
                     </p>
                   </div>
 
                   {!logoError ? (
                     <img
                       src={aurionBrand.assets.logoPrimary}
-                      alt="Aurion BIM official logo"
+                      alt={t('aurion.ph_aurion_bim_official_logo')}
                       className="h-10 w-auto object-contain"
                       onError={() => setLogoError(true)}
                       data-testid="aurion-brand-logo"
@@ -1231,7 +1233,7 @@ export const ProductHubModule: React.FC = () => {
                         className="rounded-lg border border-current px-3 py-2 text-xs font-semibold"
                         onClick={() => void loadExampleTemplates()}
                       >
-                        Retry
+                        {t('aurion.ph_retry')}
                       </button>
                     ) : null}
                   </div>
@@ -1248,15 +1250,15 @@ export const ProductHubModule: React.FC = () => {
                 }}
               >
                 <p className="text-[11px] uppercase tracking-wide" style={{ color: aurionBrand.colors.textMuted }}>
-                  Plano
+                  {t('aurion.ph_plano')}
                 </p>
                 <p className="mt-1 text-base font-semibold capitalize" style={{ color: aurionBrand.colors.textPrimary }}>
                   {licensingState.plan}
                 </p>
                 <p className="mt-1 text-xs" style={{ color: aurionBrand.colors.textMuted }}>
                   {licensingState.license_mode === 'dev'
-                    ? 'modo dev local | sem expiracao'
-                    : `trial ${licensingState.trial_active ? 'ativo' : 'inativo'} | dias ${licensingState.days_remaining}`}
+                    ? t('aurion.ph_modo_dev_local_sem_expiracao')
+                    : t('aurion.ph_trial_dias_template', undefined, { state: licensingState.trial_active ? t('aurion.badge_active') : t('aurion.ph_inativo'), days: licensingState.days_remaining })}
                 </p>
               </div>
 
@@ -1268,13 +1270,13 @@ export const ProductHubModule: React.FC = () => {
                 }}
               >
                 <p className="text-[11px] uppercase tracking-wide" style={{ color: aurionBrand.colors.textMuted }}>
-                  Workspace
+                  {t('aurion.workspace')}
                 </p>
                 <p className="mt-1 text-sm font-semibold text-slate-900">
-                  {currentProject?.id || 'project_id pendente'}
+                  {currentProject?.id || t('aurion.ph_project_id_pendente')}
                 </p>
                 <p className="mt-1 text-xs" style={{ color: aurionBrand.colors.textMuted }}>
-                  {currentProject?.revisionId || 'revision_id pendente'}
+                  {currentProject?.revisionId || t('aurion.ph_revision_id_pendente')}
                 </p>
               </div>
 
@@ -1286,13 +1288,13 @@ export const ProductHubModule: React.FC = () => {
                 }}
               >
                 <p className="text-[11px] uppercase tracking-wide" style={{ color: aurionBrand.colors.textMuted }}>
-                  Contexto
+                  {t('aurion.entry_context')}
                 </p>
                 <p className="mt-1 text-sm font-semibold text-slate-900">
-                  {recentProjects[0]?.name || 'Ainda nao ha historico local'}
+                  {recentProjects[0]?.name || t('aurion.ph_ainda_nao_ha_historico_local')}
                 </p>
                 <p className="mt-1 text-xs" style={{ color: aurionBrand.colors.textMuted }}>
-                  comercial {commercialStatusLabel(licensingState.commercial_status)} | pagamento {licensingState.payment_status}
+                  {t('aurion.ph_comercial_pagamento_template', undefined, { status: commercialStatusLabel(licensingState.commercial_status), payment: licensingState.payment_status })}
                 </p>
               </div>
 
@@ -1304,14 +1306,14 @@ export const ProductHubModule: React.FC = () => {
                 }}
               >
                 <p className="text-[11px] uppercase tracking-wide" style={{ color: aurionBrand.colors.textMuted }}>
-                  Fonte
+                  {t('app.source')}
                 </p>
                 <p
                   className="mt-1 text-sm font-semibold"
                   style={{ color: aurionBrand.colors.textPrimary }}
                   data-testid="product-hub-source"
                 >
-                  source: {source} | mode: {licensingState.license_mode}
+                  {t('aurion.ph_source_mode_template', undefined, { source, mode: licensingState.license_mode })}
                 </p>
                 <p className="mt-1 text-xs" style={{ color: aurionBrand.colors.textMuted }}>
                   {licensingState.license_source} | {formatCurrency(licensingState.billing_amount, licensingState.billing_currency)} | {formatDate(licensingState.next_due_date)}
@@ -1326,7 +1328,7 @@ export const ProductHubModule: React.FC = () => {
                       void handleCancelSubscription()
                     }}
                   >
-                    Cancelar assinatura
+                    {t('aurion.ph_cancelar_assinatura')}
                   </button>
                 )}
               </div>
@@ -1347,7 +1349,7 @@ export const ProductHubModule: React.FC = () => {
             className="cursor-pointer list-none px-4 py-3 text-sm font-semibold"
             style={{ color: aurionBrand.colors.textPrimary }}
           >
-            Explorar demos, templates, modulos e comercial
+            {t('aurion.ph_explorar_demos_templates_modulos_e_comercial')}
           </summary>
           <div className="space-y-4 px-4 pb-4">
 
@@ -1361,13 +1363,13 @@ export const ProductHubModule: React.FC = () => {
           <div className="flex flex-col gap-2 lg:flex-row lg:items-end lg:justify-between">
             <div>
               <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Demo controlada de pre-lancamento
+                {t('aurion.ph_demo_controlada_de_pre_lancamento')}
               </h2>
               <p className="text-sm mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Do terreno ao orcamento em minutos para engenheiros e arquitetos de pequenos escritorios.
+                {t('aurion.ph_do_terreno_ao_orcamento_em_minutos_para_engenheiros_e_arquitetos')}
               </p>
               <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Projeto base fixo: <span className="font-medium">examples/go_to_market_demo.json</span>
+                {t('aurion.ph_projeto_base_fixo')} <span className="font-medium">examples/go_to_market_demo.json</span>
               </p>
             </div>
             <div
@@ -1378,7 +1380,7 @@ export const ProductHubModule: React.FC = () => {
                 color: aurionBrand.colors.textMuted,
               }}
             >
-              roteiro alvo: 80-120s
+              {t('aurion.ph_roteiro_alvo_80_120s')}
             </div>
           </div>
 
@@ -1393,14 +1395,14 @@ export const ProductHubModule: React.FC = () => {
                   void handleHeroAction({
                     id: step.id,
                     label: step.label,
-                    description: `Passo ${index + 1} do roteiro controlado (${step.duration}).`,
+                    description: t('aurion.ph_passo_do_roteiro_controlado_template', undefined, { step: index + 1, duration: step.duration }),
                     targetModule: step.targetModule,
                   })
                 }
               >
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Passo {index + 1}</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.ph_passo_template', undefined, { step: index + 1 } )}</div>
                 <div className="mt-1 text-sm font-semibold text-slate-900">{step.label}</div>
-                <div className="mt-1 text-xs text-slate-500">Tempo alvo: {step.duration}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.ph_tempo_alvo_template', undefined, { duration: step.duration } )}</div>
               </button>
             ))}
           </div>
@@ -1409,19 +1411,19 @@ export const ProductHubModule: React.FC = () => {
         <SmallBimEditorDemo
           onOpenModule={(moduleId) => {
             openModuleFromHub(moduleId)
-            setStatusMessage(`Demo BIM comercial direcionou o fluxo para ${getModulePresentation(moduleId).publicName}.`)
+            setStatusMessage(t('aurion.ph_demo_bim_comercial_direcionou_o_fluxo_para_template', undefined, { name: getModulePresentation(moduleId).publicName }))
           }}
           onOpenVestaSeed={(seed) => {
             void prepareVestaEntry({
               name: seed.project?.name || seed.label,
-              description: `${seed.label} convertido em seed real da Small BIM Demo.`,
+              description: t('aurion.ph_convertido_em_seed_real_da_small_bim_demo_template', undefined, { label: seed.label }),
               metadata: {
                 source: 'product_hub',
                 entrypoint: 'small_bim_demo',
                 seed_id: seed.seed_id,
               },
               seed,
-              message: `${seed.label} abriu o Vesta com projeto criado, seed pronta e canvas restaurado.`,
+              message: t('aurion.ph_abriu_o_vesta_com_projeto_criado_seed_pronta_e_canvas_restaurado_template', undefined, { label: seed.label }),
             })
           }}
         />
@@ -1436,25 +1438,24 @@ export const ProductHubModule: React.FC = () => {
           <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
             <div>
               <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Showcase outdoor e templates reais
+                {t('aurion.ph_showcase_outdoor_e_templates_reais')}
               </h2>
               <p className="text-sm mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Paisagismo, piscinas, esportes e templates de implantacao agora entram no Product Hub como carga real,
-                com bridge para o Vesta e leitura pronta de catalogo comercial.
+                {t('aurion.ph_paisagismo_piscinas_esportes_e_templates_de_implantacao_agora_en')}
               </p>
             </div>
             <div className="grid grid-cols-3 gap-2 text-center">
               <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
                 <div className="text-lg font-semibold text-slate-900">{exampleTemplates.length}</div>
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Templates</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('verilastro.templates')}</div>
               </div>
               <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
                 <div className="text-lg font-semibold text-slate-900">{outdoorCatalogCount}</div>
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Outdoor</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.ph_outdoor')}</div>
               </div>
               <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
-                <div className="text-lg font-semibold text-slate-900">Vesta</div>
-                <div className="text-[11px] uppercase tracking-wide text-slate-500">Bridge</div>
+                <div className="text-lg font-semibold text-slate-900">{t('aurion.ph_vesta')}</div>
+                <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.ph_bridge')}</div>
               </div>
             </div>
           </div>
@@ -1504,14 +1505,14 @@ export const ProductHubModule: React.FC = () => {
             <div className="flex items-center justify-between gap-3">
               <div>
                 <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                  Mapa de produto x implementacao
+                  {t('aurion.ph_mapa_de_produto_x_implementacao')}
                 </h2>
                 <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                  A UI fala em nome de produto; os servicos internos e contratos seguem preservados em SAFE MODE.
+                  {t('aurion.ph_a_ui_fala_em_nome_de_produto_os_servicos_internos_e_contratos_se')}
                 </p>
               </div>
               <span className="text-xs" style={{ color: aurionBrand.colors.textMuted }}>
-                compatibilidade legacy preservada
+                {t('aurion.ph_compatibilidade_legacy_preservada')}
               </span>
             </div>
             <div className="mt-3 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3">
@@ -1529,7 +1530,7 @@ export const ProductHubModule: React.FC = () => {
                         {presentation.publicName} - {presentation.publicSubtitle}
                       </div>
                     </div>
-                    <div className="mt-1 text-xs text-slate-500">surface canonica alinhada ao produto</div>
+                    <div className="mt-1 text-xs text-slate-500">{t('aurion.ph_surface_canonica_alinhada_ao_produto')}</div>
                   </div>
                 )
               })}
@@ -1539,15 +1540,14 @@ export const ProductHubModule: React.FC = () => {
           <div className="flex items-center justify-between">
             <div>
               <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Demos rapidas
+                {t('aurion.ph_demos_rapidas')}
               </h2>
               <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Fluxos baseados nos exemplos reais do workspace para arquitetura, Vesta, Vulcano, Lares,
-                paisagismo, solar e piscinas.
+                {t('aurion.ph_fluxos_baseados_nos_exemplos_reais_do_workspace_para_arquitetura')}
               </p>
             </div>
             <span className="text-xs" style={{ color: aurionBrand.colors.textMuted }}>
-              examples/ + sample IFC
+              {t('aurion.ph_examples_sample_ifc')}
             </span>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
@@ -1562,7 +1562,7 @@ export const ProductHubModule: React.FC = () => {
                   <p className="text-sm text-gray-600 mt-1">{demo.description}</p>
                 </div>
                 <div className="text-xs text-gray-500">
-                  Fonte sugerida: <span className="font-medium text-gray-700">{demo.sourcePath}</span>
+                  {t('aurion.ph_fonte_sugerida')} <span className="font-medium text-gray-700">{demo.sourcePath}</span>
                 </div>
                 <button
                   type="button"
@@ -1574,7 +1574,7 @@ export const ProductHubModule: React.FC = () => {
                   }}
                   onClick={() => void handleDemoAction(demo.title, demo.sourcePath)}
                 >
-                  {demo.actionLabel || 'Abrir demo'}
+                  {demo.actionLabel || t('aurion.ph_abrir_demo')}
                 </button>
               </article>
             ))}
@@ -1585,10 +1585,10 @@ export const ProductHubModule: React.FC = () => {
           <div className="flex items-center justify-between">
             <div>
               <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Templates carregaveis
+                {t('aurion.ph_templates_carregaveis')}
               </h2>
               <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Seeds reais com niveis, grids, zones, orientacao, custo base e handoffs para virar carga no produto.
+                {t('aurion.ph_seeds_reais_com_niveis_grids_zones_orientacao_custo_base_e_hando')}
               </p>
             </div>
             <span className="text-xs" style={{ color: aurionBrand.colors.textMuted }}>
@@ -1598,22 +1598,22 @@ export const ProductHubModule: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
             {templatesLoading ? (
               <article className="bg-white border border-slate-200 rounded-lg p-4 flex flex-col gap-3">
-                <div className="text-base font-semibold text-slate-900">Carregando templates...</div>
+                <div className="text-base font-semibold text-slate-900">{t('aurion.ph_carregando_templates')}</div>
                 <div className="text-sm text-slate-600">
-                  Buscando seeds reais de onboarding para abrir no Vesta.
+                  {t('aurion.ph_buscando_seeds_reais_de_onboarding_para_abrir_no_vesta')}
                 </div>
               </article>
             ) : null}
             {!templatesLoading && templatesError ? (
               <article className="bg-rose-50 border border-rose-200 rounded-lg p-4 flex flex-col gap-3">
-                <div className="text-base font-semibold text-rose-900">Falha ao carregar template</div>
+                <div className="text-base font-semibold text-rose-900">{t('aurion.ph_falha_ao_carregar_template')}</div>
                 <div className="text-sm text-rose-800">{templatesError}</div>
                 <button
                   type="button"
                   className="h-9 px-3 rounded-md text-sm font-medium border border-rose-300 bg-white text-rose-900"
                   onClick={() => void loadExampleTemplates()}
                 >
-                  Retry
+                  {t('aurion.ph_retry')}
                 </button>
               </article>
             ) : null}
@@ -1625,17 +1625,16 @@ export const ProductHubModule: React.FC = () => {
                 <div>
                   <h3 className="text-base font-semibold text-gray-900">{template.label}</h3>
                   <p className="text-sm text-gray-600 mt-1">
-                    {template.domain || 'produto'} | {template.use_type || 'seed'} |{' '}
-                    {template.level_count} nivel(is)
+                    {t('aurion.ph_nivel_is_template', undefined, { domain: template.domain || 'produto', useType: template.use_type || 'seed', count: template.level_count })}
                   </p>
                 </div>
                 <div className="text-xs text-gray-500">
-                  Fonte real: <span className="font-medium text-gray-700">{template.source_path}</span>
+                  {t('aurion.ph_fonte_real')} <span className="font-medium text-gray-700">{template.source_path}</span>
                 </div>
                 <div className="flex flex-wrap gap-2 text-[11px] text-slate-500">
-                  <span>{template.wall_count} paredes</span>
-                  <span>{template.zone_count} zones</span>
-                  <span>{template.module_handoffs.slice(0, 3).join(' / ') || 'handoff base'}</span>
+                  <span>{t('aurion.ph_paredes_template', undefined, { count: template.wall_count })}</span>
+                  <span>{t('aurion.ph_zones_template', undefined, { count: template.zone_count })}</span>
+                  <span>{template.module_handoffs.slice(0, 3).join(' / ') || t('aurion.ph_handoff_base')}</span>
                 </div>
                 <button
                   type="button"
@@ -1647,15 +1646,15 @@ export const ProductHubModule: React.FC = () => {
                   }}
                   onClick={() => void handleTemplateAction(template.template_id)}
                 >
-                  Carregar no Vesta
+                  {t('aurion.ph_carregar_no_vesta')}
                 </button>
               </article>
             ))}
             {!templatesLoading && !templatesError && exampleTemplates.length === 0 ? (
               <article className="bg-white border border-slate-200 rounded-lg p-4 flex flex-col gap-3">
-                <div className="text-base font-semibold text-slate-900">Nenhum template encontrado</div>
+                <div className="text-base font-semibold text-slate-900">{t('aurion.ph_nenhum_template_encontrado')}</div>
                 <div className="text-sm text-slate-600">
-                  O Product Hub continua disponivel para Novo Projeto, Abrir Projeto e Demo Guiada.
+                  {t('aurion.ph_o_product_hub_continua_disponivel_para_novo_projeto_abrir_projet')}
                 </div>
               </article>
             ) : null}
@@ -1666,15 +1665,15 @@ export const ProductHubModule: React.FC = () => {
           <div className="flex items-center justify-between">
             <div>
               <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Modulos canonicos
+                {t('aurion.ph_modulos_canonicos')}
               </h2>
               <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Catalog, Athena e Minerva seguem como suporte seguro dentro destes fluxos.
+                {t('aurion.ph_catalog_athena_e_minerva_seguem_como_suporte_seguro_dentro_deste')}
               </p>
             </div>
             {licensingState.loading ? (
               <span className="text-xs" style={{ color: aurionBrand.colors.textMuted }}>
-                carregando licensing...
+                {t('aurion.ph_carregando_licensing')}
               </span>
             ) : null}
           </div>
@@ -1688,7 +1687,7 @@ export const ProductHubModule: React.FC = () => {
                   key={discipline.id}
                   id={discipline.id}
                   name={`${presentation.publicName} - ${presentation.publicSubtitle}`}
-                  description={`${discipline.description} Naming canonico ativo no produto.`}
+                  description={t('aurion.ph_naming_canonico_ativo_no_produto_template', undefined, { description: discipline.description })}
                   iconSrc={presentation.brandIconPath}
                   status={statusText(discipline.status)}
                   planAvailability={disciplinePlanLabel(discipline, licensingState)}
@@ -1710,7 +1709,7 @@ export const ProductHubModule: React.FC = () => {
 
         <section className="space-y-2">
           <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-            Planos e assinatura
+            {t('aurion.ph_planos_e_assinatura')}
           </h2>
           <div
             className="border rounded-lg p-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between"
@@ -1722,10 +1721,10 @@ export const ProductHubModule: React.FC = () => {
           >
             <div>
               <p className="text-sm font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Ciclo de cobranca
+                {t('aurion.ph_ciclo_de_cobranca')}
               </p>
               <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-                Escolha mensal, trimestral ou anual para iniciar nova assinatura ou trocar de plano.
+                {t('aurion.ph_escolha_mensal_trimestral_ou_anual_para_iniciar_nova_assinatura')}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -1815,13 +1814,13 @@ export const ProductHubModule: React.FC = () => {
         >
           <div>
             <h2 className="text-base font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-              Bloco institucional e legal
+              {t('aurion.ph_bloco_institucional_e_legal')}
             </h2>
             <p className="text-sm mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-              {aurionBrand.legal.software} e um produto comercial proprietario. {aurionBrand.legal.license}
+              {t('aurion.ph_e_um_produto_comercial_proprietario_template', undefined, { software: aurionBrand.legal.software, license: aurionBrand.legal.license })}
             </p>
             <p className="text-xs mt-1" style={{ color: aurionBrand.colors.textMuted }}>
-              Titular: {aurionBrand.legal.owner} | ano-base: {aurionBrand.legal.year} | contato:{' '}
+              {t('aurion.ph_titular_ano_base_contato_template', undefined, { owner: aurionBrand.legal.owner, year: aurionBrand.legal.year })}{' '}
               <a href={`mailto:${aurionBrand.legal.contactEmail}`} className="underline">
                 {aurionBrand.legal.contactEmail}
               </a>
@@ -1831,7 +1830,7 @@ export const ProductHubModule: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
               <h3 className="text-sm font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Presenca oficial
+                {t('aurion.ph_presenca_oficial')}
               </h3>
               <ul className="text-sm mt-2 space-y-1" data-testid="official-presence-links">
                 {aurionBrand.legal.officialPresenceLinks.map((link) => (
@@ -1849,7 +1848,7 @@ export const ProductHubModule: React.FC = () => {
 
             <div>
               <h3 className="text-sm font-semibold" style={{ color: aurionBrand.colors.textPrimary }}>
-                Base legal/comercial
+                {t('aurion.ph_base_legal_comercial')}
               </h3>
               <ul className="text-sm mt-2 space-y-1">
                 {aurionBrand.legal.legalLinks.map((link) => (

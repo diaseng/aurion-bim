@@ -1,4 +1,6 @@
 import React, { useRef, useEffect } from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
+import type { MessageKey } from '@/i18n/messages'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -128,51 +130,51 @@ const IDLE_RENDER_DELAY_MS: Record<ViewerQuality, number> = {
 const VIEWER_METRICS_OVERLAY_ENABLED = shouldEnableViewerMetricsOverlay()
 const VIEWER_METRICS_LOG_ENABLED = shouldLogViewerMetrics()
 const GEO_LAYER_LABELS = {
-  osm: 'OSM',
-  satellite: 'Satelite',
-  terrain: 'Terreno',
-  trees: 'Arvores',
-  water: 'Agua',
+  osm: 'aurion.bimv_osm',
+  satellite: 'aurion.bimv_satelite',
+  terrain: 'aurion.terrain',
+  trees: 'aurion.bimv_arvores',
+  water: 'aurion.bimv_agua',
 } as const
-const ELEMENT_LAYER_LABELS: Record<string, string> = {
-  'vesta-walls': 'Paredes',
-  'vesta-openings': 'Aberturas',
-  'vesta-slabs': 'Lajes',
-  'vesta-ceilings': 'Forros',
-  'vesta-roofs': 'Coberturas',
-  'vesta-stairs': 'Escadas',
-  'vesta-rooms': 'Ambientes',
-  'vesta-guides': 'Guides',
-  'vesta-grids': 'Grids',
-  'central-ifc': 'Modelo IFC central',
-  'flora-zones': 'Zones',
-  'flora-vegetation': 'Vegetacao',
-  'flora-hardscape': 'Hardscape',
-  'flora-furniture': 'Mobiliario',
-  'flora-irrigation': 'Irrigacao',
-  'flora-lighting': 'Iluminacao Outdoor',
-  'naiade-water': 'Piscinas e Agua',
-  'stadium-courts': 'Quadras',
-  'stadium-support': 'Support Zones',
-  'stadium-equipment': 'Equipamentos',
-  'stadium-lighting': 'Iluminacao',
-  'stadium-assets': 'Assets Outdoor',
-  'topos-terrain': 'Terreno Modelado',
-  'topos-excavation': 'Corte e Aterro',
-  'topos-editor': 'Editor de Implantacao',
+const ELEMENT_LAYER_LABELS: Record<string, MessageKey> = {
+  'vesta-walls': 'aurion.walls',
+  'vesta-openings': 'aurion.bimv_aberturas',
+  'vesta-slabs': 'aurion.bimv_lajes',
+  'vesta-ceilings': 'aurion.bimv_forros',
+  'vesta-roofs': 'aurion.bimv_coberturas',
+  'vesta-stairs': 'aurion.bimv_escadas',
+  'vesta-rooms': 'aurion.rooms',
+  'vesta-guides': 'aurion.bimv_guides',
+  'vesta-grids': 'aurion.tree_grids',
+  'central-ifc': 'aurion.bimv_modelo_ifc_central',
+  'flora-zones': 'aurion.flora_zones',
+  'flora-vegetation': 'aurion.flora_vegetation_2',
+  'flora-hardscape': 'aurion.tree_hardscape',
+  'flora-furniture': 'aurion.flora_furniture',
+  'flora-irrigation': 'aurion.flora_irrigation',
+  'flora-lighting': 'aurion.bimv_iluminacao_outdoor',
+  'naiade-water': 'aurion.bimv_piscinas_e_agua',
+  'stadium-courts': 'aurion.stad_courts',
+  'stadium-support': 'aurion.bimv_support_zones',
+  'stadium-equipment': 'aurion.stad_equipment',
+  'stadium-lighting': 'aurion.stad_lighting_plain',
+  'stadium-assets': 'aurion.bimv_assets_outdoor',
+  'topos-terrain': 'aurion.bimv_terreno_modelado',
+  'topos-excavation': 'aurion.bimv_corte_e_aterro',
+  'topos-editor': 'aurion.bimv_editor_de_implantacao',
 }
 const FIRST_ACTION_COPY: Record<string, { title: string; instruction: string }> = {
   lares: {
-    title: 'Insira um móvel',
-    instruction: 'Arraste do catálogo ou clique para começar',
+    title: 'aurion.bimv_insira_um_movel',
+    instruction: 'aurion.bimv_arraste_do_catalogo_ou_clique_para_comecar',
   },
   naiade: {
-    title: 'Crie uma piscina',
-    instruction: 'Defina o formato no canvas',
+    title: 'aurion.bimv_crie_uma_piscina',
+    instruction: 'aurion.bimv_defina_o_formato_no_canvas',
   },
   stadium: {
-    title: 'Insira elementos esportivos',
-    instruction: 'Comece posicionando no campo',
+    title: 'aurion.bimv_insira_elementos_esportivos',
+    instruction: 'aurion.bimv_comece_posicionando_no_campo',
   },
 }
 const GEO_ONLY_LAYER_KEYS = new Set(['osm', 'satellite', 'terrain', 'trees', 'water'])
@@ -186,7 +188,7 @@ function safeArray(value: unknown): any[] {
 function formatElementLayerLabel(layer: string): string {
   const normalized = String(layer || '').toLowerCase()
   if (ELEMENT_LAYER_LABELS[normalized]) {
-    return ELEMENT_LAYER_LABELS[normalized]
+    return t(ELEMENT_LAYER_LABELS[normalized])
   }
   return normalized
     .split(/[_-]+/)
@@ -721,7 +723,7 @@ function snapPreviewPoint(
 
   return {
     snappedWorld,
-    label: `snap: host ${snappedWorld[0].toFixed(1)}, ${snappedWorld[1].toFixed(1)}`,
+    label: t('aurion.bimv_snap_host_template', undefined, { x: snappedWorld[0].toFixed(1), y: snappedWorld[1].toFixed(1) }),
     snappedToElement: true,
   }
 }
@@ -762,6 +764,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
   analysis,
   ...props
 }) => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const [viewerMetricsSnapshot, setViewerMetricsSnapshot] = React.useState<ViewerMetricsSnapshot | null>(null)
   const [geoState, setGeoState] = React.useState(() => buildInitialViewerGeoState(sceneData?.viewerGeo))
   const [elementLayerVisibility, setElementLayerVisibility] = React.useState<Record<string, boolean>>({})
@@ -818,16 +821,16 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
 
   const fallbackCanvasHud = React.useMemo(
     () => ({
-      title: 'Canvas HUD',
-      currentTool: shellHud.toolLabel || activeRibbonAction || 'Selecionar',
+      title: t('aurion.bimv_canvas_hud'),
+      currentTool: shellHud.toolLabel || activeRibbonAction || t('aurion.select'),
       interactionState: shellInteractionState,
-      instructions: [shellHud.hint || 'Selecione uma ferramenta para continuar no canvas.'],
-      snapState: shellHud.snap || (snapToGrid || snapToVertices ? 'snap: contextual' : 'snap: livre'),
-      gridState: `${showGrid ? 'grid on' : 'grid off'} | ${activeScaleLabel}`,
-      lines: [shellHud.hint || 'Selecione uma ferramenta para continuar no canvas.'],
+      instructions: [shellHud.hint || t('aurion.bimv_selecione_uma_ferramenta_para_continuar_no_canvas')],
+      snapState: shellHud.snap || (snapToGrid || snapToVertices ? t('aurion.bimv_snap_contextual') : t('aurion.bimv_snap_livre')),
+      gridState: `${showGrid ? t('aurion.bimv_grid_on') : t('aurion.bimv_grid_off')} | ${activeScaleLabel}`,
+      lines: [shellHud.hint || t('aurion.bimv_selecione_uma_ferramenta_para_continuar_no_canvas')],
       badges: [
-        `tool ${shellHud.toolLabel || activeRibbonAction || 'Selecionar'}`,
-        `elements ${safeArray(sceneData?.elements).length}`,
+        t('aurion.bimv_tool_template', undefined, { tool: shellHud.toolLabel || activeRibbonAction || t('aurion.select') }),
+        t('aurion.bimv_elements_template', undefined, { count: safeArray(sceneData?.elements).length }),
       ],
     }),
     [
@@ -841,6 +844,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
       showGrid,
       snapToGrid,
       snapToVertices,
+      i18nTick,
     ]
   )
   const effectiveCanvasHud = React.useMemo(
@@ -868,7 +872,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
 
   const availableElementLayers = React.useMemo(
     () => collectElementLayerDefinitions(sceneData),
-    [sceneData]
+    [sceneData, i18nTick]
   )
   const showElementLayersPanel = React.useMemo(() => {
     if (!availableElementLayers.length) {
@@ -1266,7 +1270,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
         selectElements([String(resolvedElement.id)])
         setShellSelectionSummary({
           title: String(resolvedElement.name || resolvedElement.id),
-          subtitle: String(resolvedElement.type || resolvedElement.discipline || 'Elemento selecionado'),
+          subtitle: String(resolvedElement.type || resolvedElement.discipline || t('aurion.bimv_elemento_selecionado')),
           badges: [String(resolvedElement.type || 'element'), String(resolvedElement.discipline || 'workspace')],
           fields: [
             {
@@ -1786,33 +1790,33 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
     }
     if (previewToolIntent === 'wall') {
       return drawAnchor
-        ? ['Arraste para definir o comprimento', 'Clique de novo ou Enter para confirmar', 'Esc cancela']
-        : ['Clique para iniciar a parede', 'Mova o cursor para prever', 'Snap visivel']
+        ? [t('aurion.bimv_arraste_para_definir_o_comprimento'), t('aurion.bimv_clique_de_novo_ou_enter_para_confirmar'), t('aurion.bimv_esc_cancela')]
+        : [t('aurion.bimv_clique_para_iniciar_a_parede'), t('aurion.bimv_mova_o_cursor_para_prever'), t('aurion.bimv_snap_visivel')]
     }
     if (previewToolIntent === 'door') {
-      return ['Passe sobre uma parede', 'Clique para inserir a porta', 'Esc cancela']
+      return [t('aurion.bimv_passe_sobre_uma_parede'), t('aurion.bimv_clique_para_inserir_a_porta'), t('aurion.bimv_esc_cancela')]
     }
     if (previewToolIntent === 'window') {
-      return ['Passe sobre uma parede', 'Clique para inserir a janela', 'Esc cancela']
+      return [t('aurion.bimv_passe_sobre_uma_parede'), t('aurion.bimv_clique_para_inserir_a_janela'), t('aurion.bimv_esc_cancela')]
     }
     if (previewToolIntent === 'measure') {
       return drawAnchor
-        ? ['Arraste para medir', 'Clique de novo ou Enter para confirmar', 'Esc cancela']
-        : ['Clique para medir', 'Mova o cursor para prever', 'Snap visivel']
+        ? [t('aurion.bimv_arraste_para_medir'), t('aurion.bimv_clique_de_novo_ou_enter_para_confirmar'), t('aurion.bimv_esc_cancela')]
+        : [t('aurion.bimv_clique_para_medir'), t('aurion.bimv_mova_o_cursor_para_prever'), t('aurion.bimv_snap_visivel')]
     }
     if (previewToolIntent === 'linear') {
       return drawAnchor
-        ? ['Arraste para definir o caminho', 'Clique de novo ou Enter para confirmar', 'Esc cancela']
-        : ['Mova o cursor para prever', 'Clique para ancorar', 'Snap visivel']
+        ? [t('aurion.bimv_arraste_para_definir_o_caminho'), t('aurion.bimv_clique_de_novo_ou_enter_para_confirmar'), t('aurion.bimv_esc_cancela')]
+        : [t('aurion.bimv_mova_o_cursor_para_prever'), t('aurion.bimv_clique_para_ancorar'), t('aurion.bimv_snap_visivel')]
     }
     if (previewToolIntent === 'placement') {
-      return ['Mova o cursor para prever', 'Clique para posicionar', 'Esc cancela']
+      return [t('aurion.bimv_mova_o_cursor_para_prever'), t('aurion.bimv_clique_para_posicionar'), t('aurion.bimv_esc_cancela')]
     }
     if (previewToolIntent === 'area') {
-      return ['Mova o cursor para prever', 'Clique para ancorar', 'Esc cancela']
+      return [t('aurion.bimv_mova_o_cursor_para_prever'), t('aurion.bimv_clique_para_ancorar'), t('aurion.bimv_esc_cancela')]
     }
     return base
-  }, [drawAnchor, effectiveCanvasHud.instructions, effectiveCanvasHud.lines, previewToolIntent, showLivePreview])
+  }, [drawAnchor, effectiveCanvasHud.instructions, effectiveCanvasHud.lines, previewToolIntent, showLivePreview, i18nTick])
 
   const resolvedHudSnapState = pointerPreview?.snapLabel || effectiveCanvasHud.snapState || null
   const resolvedHudBadges = React.useMemo(() => {
@@ -1835,28 +1839,25 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
           {collaboration ? (
             <div className="rounded-xl border border-slate-200/80 bg-white/95 px-3 py-2 shadow-sm backdrop-blur">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                Colaboracao
+                {t('aurion.bimv_colaboracao')}
               </div>
               <div className="mt-1 text-sm text-slate-700">
                 {collaboration.active_user_count > 0
-                  ? `Usuarios ativos: ${collaboration.active_users
-                      .slice(0, 4)
-                      .map((user) => user.user_name || user.user_id)
-                      .join(', ')}`
-                  : 'Nenhum usuario ativo no projeto.'}
+                  ? t('aurion.bimv_usuarios_ativos_template', undefined, { users: collaboration.active_users.slice(0, 4).map((user) => user.user_name || user.user_id).join(', ') })
+                  : t('aurion.bimv_nenhum_usuario_ativo_no_projeto')}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Locks ativos: {collaboration.lock_count}
+                {t('aurion.bimv_locks_ativos_template', undefined, { count: collaboration.lock_count })}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Ultimo editor:{' '}
+                {t('aurion.bimv_ultimo_editor')}{' '}
                 {collaboration.last_editor
-                  ? `${collaboration.last_editor.user_name || collaboration.last_editor.user_id} em ${collaboration.last_editor.active_module}`
+                  ? t('aurion.bimv_em_template', undefined, { user: collaboration.last_editor.user_name || collaboration.last_editor.user_id, module: collaboration.last_editor.active_module })
                   : 'n/a'}
               </div>
               {collaboration.editing_element_id ? (
                 <div className="mt-1 text-xs text-amber-700">
-                  Editando: {collaboration.editing_element_id}
+                  {t('aurion.bimv_editando_template', undefined, { id: collaboration.editing_element_id })}
                 </div>
               ) : null}
             </div>
@@ -1865,22 +1866,22 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
           {coordination ? (
             <div className="rounded-xl border border-slate-200/80 bg-white/95 px-3 py-2 shadow-sm backdrop-blur">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                Coordination
+                {t('aurion.bimv_coordination')}
               </div>
               <div className="mt-1 text-sm text-slate-700">
-                Clashes: {coordination.clash_count} | abertos: {coordination.open_clash_count}
+                {t('aurion.bimv_clashes_abertos_template', undefined, { count: coordination.clash_count, open: coordination.open_clash_count })}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Revisao: {coordination.active_revision_id || 'n/a'}
+                {t('aurion.bimv_revisao_template', undefined, { id: coordination.active_revision_id || 'n/a' })}
               </div>
               {coordination.focused_clash_id ? (
                 <div className="mt-1 text-xs text-slate-500">
-                  Clash: {coordination.focused_clash_id}
+                  {t('aurion.bimv_clash_template', undefined, { id: coordination.focused_clash_id })}
                 </div>
               ) : null}
               {coordination.focused_severity ? (
                 <div className="mt-1 text-xs text-rose-700">
-                  Severidade: {coordination.focused_severity} | status: {coordination.focused_status || 'open'}
+                  {t('aurion.bimv_severidade_status_template', undefined, { severity: coordination.focused_severity, status: coordination.focused_status || 'open' })}
                 </div>
               ) : null}
             </div>
@@ -1889,20 +1890,20 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
           {review ? (
             <div className="rounded-xl border border-slate-200/80 bg-white/95 px-3 py-2 shadow-sm backdrop-blur">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                Review
+                {t('aurion.tree_review')}
               </div>
               <div className="mt-1 text-sm text-slate-700">
-                {review.review_status ? `Status: ${review.review_status}` : 'Sem review selecionado.'}
+                {review.review_status ? t('aurion.bimv_status_template', undefined, { status: review.review_status }) : t('aurion.bimv_sem_review_selecionado')}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Comentarios: {review.comment_count} | abertos: {review.open_comment_count}
+                {t('aurion.bimv_comentarios_abertos_template', undefined, { count: review.comment_count, open: review.open_comment_count })}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Revisao: {review.active_revision_id || 'n/a'}
+                {t('aurion.bimv_revisao_template', undefined, { id: review.active_revision_id || 'n/a' })}
               </div>
               {review.focused_element_id ? (
                 <div className="mt-1 text-xs text-sky-700">
-                  Highlight: {review.focused_element_id}
+                  {t('aurion.bimv_highlight_template', undefined, { id: review.focused_element_id })}
                 </div>
               ) : null}
             </div>
@@ -1911,20 +1912,19 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
           {analysis ? (
             <div className="rounded-xl border border-slate-200/80 bg-white/95 px-3 py-2 shadow-sm backdrop-blur">
               <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                Analysis
+                {t('aurion.bimv_analysis')}
               </div>
               <div className="mt-1 text-sm text-slate-700">
-                Warnings: {analysis.warnings.length} | highlights: {analysis.highlighted_elements.length}
+                {t('aurion.bimv_warnings_highlights_template', undefined, { warnings: analysis.warnings.length, highlights: analysis.highlighted_elements.length })}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                High: {Number(analysis.severity_counts?.high ?? 0)} | medium: {Number(analysis.severity_counts?.medium ?? 0)} | groups:{' '}
-                {analysis.issue_groups?.length ?? 0}
+                {t('aurion.bimv_high_medium_groups_template', undefined, { high: Number(analysis.severity_counts?.high ?? 0), medium: Number(analysis.severity_counts?.medium ?? 0), groups: analysis.issue_groups?.length ?? 0 })}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Disciplina: {analysis.discipline || 'n/a'}
+                {t('aurion.bimv_disciplina_template', undefined, { discipline: analysis.discipline || 'n/a' })}
               </div>
               {selectedElementId ? (
-                <div className="mt-1 text-xs text-teal-700">Selecionado: {selectedElementId}</div>
+                <div className="mt-1 text-xs text-teal-700">{t('aurion.bimv_selecionado_template', undefined, { id: selectedElementId } )}</div>
               ) : null}
             </div>
           ) : null}
@@ -1939,7 +1939,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
       {deletingElementId ? (
         <div className="pointer-events-none absolute left-1/2 top-4 z-[13] -translate-x-1/2">
           <div className="rounded-full border border-rose-200 bg-rose-50/95 px-3 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-rose-700 shadow-sm">
-            Removendo {deletingElementId}
+            {t('aurion.bimv_removendo_template', undefined, { id: deletingElementId })}
           </div>
         </div>
       ) : null}
@@ -2033,16 +2033,16 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
       ) : null}
       {editingSurface?.enabled && selectedElementId ? (
         <div className="absolute bottom-3 left-3 z-10 w-[280px] rounded-xl border border-slate-200/90 bg-white/95 p-3 shadow-sm backdrop-blur">
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Viewer editor</div>
+          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.bimv_viewer_editor')}</div>
           <div className="mt-1 text-sm font-semibold text-slate-900">
             {editingSurface.selectedLabel || String(selectedElementId)}
           </div>
           <div className="mt-1 text-xs text-slate-500">
-            Gizmo seguro: {editingSurface.mode} | {editingSurface.snapLabel || 'snap 0.5m'}
+            {t('aurion.bimv_gizmo_seguro_template', undefined, { mode: editingSurface.mode, snap: editingSurface.snapLabel || t('aurion.bimv_snap_0_5m') })}
           </div>
           <div className="mt-2 flex flex-wrap gap-2 text-[11px]">
             <span className="rounded-full border border-sky-200 bg-sky-50 px-2 py-1 text-sky-700">
-              {editingSurface.snapLabel || 'snap 0.5m'}
+              {editingSurface.snapLabel || t('aurion.bimv_snap_0_5m')}
             </span>
             {editingSurface.constraintLabel ? (
               <span className="rounded-full border border-violet-200 bg-violet-50 px-2 py-1 text-violet-700">
@@ -2050,7 +2050,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
               </span>
             ) : (
               <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-slate-600">
-                sem constraints destacadas
+                {t('aurion.bimv_sem_constraints_destacadas')}
               </span>
             )}
           </div>
@@ -2085,10 +2085,10 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
             </button>
             <button type="button" className="rounded-lg border border-slate-900 bg-slate-900 px-2 py-2 text-xs font-medium text-white" onClick={() => onRequestTransform?.({ mode: editingSurface.mode, axis: editingSurface.mode === 'move' ? 'x' : undefined, value: editingSurface.mode === 'move' ? 0.5 : editingSurface.mode === 'rotate' ? 15 : 1.1 })}>
               {editingSurface.mode === 'move'
-                ? 'Mover +0.5m'
+                ? t('aurion.bimv_mover_0_5m')
                 : editingSurface.mode === 'rotate'
-                  ? 'Rot +15'
-                  : 'Scale +10%'}
+                  ? t('aurion.bimv_rot_15')
+                  : t('aurion.bimv_scale_10')}
             </button>
             <button type="button" className="rounded-lg border border-slate-200 bg-white px-2 py-2 text-xs font-medium text-slate-700" onClick={() => onRequestTransform?.({ mode: 'move', axis: 'x', value: 0.5 })}>
               X+
@@ -2105,17 +2105,17 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
             <button type="button" className="rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700" onClick={() => onRequestTransform?.({ mode: 'align_x' })}>
-              Align X
+              {t('aurion.bimv_align_x')}
             </button>
             <button type="button" className="rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700" onClick={() => onRequestTransform?.({ mode: 'align_y' })}>
-              Align Y
+              {t('aurion.bimv_align_y')}
             </button>
             <button type="button" className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700" onClick={() => onRequestTransform?.({ mode: 'match_size' })}>
-              Match size
+              {t('aurion.bimv_match_size')}
             </button>
           </div>
           <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 px-2 py-2 text-[11px] text-slate-600">
-            Edicao 3D em SAFE MODE: selecao destacada, snap previsivel e interacoes discretas para reduzir ruído visual.
+            {t('aurion.bimv_edicao_3d_em_safe_mode_selecao_destacada_snap_previsivel_e_inter')}
           </div>
         </div>
       ) : null}
@@ -2192,20 +2192,20 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
         <div className="absolute inset-0 z-[15] flex items-center justify-center bg-black/0 pointer-events-auto">
           <div className="rounded-lg border border-slate-200 bg-white shadow-lg p-6 max-w-xs text-center">
             <h3 className="text-lg font-semibold text-slate-900 mb-2">
-              {FIRST_ACTION_COPY[activeModule.toLowerCase()]?.title || 'Comece agora'}
+              {FIRST_ACTION_COPY[activeModule.toLowerCase()] ? t(FIRST_ACTION_COPY[activeModule.toLowerCase()].title as MessageKey) : t('aurion.bimv_comece_agora')}
             </h3>
             <p className="text-sm text-slate-600 mb-4">
-              {FIRST_ACTION_COPY[activeModule.toLowerCase()]?.instruction || 'Clique no canvas para começar'}
+              {FIRST_ACTION_COPY[activeModule.toLowerCase()] ? t(FIRST_ACTION_COPY[activeModule.toLowerCase()].instruction as MessageKey) : t('aurion.bimv_clique_no_canvas_para_comecar')}
             </p>
             <div className="text-xs text-slate-500 italic">
-              primavera → ação
+              {t('aurion.bimv_primavera_acao')}
             </div>
           </div>
         </div>
       ) : null}
       {shouldShowFederationOverlay ? (
         <div className="absolute right-3 top-3 z-10 w-[280px] rounded-xl border border-slate-200/90 bg-white/95 p-3 shadow-sm backdrop-blur">
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Federation</div>
+          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.tree_federation')}</div>
           {federationDisciplines.length ? (
             <div className="mt-2 flex flex-wrap gap-2">
               {['all', ...federationDisciplines].map((discipline) => (
@@ -2219,24 +2219,23 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
                   }`}
                   onClick={() => setFederationDisciplineFilter(discipline)}
                 >
-                  {discipline === 'all' ? 'Todas' : discipline}
+                  {discipline === 'all' ? t('aurion.fed_all_fem') : discipline}
                 </button>
               ))}
             </div>
           ) : null}
           {federationOverlay?.clashSummary ? (
             <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50 p-2">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Clash overlay</div>
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.bimv_clash_overlay')}</div>
               <div className="mt-1 text-sm text-slate-700">
-                Totais: {Number(federationOverlay.clashSummary.total_clashes ?? 0)} | abertos:{' '}
-                {Number(federationOverlay.clashSummary.open_clashes ?? 0)}
+                {t('aurion.bimv_totais_abertos_template', undefined, { total: Number(federationOverlay.clashSummary.total_clashes ?? 0), open: Number(federationOverlay.clashSummary.open_clashes ?? 0) })}
               </div>
               <div className="mt-1 text-xs text-slate-500">
-                Revisao: {String(federationOverlay.clashSummary.revision_id || 'n/a')}
+                {t('aurion.bimv_revisao_template', undefined, { id: String(federationOverlay.clashSummary.revision_id || 'n/a') })}
               </div>
               {coordination ? (
                 <div className="mt-1 text-xs text-slate-500">
-                  Filtro viewer: {filteredCoordinationHighlights.length} elemento(s) destacados
+                  {t('aurion.bimv_filtro_viewer_elemento_s_destacados_template', undefined, { count: filteredCoordinationHighlights.length })}
                 </div>
               ) : null}
               {coordination?.focused_clash_id && onResolveFocusedClash ? (
@@ -2245,14 +2244,14 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
                   className="mt-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700"
                   onClick={onResolveFocusedClash}
                 >
-                  Resolve clash
+                  {t('aurion.bimv_resolve_clash')}
                 </button>
               ) : null}
             </div>
           ) : null}
           {Array.isArray(federationOverlay?.complianceSummary) && federationOverlay.complianceSummary.length ? (
             <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50 p-2">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Compliance overlay</div>
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.bimv_compliance_overlay')}</div>
               <div className="mt-2 space-y-1">
                 {federationOverlay.complianceSummary.slice(0, 4).map((entry: any) => (
                   <div key={entry.moduleId} className="rounded-md border border-slate-200 bg-white px-2 py-1 text-xs text-slate-600">
@@ -2265,7 +2264,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
           ) : null}
           {Array.isArray(federationOverlay?.linkedModels) && federationOverlay.linkedModels.length ? (
             <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50 p-2">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Linked models</div>
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.bimv_linked_models')}</div>
               <div className="mt-2 space-y-1">
                 {federationOverlay.linkedModels.slice(0, 4).map((item: any) => (
                   <div key={item.importId} className="rounded-md border border-slate-200 bg-white px-2 py-1 text-xs text-slate-600">
@@ -2287,7 +2286,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
             shouldShowFederationOverlay ? 'top-[250px]' : 'top-3'
           )}
         >
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">GEO</div>
+          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.bimv_geo')}</div>
           <div className="mt-2 flex flex-wrap gap-2">
             {sceneData.viewerGeo.availableLayers.map((layer: keyof typeof GEO_LAYER_LABELS) => (
               <button
@@ -2308,13 +2307,13 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
                   }))
                 }
               >
-                {GEO_LAYER_LABELS[layer]}
+                {t(GEO_LAYER_LABELS[layer] as MessageKey)}
               </button>
             ))}
           </div>
           {sceneData.viewerGeo.terrain ? (
             <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-2">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Terreno</div>
+              <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.terrain')}</div>
               <div className="mt-2 flex flex-wrap gap-2">
                 {(['solid', 'wireframe', 'both'] as const).map((mode) => (
                   <button
@@ -2327,12 +2326,12 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
                     }`}
                     onClick={() => setGeoState((current) => ({ ...current, terrainMode: mode }))}
                   >
-                    {mode === 'solid' ? 'Solid' : mode === 'wireframe' ? 'Wireframe' : 'Ambos'}
+                    {mode === 'solid' ? t('aurion.bimv_solid') : mode === 'wireframe' ? t('aurion.bimv_wireframe') : t('aurion.bimv_ambos')}
                   </button>
                 ))}
               </div>
               <label className="mt-2 block text-xs text-slate-600">
-                Opacidade {Math.round(geoState.terrainOpacity * 100)}%
+                {t('aurion.bimv_opacidade_template', undefined, { value: Math.round(geoState.terrainOpacity * 100) })}
                 <input
                   type="range"
                   min={15}
@@ -2356,7 +2355,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
       ) : null}
       {showElementLayersPanel ? (
         <div className="absolute bottom-3 right-3 z-10 w-[260px] rounded-xl border border-slate-200/90 bg-white/95 p-3 shadow-sm backdrop-blur">
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Layers</div>
+          <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">{t('aurion.bimv_layers')}</div>
           <div className="mt-2 flex flex-wrap gap-2">
             {availableElementLayers.map((layer) => (
               <button
@@ -2379,7 +2378,7 @@ export const BIMViewer: React.FC<BIMViewerProps> = ({
             ))}
           </div>
           <div className="mt-2 text-xs text-slate-500">
-            Viewer compartilhado entre Vesta, Vulcano, Jupiter, Netuno, Lares, Naiade e Stadium com camadas editaveis por dominio.
+            {t('aurion.bimv_viewer_compartilhado_entre_vesta_vulcano_jupiter_netuno_lares_na')}
           </div>
         </div>
       ) : null}
