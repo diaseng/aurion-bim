@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button, Input } from '@/components/ui'
 import { apiClient } from '@/api/client'
 import { projectsAPI } from '@/api/projects'
@@ -105,23 +106,24 @@ function isWallLibraryItem(item: LibraryCatalogItem | null): boolean {
   return hint.includes('wall') || hint.includes('parede')
 }
 
-const resources: DisciplineResourceConfig[] = [
+function buildResources(): DisciplineResourceConfig[] {
+  return [
   {
     key: 'walls',
-    label: 'Paredes',
+    label: t('aurion.walls'),
     endpoint: '/vesta/walls',
     idPrefix: 'W',
-    description: 'Desenho autoral de paredes com comprimento, altura e espessura reais.',
+    description: t('aurion.vesta_desenho_autoral_de_paredes_com_comprimento_altura_e_espessura_re'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'level_0' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'level_0' },
       { name: 'x1', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'y1', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'x2', label: 'X2', type: 'number', step: '0.1', defaultValue: '4' },
       { name: 'y2', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '2.8' },
-      { name: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', defaultValue: '0.15' },
-      { name: 'material', label: 'Material', defaultValue: 'Concrete Block' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '2.8' },
+      { name: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', defaultValue: '0.15' },
+      { name: 'material', label: t('aurion.material'), defaultValue: 'Concrete Block' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -136,22 +138,22 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: '',
     }),
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | (${item.x1}, ${item.y1}) -> (${item.x2}, ${item.y2}) | h=${item.height_m}m`,
+      t('aurion.vesta_nivel_h_m_template', undefined, { level: item.level_id, x1: item.x1, y1: item.y1, x2: item.x2, y2: item.y2, height: item.height_m }),
   },
   {
     key: 'doors',
-    label: 'Portas',
+    label: t('aurion.doors'),
     endpoint: '/vesta/doors',
     idPrefix: 'D',
-    description: 'Portas vinculadas a paredes existentes com offset real de implantacao.',
+    description: t('aurion.vesta_portas_vinculadas_a_paredes_existentes_com_offset_real_de_implan'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'level_0' },
-      { name: 'wall_id', label: 'Parede', placeholder: 'W_...' },
-      { name: 'offset_m', label: 'Offset', type: 'number', step: '0.1', defaultValue: '1' },
-      { name: 'sill_m', label: 'Soleira', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '0.9' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '2.1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'level_0' },
+      { name: 'wall_id', label: t('aurion.wall'), placeholder: 'W_...' },
+      { name: 'offset_m', label: t('aurion.cmd_mod_offset'), type: 'number', step: '0.1', defaultValue: '1' },
+      { name: 'sill_m', label: t('aurion.vesta_soleira'), type: 'number', step: '0.1', defaultValue: '0' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '0.9' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '2.1' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -167,22 +169,22 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: '',
     }),
     itemSummary: (item) =>
-      `Parede ${item.wall_id || 'n/a'} | ${item.width_m} x ${item.height_m}m | offset ${item.offset_m}m`,
+      t('aurion.vesta_parede_x_m_offset_m_template', undefined, { wall: item.wall_id || 'n/a', width: item.width_m, height: item.height_m, offset: item.offset_m }),
   },
   {
     key: 'windows',
-    label: 'Janelas',
+    label: t('aurion.vesta_janelas'),
     endpoint: '/vesta/windows',
     idPrefix: 'WIN',
-    description: 'Janelas BIM com peitoril e vao posicionados na parede canonica.',
+    description: t('aurion.vesta_janelas_bim_com_peitoril_e_vao_posicionados_na_parede_canonica'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'level_0' },
-      { name: 'wall_id', label: 'Parede', placeholder: 'W_...' },
-      { name: 'offset_m', label: 'Offset', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'sill_m', label: 'Peitoril', type: 'number', step: '0.1', defaultValue: '1.1' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '1' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'level_0' },
+      { name: 'wall_id', label: t('aurion.wall'), placeholder: 'W_...' },
+      { name: 'offset_m', label: t('aurion.cmd_mod_offset'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'sill_m', label: t('aurion.insp_sill'), type: 'number', step: '0.1', defaultValue: '1.1' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '1' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -198,22 +200,22 @@ const resources: DisciplineResourceConfig[] = [
       sinapi_code: '',
     }),
     itemSummary: (item) =>
-      `Parede ${item.wall_id || 'n/a'} | ${item.width_m} x ${item.height_m}m | peitoril ${item.sill_m}m`,
+      t('aurion.vesta_parede_x_m_peitoril_m_template', undefined, { wall: item.wall_id || 'n/a', width: item.width_m, height: item.height_m, sill: item.sill_m }),
   },
   {
     key: 'slabs',
-    label: 'Lajes',
+    label: t('aurion.bimv_lajes'),
     endpoint: '/vesta/slabs',
     idPrefix: 'SLAB',
-    description: 'Lajes parametricas minimas por retangulo seguro convertido para poligono.',
+    description: t('aurion.vesta_lajes_parametricas_minimas_por_retangulo_seguro_convertido_para'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'level_0' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'level_0' },
       { name: 'origin_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'origin_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '6' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', defaultValue: '0.12' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '6' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', defaultValue: '0.12' },
     ],
     buildPayload: (values) => {
       const x = numberValue(values, 'origin_x', 0)
@@ -229,23 +231,23 @@ const resources: DisciplineResourceConfig[] = [
         sinapi_code: '',
       }
     },
-    itemSummary: (item) => `Nivel ${item.level_id} | ${item.polygon?.length ?? 0} vertices | e=${item.thickness_m}m`,
+    itemSummary: (item) => t('aurion.vesta_nivel_vertices_e_m_template', undefined, { level: item.level_id, count: item.polygon?.length ?? 0, thickness: item.thickness_m }),
   },
   {
     key: 'ceilings',
-    label: 'Forros',
+    label: t('aurion.bimv_forros'),
     endpoint: '/vesta/ceilings',
     idPrefix: 'CEIL',
-    description: 'Forros hospedados em nivel, mantendo o fechamento superior como elemento BIM real.',
+    description: t('aurion.vesta_forros_hospedados_em_nivel_mantendo_o_fechamento_superior_como_e'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'level_0' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'level_0' },
       { name: 'origin_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'origin_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '6' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'height_m', label: 'Cota', type: 'number', step: '0.1', defaultValue: '2.8' },
-      { name: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', defaultValue: '0.04' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '6' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'height_m', label: t('aurion.vesta_cota'), type: 'number', step: '0.1', defaultValue: '2.8' },
+      { name: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', defaultValue: '0.04' },
     ],
     buildPayload: (values) => {
       const x = numberValue(values, 'origin_x', 0)
@@ -262,27 +264,27 @@ const resources: DisciplineResourceConfig[] = [
         sinapi_code: '',
       }
     },
-    itemSummary: (item) => `Nivel ${item.level_id} | forro ${item.polygon?.length ?? 0} vertices | h=${item.height_m ?? 2.8}m`,
+    itemSummary: (item) => t('aurion.vesta_nivel_forro_vertices_h_m_template', undefined, { level: item.level_id, count: item.polygon?.length ?? 0, height: item.height_m ?? 2.8 }),
   },
   {
     key: 'roofs',
-    label: 'Telhados',
+    label: t('aurion.vesta_telhados'),
     endpoint: '/vesta/roofs',
     idPrefix: 'ROOF',
-    description: 'Telhados minimos com footprint, slope e height offset parametricos.',
+    description: t('aurion.vesta_telhados_minimos_com_footprint_slope_e_height_offset_parametrico'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'level_id', label: 'Nivel', defaultValue: 'level_0' },
+      { name: 'level_id', label: t('aurion.field_level'), defaultValue: 'level_0' },
       { name: 'origin_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'origin_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '6' },
-      { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'slope_ratio', label: 'Slope', type: 'number', step: '0.01', defaultValue: '0.15' },
-      { name: 'ridge_axis', label: 'Ridge axis', defaultValue: 'x' },
-      { name: 'height_offset_m', label: 'Offset Z', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'eave_overhang_m', label: 'Eave', type: 'number', step: '0.05', defaultValue: '0.2' },
-      { name: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', defaultValue: '0.08' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '6' },
+      { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'slope_ratio', label: t('aurion.insp_slope'), type: 'number', step: '0.01', defaultValue: '0.15' },
+      { name: 'ridge_axis', label: t('aurion.vesta_ridge_axis'), defaultValue: 'x' },
+      { name: 'height_offset_m', label: t('aurion.vesta_offset_z'), type: 'number', step: '0.1', defaultValue: '0' },
+      { name: 'eave_overhang_m', label: t('aurion.vesta_eave'), type: 'number', step: '0.05', defaultValue: '0.2' },
+      { name: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', defaultValue: '0.08' },
     ],
     buildPayload: (values) => {
       const x = numberValue(values, 'origin_x', 0)
@@ -303,25 +305,25 @@ const resources: DisciplineResourceConfig[] = [
       }
     },
     itemSummary: (item) =>
-      `Nivel ${item.level_id} | ridge ${item.ridge_axis || 'x'} | slope ${item.slope_ratio ?? 0.15} | eave ${item.eave_overhang_m ?? 0}m`,
+      t('aurion.vesta_nivel_ridge_slope_eave_m_template', undefined, { level: item.level_id, ridge: item.ridge_axis || 'x', slope: item.slope_ratio ?? 0.15, eave: item.eave_overhang_m ?? 0 }),
   },
   {
     key: 'stairs',
-    label: 'Escadas',
+    label: t('aurion.bimv_escadas'),
     endpoint: '/vesta/stairs',
     idPrefix: 'STAIR',
-    description: 'Escadas parametricas basicas com numero de degraus, piso, espelho e rotacao.',
+    description: t('aurion.vesta_escadas_parametricas_basicas_com_numero_de_degraus_piso_espelho'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'base_level_id', label: 'Nivel base', defaultValue: 'level_0' },
-      { name: 'top_level_id', label: 'Nivel topo', defaultValue: 'level_1' },
+      { name: 'base_level_id', label: t('aurion.insp_base_level'), defaultValue: 'level_0' },
+      { name: 'top_level_id', label: t('aurion.insp_top_level'), defaultValue: 'level_1' },
       { name: 'location_x', label: 'X', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'location_y', label: 'Y', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'steps', label: 'Degraus', type: 'number', step: '1', defaultValue: '16' },
-      { name: 'riser_m', label: 'Espelho', type: 'number', step: '0.01', defaultValue: '0.175' },
-      { name: 'tread_m', label: 'Piso', type: 'number', step: '0.01', defaultValue: '0.28' },
-      { name: 'rotation_deg', label: 'Rotacao', type: 'number', step: '1', defaultValue: '0' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'steps', label: t('aurion.insp_steps'), type: 'number', step: '1', defaultValue: '16' },
+      { name: 'riser_m', label: t('aurion.insp_riser'), type: 'number', step: '0.01', defaultValue: '0.175' },
+      { name: 'tread_m', label: t('aurion.editor_floor'), type: 'number', step: '0.01', defaultValue: '0.28' },
+      { name: 'rotation_deg', label: t('aurion.stad_rotation_plain'), type: 'number', step: '1', defaultValue: '0' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -336,27 +338,27 @@ const resources: DisciplineResourceConfig[] = [
       material: 'Concrete',
     }),
     itemSummary: (item) =>
-      `${item.base_level_id} -> ${item.top_level_id} | ${item.steps} degraus | largura ${item.width_m}m`,
+      t('aurion.vesta_degraus_largura_m_template', undefined, { base: item.base_level_id, top: item.top_level_id, steps: item.steps, width: item.width_m }),
   },
   {
     key: 'ramps',
-    label: 'Rampas',
+    label: t('aurion.vesta_rampas'),
     endpoint: '/vesta/ramps',
     idPrefix: 'RAMP',
-    description: 'Rampas minimas por caminho com largura, desnivel e slope consistentes para export IFC.',
+    description: t('aurion.vesta_rampas_minimas_por_caminho_com_largura_desnivel_e_slope_consiste'),
     fields: [
       { name: 'id', label: 'ID' },
-      { name: 'base_level_id', label: 'Nivel base', defaultValue: 'level_0' },
-      { name: 'top_level_id', label: 'Nivel topo', defaultValue: 'level_1' },
+      { name: 'base_level_id', label: t('aurion.insp_base_level'), defaultValue: 'level_0' },
+      { name: 'top_level_id', label: t('aurion.insp_top_level'), defaultValue: 'level_1' },
       { name: 'path_start_x', label: 'X1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'path_start_y', label: 'Y1', type: 'number', step: '0.1', defaultValue: '0' },
       { name: 'path_end_x', label: 'X2', type: 'number', step: '0.1', defaultValue: '4' },
       { name: 'path_end_y', label: 'Y2', type: 'number', step: '0.1', defaultValue: '0' },
-      { name: 'width_m', label: 'Largura', type: 'number', step: '0.1', defaultValue: '1.2' },
-      { name: 'rise_m', label: 'Desnivel', type: 'number', step: '0.1', defaultValue: '0.75' },
-      { name: 'run_m', label: 'Desenvolvimento', type: 'number', step: '0.1', defaultValue: '4' },
-      { name: 'slope_ratio', label: 'Slope', type: 'number', step: '0.01', defaultValue: '0.19' },
-      { name: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', defaultValue: '0.12' },
+      { name: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.1', defaultValue: '1.2' },
+      { name: 'rise_m', label: t('aurion.insp_level_difference'), type: 'number', step: '0.1', defaultValue: '0.75' },
+      { name: 'run_m', label: t('aurion.insp_development'), type: 'number', step: '0.1', defaultValue: '4' },
+      { name: 'slope_ratio', label: t('aurion.insp_slope'), type: 'number', step: '0.01', defaultValue: '0.19' },
+      { name: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', defaultValue: '0.12' },
     ],
     buildPayload: (values) => ({
       id: textValue(values, 'id'),
@@ -372,9 +374,10 @@ const resources: DisciplineResourceConfig[] = [
       material: 'Concrete',
     }),
     itemSummary: (item) =>
-      `${item.base_level_id} -> ${item.top_level_id || 'n/a'} | slope ${item.slope_ratio ?? 0} | rise ${item.rise_m}m`,
+      t('aurion.vesta_slope_rise_m_template', undefined, { base: item.base_level_id, top: item.top_level_id || 'n/a', slope: item.slope_ratio ?? 0, rise: item.rise_m }),
   },
-]
+  ]
+}
 
 const EMPTY_RESOURCE_ITEMS: any[] = []
 
@@ -385,14 +388,14 @@ function metrics(summary: any, itemsByResource: Record<string, any[]>) {
     Object.values(itemsByResource).reduce((total, current) => total + (current?.length ?? 0), 0) || 0
 
   return [
-    { label: 'Elementos', value: String(fallbackCount) },
-    { label: 'Paredes', value: String(counts.walls ?? itemsByResource.walls?.length ?? 0) },
-    { label: 'Lajes', value: String(counts.slabs ?? itemsByResource.slabs?.length ?? 0) },
-    { label: 'Forros', value: String(counts.ceilings ?? itemsByResource.ceilings?.length ?? 0) },
-    { label: 'Telhados', value: String(counts.roofs ?? itemsByResource.roofs?.length ?? 0) },
-    { label: 'Escadas', value: String(counts.stairs ?? itemsByResource.stairs?.length ?? 0) },
-    { label: 'Rampas', value: String(counts.ramps ?? itemsByResource.ramps?.length ?? 0) },
-    { label: 'Area de laje', value: `${Number(quantities.slab_area_m2 ?? 0).toFixed(2)} m2` },
+    { label: t('aurion.elements'), value: String(fallbackCount) },
+    { label: t('aurion.walls'), value: String(counts.walls ?? itemsByResource.walls?.length ?? 0) },
+    { label: t('aurion.bimv_lajes'), value: String(counts.slabs ?? itemsByResource.slabs?.length ?? 0) },
+    { label: t('aurion.bimv_forros'), value: String(counts.ceilings ?? itemsByResource.ceilings?.length ?? 0) },
+    { label: t('aurion.vesta_telhados'), value: String(counts.roofs ?? itemsByResource.roofs?.length ?? 0) },
+    { label: t('aurion.bimv_escadas'), value: String(counts.stairs ?? itemsByResource.stairs?.length ?? 0) },
+    { label: t('aurion.vesta_rampas'), value: String(counts.ramps ?? itemsByResource.ramps?.length ?? 0) },
+    { label: t('aurion.vesta_area_de_laje'), value: `${Number(quantities.slab_area_m2 ?? 0).toFixed(2)} m2` },
   ]
 }
 
@@ -624,7 +627,7 @@ function summarizeDocumentationUsability(documentationResult: any, rooms: any[])
     unnamedRooms,
     readableViews,
     sheetCount: Number(documentationResult?.sheets?.length ?? documentationResult?.sheet_count ?? 0),
-    sheetName: String(documentationResult?.sheets?.[0]?.name || documentationResult?.sheet_name || 'Prancha principal'),
+    sheetName: String(documentationResult?.sheets?.[0]?.name || documentationResult?.sheet_name || t('aurion.vesta_prancha_principal')),
   }
 }
 
@@ -655,7 +658,7 @@ function normalizeVestaConsistencySummary(payload: any) {
   const issues = Array.isArray(payload?.issues) ? payload.issues : []
   return {
     status: String(payload?.status || 'warning') === 'pass' ? 'pass' : 'warning',
-    headline: String(payload?.headline || 'Revisao de consistencia indisponivel.'),
+    headline: String(payload?.headline || t('aurion.vesta_revisao_de_consistencia_indisponivel')),
     issues: issues.map((issue: any) => ({
       code: String(issue?.code || 'warning'),
       severity: String(issue?.severity || 'warning'),
@@ -707,6 +710,8 @@ function buildViewerConsistencyHighlights(
 }
 
 export const VestaModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
+  const resources = React.useMemo(() => buildResources(), [i18nTick])
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
   const setViewMode = useAppStore((state) => state.setViewMode)
@@ -766,7 +771,7 @@ export const VestaModule: React.FC = () => {
   const [referenceWallId, setReferenceWallId] = React.useState('')
   const [busyAction, setBusyAction] = React.useState('')
   const [statusMessage, setStatusMessage] = React.useState(
-    'Modo autoral ativo. Publique o Vesta para gerar revisao e carregar a federacao do projeto.'
+    t('aurion.vesta_modo_autoral_ativo_publique_o_vesta_para_gerar_revisao_e_carrega')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
   const [, startTransition] = React.useTransition()
@@ -806,9 +811,9 @@ export const VestaModule: React.FC = () => {
   )
 
   const reportSceneError = React.useCallback(
-    (detail: string, friendlyMessage = 'Erro ao carregar cena.') => {
+    (detail: string, friendlyMessage = t('aurion.vesta_erro_ao_carregar_cena')) => {
       setErrorMessage(friendlyMessage)
-      logVestaEvent(`scene load failed: ${detail}`, 'error')
+      logVestaEvent(t('aurion.vesta_scene_load_failed_template', undefined, { detail }), 'error')
     },
     [logVestaEvent]
   )
@@ -820,7 +825,7 @@ export const VestaModule: React.FC = () => {
       return
     }
     lastLoggedProjectRef.current = projectId
-    logVestaEvent(`project loaded: ${projectId}`, 'info')
+    logVestaEvent(t('aurion.vesta_project_loaded_template', undefined, { id: projectId }), 'info')
   }, [logVestaEvent, projectId])
 
   React.useEffect(() => {
@@ -856,8 +861,8 @@ export const VestaModule: React.FC = () => {
     setErrorMessage('')
     setStatusMessage(
       projectId
-        ? 'Projeto alterado. Recarregando uma cena limpa do Vesta.'
-        : 'Crie ou selecione um projeto para abrir a cena do Vesta.'
+        ? t('aurion.vesta_projeto_alterado_recarregando_uma_cena_limpa_do_vesta')
+        : t('aurion.vesta_crie_ou_selecione_um_projeto_para_abrir_a_cena_do_vesta')
     )
   }, [projectId])
 
@@ -941,7 +946,7 @@ export const VestaModule: React.FC = () => {
     options?: { resetExisting?: boolean; quiet?: boolean }
   ) => {
     if (!projectId) {
-      setStatusMessage('Crie ou selecione um projeto para abrir a cena do Vesta.')
+      setStatusMessage(t('aurion.vesta_crie_ou_selecione_um_projeto_para_abrir_a_cena_do_vesta'))
       return false
     }
 
@@ -960,12 +965,12 @@ export const VestaModule: React.FC = () => {
     }
 
     await loadGeneratedAuthoringData()
-    logVestaEvent(`scene loaded: ${projectId}`, 'success')
+    logVestaEvent(t('aurion.vesta_scene_loaded_template', undefined, { id: projectId }), 'success')
     if (!options?.quiet) {
       setStatusMessage(
         options?.resetExisting
-          ? 'Cena limpa e reiniciada no Vesta com grid e origem visiveis.'
-          : 'Cena default carregada no Vesta com grid e origem visiveis.'
+          ? t('aurion.vesta_cena_limpa_e_reiniciada_no_vesta_com_grid_e_origem_visiveis')
+          : t('aurion.vesta_cena_default_carregada_no_vesta_com_grid_e_origem_visiveis')
       )
     }
     return true
@@ -993,7 +998,7 @@ export const VestaModule: React.FC = () => {
       sceneBootstrapRef.current = null
       return
     }
-    setStatusMessage('Cena inicial do Vesta criada automaticamente com nivel, grids e canvas editavel.')
+    setStatusMessage(t('aurion.vesta_cena_inicial_do_vesta_criada_automaticamente_com_nivel_grids_e_c'))
   }, [createDefaultScene, currentProject?.id, currentProject?.revisionId, grids.length, levels.length, pendingSeed, projectId, revisionHistory.length])
 
   const restorePublishedScene = React.useCallback(async () => {
@@ -1020,7 +1025,7 @@ export const VestaModule: React.FC = () => {
     setBusyAction('')
     if (response.error) {
       projectRestoreRef.current = null
-      reportSceneError(response.error, 'Falha ao restaurar o modelo publicado do Vesta.')
+      reportSceneError(response.error, t('aurion.vesta_falha_ao_restaurar_o_modelo_publicado_do_vesta'))
       return
     }
 
@@ -1028,8 +1033,8 @@ export const VestaModule: React.FC = () => {
     if (workspaceReloadRef.current) {
       await workspaceReloadRef.current()
     }
-    logVestaEvent(`published scene restored: ${projectId}`, 'success')
-    setStatusMessage('Modelo publicado do Vesta restaurado a partir da revisao ativa.')
+    logVestaEvent(t('aurion.vesta_published_scene_restored_template', undefined, { id: projectId }), 'success')
+    setStatusMessage(t('aurion.vesta_modelo_publicado_do_vesta_restaurado_a_partir_da_revisao_ativa'))
   }, [
     currentProject?.id,
     currentProject?.revisionId,
@@ -1189,7 +1194,7 @@ export const VestaModule: React.FC = () => {
     setCatalogAuthoringSelection({
       moduleId: 'vesta',
       itemId: String(selectedAsset.asset_id || ''),
-      itemLabel: String(selectedAsset.display_name || selectedAsset.asset_id || 'Vesta family'),
+      itemLabel: String(selectedAsset.display_name || selectedAsset.asset_id || t('aurion.vesta_vesta_family')),
       familyLabel: String(selectedAsset.family_id || selectedAsset.asset_id || selectedAsset.display_name || 'vesta-family'),
       typeLabel: String(
         selectedAsset.family_type ||
@@ -1227,8 +1232,8 @@ export const VestaModule: React.FC = () => {
         material_profile: selectedAsset.material_profile || null,
       },
       placementHint: wallSelection
-        ? 'Familia de parede pronta. Clique no canvas para desenhar.'
-        : 'Familia parametricamente pronta. Selecione a ferramenta e continue no canvas.',
+        ? t('aurion.vesta_familia_de_parede_pronta_clique_no_canvas_para_desenhar')
+        : t('aurion.vesta_familia_parametricamente_pronta_selecione_a_ferramenta_e_continu'),
       readyToDraw: true,
     })
   }, [selectedAsset, setCatalogAuthoringSelection])
@@ -1250,7 +1255,7 @@ export const VestaModule: React.FC = () => {
       setSelectedCategory(preferredCategory)
     }
     setSelectedAssetId(String(preferredWall.asset_id))
-    logVestaEvent(`catalog wall armed: ${String(preferredWall.asset_id)}`, 'info')
+    logVestaEvent(t('aurion.vesta_catalog_wall_armed_template', undefined, { id: String(preferredWall.asset_id) }), 'info')
     return true
   }, [catalogItems, filteredCatalogItems, logVestaEvent, selectedCategory])
 
@@ -1277,7 +1282,7 @@ export const VestaModule: React.FC = () => {
 
   const handleAddPlacement = async () => {
     if (!selectedAsset) {
-      setErrorMessage('Selecione um asset da biblioteca antes de inserir.')
+      setErrorMessage(t('aurion.vesta_selecione_um_asset_da_biblioteca_antes_de_inserir'))
       return
     }
 
@@ -1305,7 +1310,7 @@ export const VestaModule: React.FC = () => {
     }
 
     await loadPlacements()
-    setStatusMessage(`Asset ${selectedAsset.display_name} inserido no viewer.`)
+    setStatusMessage(t('aurion.vesta_asset_inserido_no_viewer_template', undefined, { name: selectedAsset.display_name }))
   }
 
   const handleDeletePlacement = async (placementId: string) => {
@@ -1317,7 +1322,7 @@ export const VestaModule: React.FC = () => {
       return
     }
     await loadPlacements()
-    setStatusMessage('Instancia removida da biblioteca BIM.')
+    setStatusMessage(t('aurion.vesta_instancia_removida_da_biblioteca_bim'))
   }
 
   const runProjectAction = async (
@@ -1326,7 +1331,7 @@ export const VestaModule: React.FC = () => {
     successMessage: string
   ) => {
     if (!projectId) {
-      setErrorMessage('Informe um project_id para usar revisoes e federacao.')
+      setErrorMessage(t('aurion.vesta_informe_um_project_id_para_usar_revisoes_e_federacao'))
       return
     }
 
@@ -1361,7 +1366,7 @@ export const VestaModule: React.FC = () => {
 
   const handleRefreshGeoContext = () => {
     setSiteGeo(loadSiteGeoContext())
-    setStatusMessage('Contexto GEO recarregado do workspace compartilhado de Topos.')
+    setStatusMessage(t('aurion.vesta_contexto_geo_recarregado_do_workspace_compartilhado_de_topos'))
   }
 
   const handleMassingDraftChange = (
@@ -1399,7 +1404,7 @@ export const VestaModule: React.FC = () => {
     const response = await vestaAPI.generateBuilding(payload)
     if (response.error || !response.data?.massing) {
       setBusyAction('')
-      setErrorMessage(response.error || 'Falha ao gerar edificio a partir da massa.')
+      setErrorMessage(response.error || t('aurion.vesta_falha_ao_gerar_edificio_a_partir_da_massa'))
       return
     }
 
@@ -1456,7 +1461,7 @@ export const VestaModule: React.FC = () => {
     await reloadWorkspace()
     await loadGeneratedAuthoringData()
     setBusyAction('')
-    setStatusMessage(`Massa convertida em edificio inicial navegavel e persistido no Vesta. Tempo: ${formatTiming(response.data?.timing?.duration_ms)}.`)
+    setStatusMessage(t('aurion.vesta_massa_convertida_em_edificio_inicial_navegavel_e_persistido_no_v_template', undefined, { time: formatTiming(response.data?.timing?.duration_ms) }))
   }
 
   const handleGenerateDocumentation = async () => {
@@ -1479,14 +1484,14 @@ export const VestaModule: React.FC = () => {
       return
     }
     setDocumentationResult(response.data?.documentation ?? null)
-    setStatusMessage(`Documentacao tecnica MVP gerada em JSON estruturado e PDF tecnico. Tempo: ${formatTiming(response.data?.timing?.duration_ms)}.`)
+    setStatusMessage(t('aurion.vesta_documentacao_tecnica_mvp_gerada_em_json_estruturado_e_pdf_tecnic_template', undefined, { time: formatTiming(response.data?.timing?.duration_ms) }))
   }
 
   const handleImportPendingSeed = React.useCallback(async (reloadWorkspace: () => Promise<void>) => {
     const seed = loadPendingVestaSeed()
     setPendingSeed(seed)
     if (!seed) {
-      setStatusMessage('Nenhuma seed pendente do Product Hub ou da Small BIM Demo.')
+      setStatusMessage(t('aurion.vesta_nenhuma_seed_pendente_do_product_hub_ou_da_small_bim_demo'))
       return
     }
 
@@ -1552,10 +1557,10 @@ export const VestaModule: React.FC = () => {
     setViewerMode('authoring')
     await reloadWorkspace()
     await loadGeneratedAuthoringData()
-    logVestaEvent(`project loaded: ${seed.project?.id || 'seed_local'}`, 'success')
-    logVestaEvent(`scene loaded: ${seed.project?.id || projectId || 'seed_local'}`, 'success')
+    logVestaEvent(t('aurion.vesta_project_loaded_template', undefined, { id: seed.project?.id || 'seed_local' }), 'success')
+    logVestaEvent(t('aurion.vesta_scene_loaded_template', undefined, { id: seed.project?.id || projectId || 'seed_local' }), 'success')
     setStatusMessage(
-      `${seed.label} importado como seed real do Vesta com ${seed.walls.length} paredes, ${seed.slabs?.length ?? 0} lajes e ${seed.rooms?.length ?? 0} ambientes.`
+      t('aurion.vesta_importado_como_seed_real_do_vesta_com_paredes_lajes_e_ambientes_template', undefined, { label: seed.label, walls: seed.walls.length, slabs: seed.slabs?.length ?? 0, rooms: seed.rooms?.length ?? 0 })
     )
   }, [loadGeneratedAuthoringData, logVestaEvent, projectId, reportSceneError])
 
@@ -1573,7 +1578,7 @@ export const VestaModule: React.FC = () => {
     setDocumentationResult(null)
     setBudgetResult(null)
     setViewerMode('authoring')
-    setStatusMessage(response.data?.cleared ? 'Massa gerada removida do projeto atual sem resetar o restante do workspace.' : String(response.data?.reason || 'Nenhuma massa gerada encontrada para limpar.'))
+    setStatusMessage(response.data?.cleared ? t('aurion.vesta_massa_gerada_removida_do_projeto_atual_sem_resetar_o_restante_do') : String(response.data?.reason || t('aurion.vesta_nenhuma_massa_gerada_encontrada_para_limpar')))
   }
 
   React.useEffect(() => {
@@ -1604,7 +1609,7 @@ export const VestaModule: React.FC = () => {
     setRooms([])
     setGrids([])
     setViewerMode('authoring')
-    setStatusMessage(`Estado de massing resetado para nova tentativa. Tempo: ${formatTiming(response.data?.timing?.duration_ms)}.`)
+    setStatusMessage(t('aurion.vesta_estado_de_massing_resetado_para_nova_tentativa_tempo_template', undefined, { time: formatTiming(response.data?.timing?.duration_ms) }))
   }
 
   const toggleDirectConstraint = (
@@ -1612,7 +1617,7 @@ export const VestaModule: React.FC = () => {
   ) => {
     setDirectModelingConstraints((current) => {
       const next = { ...current, [key]: !current[key] }
-      setStatusMessage(`Constraint ${key} ${next[key] ? 'ativada' : 'desativada'} no editor do Vesta.`)
+      setStatusMessage(t('aurion.vesta_constraint_no_editor_do_vesta_template', undefined, { key, state: next[key] ? t('aurion.vesta_ativada') : t('aurion.vesta_desativada') }))
       return next
     })
   }
@@ -1696,7 +1701,7 @@ export const VestaModule: React.FC = () => {
   const previewWallSnap = async (selectedElement: any) => {
     const wall = selectedWallFromElement(selectedElement)
     if (!wall) {
-      setStatusMessage('Selecione uma parede para validar snap avancado.')
+      setStatusMessage(t('aurion.vesta_selecione_uma_parede_para_validar_snap_avancado'))
       return
     }
     setBusyAction('direct-modeling')
@@ -1713,7 +1718,7 @@ export const VestaModule: React.FC = () => {
       return
     }
     setSnapPreview(response.data?.preview ?? null)
-    setStatusMessage(`Preview de snap executado para ${wall.id}.`)
+    setStatusMessage(t('aurion.vesta_preview_de_snap_executado_para_template', undefined, { id: wall.id }))
   }
 
   const moveWallWithGrip = async (
@@ -1724,7 +1729,7 @@ export const VestaModule: React.FC = () => {
   ) => {
     const wall = selectedWallFromElement(selectedElement)
     if (!wall) {
-      setStatusMessage('Selecione uma parede para mover com grips.')
+      setStatusMessage(t('aurion.vesta_selecione_uma_parede_para_mover_com_grips'))
       return
     }
     let dx = rawDx
@@ -1758,8 +1763,8 @@ export const VestaModule: React.FC = () => {
     setViewerConsistencyHighlights(buildViewerConsistencyHighlights(consistency))
     setStatusMessage(
       consistency.status === 'pass'
-        ? `Grip move aplicado em ${wall.id} com delta [${dx.toFixed(2)}, ${dy.toFixed(2)}]. Workspace consistente apos a edicao.`
-        : `Grip move aplicado em ${wall.id}. Revise consistencia: ${consistency.headline}`
+        ? t('aurion.vesta_grip_move_aplicado_em_com_delta_workspace_consistente_apos_a_edi_template', undefined, { id: wall.id, dx: dx.toFixed(2), dy: dy.toFixed(2) })
+        : t('aurion.vesta_grip_move_aplicado_em_revise_consistencia_template', undefined, { id: wall.id, headline: consistency.headline })
     )
   }
 
@@ -1772,7 +1777,7 @@ export const VestaModule: React.FC = () => {
   ) => {
     const wall = selectedWallFromElement(selectedElement)
     if (!wall) {
-      setStatusMessage('Selecione uma parede para editar vertices.')
+      setStatusMessage(t('aurion.vesta_selecione_uma_parede_para_editar_vertices'))
       return
     }
 
@@ -1822,8 +1827,8 @@ export const VestaModule: React.FC = () => {
     setViewerConsistencyHighlights(buildViewerConsistencyHighlights(consistency))
     setStatusMessage(
       consistency.status === 'pass'
-        ? `Vertice ${vertexIndex === 0 ? 'inicial' : 'final'} atualizado em ${wall.id} sem alertas de geometria.`
-        : `Vertice ${vertexIndex === 0 ? 'inicial' : 'final'} atualizado em ${wall.id}. ${consistency.headline}`
+        ? t('aurion.vesta_vertice_atualizado_em_sem_alertas_de_geometria_template', undefined, { vertex: vertexIndex === 0 ? t('aurion.vesta_inicial') : t('aurion.vesta_final'), id: wall.id })
+        : t('aurion.vesta_vertice_atualizado_em_template', undefined, { vertex: vertexIndex === 0 ? t('aurion.vesta_inicial') : t('aurion.vesta_final'), id: wall.id, headline: consistency.headline })
     )
   }
 
@@ -1833,7 +1838,7 @@ export const VestaModule: React.FC = () => {
   ) => {
     const wall = selectedWallFromElement(selectedElement)
     if (!wall) {
-      setStatusMessage('Selecione uma parede para criar um guide persistente.')
+      setStatusMessage(t('aurion.vesta_selecione_uma_parede_para_criar_um_guide_persistente'))
       return
     }
     setBusyAction('direct-modeling')
@@ -1857,7 +1862,7 @@ export const VestaModule: React.FC = () => {
     }
     await loadGeneratedAuthoringData()
     await reloadWorkspace()
-    setStatusMessage(`Guide persistente criado a partir da parede ${wall.id}.`)
+    setStatusMessage(t('aurion.vesta_guide_persistente_criado_a_partir_da_parede_template', undefined, { id: wall.id }))
   }
 
   const applyWallRelationConstraint = async (
@@ -1868,15 +1873,15 @@ export const VestaModule: React.FC = () => {
     const wall = selectedWallFromElement(selectedElement)
     const referenceId = String(referenceWallId || '').trim()
     if (!wall) {
-      setStatusMessage('Selecione uma parede antes de aplicar uma constraint relacional.')
+      setStatusMessage(t('aurion.vesta_selecione_uma_parede_antes_de_aplicar_uma_constraint_relacional'))
       return
     }
     if (!referenceId) {
-      setStatusMessage('Informe a parede de referencia para aplicar align, parallel ou perpendicular.')
+      setStatusMessage(t('aurion.vesta_informe_a_parede_de_referencia_para_aplicar_align_parallel_ou_pe'))
       return
     }
     if (referenceId === wall.id) {
-      setStatusMessage('A parede de referencia precisa ser diferente da parede editada.')
+      setStatusMessage(t('aurion.vesta_a_parede_de_referencia_precisa_ser_diferente_da_parede_editada'))
       return
     }
 
@@ -1904,8 +1909,8 @@ export const VestaModule: React.FC = () => {
     setViewerConsistencyHighlights(buildViewerConsistencyHighlights(consistency))
     setStatusMessage(
       consistency.status === 'pass'
-        ? `Constraint ${type} aplicada entre ${referenceId} e ${wall.id} com solver deterministico ativo.`
-        : `Constraint ${type} aplicada, mas o Vesta ainda sinaliza revisao: ${consistency.headline}`
+        ? t('aurion.vesta_constraint_aplicada_entre_e_com_solver_deterministico_ativo_template', undefined, { type, reference: referenceId, id: wall.id })
+        : t('aurion.vesta_constraint_aplicada_mas_o_vesta_ainda_sinaliza_revisao_template', undefined, { type, headline: consistency.headline })
     )
   }
 
@@ -1918,7 +1923,7 @@ export const VestaModule: React.FC = () => {
   return (
     <DisciplineWorkspace
       title="Vesta"
-      subtitle="Fluxo arquitetonico minimo com paredes, portas, janelas, lajes, telhados e escadas parametricas."
+      subtitle={t('aurion.vesta_fluxo_arquitetonico_minimo_com_paredes_portas_janelas_lajes_telh')}
       projectId={projectId}
       revisionId={activeRevisionId}
       summaryEndpoint={withProjectQuery('/vesta/scene/summary', projectId)}
@@ -1946,7 +1951,7 @@ export const VestaModule: React.FC = () => {
               await reloadWorkspace()
               await loadGeneratedAuthoringData()
               await validateWorkspaceConsistency(selectedViewerElement?.id ? String(selectedViewerElement.id) : null)
-              logVestaEvent(`scene loaded: ${projectId || 'local'}`, 'info')
+              logVestaEvent(t('aurion.vesta_scene_loaded_template', undefined, { id: projectId || 'local' }), 'info')
             }}
             onSelectElement={selectViewerElement}
             onStatus={(message) => {
@@ -2005,46 +2010,46 @@ export const VestaModule: React.FC = () => {
         const documentationViewGroups = documentationResult
           ? [
               {
-                label: 'Plantas baixas',
+                label: t('aurion.vesta_plantas_baixas'),
                 items: (documentationResult.floor_plans ?? []).map((item: any, index: number) =>
-                  String(item?.name || item?.label || `Planta baixa ${index + 1}`)
+                  String(item?.name || item?.label || t('aurion.vesta_planta_baixa_template', undefined, { index: index + 1 }))
                 ),
               },
               {
-                label: 'Cortes',
+                label: t('aurion.vesta_cortes'),
                 items: (documentationResult.sections ?? []).map((item: any, index: number) =>
-                  String(item?.name || item?.label || `Corte ${index + 1}`)
+                  String(item?.name || item?.label || t('aurion.vesta_corte_template', undefined, { index: index + 1 }))
                 ),
               },
               {
-                label: 'Elevações',
+                label: t('aurion.vesta_elevacoes'),
                 items: (documentationResult.elevations ?? []).map((item: any, index: number) =>
-                  String(item?.name || item?.label || `Elevação ${index + 1}`)
+                  String(item?.name || item?.label || t('aurion.vesta_elevacao_template', undefined, { index: index + 1 }))
                 ),
               },
             ]
           : []
         const professionalDocumentationViewGroups = [
           {
-            label: 'Plantas baixas',
+            label: t('aurion.vesta_plantas_baixas'),
             items: (professionalDocumentation.views ?? [])
               .filter((view: any) => view.type === 'plan')
               .map((view: any) => String(view.name || view.id)),
           },
           {
-            label: 'Cortes',
+            label: t('aurion.vesta_cortes'),
             items: (professionalDocumentation.views ?? [])
               .filter((view: any) => view.type === 'section')
               .map((view: any) => String(view.name || view.id)),
           },
           {
-            label: 'Elevacoes',
+            label: t('aurion.vesta_elevacoes_2'),
             items: (professionalDocumentation.views ?? [])
               .filter((view: any) => view.type === 'elevation')
               .map((view: any) => String(view.name || view.id)),
           },
           {
-            label: 'Tabelas',
+            label: t('aurion.tables'),
             items: (professionalDocumentation.views ?? [])
               .filter((view: any) => view.type === 'schedule' || view.type === 'quantity')
               .map((view: any) => String(view.name || view.id)),
@@ -2064,14 +2069,14 @@ export const VestaModule: React.FC = () => {
           ...(sceneCounts.walls === 0
             ? [
                 {
-                  title: 'Nenhuma parede no projeto',
-                  detail: 'O Vesta ainda nao recebeu a primeira parede da revisao atual.',
-                  impact: 'Sem paredes, o projeto fica sem base para aberturas, rooms, quantitativos e documentacao.',
+                  title: t('aurion.vesta_nenhuma_parede_no_projeto'),
+                  detail: t('aurion.vesta_o_vesta_ainda_nao_recebeu_a_primeira_parede_da_revisao_atual'),
+                  impact: t('aurion.vesta_sem_paredes_o_projeto_fica_sem_base_para_aberturas_rooms_quantit'),
                   severity: 'high' as const,
-                  actionLabel: 'Iniciar paredes',
+                  actionLabel: t('aurion.vesta_iniciar_paredes'),
                   onAction: () => {
                     setEditMode('wall')
-                    setStatusMessage('Modo parede ativo por acao explicita. Clique no canvas; se nenhum tipo estiver selecionado, o Vesta usa a parede padrao.')
+                    setStatusMessage(t('aurion.vesta_modo_parede_ativo_por_acao_explicita_clique_no_canvas_se_nenhum'))
                   },
                 },
               ]
@@ -2079,13 +2084,13 @@ export const VestaModule: React.FC = () => {
           ...(sceneCounts.walls > 0 && doorCount + windowCount === 0
             ? [
                 {
-                  title: 'Paredes sem aberturas',
-                  detail: 'A geometria atual tem paredes, mas ainda nao recebeu portas ou janelas.',
-                  impact: 'O modelo perde leitura funcional, fachada e compatibilidade para documentacao comercial.',
+                  title: t('aurion.vesta_paredes_sem_aberturas'),
+                  detail: t('aurion.vesta_a_geometria_atual_tem_paredes_mas_ainda_nao_recebeu_portas_ou_ja'),
+                  impact: t('aurion.vesta_o_modelo_perde_leitura_funcional_fachada_e_compatibilidade_para'),
                   severity: 'medium' as const,
-                  actionLabel: 'Planejar aberturas',
+                  actionLabel: t('aurion.vesta_planejar_aberturas'),
                   onAction: () => {
-                    setStatusMessage('Abra portas ou janelas no Vesta e hospede as aberturas nas paredes principais.')
+                    setStatusMessage(t('aurion.vesta_abra_portas_ou_janelas_no_vesta_e_hospede_as_aberturas_nas_pared'))
                   },
                 },
               ]
@@ -2093,29 +2098,29 @@ export const VestaModule: React.FC = () => {
           ...(sceneCounts.walls > 0 && roofCount === 0
             ? [
                 {
-                  title: 'Cobertura ausente',
-                  detail: 'O estudo atual ainda nao recebeu telhado ou fechamento superior.',
-                  impact: 'Sem cobertura, custo, volumetria e pacote documental ficam incompletos.',
+                  title: t('aurion.vesta_cobertura_ausente'),
+                  detail: t('aurion.vesta_o_estudo_atual_ainda_nao_recebeu_telhado_ou_fechamento_superior'),
+                  impact: t('aurion.vesta_sem_cobertura_custo_volumetria_e_pacote_documental_ficam_incompl'),
                   severity: 'medium' as const,
-                  actionLabel: 'Fechar cobertura',
+                  actionLabel: t('aurion.vesta_fechar_cobertura'),
                   onAction: () => {
-                    setStatusMessage('Use o recurso de telhados para fechar a cobertura antes do publish.')
+                    setStatusMessage(t('aurion.vesta_use_o_recurso_de_telhados_para_fechar_a_cobertura_antes_do_publi'))
                   },
                 },
               ]
             : []),
           ...(consistencySummary.issues.slice(0, 2).map((issue) => ({
-            title: issue.code || 'Issue de consistencia',
+            title: issue.code || t('aurion.vesta_issue_de_consistencia'),
             detail: issue.message,
-            impact: 'A issue atual pode comprometer hosted elements, documentacao ou handoff manual.',
+            impact: t('aurion.vesta_a_issue_atual_pode_comprometer_hosted_elements_documentacao_ou_h'),
             severity: issue.severity === 'error' ? ('high' as const) : ('medium' as const),
           })) || []),
           ...(!consistencySummary.issues.length
             ? [
                 {
-                  title: 'Geometria coerente',
-                  detail: 'O estado atual esta apto para abrir hosted elements, documentacao e handoff manual.',
-                  impact: 'O modelo ja sustenta a proxima etapa do demo sem esconder lacunas.',
+                  title: t('aurion.vesta_geometria_coerente'),
+                  detail: t('aurion.vesta_o_estado_atual_esta_apto_para_abrir_hosted_elements_documentacao'),
+                  impact: t('aurion.vesta_o_modelo_ja_sustenta_a_proxima_etapa_do_demo_sem_esconder_lacuna'),
                   severity: 'low' as const,
                 },
               ]
@@ -2127,22 +2132,21 @@ export const VestaModule: React.FC = () => {
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
               <div>
                 <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">
-                  Entrada do projeto
+                  {t('aurion.vesta_entrada_do_projeto')}
                 </h3>
                 <p className="mt-1 text-sm text-slate-600">
-                  Fluxo reduzido para modelagem: canvas 2D sempre visivel, selecao inicial neutra e inspector pronto.
+                  {t('aurion.vesta_fluxo_reduzido_para_modelagem_canvas_2d_sempre_visivel_selecao_i')}
                 </p>
               </div>
 
               <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-                <div>Projeto: {projectId || 'local'}</div>
+                <div>{t('aurion.vesta_projeto_template', undefined, { id: projectId || 'local' })}</div>
                 <div>
-                  Cena: {sceneCounts.walls ?? 0} parede(s) | {sceneCounts.rooms ?? rooms.length} room(s) |{' '}
-                  {sceneCounts.grids ?? grids.length} grid(s) | {levels.length} nivel(is)
+                  {t('aurion.vesta_cena_parede_s_room_s_grid_s_nivel_is_template', undefined, { walls: sceneCounts.walls ?? 0, rooms: sceneCounts.rooms ?? rooms.length, grids: sceneCounts.grids ?? grids.length, levels: levels.length })}
                 </div>
-                <div>Seed: {summarizeVestaSeed(pendingSeed)}</div>
-                <div>Modo padrao: Desenhar parede</div>
-                <div>Consistencia: {consistencySummary.headline}</div>
+                <div>{t('aurion.vesta_seed_template', undefined, { seed: summarizeVestaSeed(pendingSeed) })}</div>
+                <div>{t('aurion.vesta_modo_padrao_desenhar_parede')}</div>
+                <div>{t('aurion.vesta_consistencia_template', undefined, { headline: consistencySummary.headline })}</div>
               </div>
 
               <div className="mt-3 flex flex-wrap gap-2">
@@ -2151,7 +2155,7 @@ export const VestaModule: React.FC = () => {
                   onClick={() => void handleImportPendingSeed(reloadWorkspace)}
                   disabled={!pendingSeed || busyAction === 'seed-import'}
                 >
-                  {busyAction === 'seed-import' ? 'Importando...' : 'Importar seed'}
+                  {busyAction === 'seed-import' ? t('aurion.minerva_importing') : t('aurion.vesta_importar_seed')}
                 </Button>
                 <Button
                   type="button"
@@ -2167,7 +2171,7 @@ export const VestaModule: React.FC = () => {
                   }
                   disabled={!projectId || busyAction === 'scene-default'}
                 >
-                  {busyAction === 'scene-default' ? 'Carregando...' : 'Carregar cena default'}
+                  {busyAction === 'scene-default' ? t('aurion.merc_loading') : t('aurion.vesta_carregar_cena_default')}
                 </Button>
                 <Button
                   type="button"
@@ -2183,7 +2187,7 @@ export const VestaModule: React.FC = () => {
                   }
                   disabled={!projectId || busyAction === 'scene-default'}
                 >
-                  Limpar e reiniciar
+                  {t('aurion.vesta_limpar_e_reiniciar')}
                 </Button>
                 <Button
                   type="button"
@@ -2193,34 +2197,34 @@ export const VestaModule: React.FC = () => {
                       .then(async () => {
                         await loadGeneratedAuthoringData()
                         await validateWorkspaceConsistency(selectedWall?.id ?? null)
-                        logVestaEvent(`scene loaded: ${projectId || 'local'}`, 'info')
-                        setStatusMessage('Cena recarregada no Vesta.')
+                        logVestaEvent(t('aurion.vesta_scene_loaded_template', undefined, { id: projectId || 'local' }), 'info')
+                        setStatusMessage(t('aurion.vesta_cena_recarregada_no_vesta'))
                       })
                       .catch((error) => {
                         reportSceneError(error instanceof Error ? error.message : String(error))
                       })
                   }
                 >
-                  Recarregar cena
+                  {t('aurion.vesta_recarregar_cena')}
                 </Button>
               </div>
             </div>
 
             <div className="rounded-xl border border-slate-200 bg-white p-4">
               <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">
-                Selecao do canvas
+                {t('aurion.vesta_selecao_do_canvas')}
               </h3>
               {selectedWall ? (
                 <div className="mt-3 space-y-2 text-sm text-slate-700">
-                  <div>ID: {selectedWall.id}</div>
-                  <div>Nivel: {selectedWall.level_id}</div>
-                  <div>Comprimento: {wallLengthMeters(selectedWall).toFixed(2)} m</div>
-                  <div>Espessura: {Number(selectedWall.thickness_m ?? 0.15).toFixed(2)} m</div>
-                  <div>Altura: {Number(selectedWall.height_m ?? 2.8).toFixed(2)} m</div>
+                  <div>{t('aurion.vesta_id_template', undefined, { id: selectedWall.id })}</div>
+                  <div>{t('aurion.vesta_nivel_template', undefined, { level: selectedWall.level_id })}</div>
+                  <div>{t('aurion.vesta_comprimento_m_template', undefined, { value: wallLengthMeters(selectedWall).toFixed(2) })}</div>
+                  <div>{t('aurion.vesta_espessura_m_template', undefined, { value: Number(selectedWall.thickness_m ?? 0.15).toFixed(2) })}</div>
+                  <div>{t('aurion.vesta_altura_m_template', undefined, { value: Number(selectedWall.height_m ?? 2.8).toFixed(2) })}</div>
                 </div>
               ) : (
                 <div className="mt-3 text-sm text-slate-600">
-                  O editor ativo fica acima. Selecione uma parede no canvas para abrir a edicao parametrica e os controles de modelagem.
+                  {t('aurion.vesta_o_editor_ativo_fica_acima_selecione_uma_parede_no_canvas_para_ab')}
                 </div>
               )}
               {consistencySummary.issues.length ? (
@@ -2239,13 +2243,13 @@ export const VestaModule: React.FC = () => {
 
             <details className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <summary className="cursor-pointer list-none text-sm font-semibold uppercase tracking-wide text-slate-700">
-              Product seeds
+              {t('aurion.vesta_product_seeds')}
             </summary>
             <div className="mt-4">
             <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
               <div>
                 <p className="text-sm text-slate-600">
-                  Recebe templates reais e a Small BIM Demo via bridge seguro para popular o Vesta sem quebrar o authoring canonico.
+                  {t('aurion.vesta_recebe_templates_reais_e_a_small_bim_demo_via_bridge_seguro_para')}
                 </p>
               </div>
               <Button
@@ -2254,18 +2258,18 @@ export const VestaModule: React.FC = () => {
                 onClick={() => void handleImportPendingSeed(reloadWorkspace)}
                 disabled={busyAction === 'seed-import'}
               >
-                {busyAction === 'seed-import' ? 'Importando seed...' : 'Importar seed pendente'}
+                {busyAction === 'seed-import' ? t('aurion.vesta_importando_seed') : t('aurion.vesta_importar_seed_pendente')}
               </Button>
             </div>
 
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-              <div>Resumo: {summarizeVestaSeed(pendingSeed)}</div>
-              <div>Source type: {pendingSeed?.source_type || 'n/a'} | project: {pendingSeed?.project?.name || 'n/a'}</div>
+              <div>{t('aurion.vesta_resumo_template', undefined, { seed: summarizeVestaSeed(pendingSeed) })}</div>
+              <div>{t('aurion.vesta_source_type_project_template', undefined, { source: pendingSeed?.source_type || 'n/a', project: pendingSeed?.project?.name || 'n/a' })}</div>
               <div>
-                Handoffs: {(pendingSeed?.module_handoffs ?? []).map((entry) => entry.module).join(', ') || 'nenhum'}
+                {t('aurion.vesta_handoffs_template', undefined, { handoffs: (pendingSeed?.module_handoffs ?? []).map((entry) => entry.module).join(', ') || t('aurion.lares_none') })}
               </div>
               <div>
-                Cost seed: {pendingSeed?.cost_seed ? `${String(pendingSeed.cost_seed.uf || 'n/a')} / ${String(pendingSeed.cost_seed.month || 'n/a')}` : 'nao anexado'}
+                {t('aurion.vesta_cost_seed_template', undefined, { seed: pendingSeed?.cost_seed ? `${String(pendingSeed.cost_seed.uf || 'n/a')} / ${String(pendingSeed.cost_seed.month || 'n/a')}` : t('aurion.vesta_nao_anexado') })}
               </div>
             </div>
             </div>
@@ -2337,55 +2341,55 @@ export const VestaModule: React.FC = () => {
 
             <details className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <summary className="cursor-pointer list-none text-sm font-semibold uppercase tracking-wide text-slate-700">
-              Advanced tools
+              {t('aurion.vesta_advanced_tools')}
             </summary>
             <div className="mt-4 space-y-4">
 
             <AiUserAssistPanel
               eyebrow="Minerva"
-              title="Assistente operacional do Vesta"
-              message="Minerva cruza editor, consistencia, seed, documentacao e publish para orientar a proxima acao com base no estado real do workspace."
+              title={t('aurion.vesta_assistente_operacional_do_vesta')}
+              message={t('aurion.vesta_minerva_cruza_editor_consistencia_seed_documentacao_e_publish_pa')}
               contextItems={[
-                { label: 'Projeto', value: projectId || 'local', tone: projectId ? 'ready' : 'attention' },
-                { label: 'Revisao', value: activeRevisionId || 'draft', tone: activeRevisionId ? 'ready' : 'attention' },
-                { label: 'Selecao', value: selectedWall?.id || 'nenhuma', tone: selectedWall ? 'ready' : 'neutral' },
-                { label: 'Seed', value: pendingSeed?.label || 'nenhuma', tone: pendingSeed ? 'info' : 'neutral' },
-                { label: 'Docs', value: documentationResult ? documentationUsability.scaleLabel : 'pendente', tone: documentationResult ? 'ready' : 'attention' },
-                { label: 'Consistencia', value: consistencySummary.status, tone: consistencySummary.status === 'pass' ? 'ready' : 'attention' },
+                { label: t('app.project'), value: projectId || 'local', tone: projectId ? 'ready' : 'attention' },
+                { label: t('aurion.props_revision'), value: activeRevisionId || 'draft', tone: activeRevisionId ? 'ready' : 'attention' },
+                { label: t('aurion.sidebar_selection'), value: selectedWall?.id || t('aurion.disc_none_fem'), tone: selectedWall ? 'ready' : 'neutral' },
+                { label: t('aurion.vesta_seed'), value: pendingSeed?.label || t('aurion.disc_none_fem'), tone: pendingSeed ? 'info' : 'neutral' },
+                { label: t('aurion.vesta_docs'), value: documentationResult ? documentationUsability.scaleLabel : t('aurion.plat_pending'), tone: documentationResult ? 'ready' : 'attention' },
+                { label: t('aurion.vesta_consistencia'), value: consistencySummary.status, tone: consistencySummary.status === 'pass' ? 'ready' : 'attention' },
               ]}
               findings={vestaMinervaFindings}
               statusLabel={
                 consistencySummary.status === 'pass'
                   ? selectedWall
-                    ? 'parede pronta para grips'
+                    ? t('aurion.vesta_parede_pronta_para_grips')
                     : pendingSeed
-                      ? 'seed pronta para importar'
-                      : 'selecione um elemento'
-                  : 'revisao de consistencia recomendada'
+                      ? t('aurion.vesta_seed_pronta_para_importar')
+                      : t('aurion.vesta_selecione_um_elemento')
+                  : t('aurion.vesta_revisao_de_consistencia_recomendada')
               }
               suggestions={[
                 selectedWall
-                  ? `Use grips e vertex edit em ${selectedWall.id} antes de abrir portas ou janelas hosted.`
-                  : 'Selecione uma parede no viewer para habilitar grips, constraints e snap guiado.',
+                  ? t('aurion.vesta_use_grips_e_vertex_edit_em_antes_de_abrir_portas_ou_janelas_host_template', undefined, { id: selectedWall.id })
+                  : t('aurion.vesta_selecione_uma_parede_no_viewer_para_habilitar_grips_constraints'),
                 pendingSeed
-                  ? `A seed pendente ${pendingSeed.label} pode popular niveis, rooms e grids rapidamente.`
-                  : 'Sem seed pendente: gere massa ou use a Small BIM Demo para iniciar um estudo.',
+                  ? t('aurion.vesta_a_seed_pendente_pode_popular_niveis_rooms_e_grids_rapidamente_template', undefined, { label: pendingSeed.label })
+                  : t('aurion.vesta_sem_seed_pendente_gere_massa_ou_use_a_small_bim_demo_para_inicia'),
                 documentationResult
-                  ? `A documentacao atual ja exibe escala ${documentationUsability.scaleLabel}; refine rooms e guias antes do proximo pacote.`
-                  : 'Gere planta, cortes e prancha depois de nomear rooms e validar as dimensoes principais.',
+                  ? t('aurion.vesta_a_documentacao_atual_ja_exibe_escala_refine_rooms_e_guias_antes_template', undefined, { scale: documentationUsability.scaleLabel })
+                  : t('aurion.vesta_gere_planta_cortes_e_prancha_depois_de_nomear_rooms_e_validar_as'),
                 consistencySummary.status === 'pass'
-                  ? 'A geometria atual esta consistente para seguir com doors/windows hosted e pacote documental.'
+                  ? t('aurion.vesta_a_geometria_atual_esta_consistente_para_seguir_com_doors_windows')
                   : consistencySummary.headline,
               ]}
               actions={[
                 {
-                  label: 'Atualizar cena',
+                  label: t('aurion.saturno_refresh_scene'),
                   onClick: () => {
                     void reloadWorkspace()
                       .then(async () => {
                         await loadGeneratedAuthoringData()
                         await validateWorkspaceConsistency(selectedWall?.id ?? null)
-                        setStatusMessage('Cena recarregada no Vesta.')
+                        setStatusMessage(t('aurion.vesta_cena_recarregada_no_vesta'))
                       })
                       .catch((error) => {
                         setErrorMessage(error instanceof Error ? error.message : String(error))
@@ -2397,7 +2401,7 @@ export const VestaModule: React.FC = () => {
                 ...(pendingSeed
                   ? [
                       {
-                        label: 'Importar seed',
+                        label: t('aurion.vesta_importar_seed'),
                         onClick: () => {
                           void handleImportPendingSeed(reloadWorkspace)
                         },
@@ -2409,7 +2413,7 @@ export const VestaModule: React.FC = () => {
                 ...(!documentationResult
                   ? [
                       {
-                        label: 'Gerar documentacao',
+                        label: t('aurion.vesta_gerar_documentacao'),
                         onClick: () => {
                           void handleGenerateDocumentation()
                         },
@@ -2421,7 +2425,7 @@ export const VestaModule: React.FC = () => {
                 ...(selectedWall
                   ? [
                       {
-                        label: 'Preview snap',
+                        label: t('aurion.vesta_preview_snap'),
                         onClick: () => {
                           void previewWallSnap(selectedWall)
                         },
@@ -2431,12 +2435,12 @@ export const VestaModule: React.FC = () => {
                   : projectId
                     ? [
                         {
-                          label: 'Publish Vesta',
+                          label: t('aurion.vesta_publish_vesta'),
                           onClick: () => {
                             void runProjectAction(
                               'publish',
                               () => vestaAPI.publishProject(projectId),
-                              'Vesta publicado manualmente. A federacao passa a refletir essa revisao depois do refresh/load.'
+                              t('aurion.vesta_vesta_publicado_manualmente_a_federacao_passa_a_refletir_essa_re')
                             )
                           },
                           disabled: busyAction === 'publish',
@@ -2450,86 +2454,86 @@ export const VestaModule: React.FC = () => {
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
               <div>
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">Geo + massing + documentation</h3>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.vesta_geo_massing_documentation')}</h3>
                 <p className="mt-1 text-sm text-slate-600">
-                  Reaproveita o contexto salvo em Topos para gerar edifício inicial, orçamento base e documentação MVP.
+                  {t('aurion.vesta_reaproveita_o_contexto_salvo_em_topos_para_gerar_edificio_inicia')}
                 </p>
               </div>
               <Button type="button" variant="outline" onClick={handleRefreshGeoContext}>
-                Recarregar contexto GEO
+                {t('aurion.vesta_recarregar_contexto_geo')}
               </Button>
             </div>
 
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-              <div>Contexto GEO: {siteGeo ? `${siteGeo.lat.toFixed(5)}, ${siteGeo.lon.toFixed(5)}` : 'nao carregado'}</div>
-              <div>OSM: {siteGeo?.osmContext ? 'ativo' : 'nao carregado'} | terreno: {siteGeo?.terrainImport?.terrain_mesh ? 'ativo' : 'nao carregado'}</div>
-              <div>Rooms persistidos: {rooms.length} | grids persistidos: {grids.length} | niveis persistidos: {levels.length}</div>
-              <div>Orcamento base: {budgetResult?.totals?.cost_subtotal ? `R$ ${Number(budgetResult.totals.cost_subtotal).toFixed(2)}` : 'pendente'}</div>
-              <div>Regional: {String(budgetResult?.regional_preview?.uf || 'SP')} / {String(budgetResult?.regional_preview?.month || 'n/a')} | visual {String(budgetResult?.cost_visual_status || 'pending')}</div>
+              <div>{t('aurion.vesta_contexto_geo_template', undefined, { value: siteGeo ? `${siteGeo.lat.toFixed(5)}, ${siteGeo.lon.toFixed(5)}` : t('aurion.topos_not_loaded') })}</div>
+              <div>{t('aurion.vesta_osm_terreno_template', undefined, { osm: siteGeo?.osmContext ? t('aurion.badge_active') : t('aurion.topos_not_loaded'), terrain: siteGeo?.terrainImport?.terrain_mesh ? t('aurion.badge_active') : t('aurion.topos_not_loaded') })}</div>
+              <div>{t('aurion.vesta_rooms_persistidos_grids_persistidos_niveis_persistidos_template', undefined, { rooms: rooms.length, grids: grids.length, levels: levels.length })}</div>
+              <div>{t('aurion.vesta_orcamento_base_template', undefined, { value: budgetResult?.totals?.cost_subtotal ? `R$ ${Number(budgetResult.totals.cost_subtotal).toFixed(2)}` : t('aurion.plat_pending') })}</div>
+              <div>{t('aurion.vesta_regional_visual_template', undefined, { uf: String(budgetResult?.regional_preview?.uf || 'SP'), month: String(budgetResult?.regional_preview?.month || 'n/a'), visual: String(budgetResult?.cost_visual_status || 'pending') })}</div>
             </div>
 
             <div className="mt-3 grid gap-2 lg:grid-cols-5">
-              <Input value={massingDraft.origin_x} onChange={(event) => handleMassingDraftChange('origin_x', event.target.value)} placeholder="Origem X" />
-              <Input value={massingDraft.origin_y} onChange={(event) => handleMassingDraftChange('origin_y', event.target.value)} placeholder="Origem Y" />
-              <Input value={massingDraft.width_m} onChange={(event) => handleMassingDraftChange('width_m', event.target.value)} placeholder="Largura" />
-              <Input value={massingDraft.depth_m} onChange={(event) => handleMassingDraftChange('depth_m', event.target.value)} placeholder="Profundidade" />
-              <Input value={massingDraft.floors} onChange={(event) => handleMassingDraftChange('floors', event.target.value)} placeholder="Pavimentos" />
+              <Input value={massingDraft.origin_x} onChange={(event) => handleMassingDraftChange('origin_x', event.target.value)} placeholder={t('aurion.lares_field_origin_x')} />
+              <Input value={massingDraft.origin_y} onChange={(event) => handleMassingDraftChange('origin_y', event.target.value)} placeholder={t('aurion.lares_field_origin_y')} />
+              <Input value={massingDraft.width_m} onChange={(event) => handleMassingDraftChange('width_m', event.target.value)} placeholder={t('aurion.field_width')} />
+              <Input value={massingDraft.depth_m} onChange={(event) => handleMassingDraftChange('depth_m', event.target.value)} placeholder={t('aurion.field_depth')} />
+              <Input value={massingDraft.floors} onChange={(event) => handleMassingDraftChange('floors', event.target.value)} placeholder={t('aurion.vesta_pavimentos')} />
             </div>
             <div className="mt-3 grid gap-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr]">
-              <Input value={massingDraft.use_type} onChange={(event) => handleMassingDraftChange('use_type', event.target.value)} placeholder="Uso" />
+              <Input value={massingDraft.use_type} onChange={(event) => handleMassingDraftChange('use_type', event.target.value)} placeholder={t('aurion.catalogpanel_usage')} />
               <Button type="button" variant={massingDraft.structural_grid ? 'default' : 'outline'} onClick={() => handleMassingDraftChange('structural_grid', !massingDraft.structural_grid)}>
-                Grid estrutural
+                {t('aurion.vesta_grid_estrutural')}
               </Button>
               <Button type="button" variant={massingDraft.electrical ? 'default' : 'outline'} onClick={() => handleMassingDraftChange('electrical', !massingDraft.electrical)}>
-                Pre-eletrica
+                {t('aurion.vesta_pre_eletrica')}
               </Button>
               <Button type="button" variant={massingDraft.hydraulic ? 'default' : 'outline'} onClick={() => handleMassingDraftChange('hydraulic', !massingDraft.hydraulic)}>
-                Pre-hidraulica
+                {t('aurion.vesta_pre_hidraulica')}
               </Button>
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
               <Button type="button" onClick={() => void handleGenerateBuilding(reloadWorkspace)} disabled={busyAction === 'massing'}>
-                {busyAction === 'massing' ? 'Gerando edificio...' : 'Gerar edificio da massa'}
+                {busyAction === 'massing' ? t('aurion.vesta_gerando_edificio') : t('aurion.vesta_gerar_edificio_da_massa')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void handleClearMassing(reloadWorkspace)} disabled={busyAction === 'massing-clear'}>
-                {busyAction === 'massing-clear' ? 'Limpando...' : 'Limpar edificio gerado'}
+                {busyAction === 'massing-clear' ? t('aurion.vesta_limpando') : t('aurion.vesta_limpar_edificio_gerado')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void handleResetMassing(reloadWorkspace)} disabled={busyAction === 'massing-reset'}>
-                {busyAction === 'massing-reset' ? 'Resetando...' : 'Resetar tentativa'}
+                {busyAction === 'massing-reset' ? t('aurion.vesta_resetando') : t('aurion.vesta_resetar_tentativa')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void handleGenerateDocumentation()} disabled={busyAction === 'documentation'}>
-                {busyAction === 'documentation' ? 'Gerando documentacao...' : 'Gerar planta, cortes, fachadas e prancha'}
+                {busyAction === 'documentation' ? t('aurion.vesta_gerando_documentacao') : t('aurion.vesta_gerar_planta_cortes_fachadas_e_prancha')}
               </Button>
             </div>
 
             {budgetResult?.items?.length ? (
               <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-                <div className="font-medium text-slate-900">Fechamento visual de custo</div>
+                <div className="font-medium text-slate-900">{t('aurion.vesta_fechamento_visual_de_custo')}</div>
                 <div className="mt-1 text-xs text-slate-500">
-                  UF {String(budgetResult?.regional_preview?.uf || 'SP')} | mes {String(budgetResult?.regional_preview?.month || 'n/a')} | fallback {String(budgetResult?.regional_preview?.fallback_mode || 'n/a')}
+                  {t('aurion.vesta_uf_mes_fallback_template', undefined, { uf: String(budgetResult?.regional_preview?.uf || 'SP'), month: String(budgetResult?.regional_preview?.month || 'n/a'), fallback: String(budgetResult?.regional_preview?.fallback_mode || 'n/a') })}
                 </div>
                 <div className="mt-3 grid gap-2 lg:grid-cols-2">
                   <div className="rounded-lg border border-slate-100 bg-slate-50 p-3 text-xs">
-                    <div className="uppercase tracking-wide text-slate-500">Por categoria</div>
+                    <div className="uppercase tracking-wide text-slate-500">{t('aurion.saturno_by_category')}</div>
                     <div className="mt-2 space-y-1">
                       {Object.entries((budgetResult?.breakdown?.by_category ?? {}) as Record<string, any>).map(([key, value]) => (
                         <div key={key}>
-                          {key}: R$ {Number(value?.total_cost ?? 0).toFixed(2)} | itens {Number(value?.items ?? 0)}
+                          {t('aurion.vesta_r_itens_template', undefined, { key, value: Number(value?.total_cost ?? 0).toFixed(2), items: Number(value?.items ?? 0) })}
                         </div>
                       ))}
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-100 bg-slate-50 p-3 text-xs">
-                    <div className="uppercase tracking-wide text-slate-500">Itens relevantes</div>
+                    <div className="uppercase tracking-wide text-slate-500">{t('aurion.vesta_itens_relevantes')}</div>
                     <div className="mt-2 space-y-2">
                       {(budgetResult.items ?? []).slice(0, 4).map((item: any) => (
                         <div key={String(item.id)} className="rounded-md border border-slate-100 bg-white px-2 py-2">
                           <div className="font-medium text-slate-800">{String(item.name || item.id)}</div>
                           <div className="mt-1 text-slate-500">
-                            {String(item.sinapi_code || 'sem codigo')} | total R$ {Number(item.total ?? 0).toFixed(2)}
+                            {t('aurion.vesta_total_r_template', undefined, { code: String(item.sinapi_code || t('aurion.saturno_no_code')), value: Number(item.total ?? 0).toFixed(2) })}
                           </div>
                           {item.composition_code ? (
-                            <div className="mt-1 text-slate-500">Composicao {String(item.composition_code)}</div>
+                            <div className="mt-1 text-slate-500">{t('aurion.vesta_composicao_template_2', undefined, { code: String(item.composition_code) })}</div>
                           ) : null}
                           {(item.abnt_norms_applicable ?? []).length ? (
                             <div className="mt-1 flex flex-wrap gap-1">
@@ -2550,16 +2554,16 @@ export const VestaModule: React.FC = () => {
 
             {professionalDocumentation ? (
               <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700">
-                <div>Plantas: {professionalDocumentation.floor_plans?.length ?? 0}</div>
-                <div>Cortes: {professionalDocumentation.sections?.length ?? 0} | fachadas: {professionalDocumentation.elevations?.length ?? 0}</div>
-                <div>PDF: {professionalDocumentation.exports?.pdf_url || 'n/a'}</div>
-                <div>JSON: {professionalDocumentation.exports?.json_url || 'n/a'}</div>
-                <div>Escala visivel: {documentationUsability.scaleLabel} | prancha: {documentationUsability.sheetName}</div>
+                <div>{t('aurion.vesta_plantas_template', undefined, { count: professionalDocumentation.floor_plans?.length ?? 0 })}</div>
+                <div>{t('aurion.vesta_cortes_fachadas_template', undefined, { sections: professionalDocumentation.sections?.length ?? 0, elevations: professionalDocumentation.elevations?.length ?? 0 })}</div>
+                <div>{t('aurion.vesta_pdf_template', undefined, { url: professionalDocumentation.exports?.pdf_url || 'n/a' })}</div>
+                <div>{t('aurion.vesta_json_template', undefined, { url: professionalDocumentation.exports?.json_url || 'n/a' })}</div>
+                <div>{t('aurion.vesta_escala_visivel_prancha_template', undefined, { scale: documentationUsability.scaleLabel, sheet: documentationUsability.sheetName })}</div>
                 <div>
-                  Rooms nomeados: {documentationUsability.namedRooms.length}/{rooms.length} | sem nome: {documentationUsability.unnamedRooms}
+                  {t('aurion.vesta_rooms_nomeados_sem_nome_template', undefined, { named: documentationUsability.namedRooms.length, total: rooms.length, unnamed: documentationUsability.unnamedRooms })}
                 </div>
                 <div>
-                  Leitura da prancha: {documentationUsability.readableViews} vista(s) tecnicas + {documentationUsability.sheetCount} prancha(s)
+                  {t('aurion.vesta_leitura_da_prancha_vista_s_tecnicas_prancha_s_template', undefined, { views: documentationUsability.readableViews, sheets: documentationUsability.sheetCount })}
                 </div>
                 {documentationUsability.namedRooms.length ? (
                   <div className="mt-2 flex flex-wrap gap-1">
@@ -2572,7 +2576,7 @@ export const VestaModule: React.FC = () => {
                 ) : null}
                 <div className="mt-4 grid gap-3 lg:grid-cols-[1.25fr_1fr_0.9fr]">
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Views browser</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.vesta_views_browser')}</div>
                     <div className="mt-2 grid gap-2">
                       {professionalDocumentationViewGroups.map((group) => (
                         <div key={group.label} className="rounded-md border border-slate-200 bg-white p-2 text-xs">
@@ -2585,7 +2589,7 @@ export const VestaModule: React.FC = () => {
                                 </span>
                               ))
                             ) : (
-                              <span className="text-slate-500">sem vistas</span>
+                              <span className="text-slate-500">{t('aurion.vesta_sem_vistas')}</span>
                             )}
                           </div>
                         </div>
@@ -2593,16 +2597,16 @@ export const VestaModule: React.FC = () => {
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Sheet browser</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.vesta_sheet_browser')}</div>
                     <div className="mt-2 text-xs text-slate-600">
                       <div className="font-medium text-slate-900">{documentationUsability.sheetName}</div>
-                      <div className="mt-1">{documentationUsability.sheetCount} prancha(s) gerada(s)</div>
-                      <div className="mt-1">PDF {professionalDocumentation.exports?.pdf_url || 'n/a'}</div>
-                      <div className="mt-1">JSON {professionalDocumentation.exports?.json_url || 'n/a'}</div>
+                      <div className="mt-1">{t('aurion.vesta_prancha_s_gerada_s_template', undefined, { count: documentationUsability.sheetCount })}</div>
+                      <div className="mt-1">{t('aurion.vesta_pdf_template_2', undefined, { url: professionalDocumentation.exports?.pdf_url || 'n/a' })}</div>
+                      <div className="mt-1">{t('aurion.vesta_json_template_2', undefined, { url: professionalDocumentation.exports?.json_url || 'n/a' })}</div>
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Scale ladder</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.vesta_scale_ladder')}</div>
                     <div className="mt-2 flex flex-wrap gap-1">
                       {Array.from(new Set(documentationScaleLadder.filter(Boolean))).map((scaleLabel) => {
                         const normalizedScale = String(scaleLabel).trim().toLowerCase()
@@ -2622,7 +2626,7 @@ export const VestaModule: React.FC = () => {
                       })}
                     </div>
                     <div className="mt-2 text-[11px] text-slate-500">
-                      escala ativa: {documentationUsability.scaleLabel}
+                      {t('aurion.vesta_escala_ativa_template', undefined, { scale: documentationUsability.scaleLabel })}
                     </div>
                   </div>
                 </div>
@@ -2641,9 +2645,9 @@ export const VestaModule: React.FC = () => {
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
               <div>
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">Federacao e revisoes</h3>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.vesta_federacao_e_revisoes')}</h3>
                 <p className="mt-1 text-sm text-slate-600">
-                  Publish manual do Vesta para gerar revisao e, a partir dela, abrir a federacao do projeto com honestidade operacional.
+                  {t('aurion.vesta_publish_manual_do_vesta_para_gerar_revisao_e_a_partir_dela_abrir')}
                 </p>
               </div>
               <label className="block min-w-[220px] space-y-1">
@@ -2661,12 +2665,12 @@ export const VestaModule: React.FC = () => {
                   void runProjectAction(
                     'publish',
                     () => vestaAPI.publishProject(projectId),
-                    'Vesta publicado manualmente. A federacao passa a refletir essa revisao depois do refresh/load.'
+                    t('aurion.vesta_vesta_publicado_manualmente_a_federacao_passa_a_refletir_essa_re')
                   )
                 }
                 disabled={!projectId || busyAction === 'publish'}
               >
-                {busyAction === 'publish' ? 'Publicando...' : 'Publish Vesta'}
+                {busyAction === 'publish' ? t('aurion.merc_publishing') : t('aurion.vesta_publish_vesta')}
               </Button>
               <Button
                 type="button"
@@ -2676,12 +2680,12 @@ export const VestaModule: React.FC = () => {
                   void runProjectAction(
                     'load',
                     () => vestaAPI.loadProject(projectId),
-                    'Carga Vesta executada a partir do modelo central.'
+                    t('aurion.vesta_carga_vesta_executada_a_partir_do_modelo_central')
                   )
                 }
                 disabled={!projectId || busyAction === 'load'}
               >
-                {busyAction === 'load' ? 'Carregando...' : 'Load Vesta'}
+                {busyAction === 'load' ? t('aurion.merc_loading') : t('aurion.vesta_load_vesta')}
               </Button>
               <Button
                 type="button"
@@ -2691,12 +2695,12 @@ export const VestaModule: React.FC = () => {
                   void runProjectAction(
                     'federation',
                     () => projectsAPI.getFederation(projectId),
-                    'Federacao carregada manualmente no viewer.'
+                    t('aurion.vesta_federacao_carregada_manualmente_no_viewer')
                   )
                 }
                 disabled={!projectId || busyAction === 'federation'}
               >
-                {busyAction === 'federation' ? 'Atualizando...' : 'Atualizar federacao manual'}
+                {busyAction === 'federation' ? t('aurion.cat_updating') : t('aurion.vesta_atualizar_federacao_manual')}
               </Button>
               <Button
                 type="button"
@@ -2705,21 +2709,21 @@ export const VestaModule: React.FC = () => {
                 onClick={() => setViewerMode((current) => (current === 'federation' ? 'authoring' : 'federation'))}
                 disabled={!federation}
               >
-                {viewerMode === 'federation' ? 'Voltar ao autoral' : 'Ver federacao'}
+                {viewerMode === 'federation' ? t('aurion.vesta_voltar_ao_autoral') : t('aurion.merc_view_federation')}
               </Button>
             </div>
 
             <div className="mt-3 rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700" data-testid="vesta-federation-status">
-              <div>Modo do viewer: {viewerMode === 'federation' ? 'federado' : 'autoral'}</div>
-              <div>Ultima revisao: {federation?.revision_id ?? revisionHistory.at(-1)?.revision_id ?? 'n/a'}</div>
-              <div>Timestamp: {formatRevisionTimestamp(revisionHistory.at(-1)?.timestamp || revisionHistory.at(-1)?.created_at)}</div>
-              <div>Elementos federados: {federation?.merged_elements ?? 0}</div>
-              <div>Instancias BIM library: {placements.length}</div>
-              <div>Shared coordinates: {String(federation?.shared_coordinates?.status || 'pending')}</div>
-              <div>Clashes abertos: {Number(federation?.clash_detection?.open_clashes ?? 0)}</div>
-              <div>Compliance Vesta: {String(federation?.compliance_by_module?.vesta?.compliance_status || 'pending')}</div>
-              <div>Fluxo comercial: authoring em Vesta {'->'} publish manual {'->'} Mercurio/export {'->'} federacao.</div>
-              <div>Regra do produto: viewer federado nao implica sincronizacao live entre disciplinas.</div>
+              <div>{t('aurion.vesta_modo_do_viewer_template', undefined, { mode: viewerMode === 'federation' ? t('aurion.vesta_federado') : t('aurion.vesta_autoral') })}</div>
+              <div>{t('aurion.vesta_ultima_revisao_template', undefined, { id: federation?.revision_id ?? revisionHistory.at(-1)?.revision_id ?? 'n/a' })}</div>
+              <div>{t('aurion.vesta_timestamp_template', undefined, { value: formatRevisionTimestamp(revisionHistory.at(-1)?.timestamp || revisionHistory.at(-1)?.created_at) })}</div>
+              <div>{t('aurion.vesta_elementos_federados_template', undefined, { count: federation?.merged_elements ?? 0 })}</div>
+              <div>{t('aurion.vesta_instancias_bim_library_template', undefined, { count: placements.length })}</div>
+              <div>{t('aurion.vesta_shared_coordinates_template', undefined, { status: String(federation?.shared_coordinates?.status || 'pending') })}</div>
+              <div>{t('aurion.vesta_clashes_abertos_template', undefined, { count: Number(federation?.clash_detection?.open_clashes ?? 0) })}</div>
+              <div>{t('aurion.vesta_compliance_vesta_template', undefined, { status: String(federation?.compliance_by_module?.vesta?.compliance_status || 'pending') })}</div>
+              <div>{t('aurion.vesta_fluxo_comercial_authoring_em_vesta_publish_manual_mercurio_expor')}</div>
+              <div>{t('aurion.vesta_regra_do_produto_viewer_federado_nao_implica_sincronizacao_live')}</div>
             </div>
 
             <div className="mt-3">
@@ -2744,9 +2748,9 @@ export const VestaModule: React.FC = () => {
           </div>
 
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">BIM library picker</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-700">{t('aurion.vesta_bim_library_picker')}</h3>
             <p className="mt-1 text-sm text-slate-600">
-              Biblioteca Sprint 29 servida pelo backend Vesta e renderizada no viewer via GLB.
+              {t('aurion.vesta_biblioteca_sprint_29_servida_pelo_backend_vesta_e_renderizada_no')}
             </p>
 
             <div className="mt-3 flex flex-wrap gap-2">
@@ -2786,7 +2790,7 @@ export const VestaModule: React.FC = () => {
                   <div className="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-500">
                     {item.sinapi_code ? <span>{String(item.sinapi_code)}</span> : null}
                     {item.ifc_class ? <span>{String(item.ifc_class)}</span> : null}
-                    {typeof item.lod === 'number' ? <span>LOD {item.lod}</span> : null}
+                    {typeof item.lod === 'number' ? <span>{t('aurion.vesta_lod_template', undefined, { lod: item.lod })}</span> : null}
                   </div>
                 </button>
               ))}
@@ -2812,27 +2816,27 @@ export const VestaModule: React.FC = () => {
                   <div>
                     <div className="text-sm font-semibold text-slate-900">{String(selectedAsset.display_name || selectedAsset.asset_id)}</div>
                     {selectedAsset.technical_name ? (
-                      <div className="mt-1 text-xs text-slate-500">Ficha: {String(selectedAsset.technical_name)}</div>
+                      <div className="mt-1 text-xs text-slate-500">{t('aurion.vesta_ficha_template', undefined, { name: String(selectedAsset.technical_name) })}</div>
                     ) : null}
                     {selectedAsset.manufacturer ? (
-                      <div className="mt-1 text-xs text-slate-500">Fabricante: {String(selectedAsset.manufacturer)}</div>
+                      <div className="mt-1 text-xs text-slate-500">{t('aurion.vesta_fabricante_template', undefined, { name: String(selectedAsset.manufacturer) })}</div>
                     ) : null}
-                    <div className="mt-1 text-xs text-slate-500">Fonte do asset: {selectedAssetSource}</div>
+                    <div className="mt-1 text-xs text-slate-500">{t('aurion.vesta_fonte_do_asset_template', undefined, { source: selectedAssetSource })}</div>
                   </div>
                   <div className="flex flex-wrap gap-2">
                     {selectedAsset.sinapi_code ? (
                       <span className="rounded-full border border-sky-200 bg-sky-50 px-2 py-1 text-[11px] text-sky-700">
-                        SINAPI {String(selectedAsset.sinapi_code)}
+                        {t('aurion.vesta_sinapi_template', undefined, { code: String(selectedAsset.sinapi_code) })}
                       </span>
                     ) : null}
                     {selectedAsset.ifc_class ? (
                       <span className="rounded-full border border-violet-200 bg-violet-50 px-2 py-1 text-[11px] text-violet-700">
-                        IFC {String(selectedAsset.ifc_class)}
+                        {t('aurion.vesta_ifc_template', undefined, { code: String(selectedAsset.ifc_class) })}
                       </span>
                     ) : null}
                     {typeof selectedAsset.lod === 'number' ? (
                       <span className="rounded-full border border-blue-200 bg-blue-50 px-2 py-1 text-[11px] text-blue-700">
-                        LOD {selectedAsset.lod}
+                        {t('aurion.vesta_lod_template', undefined, { lod: selectedAsset.lod })}
                       </span>
                     ) : null}
                     <span className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-700">
@@ -2843,7 +2847,7 @@ export const VestaModule: React.FC = () => {
 
                 {selectedAssetProfiles.length ? (
                   <div className="mt-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Perfis 3D</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_3d_profiles')}</div>
                     <div className="mt-2 flex flex-wrap gap-2">
                       {selectedAssetProfiles.map((profile) => (
                         <span key={profile} className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-[11px] text-slate-600">
@@ -2856,23 +2860,23 @@ export const VestaModule: React.FC = () => {
 
                 {selectedAsset.authoring_ready ? (
                   <div className="mt-3 rounded-lg border border-emerald-100 bg-emerald-50 px-3 py-2 text-xs text-emerald-700">
-                    Familia autoral pronta. Use o canvas para desenhar/posicionar em vez de inserir um GLB.
+                    {t('aurion.vesta_familia_autoral_pronta_use_o_canvas_para_desenhar_posicionar_em')}
                   </div>
                 ) : null}
 
                 {selectedAsset.cost_composition?.code ? (
                   <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-2 text-xs text-slate-600">
-                    Custo: {selectedAsset.cost_composition.code}
-                    {selectedAsset.cost_composition.composition_code ? ` | composicao ${selectedAsset.cost_composition.composition_code}` : ''}
-                    {selectedAsset.cost_composition.unit ? ` | unidade ${selectedAsset.cost_composition.unit}` : ''}
-                    {selectedAsset.cost_composition.quantity_method ? ` | metodo ${selectedAsset.cost_composition.quantity_method}` : ''}
-                    {selectedAsset.cost_composition.confidence ? ` | confianca ${selectedAsset.cost_composition.confidence}` : ''}
+                    {t('aurion.vesta_custo_template', undefined, { code: selectedAsset.cost_composition.code })}
+                    {selectedAsset.cost_composition.composition_code ? t('aurion.vesta_composicao_template', undefined, { code: selectedAsset.cost_composition.composition_code }) : ''}
+                    {selectedAsset.cost_composition.unit ? t('aurion.vesta_unidade_template', undefined, { unit: selectedAsset.cost_composition.unit }) : ''}
+                    {selectedAsset.cost_composition.quantity_method ? t('aurion.vesta_metodo_template', undefined, { method: selectedAsset.cost_composition.quantity_method }) : ''}
+                    {selectedAsset.cost_composition.confidence ? t('aurion.vesta_confianca_template', undefined, { confidence: selectedAsset.cost_composition.confidence }) : ''}
                   </div>
                 ) : null}
 
                 {(selectedAsset.abnt_norms_applicable ?? []).length ? (
                   <div className="mt-3">
-                    <div className="text-[11px] uppercase tracking-wide text-slate-500">Normas ABNT</div>
+                    <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_abnt_standards')}</div>
                     <div className="mt-2 flex flex-wrap gap-2">
                       {(selectedAsset.abnt_norms_applicable ?? []).slice(0, 6).map((norm) => (
                         <span key={norm} className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-[11px] text-slate-600">
@@ -2894,10 +2898,10 @@ export const VestaModule: React.FC = () => {
                 ) : null}
 
                 {selectedAsset.preview_asset ? (
-                  <div className="mt-3 text-xs text-slate-500">Preview asset: {String(selectedAsset.preview_asset)}</div>
+                  <div className="mt-3 text-xs text-slate-500">{t('aurion.vesta_preview_asset_template', undefined, { path: String(selectedAsset.preview_asset) })}</div>
                 ) : null}
                 {selectedAsset.technical_spec_path ? (
-                  <div className="mt-1 text-xs text-slate-500">Spec path: {String(selectedAsset.technical_spec_path)}</div>
+                  <div className="mt-1 text-xs text-slate-500">{t('aurion.vesta_spec_path_template', undefined, { path: String(selectedAsset.technical_spec_path) })}</div>
                 ) : null}
               </div>
             ) : null}
@@ -2906,8 +2910,8 @@ export const VestaModule: React.FC = () => {
               <Input value={placementDraft.x} onChange={(event) => handlePlacementDraftChange('x', event.target.value)} placeholder="X" />
               <Input value={placementDraft.y} onChange={(event) => handlePlacementDraftChange('y', event.target.value)} placeholder="Y" />
               <Input value={placementDraft.z} onChange={(event) => handlePlacementDraftChange('z', event.target.value)} placeholder="Z" />
-              <Input value={placementDraft.rotation_deg} onChange={(event) => handlePlacementDraftChange('rotation_deg', event.target.value)} placeholder="Rot." />
-              <Input value={placementDraft.scale} onChange={(event) => handlePlacementDraftChange('scale', event.target.value)} placeholder="Escala" />
+              <Input value={placementDraft.rotation_deg} onChange={(event) => handlePlacementDraftChange('rotation_deg', event.target.value)} placeholder={t('aurion.vesta_rot')} />
+              <Input value={placementDraft.scale} onChange={(event) => handlePlacementDraftChange('scale', event.target.value)} placeholder={t('aurion.scale')} />
             </div>
 
             <div className="mt-3 flex flex-wrap gap-2">
@@ -2916,10 +2920,10 @@ export const VestaModule: React.FC = () => {
                 onClick={handleAddPlacement}
                 disabled={!selectedAsset || Boolean(selectedAsset?.authoring_ready) || busyAction === 'library'}
               >
-                {busyAction === 'library' ? 'Salvando...' : 'Inserir asset'}
+                {busyAction === 'library' ? t('aurion.insp_saving') : t('aurion.vesta_inserir_asset')}
               </Button>
               <Button type="button" variant="outline" onClick={() => void loadPlacements()}>
-                Recarregar instancias
+                {t('aurion.vesta_recarregar_instancias')}
               </Button>
             </div>
 
@@ -2932,7 +2936,7 @@ export const VestaModule: React.FC = () => {
                   </div>
                   <div className="mt-2">
                     <Button type="button" size="sm" variant="outline" onClick={() => void handleDeletePlacement(String(placement.id))}>
-                      Remover
+                      {t('aurion.vesta_remover')}
                     </Button>
                   </div>
                 </div>
