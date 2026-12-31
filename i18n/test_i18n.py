@@ -5,7 +5,7 @@ from loader import load_locale, load_country, t, interpolate, translate_server_l
 from selector import resolve_locale, locale_for_country
 from format import format_currency, format_date, format_length, format_area, format_mass, format_number
 ref = set(load_locale("pt-BR"))
-assert len(ref) >= 2647, len(ref)  # meta: 2239+408 continuação 17
+assert len(ref) >= 3107, len(ref)  # meta: 2647+460 continuação 18
 for loc in LOCALES:
     d = load_locale(loc)
     assert set(d) == ref, (loc, ref ^ set(d))
@@ -98,5 +98,12 @@ assert t("aurion.lares_items_loaded_template", "pt-PT", {"furniture": 2, "layout
 assert t("aurion.hud_waiting", "es") == "Esperando acción"
 assert translate_server_label("Hub operacional", "en") == "Operational hub"
 assert translate_server_label("Documentacao", "es") == "Documentación"
+assert t("aurion.lares_cabinetry", "en") == "Cabinetry"
+assert t("aurion.minerva_run_minerva", "es") == "Ejecutar Minerva"
+assert t("aurion.merc_open_federation", "pt-PT") == "Abrir federação"
+assert t("aurion.insp_thickness", "en") == "Thickness"
+assert t("aurion.plat_operational_trust", "es") == "Confianza Operacional"
+assert t("aurion.sbd_guided_flow", "en") == "Guided flow"
+assert t("aurion.lares_revision_revision_applied_to_the_lares_workspace_template", "en", {"revision": "R1"}) == "Revision R1 applied to the Lares workspace."
 print("i18n parity OK", len(ref), "keys x", len(LOCALES), "locales,", len(COUNTRIES),
       "countries, selector+format+interpolate OK")

@@ -8,7 +8,7 @@ import { applyTranslations, translator, interpolate, observeTranslations, transl
 const pack = (c) => JSON.parse(readFileSync(new URL(`./countries/${c}.json`, import.meta.url)));
 const dict = (l) => JSON.parse(readFileSync(new URL(`./locales/${l}.json`, import.meta.url)));
 const ref = Object.keys(dict("pt-BR"));
-assert.ok(ref.length >= 2647, ref.length); // meta continuação 17 (2239+408)
+assert.ok(ref.length >= 3107, ref.length); // meta continuação 18 (2647+460)
 for (const l of ["pt-BR", "pt-PT", "en", "es"]) {
   assert.deepEqual(Object.keys(dict(l)).sort(), [...ref].sort(), l);
   assert.ok(Object.values(dict(l)).every((v) => typeof v === "string" && v.trim()), l);
@@ -119,4 +119,8 @@ assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Parede"), "Wall");
 assert.equal(translator(dict("en"))("aurion.router_workspace_loading"), "Workspace loading");
 assert.equal(translator(dict("es"))("aurion.walltool_draw"), "Dibujar pared");
 assert.equal(serverLabel(dict("en"), dict("pt-BR"), "Pilares"), "Columns");
+assert.equal(translator(dict("en"))("aurion.lares_cabinetry"), "Cabinetry");
+assert.equal(translator(dict("es"))("aurion.minerva_run_minerva"), "Ejecutar Minerva");
+assert.equal(translator(dict("pt-PT"))("aurion.merc_open_federation"), "Abrir federação");
+assert.equal(translator(dict("en"))("aurion.insp_thickness"), "Thickness");
 console.log(`i18n JS OK ${ref.length} keys x 4 locales, selector+format+apply+dynamic OK`);

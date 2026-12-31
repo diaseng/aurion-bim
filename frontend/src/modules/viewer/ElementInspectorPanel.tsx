@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { Button, Input } from '@/components/ui'
 import type { EngineAnalysisHighlight, RevisionElementUpdatePayload } from '@/api/disciplineEngines'
 
@@ -207,7 +208,7 @@ function formatInspectorLabel(value: unknown): string {
     .map((chunk) => chunk.charAt(0).toUpperCase() + chunk.slice(1))
     .join(' ')
 
-  return normalized || 'Elemento'
+  return normalized || t('aurion.element')
 }
 
 function resolveElementState(analysisHighlight?: EngineAnalysisHighlight | null) {
@@ -280,53 +281,53 @@ function resolveWallSegment(
 function parametricFieldsFor(kind: InspectorKind): ParametricField[] {
   if (kind === 'wall') {
     return [
-      { key: 'length', label: 'Comprimento', type: 'number', step: '0.01', testId: 'inspector-param-wall-length' },
-      { key: 'height_m', label: 'Altura', type: 'number', step: '0.01', testId: 'inspector-param-wall-height' },
-      { key: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', testId: 'inspector-param-wall-thickness' },
-      { key: 'base_level', label: 'Nivel base', type: 'text', placeholder: 'L1', testId: 'inspector-param-wall-base-level' },
+      { key: 'length', label: t('aurion.field_length'), type: 'number', step: '0.01', testId: 'inspector-param-wall-length' },
+      { key: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.01', testId: 'inspector-param-wall-height' },
+      { key: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', testId: 'inspector-param-wall-thickness' },
+      { key: 'base_level', label: t('aurion.insp_base_level'), type: 'text', placeholder: 'L1', testId: 'inspector-param-wall-base-level' },
     ]
   }
   if (kind === 'door' || kind === 'window') {
     return [
-      { key: 'width_m', label: 'Largura', type: 'number', step: '0.01', testId: 'inspector-param-opening-width' },
-      { key: 'height_m', label: 'Altura', type: 'number', step: '0.01', testId: 'inspector-param-opening-height' },
-      { key: 'sill_m', label: 'Peitoril', type: 'number', step: '0.01', testId: 'inspector-param-opening-sill-height' },
-      { key: 'host_wall_id', label: 'Parede hospedeira', type: 'text', placeholder: 'W_...', testId: 'inspector-param-opening-host-wall' },
-      { key: 'offset_m', label: 'Offset na parede', type: 'number', step: '0.01', testId: 'inspector-param-opening-offset' },
+      { key: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.01', testId: 'inspector-param-opening-width' },
+      { key: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.01', testId: 'inspector-param-opening-height' },
+      { key: 'sill_m', label: t('aurion.insp_sill'), type: 'number', step: '0.01', testId: 'inspector-param-opening-sill-height' },
+      { key: 'host_wall_id', label: t('aurion.insp_host_wall'), type: 'text', placeholder: 'W_...', testId: 'inspector-param-opening-host-wall' },
+      { key: 'offset_m', label: t('aurion.insp_wall_offset'), type: 'number', step: '0.01', testId: 'inspector-param-opening-offset' },
     ]
   }
   if (kind === 'slab') {
     return [
-      { key: 'thickness_m', label: 'Espessura', type: 'number', step: '0.01', testId: 'inspector-param-slab-thickness' },
-      { key: 'material', label: 'Material', type: 'text', testId: 'inspector-param-slab-material' },
+      { key: 'thickness_m', label: t('aurion.insp_thickness'), type: 'number', step: '0.01', testId: 'inspector-param-slab-thickness' },
+      { key: 'material', label: t('aurion.material'), type: 'text', testId: 'inspector-param-slab-material' },
     ]
   }
   if (kind === 'roof') {
     return [
-      { key: 'height_m', label: 'Altura base', type: 'number', step: '0.01', testId: 'inspector-param-roof-height' },
-      { key: 'slope_ratio', label: 'Slope', type: 'number', step: '0.01', testId: 'inspector-param-roof-slope' },
-      { key: 'height_offset_m', label: 'Height offset', type: 'number', step: '0.01', testId: 'inspector-param-roof-height-offset' },
-      { key: 'ridge_axis', label: 'Eixo ridge', type: 'text', placeholder: 'x | y', testId: 'inspector-param-roof-ridge-axis' },
-      { key: 'eave_overhang_m', label: 'Beiral', type: 'number', step: '0.01', testId: 'inspector-param-roof-overhang' },
+      { key: 'height_m', label: t('aurion.insp_base_height'), type: 'number', step: '0.01', testId: 'inspector-param-roof-height' },
+      { key: 'slope_ratio', label: t('aurion.insp_slope'), type: 'number', step: '0.01', testId: 'inspector-param-roof-slope' },
+      { key: 'height_offset_m', label: t('aurion.insp_height_offset'), type: 'number', step: '0.01', testId: 'inspector-param-roof-height-offset' },
+      { key: 'ridge_axis', label: t('aurion.insp_ridge_axis'), type: 'text', placeholder: 'x | y', testId: 'inspector-param-roof-ridge-axis' },
+      { key: 'eave_overhang_m', label: t('aurion.insp_eave'), type: 'number', step: '0.01', testId: 'inspector-param-roof-overhang' },
     ]
   }
   if (kind === 'stair') {
     return [
-      { key: 'width_m', label: 'Largura', type: 'number', step: '0.01', testId: 'inspector-param-stair-width' },
-      { key: 'riser_m', label: 'Espelho', type: 'number', step: '0.001', testId: 'inspector-param-stair-riser' },
-      { key: 'tread_m', label: 'Piso', type: 'number', step: '0.001', testId: 'inspector-param-stair-tread' },
-      { key: 'steps', label: 'Degraus', type: 'number', step: '1', testId: 'inspector-param-stair-steps' },
-      { key: 'rotation_deg', label: 'Rotacao', type: 'number', step: '1', testId: 'inspector-param-stair-rotation' },
+      { key: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.01', testId: 'inspector-param-stair-width' },
+      { key: 'riser_m', label: t('aurion.insp_riser'), type: 'number', step: '0.001', testId: 'inspector-param-stair-riser' },
+      { key: 'tread_m', label: t('aurion.editor_floor'), type: 'number', step: '0.001', testId: 'inspector-param-stair-tread' },
+      { key: 'steps', label: t('aurion.insp_steps'), type: 'number', step: '1', testId: 'inspector-param-stair-steps' },
+      { key: 'rotation_deg', label: t('aurion.stad_rotation_plain'), type: 'number', step: '1', testId: 'inspector-param-stair-rotation' },
     ]
   }
   if (kind === 'ramp') {
     return [
-      { key: 'width_m', label: 'Largura', type: 'number', step: '0.01', testId: 'inspector-param-ramp-width' },
-      { key: 'rise_m', label: 'Desnivel', type: 'number', step: '0.01', testId: 'inspector-param-ramp-rise' },
-      { key: 'run_m', label: 'Desenvolvimento', type: 'number', step: '0.01', testId: 'inspector-param-ramp-run' },
-      { key: 'slope_ratio', label: 'Slope', type: 'number', step: '0.001', testId: 'inspector-param-ramp-slope' },
-      { key: 'base_level_id', label: 'Nivel base', type: 'text', placeholder: 'L1', testId: 'inspector-param-ramp-base-level' },
-      { key: 'top_level_id', label: 'Nivel topo', type: 'text', placeholder: 'L2', testId: 'inspector-param-ramp-top-level' },
+      { key: 'width_m', label: t('aurion.field_width'), type: 'number', step: '0.01', testId: 'inspector-param-ramp-width' },
+      { key: 'rise_m', label: t('aurion.insp_level_difference'), type: 'number', step: '0.01', testId: 'inspector-param-ramp-rise' },
+      { key: 'run_m', label: t('aurion.insp_development'), type: 'number', step: '0.01', testId: 'inspector-param-ramp-run' },
+      { key: 'slope_ratio', label: t('aurion.insp_slope'), type: 'number', step: '0.001', testId: 'inspector-param-ramp-slope' },
+      { key: 'base_level_id', label: t('aurion.insp_base_level'), type: 'text', placeholder: 'L1', testId: 'inspector-param-ramp-base-level' },
+      { key: 'top_level_id', label: t('aurion.insp_top_level'), type: 'text', placeholder: 'L2', testId: 'inspector-param-ramp-top-level' },
     ]
   }
   return []
@@ -670,10 +671,11 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
   analysisHighlight,
   saving = false,
   onSave,
-  saveLabel = 'Update Element',
+  saveLabel = t('aurion.insp_update_element'),
   readOnlyMessage = '',
-  emptyStateMessage = 'Selecione um elemento no viewer para editar posicao, dimensoes e parametros da disciplina.',
+  emptyStateMessage = t('aurion.insp_select_an_element_in_the_viewer_to'),
 }) => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const [draft, setDraft] = React.useState<DraftState>(() => deriveDraft(element))
   const [dirty, setDirty] = React.useState(false)
   const lastAppliedSignatureRef = React.useRef<string | null>(null)
@@ -703,7 +705,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
   const elementLabel = formatInspectorLabel(
     properties.display_name || element?.name || properties.family_name || properties.category || elementType
   )
-  const parametricFields = React.useMemo(() => parametricFieldsFor(draft.kind), [draft.kind])
+  const parametricFields = React.useMemo(() => parametricFieldsFor(draft.kind), [draft.kind, i18nTick])
   const payload = React.useMemo(() => buildPayload(element, draft), [draft, element])
   const payloadSignature = React.useMemo(() => (payload ? JSON.stringify(payload) : null), [payload])
 
@@ -744,40 +746,40 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
   }
 
   const stateBadge = resolveElementState(analysisHighlight)
-  const trustMessage = analysisHighlight?.message || 'Faça as alterações necessárias abaixo.'
+  const trustMessage = analysisHighlight?.message || t('aurion.insp_make_the_necessary_changes_below')
 
   const selectionEntries = infoEntries([
-    ['Disciplina', discipline || 'n/a'],
-    ['Tipo', elementType],
-    ['Familia', firstText(properties.family_id, catalogReference?.family_id)],
-    ['Tipo de familia', firstText(properties.family_type, catalogReference?.family_type)],
-    ['Categoria', firstText(properties.category, catalogReference?.category)],
-    ['Nivel', properties.level_id || properties.base_level_id],
-    ['Host', properties.host_id || properties.wall_id],
-    ['Sistema', properties.system || properties.network_type || properties.circuit_id],
-    ['Material', properties.material],
-    ['IFC', firstText(properties.ifc_class, catalogReference?.ifc_class)],
-    ['Shared', properties.shared_element_id],
+    [t('aurion.discipline'), discipline || t('aurion.pipeline_na')],
+    [t('aurion.type'), elementType],
+    [t('aurion.family'), firstText(properties.family_id, catalogReference?.family_id)],
+    [t('aurion.insp_family_type'), firstText(properties.family_type, catalogReference?.family_type)],
+    [t('aurion.category'), firstText(properties.category, catalogReference?.category)],
+    [t('aurion.field_level'), properties.level_id || properties.base_level_id],
+    [t('aurion.sbd_host'), properties.host_id || properties.wall_id],
+    [t('aurion.netuno_field_system'), properties.system || properties.network_type || properties.circuit_id],
+    [t('aurion.material'), properties.material],
+    [t('aurion.ifc'), firstText(properties.ifc_class, catalogReference?.ifc_class)],
+    [t('aurion.merc_shared'), properties.shared_element_id],
   ])
   const classificationEntries = infoEntries([
-    ['Fabricante', catalogReference?.manufacturer],
-    ['Linha', catalogReference?.product_line],
-    ['Classe', catalogReference?.performance_class],
-    ['SINAPI', firstText(properties.sinapi_code, catalogReference?.sinapi_code)],
-    ['Composicao', firstText(catalogCostComposition?.code, catalogCostComposition?.composition_code)],
-    ['Unidade', catalogCostComposition?.unit],
+    [t('aurion.insp_manufacturer'), catalogReference?.manufacturer],
+    [t('aurion.insp_line'), catalogReference?.product_line],
+    [t('verilastro.risk_class'), catalogReference?.performance_class],
+    [t('aurion.sinapi'), firstText(properties.sinapi_code, catalogReference?.sinapi_code)],
+    [t('aurion.insp_composition'), firstText(catalogCostComposition?.code, catalogCostComposition?.composition_code)],
+    [t('aurion.insp_unit'), catalogCostComposition?.unit],
   ])
   const materialEntries = infoEntries([
-    ['Perfil', firstText(catalogMaterialProfile?.label, catalogMaterialProfile?.material_id, properties.material)],
-    ['Acabamento', catalogMaterialProfile?.finish],
-    ['Cor base', catalogMaterialProfile?.base_color],
+    [t('aurion.insp_profile'), firstText(catalogMaterialProfile?.label, catalogMaterialProfile?.material_id, properties.material)],
+    [t('aurion.finishes'), catalogMaterialProfile?.finish],
+    [t('aurion.insp_base_color'), catalogMaterialProfile?.base_color],
   ])
   const dimensionEntries = infoEntries([
-    ['Largura', firstText(properties.width_m, catalogDimensions?.width)],
-    ['Altura', firstText(properties.height_m, catalogDimensions?.height)],
-    ['Profundidade', firstText(properties.depth_m, catalogDimensions?.depth)],
-    ['Espessura', firstText(properties.thickness_m, catalogDimensions?.thickness)],
-    ['Diametro', catalogDimensions?.diameter],
+    [t('aurion.field_width'), firstText(properties.width_m, catalogDimensions?.width)],
+    [t('aurion.field_height'), firstText(properties.height_m, catalogDimensions?.height)],
+    [t('aurion.field_depth'), firstText(properties.depth_m, catalogDimensions?.depth)],
+    [t('aurion.insp_thickness'), firstText(properties.thickness_m, catalogDimensions?.thickness)],
+    [t('aurion.nai_diameter_plain'), catalogDimensions?.diameter],
   ])
   const performanceEntries = [
     ...technicalEntries(catalogPerformance),
@@ -842,7 +844,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
         <div>
           <div className="text-lg font-semibold text-slate-950">{elementLabel}</div>
           <div className="mt-1 text-xs text-slate-500">
-            {draft.kind === 'unknown' ? 'Editor genérico' : 'Editor parametrizado'}
+            {draft.kind === 'unknown' ? t('aurion.insp_generic_editor') : t('aurion.insp_parametric_editor')}
           </div>
         </div>
 
@@ -859,7 +861,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
       </div>
 
       <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50/70 p-4">
-        <div className="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-3">Editar elemento</div>
+        <div className="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-3">{t('aurion.insp_edit_element')}</div>
         <div className="mt-2 text-sm text-slate-600">{trustMessage}</div>
 
         {parametricFields.length ? (
@@ -883,19 +885,19 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
         {draft.kind === 'wall' && wallSegment ? (
           <div className="mt-4 grid gap-2 sm:grid-cols-3">
             <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Start</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.minerva_start')}</div>
               <div className="mt-1 text-sm text-slate-700">
                 {wallSegment.start[0].toFixed(2)}, {wallSegment.start[1].toFixed(2)}
               </div>
             </div>
             <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">End</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.lares_end')}</div>
               <div className="mt-1 text-sm text-slate-700">
                 {wallSegment.end[0].toFixed(2)}, {wallSegment.end[1].toFixed(2)}
               </div>
             </div>
             <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Comprimento atual</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.insp_current_length')}</div>
               <div className="mt-1 text-sm font-semibold text-slate-900">{wallSegment.length.toFixed(2)} m</div>
             </div>
           </div>
@@ -904,7 +906,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
 
       <div className="mt-4 grid gap-3 xl:grid-cols-3">
         <section className="rounded-2xl border border-slate-200 bg-white p-4">
-          <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">Identidade BIM</div>
+          <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.insp_bim_identity')}</div>
           <div className="mt-3 space-y-2 text-sm text-slate-700">
             {selectionEntries.map(([label, value]) => (
               <div key={label} className="flex items-start justify-between gap-3 border-b border-slate-100 pb-2 last:border-b-0 last:pb-0">
@@ -916,7 +918,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-4">
-          <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">Classificacao tecnica</div>
+          <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.insp_technical_classification')}</div>
           <div className="mt-3 space-y-2 text-sm text-slate-700">
             {classificationEntries.length ? (
               classificationEntries.map(([label, value]) => (
@@ -926,7 +928,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
                 </div>
               ))
             ) : (
-              <div className="text-slate-500">Sem dados adicionais.</div>
+              <div className="text-slate-500">{t('aurion.insp_no_additional_data')}</div>
             )}
           </div>
           {abntNorms.length ? (
@@ -950,7 +952,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-4">
-          <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">Material e desempenho</div>
+          <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.insp_material_and_performance')}</div>
           <div className="mt-3 space-y-2 text-sm text-slate-700">
             {[...materialEntries, ...dimensionEntries].slice(0, 6).map(([label, value]) => (
               <div key={label} className="flex items-start justify-between gap-3 border-b border-slate-100 pb-2 last:border-b-0 last:pb-0">
@@ -959,7 +961,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
               </div>
             ))}
             {!materialEntries.length && !dimensionEntries.length ? (
-              <div className="text-slate-500">Sem dados complementares.</div>
+              <div className="text-slate-500">{t('aurion.insp_no_complementary_data')}</div>
             ) : null}
           </div>
           {performanceEntries.length ? (
@@ -978,14 +980,14 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
       {draft.kind === 'unknown' ? (
         <div className="mt-4 space-y-4">
           <section className="rounded-2xl border border-slate-200 bg-white p-4">
-            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">Posicionamento</div>
+            <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.insp_positioning')}</div>
             <div className="mt-3 grid gap-3 sm:grid-cols-3">
               {draft.mode === 'segment' ? (
                 <>
                   {(['start', 'end'] as const).map((section) =>
                     draft[section].map((value, index) => {
                       const labels = ['X', 'Y', 'Z']
-                      const sectionLabel = section === 'start' ? 'Início' : 'Fim'
+                      const sectionLabel = section === 'start' ? t('aurion.insp_start') : t('aurion.insp_end')
                       return (
                         <label key={`${section}-${index}`} className="block space-y-1">
                           <span className="text-xs font-medium text-slate-500">
@@ -1022,7 +1024,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
             {draft.hasDimensions ? (
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
                 {draft.dimensions.map((value, index) => {
-                  const dimLabels = ['Largura', 'Profundidade', 'Altura']
+                  const dimLabels = [t('aurion.field_width'), t('aurion.field_depth'), t('aurion.field_height')]
                   return (
                     <label key={`dimension-${index}`} className="block space-y-1">
                       <span className="text-xs font-medium text-slate-500">
@@ -1043,7 +1045,7 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
 
           {Object.keys(draft.parameters).length ? (
             <section className="rounded-2xl border border-slate-200 bg-white p-4">
-              <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">Parâmetros do tipo</div>
+              <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('aurion.insp_type_parameters')}</div>
               <div className="mt-3 grid gap-3 sm:grid-cols-2">
                 {Object.entries(draft.parameters).map(([key, value]) => (
                   <label key={key} className="block space-y-1">
@@ -1070,16 +1072,12 @@ export const ElementInspectorPanel: React.FC<ElementInspectorPanelProps> = ({
             onClick={() => void submitDraft(true)}
             disabled={saving || !payload}
           >
-            {saving ? 'Salvando...' : saveLabel}
+            {saving ? t('aurion.insp_saving') : saveLabel}
           </Button>
           {dirty ? (
-            <div className="text-xs text-slate-500">
-              Alterações pendentes
-            </div>
+            <div className="text-xs text-slate-500">{t('aurion.insp_pending_changes')}</div>
           ) : (
-            <div className="text-xs text-slate-500">
-              Salvo
-            </div>
+            <div className="text-xs text-slate-500">{t('aurion.insp_saved')}</div>
           )}
         </div>
       ) : readOnlyMessage ? (

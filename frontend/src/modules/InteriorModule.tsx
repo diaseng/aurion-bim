@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { disciplineEnginesAPI } from '@/api'
 import { vestaAPI } from '@/api/vesta'
 import { switchWorkspaceModule } from '@/app/workspaceModuleSwitch'
@@ -41,10 +42,10 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
   return [
     {
       key: 'layouts',
-      label: 'Layouts',
+      label: t('aurion.lares_layouts'),
       endpoint,
       idPrefix: 'INT',
-      description: 'Layout interior revision-aware com room context, marcenaria, materiais e leitura de circulacao prontos para review.',
+      description: t('aurion.lares_revision_aware_interior_layout_with_room_context'),
       allowDelete: true,
       extractItems: (payload) => payload?.layouts ?? [],
       buildFormValues: (item) => {
@@ -78,27 +79,27 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
         }
       },
       fields: [
-        { name: 'id', label: 'ID' },
-        { name: 'space_id', label: 'Espaco', defaultValue: 'LIVING_01' },
-        { name: 'layout_type', label: 'Tipo', defaultValue: 'furniture_layout' },
-        { name: 'zone_name', label: 'Ambiente', defaultValue: 'Living' },
-        { name: 'zone_x', label: 'Zona X', type: 'number', step: '0.1', defaultValue: '0' },
-        { name: 'zone_y', label: 'Zona Y', type: 'number', step: '0.1', defaultValue: '0' },
-        { name: 'zone_z', label: 'Zona Z', type: 'number', step: '0.1', defaultValue: '0' },
-        { name: 'zone_width_m', label: 'Zona largura', type: 'number', step: '0.1', defaultValue: '5' },
-        { name: 'zone_depth_m', label: 'Zona profundidade', type: 'number', step: '0.1', defaultValue: '4' },
-        { name: 'furniture_x', label: 'Movel X', type: 'number', step: '0.1', defaultValue: '1.5' },
-        { name: 'furniture_y', label: 'Movel Y', type: 'number', step: '0.1', defaultValue: '1.2' },
-        { name: 'furniture_z', label: 'Movel Z', type: 'number', step: '0.1', defaultValue: '0' },
-        { name: 'furniture_type', label: 'Tipo movel', defaultValue: 'sofa' },
-        { name: 'length_m', label: 'Comprimento', type: 'number', step: '0.1', defaultValue: '1.8' },
-        { name: 'depth_m', label: 'Profundidade', type: 'number', step: '0.1', defaultValue: '0.9' },
-        { name: 'height_m', label: 'Altura', type: 'number', step: '0.1', defaultValue: '0.85' },
-        { name: 'material', label: 'Material', defaultValue: 'wood' },
-        { name: 'finish_preset', label: 'Preset acabamento', defaultValue: 'satin' },
-        { name: 'finish_label', label: 'Acabamento', defaultValue: 'Satin' },
-        { name: 'layout_role', label: 'Papel no layout', defaultValue: 'room_module' },
-        { name: 'recommendation', label: 'Recomendacao', defaultValue: 'Garantir faixa livre de circulacao' },
+        { name: 'id', label: t('aurion.lares_id') },
+        { name: 'space_id', label: t('aurion.lares_field_space'), defaultValue: 'LIVING_01' },
+        { name: 'layout_type', label: t('aurion.type'), defaultValue: 'furniture_layout' },
+        { name: 'zone_name', label: t('aurion.room'), defaultValue: 'Living' },
+        { name: 'zone_x', label: t('aurion.lares_zone_x'), type: 'number', step: '0.1', defaultValue: '0' },
+        { name: 'zone_y', label: t('aurion.lares_zone_y'), type: 'number', step: '0.1', defaultValue: '0' },
+        { name: 'zone_z', label: t('aurion.lares_zone_z'), type: 'number', step: '0.1', defaultValue: '0' },
+        { name: 'zone_width_m', label: t('aurion.lares_zone_width'), type: 'number', step: '0.1', defaultValue: '5' },
+        { name: 'zone_depth_m', label: t('aurion.lares_zone_depth'), type: 'number', step: '0.1', defaultValue: '4' },
+        { name: 'furniture_x', label: t('aurion.lares_furniture_x'), type: 'number', step: '0.1', defaultValue: '1.5' },
+        { name: 'furniture_y', label: t('aurion.lares_furniture_y'), type: 'number', step: '0.1', defaultValue: '1.2' },
+        { name: 'furniture_z', label: t('aurion.lares_furniture_z'), type: 'number', step: '0.1', defaultValue: '0' },
+        { name: 'furniture_type', label: t('aurion.lares_furniture_type'), defaultValue: 'sofa' },
+        { name: 'length_m', label: t('aurion.field_length'), type: 'number', step: '0.1', defaultValue: '1.8' },
+        { name: 'depth_m', label: t('aurion.field_depth'), type: 'number', step: '0.1', defaultValue: '0.9' },
+        { name: 'height_m', label: t('aurion.field_height'), type: 'number', step: '0.1', defaultValue: '0.85' },
+        { name: 'material', label: t('aurion.material'), defaultValue: 'wood' },
+        { name: 'finish_preset', label: t('aurion.lares_finish_preset'), defaultValue: 'satin' },
+        { name: 'finish_label', label: t('aurion.finishes'), defaultValue: 'Satin' },
+        { name: 'layout_role', label: t('aurion.lares_layout_role'), defaultValue: 'room_module' },
+        { name: 'recommendation', label: t('aurion.lares_recommendation'), defaultValue: 'Garantir faixa livre de circulacao' },
       ],
       buildPayload: (values) => {
         const layoutId = textValue(values, 'id', 'INT_LAYOUT')
@@ -137,7 +138,7 @@ function createResources(projectId: string, revisionId: string): DisciplineResou
         }
       },
       itemSummary: (item) =>
-        `${item.space_id || 'SPACE'} | rooms ${item.analysis?.room_count ?? item.zones?.length ?? 0} | marcenaria ${item.analysis?.cabinetry_count ?? 0}`,
+        t('aurion.lares_space_rooms_rooms_cabinetry_cabinetry_template', undefined, { space: item.space_id || 'SPACE', rooms: item.analysis?.room_count ?? item.zones?.length ?? 0, cabinetry: item.analysis?.cabinetry_count ?? 0 }),
     },
   ]
 }
@@ -146,12 +147,12 @@ function metrics(summaryPayload: any, itemsByResource: Record<string, any[]>) {
   const summary = readInteriorSummary(summaryPayload)
   const materials = readInteriorMaterials(summaryPayload)
   return [
-    { label: 'Layouts', value: String(summary?.count ?? itemsByResource.layouts?.length ?? 0) },
-    { label: 'Rooms', value: String(summary?.room_count ?? readInteriorRooms(summaryPayload).length ?? 0) },
-    { label: 'Area ocupada', value: `${Number(summary?.occupied_area_m2 ?? 0).toFixed(1)} m2` },
-    { label: 'Circulacao', value: `${Number(summary?.circulation_clearance_m ?? 0).toFixed(2)} m` },
-    { label: 'Marcenaria', value: `${Number(summary?.cabinetry_linear_m ?? 0).toFixed(1)} m` },
-    { label: 'Acabamentos', value: String(materials?.finish_count ?? summary?.finish_palette?.length ?? 0) },
+    { label: t('aurion.lares_layouts'), value: String(summary?.count ?? itemsByResource.layouts?.length ?? 0) },
+    { label: t('aurion.tree_rooms'), value: String(summary?.room_count ?? readInteriorRooms(summaryPayload).length ?? 0) },
+    { label: t('aurion.lares_occupied_area'), value: `${Number(summary?.occupied_area_m2 ?? 0).toFixed(1)} m2` },
+    { label: t('aurion.lares_field_circulation'), value: `${Number(summary?.circulation_clearance_m ?? 0).toFixed(2)} m` },
+    { label: t('aurion.lares_cabinetry'), value: `${Number(summary?.cabinetry_linear_m ?? 0).toFixed(1)} m` },
+    { label: t('aurion.lares_finishes'), value: String(materials?.finish_count ?? summary?.finish_palette?.length ?? 0) },
   ]
 }
 
@@ -185,6 +186,7 @@ function buildScene(itemsByResource: Record<string, any[]>) {
 }
 
 export const InteriorModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
   const setViewMode = useAppStore((state) => state.setViewMode)
@@ -194,7 +196,7 @@ export const InteriorModule: React.FC = () => {
   const [revisionId, setRevisionId] = React.useState('')
   const [latestRevision, setLatestRevision] = React.useState<RevisionSummary | null>(null)
   const [statusMessage, setStatusMessage] = React.useState(
-    'Use uma revisao real para abrir Lares com rooms, layout, marcenaria, acabamentos e verificacao de colisao na revisao ativa.'
+    t('aurion.lares_use_a_real_revision_to_open_lares')
   )
   const [errorMessage, setErrorMessage] = React.useState('')
   const [loadingRevision, setLoadingRevision] = React.useState(false)
@@ -216,7 +218,7 @@ export const InteriorModule: React.FC = () => {
     if (result.error) {
       setLatestRevision(null)
       setRevisionId('')
-      setErrorMessage(result.error || 'Nao foi possivel resolver a revisao ativa do projeto.')
+      setErrorMessage(result.error || t('aurion.disc_resolve_revision_error'))
       return
     }
 
@@ -224,7 +226,7 @@ export const InteriorModule: React.FC = () => {
     const nextRevisionId = result.revisionId
     if (!nextRevisionId) {
       setRevisionId('')
-      setErrorMessage('Nenhuma revisao pronta foi encontrada. O Lares pode criar uma revisao minima automaticamente.')
+      setErrorMessage(t('aurion.lares_no_ready_revision_was_found_lares_can'))
       return
     }
 
@@ -252,22 +254,22 @@ export const InteriorModule: React.FC = () => {
       })
     }
     setErrorMessage('')
-    setStatusMessage(`Revisao ${nextRevisionId} aplicada ao workspace de Lares.`)
+    setStatusMessage(t('aurion.lares_revision_revision_applied_to_the_lares_workspace_template', undefined, { revision: nextRevisionId }))
   }, [currentProject, latestRevision?.revision_id, projectId, setProject])
 
   const createRevisionForLares = React.useCallback(async () => {
     if (!projectId) {
-      setErrorMessage('Abra ou informe um project_id real antes de criar a revisao do Lares.')
+      setErrorMessage(t('aurion.lares_open_or_enter_a_real_project_id'))
       return
     }
 
     setLoadingRevision(true)
     setErrorMessage('')
-    setStatusMessage('Criando revisao minima para inserir movel no Lares.')
+    setStatusMessage(t('aurion.lares_creating_a_minimal_revision_to_insert_furniture'))
     const publishResponse = await vestaAPI.publishProject(projectId)
     if (publishResponse.error) {
       setLoadingRevision(false)
-      setErrorMessage('Nao foi possivel criar revisao automaticamente. Volte ao Vesta ou tente o CTA novamente.')
+      setErrorMessage(t('aurion.lares_could_not_create_a_revision_automatically_go'))
       setStatusMessage('')
       return
     }
@@ -277,7 +279,7 @@ export const InteriorModule: React.FC = () => {
     if (result.error || !result.revisionId) {
       setLatestRevision(null)
       setRevisionId('')
-      setErrorMessage(result.error || 'A revisao foi solicitada, mas ainda nao ficou disponivel para o Lares.')
+      setErrorMessage(result.error || t('aurion.lares_the_revision_was_requested_but_is_not'))
       return
     }
 
@@ -290,13 +292,13 @@ export const InteriorModule: React.FC = () => {
       })
     }
     setErrorMessage('')
-    setStatusMessage(`Revisao ${result.revisionId} criada/aplicada. Selecione um movel e insira no canvas.`)
+    setStatusMessage(t('aurion.lares_revision_revision_created_applied_select_a_furniture_template', undefined, { revision: result.revisionId }))
   }, [currentProject, projectId, setProject])
 
   const returnToVesta = React.useCallback(() => {
     switchWorkspaceModule('vesta')
     setEditMode('select')
-    setStatusMessage('Voltando ao Vesta com selecao neutra para revisar ou publicar a revisao.')
+    setStatusMessage(t('aurion.lares_returning_to_vesta_with_neutral_selection_to'))
   }, [setEditMode])
 
   React.useEffect(() => {
@@ -324,7 +326,7 @@ export const InteriorModule: React.FC = () => {
   }, [currentProject, projectId, revisionId, setProject])
 
   const workspaceReady = Boolean(projectId && revisionId)
-  const resources = React.useMemo(() => createResources(projectId, revisionId), [projectId, revisionId])
+  const resources = React.useMemo(() => createResources(projectId, revisionId), [projectId, revisionId, i18nTick])
   const workspaceState = React.useMemo(() => {
     const baseState = resolveRevisionWorkspaceState({
       moduleLabel: 'Lares',
@@ -333,9 +335,9 @@ export const InteriorModule: React.FC = () => {
       latestRevision,
       loadingRevision,
       errorMessage,
-      missingProjectDetail: 'Informe ou abra um project_id real antes de registrar layout, marcenaria e acabamentos.',
+      missingProjectDetail: t('aurion.lares_enter_or_open_a_real_project_id'),
       missingRevisionDetail:
-        'Publique uma revisao valida do Vesta antes de puxar rooms, marcenaria e analise interior revision-aware.',
+        t('aurion.lares_publish_a_valid_vesta_revision_before_pulling'),
       onRefresh: () => void refreshProjectContext(),
       onUseLatestRevision: latestRevision ? applyLatestRevision : undefined,
     })
@@ -351,14 +353,14 @@ export const InteriorModule: React.FC = () => {
       actions: [
         ...(baseState.actions ?? []),
         {
-          label: loadingRevision ? 'Criando revisao...' : 'Criar revisao e inserir movel',
+          label: loadingRevision ? t('aurion.lares_creating_revision') : t('aurion.lares_create_revision_and_insert_furniture'),
           onClick: () => void createRevisionForLares(),
           variant: 'default' as const,
           disabled: loadingRevision,
           testId: 'lares-create-revision-and-insert',
         },
         {
-          label: 'Voltar para Vesta',
+          label: t('aurion.lares_back_to_vesta'),
           onClick: returnToVesta,
           variant: recoveryVariant,
           testId: 'lares-return-to-vesta',
@@ -375,6 +377,7 @@ export const InteriorModule: React.FC = () => {
     refreshProjectContext,
     returnToVesta,
     revisionId,
+    i18nTick,
   ])
 
   return (
@@ -383,22 +386,20 @@ export const InteriorModule: React.FC = () => {
         <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h2 className="text-xl font-semibold text-slate-900">Lares</h2>
-            <p className="text-sm text-slate-600">
-              Authoring revision-aware de interiores com room-based placement, marcenaria, acabamentos e leitura clara de colisao.
-            </p>
+            <p className="text-sm text-slate-600">{t('aurion.lares_revision_aware_interior_authoring_with_room_based')}</p>
           </div>
           <div className="grid gap-2 md:grid-cols-[180px_160px_auto]">
             <Input value={projectId} placeholder="project_id" onChange={(event) => setProjectId(event.target.value)} />
             <Input value={revisionId} placeholder="revision_id" onChange={(event) => setRevisionId(event.target.value)} />
             <Button type="button" variant="outline" onClick={() => void refreshProjectContext()} disabled={loadingRevision}>
-              {loadingRevision ? 'Atualizando...' : 'Atualizar revisao'}
+              {loadingRevision ? t('aurion.cat_updating') : t('aurion.disc_update_revision_plain')}
             </Button>
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-3 text-xs text-slate-500">
-          <span>Projeto: {projectId || 'n/a'}</span>
-          <span>Revisao ativa: {revisionId || latestRevision?.revision_id || 'n/a'}</span>
-          <span>Ultima revisao publicada: {latestRevision?.revision_id || 'n/a'}</span>
+          <span>{t('aurion.disc_project_label')} {projectId || t('aurion.pipeline_na')}</span>
+          <span>{t('aurion.disc_active_revision_plain_label')} {revisionId || latestRevision?.revision_id || t('aurion.pipeline_na')}</span>
+          <span>{t('aurion.disc_last_published_revision_plain_label')} {latestRevision?.revision_id || t('aurion.pipeline_na')}</span>
         </div>
         {statusMessage ? <p className="mt-2 text-sm text-sky-700">{statusMessage}</p> : null}
         {errorMessage ? <p className="mt-2 text-sm text-rose-700">{errorMessage}</p> : null}
@@ -407,21 +408,21 @@ export const InteriorModule: React.FC = () => {
       <div className="min-h-0 flex-1">
         <DisciplineWorkspace
           title="Lares"
-          subtitle="Cada layout nasce vinculado a project_id, revision_id e discipline = interior, integrando viewer, comentarios por elemento, marcenaria e aprovacao."
+          subtitle={t('aurion.lares_each_layout_is_created_linked_to_project')}
           projectId={projectId}
           revisionId={revisionId}
           summaryEndpoint={workspaceReady ? `/interior/project/${projectId}/layout-context?revision_id=${encodeURIComponent(revisionId)}` : undefined}
           uiMode="minimal"
           workspaceReady={workspaceReady}
-          workspaceDisabledReason="Informe um project_id valido e uma revisao existente antes de registrar o layout interior."
+          workspaceDisabledReason={t('aurion.lares_enter_a_valid_project_id_and_an')}
           workspaceState={workspaceState}
           resources={resources}
           authoringKit={{
-            createTools: ['Room layout', 'Movel', 'Modulo', 'Marcenaria'],
-            modifyTools: ['Mover mobiliario', 'Snap em ambiente', 'Ajustar modulo', 'Refinar circulacao'],
-            analyzeTools: ['Ergonomia', 'Colisoes', 'Ocupacao', 'Acabamentos'],
-            defaultMode: 'editar layout por ambiente com marcenaria visivel',
-            spatialEditingHint: 'Lares usa o viewer para posicionar por ambiente, validar faixa livre e revisar marcenaria sem perder o contexto espacial do room.',
+            createTools: [t('aurion.lares_room_layout'), t('aurion.lares_tool_furniture'), t('aurion.lares_module'), t('aurion.lares_cabinetry')],
+            modifyTools: [t('aurion.lares_move_furniture'), t('aurion.lares_snap_to_room'), t('aurion.lares_adjust_module'), t('aurion.lares_refine_circulation')],
+            analyzeTools: [t('aurion.lares_tool_ergonomics'), t('aurion.lares_collisions'), t('aurion.lares_field_occupancy'), t('aurion.lares_finishes')],
+            defaultMode: t('aurion.lares_edit_layout_by_room_with_visible_cabinetry'),
+            spatialEditingHint: t('aurion.lares_lares_uses_the_viewer_to_position_by'),
           }}
           buildScene={buildScene}
           getMetrics={metrics}
@@ -438,14 +439,14 @@ export const InteriorModule: React.FC = () => {
                 ? selectedViewerElement.properties
                 : {}
             const selectedRoom =
-              String(selectedProperties.room_context_name || selectedProperties.space_id || '').trim() || 'nenhum'
+              String(selectedProperties.room_context_name || selectedProperties.space_id || '').trim() || t('aurion.lares_none')
             const cabinetrySpaceId =
               String(selectedProperties.space_id || roomContexts[0]?.zone_name || rooms[0]?.space_id || 'COZINHA_01')
 
             return (
               <div className="space-y-3 text-sm text-slate-600">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div className="font-medium text-slate-900">Fluxo de layout por ambiente</div>
+                  <div className="font-medium text-slate-900">{t('aurion.lares_room_layout_flow')}</div>
                   <div className="flex flex-wrap gap-2">
                     <Button
                       type="button"
@@ -453,7 +454,7 @@ export const InteriorModule: React.FC = () => {
                       variant="outline"
                       onClick={async () => {
                         if (!workspaceReady) {
-                          setErrorMessage('Resolva project_id e revision_id antes de puxar os ambientes do Vesta.')
+                          setErrorMessage(t('aurion.lares_resolve_project_id_and_revision_id_before'))
                           return
                         }
                         const response = await disciplineEnginesAPI.createInteriorRoomsFromVesta(projectId, revisionId)
@@ -461,20 +462,18 @@ export const InteriorModule: React.FC = () => {
                           setErrorMessage(response.error)
                           return
                         }
-                        setStatusMessage('Ambientes do Vesta convertidos para detalhamento interior.')
+                        setStatusMessage(t('aurion.lares_vesta_rooms_converted_to_interior_detailing'))
                         setErrorMessage('')
                         await reloadWorkspace()
                       }}
-                    >
-                      Puxar rooms
-                    </Button>
+                    >{t('aurion.lares_pull_rooms')}</Button>
                     <Button
                       type="button"
                       size="sm"
                       variant="outline"
                       onClick={async () => {
                         if (!workspaceReady) {
-                          setErrorMessage('Resolva project_id e revision_id antes de criar marcenaria.')
+                          setErrorMessage(t('aurion.lares_resolve_project_id_and_revision_id_before_2'))
                           return
                         }
                         const response = await disciplineEnginesAPI.createInteriorCabinetry(projectId, revisionId, {
@@ -487,19 +486,17 @@ export const InteriorModule: React.FC = () => {
                           setErrorMessage(response.error)
                           return
                         }
-                        setStatusMessage(`Marcenaria MVP criada no contexto ${cabinetrySpaceId}.`)
+                        setStatusMessage(t('aurion.lares_mvp_cabinetry_created_in_context_space_template', undefined, { space: cabinetrySpaceId }))
                         setErrorMessage('')
                         await reloadWorkspace()
                       }}
-                    >
-                      Criar marcenaria
-                    </Button>
+                    >{t('aurion.lares_create_cabinetry')}</Button>
                     <Button
                       type="button"
                       size="sm"
                       onClick={async () => {
                         if (!workspaceReady) {
-                          setErrorMessage('Resolva project_id e revision_id antes de checar colisoes.')
+                          setErrorMessage(t('aurion.lares_resolve_project_id_and_revision_id_before_3'))
                           return
                         }
                         const response = await disciplineEnginesAPI.checkInteriorCollisions(projectId, revisionId)
@@ -507,51 +504,41 @@ export const InteriorModule: React.FC = () => {
                           setErrorMessage(response.error)
                           return
                         }
-                        setStatusMessage('Colisoes interiores recalculadas.')
+                        setStatusMessage(t('aurion.lares_interior_collisions_recalculated'))
                         setErrorMessage('')
                         await reloadWorkspace()
                       }}
-                    >
-                      Checar colisoes
-                    </Button>
+                    >{t('aurion.lares_check_collisions')}</Button>
                   </div>
                 </div>
 
-                <div>
-                  Selecao ativa: {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || 'elemento')}` : 'nenhuma'}.
+                <div>{t('aurion.lares_active_selection')} {selectedViewerElement ? `${String(selectedViewerElement.id)} | ${String(selectedViewerElement.type || t('aurion.disc_element_lower'))}` : t('aurion.disc_none_fem')}.
                 </div>
-                <div>
-                  Contexto do room: {selectedRoom} | rooms carregados {rooms.length} | layouts {itemsByResource.layouts?.length ?? 0}
+                <div>{t('aurion.lares_room_context')} {selectedRoom} | {t('aurion.lares_loaded_rooms')} {rooms.length} | layouts {itemsByResource.layouts?.length ?? 0}
                 </div>
-                <div>
-                  Area ocupada: {Number(summary?.occupied_area_m2 ?? 0).toFixed(1)} m2 | area disponivel {Number(summary?.available_area_m2 ?? 0).toFixed(1)} m2 | circulacao {Number(summary?.circulation_clearance_m ?? 0).toFixed(2)} m
+                <div>{t('aurion.lares_occupied_area_2')} {Number(summary?.occupied_area_m2 ?? 0).toFixed(1)} m2 | {t('aurion.lares_available_area')} {Number(summary?.available_area_m2 ?? 0).toFixed(1)} m2 | {t('aurion.lares_circulation')} {Number(summary?.circulation_clearance_m ?? 0).toFixed(2)} m
                 </div>
-                <div>
-                  Marcenaria: {Number(summary?.cabinetry_count ?? 0)} modulos | linear {Number(summary?.cabinetry_linear_m ?? 0).toFixed(1)} m | colisao {Number(summary?.collision_risk_count ?? 0)}
+                <div>{t('aurion.lares_cabinetry_2')} {Number(summary?.cabinetry_count ?? 0)} {t('aurion.lares_modules')} | {t('aurion.lares_linear')} {Number(summary?.cabinetry_linear_m ?? 0).toFixed(1)} m | {t('aurion.lares_collision')} {Number(summary?.collision_risk_count ?? 0)}
                 </div>
-                <div>
-                  Materiais: {Number(materials?.material_count ?? summary?.material_palette?.length ?? 0)} | acabamentos {Number(materials?.finish_count ?? summary?.finish_palette?.length ?? 0)}
+                <div>{t('aurion.lares_materials')} {Number(materials?.material_count ?? summary?.material_palette?.length ?? 0)} | {t('aurion.lares_finishes_2')} {Number(materials?.finish_count ?? summary?.finish_palette?.length ?? 0)}
                 </div>
 
                 {roomContexts.length ? (
                   <div className="grid gap-2 md:grid-cols-2">
                     {roomContexts.slice(0, 4).map((context) => (
                       <div key={String(context.zone_id || context.zone_name)} className="rounded-lg border border-slate-200 bg-white px-3 py-2">
-                        <div className="font-medium text-slate-900">{String(context.zone_name || 'Ambiente')}</div>
+                        <div className="font-medium text-slate-900">{String(context.zone_name || t('aurion.room'))}</div>
                         <div className="text-xs text-slate-500">
                           {Number(context.width_m ?? 0).toFixed(1)} x {Number(context.depth_m ?? 0).toFixed(1)} m | status {String(context.status || 'pending')}
                         </div>
-                        <div className="mt-1 text-xs text-slate-600">
-                          Moveis {Number(context.furniture_count ?? 0)} | marcenaria {Number(context.cabinetry_count ?? 0)} | faixa livre {Number(context.circulation_clearance_m ?? 0).toFixed(2)} m
+                        <div className="mt-1 text-xs text-slate-600">{t('aurion.lares_furniture')} {Number(context.furniture_count ?? 0)} | marcenaria {Number(context.cabinetry_count ?? 0)} | faixa livre {Number(context.circulation_clearance_m ?? 0).toFixed(2)} m
                         </div>
                       </div>
                     ))}
                   </div>
                 ) : null}
 
-                <div>
-                  O fluxo interior segue o padrao de revisao colaborativa e agora preserva narrativa clara entre ambiente, material, acabamento e marcenaria sem perder o contexto de projeto.
-                </div>
+                <div>{t('aurion.lares_the_interior_flow_follows_the_collaborative_revision')}</div>
               </div>
             )
           }}

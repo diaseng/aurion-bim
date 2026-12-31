@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { ArrowRightLeft, DoorOpen, Grid3X3, House, Move, Square } from 'lucide-react'
 import { Button } from '@/components/ui'
 import {
@@ -133,7 +134,7 @@ function polygonToString(points: Array<[number, number]>): string {
 
 function metricLabel(selection: DemoSelection | null): string {
   if (!selection) {
-    return 'Selecione um elemento'
+    return t('aurion.sbd_select_an_element')
   }
   return `${selection.kind.toUpperCase()} ${selection.id}`
 }
@@ -142,6 +143,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
   onOpenModule,
   onOpenVestaSeed,
 }) => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const [tool, setTool] = React.useState<DemoTool>('wall')
   const [view, setView] = React.useState<DemoView>('2d')
   const [referenceMode, setReferenceMode] = React.useState<ReferenceMode>('dxf')
@@ -152,7 +154,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
   const [snapLabel, setSnapLabel] = React.useState('grid')
   const [inlineMetric, setInlineMetric] = React.useState('0.00 m')
   const [assistMessage, setAssistMessage] = React.useState(
-    'Ferramenta inicial em parede para reduzir cliques: desenhe um segmento e depois refine propriedades ou abra no Vesta.'
+    t('aurion.sbd_initial_wall_tool_to_reduce_clicks_draw')
   )
   const [constraints, setConstraints] = React.useState({
     orthoLock: true,
@@ -201,9 +203,9 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
         return null
       }
       return {
-        title: `Parede ${wall.id}`,
+        title: t('aurion.sbd_wall_id_template', undefined, { id: wall.id }),
         detail: `${lengthOfWall(wall).toFixed(2)} m`,
-        suggestion: 'Pronta para hosted door/window, custo e handoff estrutural.',
+        suggestion: t('aurion.sbd_ready_for_hosted_door_window_cost_and'),
       }
     }
     if (selection.kind === 'floor' || selection.kind === 'roof') {
@@ -212,20 +214,20 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
         return null
       }
       return {
-        title: `${selection.kind === 'floor' ? 'Piso' : 'Cobertura'} ${surface.id}`,
+        title: `${selection.kind === 'floor' ? t('aurion.editor_floor') : t('aurion.sbd_roof')} ${surface.id}`,
         detail: `${(polygonArea(surface.points) / (GRID_STEP * GRID_STEP)).toFixed(1)} m2`,
-        suggestion: 'Compatibilizada com custo, sheets e presets comerciais.',
+        suggestion: t('aurion.sbd_checked_against_cost_sheets_and_commercial_presets'),
       }
     }
     const opening = openings.find((item) => item.id === selection.id)
     return opening
       ? {
-          title: `${opening.kind === 'door' ? 'Porta' : 'Janela'} ${opening.id}`,
+          title: `${opening.kind === 'door' ? t('aurion.door') : t('aurion.window')} ${opening.id}`,
           detail: `${(opening.width / GRID_STEP).toFixed(2)} m`,
-          suggestion: 'Hosted em parede, com preview rapido para Jupiter, Netuno e Saturno.',
+          suggestion: t('aurion.sbd_wall_hosted_with_quick_preview_for_jupiter'),
         }
       : null
-  }, [openings, selection, surfaces, walls])
+  }, [openings, selection, surfaces, walls, i18nTick])
 
   const moveSelection = React.useCallback(
     (nextX: number, nextY: number) => {
@@ -251,7 +253,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
             }
           })
         )
-        setAssistMessage('Parede reposicionada com snap visual. Revise hosted door/window antes do handoff.')
+        setAssistMessage(t('aurion.sbd_wall_repositioned_with_visual_snap_review_hosted'))
       } else if (selection.kind === 'floor' || selection.kind === 'roof') {
         setSurfaces((current) =>
           current.map((surface) => {
@@ -270,14 +272,14 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
             }
           })
         )
-        setAssistMessage('Superficie reposicionada. A documentacao de apoio ja atualiza area e escala visivel.')
+        setAssistMessage(t('aurion.sbd_surface_repositioned_supporting_documentation_already_updates_area'))
       } else {
         setOpenings((current) =>
           current.map((item) =>
             item.id === selection.id ? { ...item, position: [snapped.x, snapped.y] } : item
           )
         )
-        setAssistMessage('Hosted opening reposicionado com snap. Verifique custo e handoff das disciplinas.')
+        setAssistMessage(t('aurion.sbd_hosted_opening_repositioned_with_snap_check_cost'))
       }
     },
     [selection, surfaces, walls]
@@ -308,7 +310,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
         ])
         setSelection({ kind: 'wall', id: nextId })
         setInlineMetric('5.00 m')
-        setAssistMessage('Parede criada. Use grips visuais ou modo mover para refinar o authoring.')
+        setAssistMessage(t('aurion.sbd_wall_created_use_visual_grips_or_move'))
         return
       }
 
@@ -324,7 +326,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
         setOpenings((current) => [...current, nextOpening])
         setSelection({ kind: tool, id: nextId })
         setInlineMetric(`${(nextOpening.width / GRID_STEP).toFixed(2)} m`)
-        setAssistMessage('Hosted opening inserido. O preview de custo e handoff ja considera o novo elemento.')
+        setAssistMessage(t('aurion.sbd_hosted_opening_inserted_cost_and_handoff_preview'))
         return
       }
 
@@ -341,20 +343,20 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
         setSurfaces((current) => [...current, { id: nextId, kind: tool, points }])
         setSelection({ kind: tool, id: nextId })
         setInlineMetric(`${((width * depth) / (GRID_STEP * GRID_STEP)).toFixed(1)} m2`)
-        setAssistMessage('Superficie criada. Room label, escala e area de apoio ja ficam prontos para a demo.')
+        setAssistMessage(t('aurion.sbd_surface_created_room_label_scale_and_support'))
       }
     },
     [constraints.orthoLock, moveSelection, openings.length, surfaces.length, surfaces, tool, walls, walls.length]
   )
 
   const tools: Array<{ id: DemoTool; label: string; icon: React.ReactNode }> = [
-    { id: 'select', label: 'Selecionar', icon: <Grid3X3 className="h-4 w-4" /> },
-    { id: 'wall', label: 'Parede', icon: <Square className="h-4 w-4" /> },
-    { id: 'door', label: 'Porta', icon: <DoorOpen className="h-4 w-4" /> },
-    { id: 'window', label: 'Janela', icon: <Grid3X3 className="h-4 w-4" /> },
-    { id: 'floor', label: 'Piso', icon: <Square className="h-4 w-4" /> },
-    { id: 'roof', label: 'Cobertura', icon: <House className="h-4 w-4" /> },
-    { id: 'move', label: 'Mover', icon: <Move className="h-4 w-4" /> },
+    { id: 'select', label: t('aurion.select'), icon: <Grid3X3 className="h-4 w-4" /> },
+    { id: 'wall', label: t('aurion.wall'), icon: <Square className="h-4 w-4" /> },
+    { id: 'door', label: t('aurion.door'), icon: <DoorOpen className="h-4 w-4" /> },
+    { id: 'window', label: t('aurion.window'), icon: <Grid3X3 className="h-4 w-4" /> },
+    { id: 'floor', label: t('aurion.editor_floor'), icon: <Square className="h-4 w-4" /> },
+    { id: 'roof', label: t('aurion.sbd_roof'), icon: <House className="h-4 w-4" /> },
+    { id: 'move', label: t('aurion.cmd_mod_mover'), icon: <Move className="h-4 w-4" /> },
   ]
 
   return (
@@ -362,13 +364,10 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
       <div className="border-b border-slate-200 px-5 py-4">
         <div className="flex flex-col gap-3 xl:flex-row xl:items-center xl:justify-between">
           <div>
-            <div className="text-[11px] uppercase tracking-[0.22em] text-slate-500">Small BIM editor demo</div>
-            <h3 className="mt-1 text-lg font-semibold text-slate-950">
-              Mini editor comercial com authoring leve, referencia e custo visivel
-            </h3>
+            <div className="text-[11px] uppercase tracking-[0.22em] text-slate-500">{t('aurion.sbd_small_bim_editor_demo')}</div>
+            <h3 className="mt-1 text-lg font-semibold text-slate-950">{t('aurion.sbd_commercial_mini_editor_with_light_authoring_reference')}</h3>
             <p className="mt-1 text-sm text-slate-600">
-              Demo pequena e vendavel para mostrar desenho de paredes, hosted openings, piso, cobertura,
-              propriedades, snaps, referencia DXF/IFC e handoff rapido para custo e disciplinas.
+              {t('aurion.sbd_small_sellable_demo_to_show_wall_drawing')}
             </p>
           </div>
 
@@ -381,9 +380,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                   : 'border-slate-200 bg-white text-slate-700'
               }`}
               onClick={() => setReferenceMode('dxf')}
-            >
-              Referencia DXF
-            </button>
+            >{t('aurion.sbd_dxf_reference')}</button>
             <button
               type="button"
               className={`rounded-full border px-3 py-1.5 text-xs font-medium ${
@@ -392,9 +389,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                   : 'border-slate-200 bg-white text-slate-700'
               }`}
               onClick={() => setReferenceMode('ifc')}
-            >
-              Referencia IFC
-            </button>
+            >{t('aurion.sbd_ifc_reference')}</button>
             <button
               type="button"
               className={`rounded-full border px-3 py-1.5 text-xs font-medium ${
@@ -458,17 +453,13 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                   <>
                     <path d="M 70 70 L 430 70 L 430 260" fill="none" stroke="#93c5fd" strokeDasharray="8 8" strokeWidth="2" />
                     <path d="M 100 110 L 460 110 L 460 280" fill="none" stroke="#bfdbfe" strokeDasharray="4 7" strokeWidth="2" />
-                    <text x="22" y="28" fill="#2563eb" fontSize="12">
-                      DXF underlay
-                    </text>
+                    <text x="22" y="28" fill="#2563eb" fontSize="12">{t('aurion.sbd_dxf_underlay')}</text>
                   </>
                 ) : (
                   <>
                     <rect x="94" y="80" width="310" height="168" fill="rgba(148,163,184,0.12)" stroke="#94a3b8" strokeDasharray="6 6" />
                     <line x1="248" y1="80" x2="248" y2="248" stroke="#94a3b8" strokeDasharray="3 6" />
-                    <text x="22" y="28" fill="#475569" fontSize="12">
-                      IFC context
-                    </text>
+                    <text x="22" y="28" fill="#475569" fontSize="12">{t('aurion.sbd_ifc_context')}</text>
                   </>
                 )}
 
@@ -494,9 +485,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                         fill="#0f766e"
                         fontSize="13"
                         fontWeight="600"
-                      >
-                        Ambiente principal
-                      </text>
+                      >{t('aurion.sbd_main_room')}</text>
                     </g>
                   ))}
 
@@ -577,9 +566,7 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                     />
                   </g>
                 ))}
-                <text x={CANVAS_WIDTH - 112} y="24" fill="#0f172a" fontSize="12" fontWeight="700">
-                  Escala 1:100
-                </text>
+                <text x={CANVAS_WIDTH - 112} y="24" fill="#0f172a" fontSize="12" fontWeight="700">{t('aurion.sbd_scale_1_100')}</text>
               </svg>
             ) : (
               <svg viewBox="0 0 580 360" className="h-[360px] w-full rounded-[18px] bg-white">
@@ -644,63 +631,51 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
           </div>
 
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-600">
-            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">
-              snap: {snapLabel}
+            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">{t('aurion.sbd_snap')} {snapLabel}
             </span>
-            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">
-              ortho: {constraints.orthoLock ? 'on' : 'off'}
+            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">{t('aurion.sbd_ortho')} {constraints.orthoLock ? 'on' : 'off'}
             </span>
-            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">
-              guides: {constraints.guideSnap ? 'on' : 'off'}
+            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">{t('aurion.sbd_guides')} {constraints.guideSnap ? 'on' : 'off'}
             </span>
-            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">
-              tool: {tool}
+            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">{t('aurion.sbd_tool')} {tool}
             </span>
-            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">
-              metric: {inlineMetric}
+            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">{t('aurion.sbd_metric')} {inlineMetric}
             </span>
-            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">
-              selecao: {metricLabel(selection)}
+            <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5">{t('aurion.main_selection_prefix')} {metricLabel(selection)}
             </span>
           </div>
         </div>
 
         <div className="space-y-4 p-4">
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-            <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Properties</div>
+            <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.lares_properties')}</div>
             <div className="mt-2 text-base font-semibold text-slate-900">
-              {selectedProperties?.title || 'Nenhum elemento selecionado'}
+              {selectedProperties?.title || t('aurion.browser_none_selected')}
             </div>
             <div className="mt-1 text-sm text-slate-600">
-              {selectedProperties?.detail || 'Clique em parede, piso, cobertura, porta ou janela.'}
+              {selectedProperties?.detail || t('aurion.sbd_click_a_wall_floor_roof_door_or_window')}
             </div>
             <div className="mt-2 text-sm text-slate-500">
-              {selectedProperties?.suggestion || 'Use Select para inspecionar e Move para reposicionar com snap.'}
+              {selectedProperties?.suggestion || t('aurion.sbd_use_select_to_inspect_and_move_to')}
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
               <Button
                 variant={constraints.orthoLock ? 'default' : 'outline'}
                 size="sm"
                 onClick={() => setConstraints((current) => ({ ...current, orthoLock: !current.orthoLock }))}
-              >
-                Ortho
-              </Button>
+              >{t('aurion.vdm_ortho')}</Button>
               <Button
                 variant={constraints.guideSnap ? 'default' : 'outline'}
                 size="sm"
                 onClick={() => setConstraints((current) => ({ ...current, guideSnap: !current.guideSnap }))}
-              >
-                Guide snap
-              </Button>
+              >{t('aurion.sbd_guide_snap')}</Button>
               <Button
                 variant={constraints.keepHostedAligned ? 'default' : 'outline'}
                 size="sm"
                 onClick={() =>
                   setConstraints((current) => ({ ...current, keepHostedAligned: !current.keepHostedAligned }))
                 }
-              >
-                Hosted lock
-              </Button>
+              >{t('aurion.sbd_hosted_lock')}</Button>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2">
               <Button
@@ -708,22 +683,18 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                 className="justify-start border border-slate-200 bg-white text-slate-700"
                 onClick={() => moveSelection(300, 162)}
               >
-                <ArrowRightLeft className="mr-2 h-4 w-4" />
-                Mover para centro
-              </Button>
+                <ArrowRightLeft className="mr-2 h-4 w-4" />{t('aurion.sbd_move_to_center')}</Button>
               <Button
                 variant="ghost"
                 className="justify-start border border-slate-200 bg-white text-slate-700"
                 onClick={() => setTool('move')}
               >
-                <Move className="mr-2 h-4 w-4" />
-                Entrar em mover
-              </Button>
+                <Move className="mr-2 h-4 w-4" />{t('aurion.sbd_enter_move_mode')}</Button>
             </div>
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-white p-4">
-            <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Saturno preview</div>
+            <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.sbd_saturno_preview')}</div>
             <div className="mt-2 text-2xl font-semibold text-slate-950">
               {new Intl.NumberFormat('pt-BR', {
                 style: 'currency',
@@ -733,29 +704,29 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
             </div>
             <div className="mt-3 grid gap-2 text-sm text-slate-600">
               <div className="flex justify-between">
-                <span>Paredes</span>
+                <span>{t('aurion.walls')}</span>
                 <span className="font-semibold text-slate-900">{costPreview.wallLength.toFixed(1)} m</span>
               </div>
               <div className="flex justify-between">
-                <span>Piso</span>
+                <span>{t('aurion.editor_floor')}</span>
                 <span className="font-semibold text-slate-900">{costPreview.floorArea.toFixed(1)} m2</span>
               </div>
               <div className="flex justify-between">
-                <span>Cobertura</span>
+                <span>{t('aurion.sbd_roof')}</span>
                 <span className="font-semibold text-slate-900">{costPreview.roofArea.toFixed(1)} m2</span>
               </div>
             </div>
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-white p-4">
-            <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Discipline handoff</div>
+            <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.sbd_discipline_handoff')}</div>
             <div className="mt-3 flex flex-wrap gap-2">
               {[ 
-                'Vulcano ready',
-                'Jupiter ready',
-                'Netuno ready',
+                t('aurion.sbd_vulcano_ready'),
+                t('aurion.sbd_jupiter_ready'),
+                t('aurion.sbd_netuno_ready'),
                 `Mercurio ${referenceMode.toUpperCase()}`,
-                `${vestaSeed.preview_metrics?.element_count || 0} elementos`,
+                t('aurion.fed_elements_template', undefined, { count: vestaSeed.preview_metrics?.element_count || 0 }),
               ].map((chip) => (
                 <span
                   key={chip}
@@ -772,29 +743,23 @@ export const SmallBimEditorDemo: React.FC<SmallBimEditorDemoProps> = ({
                   onOpenVestaSeed?.(vestaSeed)
                   onOpenModule?.('vesta')
                 }}
-              >
-                Abrir no Vesta
-              </Button>
+              >{t('aurion.entry_open_vesta')}</Button>
               <Button
                 variant="ghost"
                 className="justify-start border border-slate-200 bg-white text-slate-700"
                 onClick={() => onOpenModule?.('mercurio')}
-              >
-                Abrir Mercurio reference
-              </Button>
+              >{t('aurion.sbd_open_mercurio_reference')}</Button>
               <Button
                 variant="ghost"
                 className="justify-start border border-slate-200 bg-white text-slate-700"
                 onClick={() => onOpenModule?.('saturno')}
-              >
-                Abrir Saturno visual
-              </Button>
+              >{t('aurion.sbd_open_saturno_visual')}</Button>
             </div>
           </div>
 
           <div className="rounded-2xl border border-sky-200 bg-sky-50 p-4">
-            <div className="text-[11px] uppercase tracking-[0.18em] text-sky-700">AI assist</div>
-            <div className="mt-2 text-base font-semibold text-slate-900">Fluxo guiado</div>
+            <div className="text-[11px] uppercase tracking-[0.18em] text-sky-700">{t('aurion.ai_eyebrow')}</div>
+            <div className="mt-2 text-base font-semibold text-slate-900">{t('aurion.sbd_guided_flow')}</div>
             <div className="mt-1 text-sm text-slate-600">{assistMessage}</div>
             <div className="mt-3 grid gap-2 text-sm text-slate-700">
               <div className="rounded-xl border border-sky-100 bg-white px-3 py-2">

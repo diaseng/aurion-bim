@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { BIMViewer } from '@/components/viewer'
 import { projectsAPI } from '@/api/projects'
 import { Button, Card, CardContent, CardHeader, CardTitle, Input } from '@/components/ui'
@@ -30,7 +31,7 @@ type BusyAction =
 
 function formatDate(value?: string | null): string {
   if (!value) {
-    return 'n/a'
+    return t('aurion.pipeline_na')
   }
   const date = new Date(value)
   return Number.isNaN(date.getTime()) ? value : date.toLocaleString('pt-BR')
@@ -90,6 +91,7 @@ function buildManifestPreview(manifest?: IFCImportManifest | null) {
 }
 
 export const MercurioModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const setProject = useAppStore((state) => state.setProject)
   const [selectedFile, setSelectedFile] = React.useState<File | null>(null)
@@ -104,7 +106,7 @@ export const MercurioModule: React.FC = () => {
   const [converterStatus, setConverterStatus] = React.useState<any | null>(null)
   const [projectFeedback, setProjectFeedback] = React.useState<Record<string, any>>({})
   const [busyAction, setBusyAction] = React.useState<BusyAction>('')
-  const [statusMessage, setStatusMessage] = React.useState('Selecione um IFC, DWG, DXF, DWF, SKP ou RVT para iniciar o fluxo Mercurio.')
+  const [statusMessage, setStatusMessage] = React.useState(t('aurion.merc_select_an_ifc_dwg_dxf_dwf_skp'))
   const [errorMessage, setErrorMessage] = React.useState('')
   const [, startTransition] = React.useTransition()
   const pushLog = useRuntimeFeedbackStore((state) => state.pushLog)
@@ -186,9 +188,9 @@ export const MercurioModule: React.FC = () => {
     if (!projectId) {
       return {
         kind: 'needs_publish_revision' as const,
-        title: 'Mercurio precisa de um projeto conectado',
-        detail: 'Informe ou crie um project_id real antes de importar, federar ou exportar IFC.',
-        actions: [{ label: 'Atualizar contexto', onClick: () => void refreshProjectSurface(), variant: 'outline' as const }],
+        title: t('aurion.merc_mercurio_needs_a_connected_project'),
+        detail: t('aurion.merc_enter_or_create_a_real_project_id'),
+        actions: [{ label: t('aurion.vdm_refresh_context'), onClick: () => void refreshProjectSurface(), variant: 'outline' as const }],
       }
     }
 
@@ -199,14 +201,14 @@ export const MercurioModule: React.FC = () => {
     if (!revisionHistory.length) {
       return {
         kind: 'needs_publish_revision' as const,
-        title: 'Mercurio ainda nao encontrou revisoes publicadas',
-        detail: 'Importe o modelo, abra no viewer e execute publish manual para liberar federacao e exportacao.',
-        actions: [{ label: 'Atualizar revisoes', onClick: () => void refreshProjectSurface(), variant: 'outline' as const }],
+        title: t('aurion.merc_mercurio_has_not_found_published_revisions_yet'),
+        detail: t('aurion.merc_import_the_model_open_it_in_the'),
+        actions: [{ label: t('aurion.merc_refresh_revisions'), onClick: () => void refreshProjectSurface(), variant: 'outline' as const }],
       }
     }
 
     return null
-  }, [errorMessage, projectId, refreshProjectSurface, revisionHistory.length])
+  }, [errorMessage, projectId, refreshProjectSurface, revisionHistory.length, i18nTick])
   const hiddenTechnicalIssue = isProductSurfaceTechnicalErrorMessage(errorMessage)
   const visibleWorkspaceState = hiddenTechnicalIssue ? null : workspaceState
 
@@ -228,7 +230,7 @@ export const MercurioModule: React.FC = () => {
 
   const handleImport = async () => {
     if (!selectedFile) {
-      setErrorMessage('Escolha um arquivo antes de importar.')
+      setErrorMessage(t('aurion.merc_choose_a_file_before_importing'))
       return
     }
 
@@ -238,7 +240,7 @@ export const MercurioModule: React.FC = () => {
     const response = await mercurioAPI.importFile(selectedFile)
     setBusyAction('')
     if (response.error || !response.data) {
-      setErrorMessage(response.error || 'Falha ao importar arquivo.')
+      setErrorMessage(response.error || t('aurion.entry_err_import'))
       return
     }
 
@@ -248,13 +250,13 @@ export const MercurioModule: React.FC = () => {
     setProjectFeedback({})
     const readiness = String(response.data.manifest?.editing_readiness?.status || 'ready')
     const formatLabel = String(response.data.manifest?.source_format || selectedFile.name.split('.').pop() || 'arquivo').toUpperCase()
-    setStatusMessage(`${formatLabel} importado com sucesso: ${response.data.filename}. Prontidao de edicao: ${readiness}.`)
+    setStatusMessage(t('aurion.merc_format_successfully_imported_filename_editing_readiness_readiness_template', undefined, { format: formatLabel, filename: response.data.filename, readiness }))
     await loadConverterStatus()
   }
 
   const handleConvert = async () => {
     if (!manifest?.ifc_path || !manifest?.glb_path) {
-      setErrorMessage('O manifest do import nao contem os caminhos necessarios para a conversao.')
+      setErrorMessage(t('aurion.merc_the_import_manifest_does_not_contain_the'))
       return
     }
 
@@ -266,19 +268,19 @@ export const MercurioModule: React.FC = () => {
     setBusyAction('')
 
     if (response.error || !response.data) {
-      setErrorMessage(response.error || 'Falha ao gerar GLB.')
+      setErrorMessage(response.error || t('aurion.merc_failed_to_generate_glb'))
       return
     }
 
     setManifest(response.data.manifest)
     setViewerMode('preview')
-    setStatusMessage(`GLB proxy gerado em ${response.data.dst_path}.`)
+    setStatusMessage(t('aurion.merc_glb_proxy_generated_at_path_template', undefined, { path: response.data.dst_path }))
     await loadConverterStatus()
   }
 
   const handleOpenInViewer = async () => {
     if (!manifest?.import_id) {
-      setErrorMessage('Importe um IFC antes de abrir no viewer.')
+      setErrorMessage(t('aurion.merc_import_an_ifc_before_opening_in_the_viewer'))
       return
     }
 
@@ -304,12 +306,12 @@ export const MercurioModule: React.FC = () => {
       setViewerMode('preview')
       const editingStatus = String(response.data?.editing_summary?.status || 'ready')
       if (sourceFormat === 'ifc') {
-        setStatusMessage(`IFC convertido em proxies Vesta e carregado no viewer. Estado da ponte: ${editingStatus}.`)
+        setStatusMessage(t('aurion.merc_ifc_converted_into_vesta_proxies_and_loaded_template', undefined, { status: editingStatus }))
       } else {
-        setStatusMessage(`${sourceFormat.toUpperCase()} carregado como referencia persistente para desenhar por cima no Vesta. Estado da ponte: ${editingStatus}.`)
+        setStatusMessage(t('aurion.merc_format_loaded_as_persistent_reference_to_draw_template', undefined, { format: sourceFormat.toUpperCase(), status: editingStatus }))
       }
     } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : 'Falha ao carregar cena Vesta.')
+      setErrorMessage(error instanceof Error ? error.message : t('aurion.merc_failed_to_load_vesta_scene'))
     } finally {
       setBusyAction('')
     }
@@ -321,7 +323,7 @@ export const MercurioModule: React.FC = () => {
     successMessage: string
   ) => {
     if (!projectId) {
-      setErrorMessage('Informe um project_id para usar revisoes, publish/load e export IFC.')
+      setErrorMessage(t('aurion.merc_enter_a_project_id_to_use_revisions'))
       return
     }
 
@@ -361,74 +363,74 @@ export const MercurioModule: React.FC = () => {
   const mercurioHero = React.useMemo(() => {
     if (!manifest) {
       return {
-        title: 'Importar modelo',
-        detail: 'Comece pelo arquivo real e traga o beneficio visual do preview antes de entrar em publish, export ou federacao.',
-        label: busyAction === 'import' ? 'Importando...' : 'Importar arquivo',
+        title: t('aurion.merc_import_model'),
+        detail: t('aurion.merc_start_from_the_real_file_and_bring'),
+        label: busyAction === 'import' ? t('aurion.minerva_importing') : t('aurion.merc_import_file'),
         onClick: handleImport,
         disabled: !selectedFile || busyAction === 'import',
-        outcome: 'Preview inicial no viewer',
+        outcome: t('aurion.merc_initial_viewer_preview'),
       }
     }
 
     if (!vestaScene && viewerMode !== 'federation') {
       return {
-        title: 'Abrir preview no viewer',
-        detail: 'Mostre a referencia ou o proxy do modelo cedo, para que Mercurio pareca parte do mesmo workstation do authoring.',
-        label: busyAction === 'open' ? 'Abrindo...' : 'Abrir no viewer',
+        title: t('aurion.merc_open_viewer_preview'),
+        detail: t('aurion.merc_show_the_model_reference_or_proxy_early'),
+        label: busyAction === 'open' ? t('aurion.minerva_opening') : t('aurion.merc_open_in_viewer'),
         onClick: handleOpenInViewer,
         disabled: busyAction === 'open',
-        outcome: 'Preview federavel antes do publish',
+        outcome: t('aurion.merc_federable_preview_before_publish'),
       }
     }
 
     if (projectId && !revisionHistory.length) {
       return {
-        title: 'Publicar revisao federada',
-        detail: 'Feche o trilho seguro de interoperabilidade publicando a revisao antes da federacao e do export IFC.',
-        label: busyAction === 'publish' ? 'Publicando...' : 'Publish Mercurio',
+        title: t('aurion.merc_publish_federated_revision'),
+        detail: t('aurion.merc_close_the_safe_interoperability_track_by_publishing'),
+        label: busyAction === 'publish' ? t('aurion.merc_publishing') : t('aurion.merc_publish_mercurio'),
         onClick: () => {
           void runProjectAction(
             'publish',
             () => mercurioAPI.publishProject(projectId),
-            'Publish Mercurio concluido. A federacao segue baseada em revisoes publicadas, nao em sync live.'
+            t('aurion.merc_mercurio_publish_completed_federation_remains_based_on')
           )
         },
         disabled: !projectId || busyAction === 'publish',
-        outcome: 'Federacao e handoff prontos para leitura',
+        outcome: t('aurion.merc_federation_and_handoff_ready_to_read'),
       }
     }
 
     if (viewerMode !== 'federation' && federation) {
       return {
-        title: 'Abrir federacao',
-        detail: 'Mude do preview para a leitura federada assim que o projeto tiver contexto suficiente para coordination e compliance.',
-        label: 'Ver federacao',
+        title: t('aurion.merc_open_federation'),
+        detail: t('aurion.merc_move_from_preview_to_federated_reading_once'),
+        label: t('aurion.merc_view_federation'),
         onClick: () => {
           setViewerMode('federation')
           void refreshProjectSurface()
         },
         disabled: !projectId,
-        outcome: 'Leitura integrada do modelo publicado',
+        outcome: t('aurion.merc_integrated_reading_of_the_published_model'),
       }
     }
 
     return {
-      title: 'Exportar handoff',
-      detail: 'Feche o fluxo interoperavel com export IFC explicito, sem live-sync oculto e sem mascarar readiness.',
-      label: busyAction === 'export' ? 'Exportando...' : 'Export IFC',
+      title: t('aurion.merc_export_handoff'),
+      detail: t('aurion.merc_close_the_interoperable_flow_with_explicit_ifc'),
+      label: busyAction === 'export' ? t('aurion.merc_exporting') : t('aurion.merc_export_ifc'),
       onClick: () => {
         if (!projectId) {
-          setErrorMessage('Informe um project_id para usar revisoes, publish/load e export IFC.')
+          setErrorMessage(t('aurion.merc_enter_a_project_id_to_use_revisions'))
           return
         }
         void runProjectAction(
           'export',
           () => mercurioAPI.exportProjectIFC(projectId),
-          'Export IFC solicitado com sucesso para o workflow manual de federacao/handoff.'
+          t('aurion.merc_ifc_export_successfully_requested_for_the_manual')
         )
       },
       disabled: !projectId || busyAction === 'export',
-      outcome: 'IFC e provenance prontos para handoff',
+      outcome: t('aurion.merc_ifc_and_provenance_ready_for_handoff'),
     }
   }, [
     busyAction,
@@ -443,25 +445,26 @@ export const MercurioModule: React.FC = () => {
     selectedFile,
     viewerMode,
     vestaScene,
+    i18nTick,
   ])
   const mercurioCanvasHud = React.useMemo(
     () => ({
-      title: 'Mercurio visual',
+      title: t('aurion.merc_visual_mercurio'),
       currentTool: mercurioHero.title,
       interactionState: busyAction || 'idle',
       instructions: [
         mercurioHero.detail,
         federation
-          ? 'Use preview e federacao como etapas do mesmo trilho operacional.'
-          : 'Leve o modelo ao viewer antes de entrar em publish, load ou export.',
+          ? t('aurion.merc_use_preview_and_federation_as_stages_of')
+          : t('aurion.merc_take_the_model_to_the_viewer_before'),
       ],
-      snapState: manifest ? `import: ${String(manifest.source_format || 'ifc').toUpperCase()}` : 'import: pendente',
-      gridState: `${viewerMode === 'federation' ? 'federacao ativa' : 'preview ativo'} | revisoes ${revisionHistory.length}`,
+      snapState: manifest ? `import: ${String(manifest.source_format || 'ifc').toUpperCase()}` : t('aurion.merc_import_pending'),
+      gridState: t('aurion.merc_mode_revisions_count_template', undefined, { mode: viewerMode === 'federation' ? t('aurion.merc_active_federation') : t('aurion.merc_active_preview'), count: revisionHistory.length }),
       badges: [
-        projectId ? `Projeto ${projectId}` : 'Projeto local',
-        manifest ? `Import ${manifest.import_id}` : 'Sem import',
-        federation ? 'Federacao pronta' : 'Federacao pendente',
-        converterStatus?.converter_available ? 'Conversor ok' : 'Conversor indisponivel',
+        projectId ? t('aurion.merc_project_id_template', undefined, { id: projectId }) : t('aurion.local_project'),
+        manifest ? t('aurion.merc_import_id_template', undefined, { id: manifest.import_id }) : t('aurion.merc_no_import'),
+        federation ? t('aurion.merc_federation_ready') : t('aurion.merc_federation_pending'),
+        converterStatus?.converter_available ? t('aurion.merc_converter_ok') : t('aurion.merc_converter_unavailable'),
       ],
     }),
     [
@@ -474,6 +477,7 @@ export const MercurioModule: React.FC = () => {
       projectId,
       revisionHistory.length,
       viewerMode,
+      i18nTick,
     ]
   )
 
@@ -494,9 +498,9 @@ export const MercurioModule: React.FC = () => {
           </div>
           <div className="pointer-events-none absolute right-4 top-4 z-20 flex max-w-[340px] flex-wrap justify-end gap-2">
             {[
-              manifest ? `Import ${String(manifest.source_format || 'ifc').toUpperCase()}` : 'Import pendente',
-              viewerMode === 'federation' ? 'Federacao' : 'Preview',
-              revisionHistory.length ? `${revisionHistory.length} revisoes` : 'Sem revisoes',
+              manifest ? t('aurion.merc_import_id_template', undefined, { id: String(manifest.source_format || 'ifc').toUpperCase() }) : t('aurion.merc_pending_import'),
+              viewerMode === 'federation' ? t('aurion.federation') : t('aurion.toolbar_preview'),
+              revisionHistory.length ? t('aurion.merc_count_revisions_template', undefined, { count: revisionHistory.length }) : t('aurion.merc_no_revisions'),
             ].map((item) => (
               <div
                 key={item}
@@ -510,18 +514,12 @@ export const MercurioModule: React.FC = () => {
             <span className="rounded-full border border-white/15 bg-slate-950/72 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-slate-100 backdrop-blur">
               import -&gt; preview
             </span>
-            <span className="rounded-full border border-emerald-200/40 bg-emerald-300/12 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-emerald-100">
-              handoff visivel
-            </span>
+            <span className="rounded-full border border-emerald-200/40 bg-emerald-300/12 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-emerald-100">{t('aurion.merc_visible_handoff')}</span>
           </div>
           <div className="pointer-events-auto absolute left-1/2 top-20 z-20 w-[min(540px,calc(100%-2rem))] -translate-x-1/2 rounded-[30px] border border-emerald-100 bg-[linear-gradient(135deg,rgba(240,253,250,0.97)_0%,rgba(255,255,255,0.94)_100%)] p-6 shadow-[0_28px_68px_rgba(15,23,42,0.22)] backdrop-blur">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                Primeira acao
-              </div>
-              <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-[10px] font-medium text-emerald-700">
-                SEM RUIDO TECNICO
-              </span>
+              <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.merc_first_action')}</div>
+              <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-[10px] font-medium text-emerald-700">{t('aurion.merc_no_technical_noise')}</span>
             </div>
             <div className="mt-2 text-3xl font-semibold text-slate-900">{mercurioHero.title}</div>
             <div className="mt-2 text-sm leading-6 text-slate-600">{mercurioHero.detail}</div>
@@ -529,8 +527,7 @@ export const MercurioModule: React.FC = () => {
               <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-emerald-700">
                 import {'->'} preview {'->'} publish
               </span>
-              <span className="rounded-full border border-slate-200 bg-white px-2 py-1 text-slate-600">
-                resultado: {mercurioHero.outcome}
+              <span className="rounded-full border border-slate-200 bg-white px-2 py-1 text-slate-600">{t('aurion.merc_result')} {mercurioHero.outcome}
               </span>
             </div>
             <div className="mt-5 flex flex-wrap gap-2">
@@ -544,9 +541,7 @@ export const MercurioModule: React.FC = () => {
                 className="h-10 rounded-xl px-4 text-sm"
                 onClick={() => void refreshProjectSurface()}
                 disabled={!projectId}
-              >
-                Atualizar contexto
-              </Button>
+              >{t('aurion.vdm_refresh_context')}</Button>
             </div>
           </div>
         </div>
@@ -554,37 +549,33 @@ export const MercurioModule: React.FC = () => {
         <div className="overflow-auto bg-white p-4">
           <div className="space-y-4">
             <div className="rounded-[28px] border border-slate-200 bg-white p-4 shadow-sm">
-              <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                Produto ativo
-              </div>
+              <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.merc_active_product')}</div>
               <div className="mt-2 text-2xl font-semibold text-slate-900">Mercurio</div>
               <div className="mt-1 text-sm font-medium text-slate-700">
-                Importacao {'->'} preview {'->'} federacao {'->'} export IFC
+                {t('aurion.merc_import_preview_federation_ifc_export')}
               </div>
-              <div className="mt-2 text-sm text-slate-500">
-                Preview cedo, revisao explicita e handoff interoperavel sem sync oculto.
-              </div>
+              <div className="mt-2 text-sm text-slate-500">{t('aurion.merc_early_preview_explicit_revision_and_interoperable_handoff')}</div>
               <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
                 <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3">
-                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Preview</div>
+                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.toolbar_preview')}</div>
                   <div className="mt-1 font-semibold text-slate-900">
-                    {vestaScene ? 'Vesta carregado' : manifest?.glb_public_url ? 'GLB pronto' : 'pendente'}
+                    {vestaScene ? t('aurion.merc_vesta_loaded') : manifest?.glb_public_url ? t('aurion.merc_glb_ready') : t('aurion.plat_pending')}
                   </div>
                 </div>
                 <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3">
-                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Federacao</div>
-                  <div className="mt-1 font-semibold text-slate-900">{federation ? 'disponivel' : 'pendente'}</div>
+                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.federation')}</div>
+                  <div className="mt-1 font-semibold text-slate-900">{federation ? 'disponivel' : t('aurion.plat_pending')}</div>
                 </div>
               </div>
             </div>
 
             <Card>
               <CardHeader>
-                <CardTitle>Importacao e referencias</CardTitle>
+                <CardTitle>{t('aurion.merc_import_and_references')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <label className="block space-y-1">
-                  <span className="text-xs font-medium uppercase tracking-wide text-slate-500">Arquivo</span>
+                  <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.entry_file')}</span>
                   <Input
                     type="file"
                     accept=".ifc,.dwg,.dxf,.dwf,.skp,.rvt"
@@ -592,7 +583,7 @@ export const MercurioModule: React.FC = () => {
                   />
                 </label>
                 <label className="block space-y-1">
-                  <span className="text-xs font-medium uppercase tracking-wide text-slate-500">project_id opcional</span>
+                  <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.merc_optional_project_id')}</span>
                   <Input
                     value={projectId}
                     placeholder="prj_..."
@@ -601,7 +592,7 @@ export const MercurioModule: React.FC = () => {
                 </label>
                 <div className="flex flex-wrap gap-2">
                   <Button type="button" onClick={handleImport} disabled={busyAction === 'import'}>
-                    {busyAction === 'import' ? 'Importando...' : 'Importar arquivo'}
+                    {busyAction === 'import' ? t('aurion.minerva_importing') : t('aurion.merc_import_file')}
                   </Button>
                   <Button
                     type="button"
@@ -609,7 +600,7 @@ export const MercurioModule: React.FC = () => {
                     onClick={handleConvert}
                     disabled={!manifest || busyAction === 'convert' || String(manifest?.source_format || 'ifc').toLowerCase() !== 'ifc'}
                   >
-                    {busyAction === 'convert' ? 'Convertendo...' : 'Gerar GLB'}
+                    {busyAction === 'convert' ? t('aurion.merc_converting') : t('aurion.merc_generate_glb')}
                   </Button>
                   <Button
                     type="button"
@@ -617,20 +608,16 @@ export const MercurioModule: React.FC = () => {
                     onClick={handleOpenInViewer}
                     disabled={!manifest || busyAction === 'open'}
                   >
-                    {busyAction === 'open' ? 'Abrindo...' : 'Abrir no viewer'}
+                    {busyAction === 'open' ? t('aurion.minerva_opening') : t('aurion.merc_open_in_viewer')}
                   </Button>
                 </div>
                 {visibleWorkspaceState ? (
                   <WorkspaceStatePanel state={visibleWorkspaceState} surface="workflow" />
                 ) : null}
                 <p className="text-sm text-slate-600">{statusMessage}</p>
-                <div className="text-xs text-slate-500">
-                  IFC vira proxy editavel; DWG/DXF/DWF/SKP/RVT entram como referencia/base persistente para authoring no Vesta.
-                </div>
+                <div className="text-xs text-slate-500">{t('aurion.merc_ifc_becomes_an_editable_proxy_dwg_dxf')}</div>
                 {hiddenTechnicalIssue ? (
-                  <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">
-                    Nenhum erro tecnico aparece na superficie principal. O fluxo continua com import, preview e publish em trilho unico.
-                  </div>
+                  <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">{t('aurion.merc_no_technical_error_appears_on_the_main')}</div>
                 ) : errorMessage ? (
                   <p className="text-sm text-rose-700">{errorMessage}</p>
                 ) : null}
@@ -639,49 +626,48 @@ export const MercurioModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Manifest e processamento</CardTitle>
+                <CardTitle>{t('aurion.merc_manifest_and_processing')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm">
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Arquivo</div>
-                    <div className="mt-1 font-medium text-slate-900">{manifest?.filename ?? 'n/a'}</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.entry_file')}</div>
+                    <div className="mt-1 font-medium text-slate-900">{manifest?.filename ?? t('aurion.pipeline_na')}</div>
                     <div className="mt-1 text-slate-600">{manifest?.bytes ?? 0} bytes</div>
-                    <div className="mt-1 text-slate-600">Formato {String(manifest?.source_format || 'ifc').toUpperCase()}</div>
+                    <div className="mt-1 text-slate-600">{t('aurion.sheet_format')} {String(manifest?.source_format || 'ifc').toUpperCase()}</div>
                   </div>
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Criado em</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_created_at')}</div>
                     <div className="mt-1 font-medium text-slate-900">{formatDate(manifest?.created_at)}</div>
-                    <div className="mt-1 text-slate-600">Parser {manifest?.parser ?? 'n/a'}</div>
+                    <div className="mt-1 text-slate-600">{t('aurion.merc_parser')} {manifest?.parser ?? t('aurion.pipeline_na')}</div>
                   </div>
                 </div>
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Entidades suportadas</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_supported_entities')}</div>
                     <div className="mt-2 space-y-1 text-slate-700">
-                      <div>Walls: {counts?.IfcWall ?? 0}</div>
-                      <div>Slabs: {counts?.IfcSlab ?? 0}</div>
-                      <div>Doors: {counts?.IfcDoor ?? 0}</div>
-                      <div>Windows: {counts?.IfcWindow ?? 0}</div>
+                      <div>{t('aurion.merc_walls')} {counts?.IfcWall ?? 0}</div>
+                      <div>{t('aurion.merc_slabs')} {counts?.IfcSlab ?? 0}</div>
+                      <div>{t('aurion.merc_doors')} {counts?.IfcDoor ?? 0}</div>
+                      <div>{t('aurion.merc_windows')} {counts?.IfcWindow ?? 0}</div>
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Artefatos</div>
-                    <div className="mt-1 break-all text-slate-700">{manifest?.ifc_path ?? 'n/a'}</div>
-                    <div className="mt-2 break-all text-slate-700">{manifest?.glb_path ?? 'GLB ainda nao gerado'}</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_artifacts')}</div>
+                    <div className="mt-1 break-all text-slate-700">{manifest?.ifc_path ?? t('aurion.pipeline_na')}</div>
+                    <div className="mt-2 break-all text-slate-700">{manifest?.glb_path ?? t('aurion.merc_glb_not_generated_yet')}</div>
                   </div>
                 </div>
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-                  <div className="text-xs uppercase tracking-wide text-slate-500">Prontidao da ponte</div>
-                  <div className="mt-1 font-medium text-slate-900">{String(editingReadiness.status || 'n/a')}</div>
-                  <div className="mt-1 text-slate-600">
-                    Editaveis: {String(editingReadiness.editable_entity_count ?? editableEntities.reduce((total, item) => total + Number(item.count || 0), 0))} | base de desenho: {String(editingReadiness.drawing_base_count ?? drawingBaseEntities.length)} | readonly: {String(editingReadiness.readonly_entity_count ?? readonlyEntities.reduce((total, item) => total + Number(item.count || 0), 0))}
+                  <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_bridge_readiness')}</div>
+                  <div className="mt-1 font-medium text-slate-900">{String(editingReadiness.status || t('aurion.pipeline_na'))}</div>
+                  <div className="mt-1 text-slate-600">{t('aurion.merc_editable')} {String(editingReadiness.editable_entity_count ?? editableEntities.reduce((total, item) => total + Number(item.count || 0), 0))} | {t('aurion.merc_drawing_base_2')} {String(editingReadiness.drawing_base_count ?? drawingBaseEntities.length)} | {t('aurion.merc_readonly')} {String(editingReadiness.readonly_entity_count ?? readonlyEntities.reduce((total, item) => total + Number(item.count || 0), 0))}
                   </div>
-                  <div className="mt-1 text-slate-600">Proximo passo: {String(editingReadiness.next_step || '/vesta/scene/from_mercurio_import')}</div>
+                  <div className="mt-1 text-slate-600">{t('aurion.merc_next_step')} {String(editingReadiness.next_step || '/vesta/scene/from_mercurio_import')}</div>
                 </div>
                 {normalizedPipeline.length ? (
                   <div>
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Pipeline normalizado</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_normalized_pipeline')}</div>
                     <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50 p-3 text-slate-700">
                       {normalizedPipeline.join(' -> ')}
                     </div>
@@ -689,12 +675,12 @@ export const MercurioModule: React.FC = () => {
                 ) : null}
                 {editableEntities.length ? (
                   <div>
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Entidades BIM editaveis</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_editable_bim_entities')}</div>
                     <div className="mt-2 grid gap-2">
                       {editableEntities.map((item, index) => (
                         <div key={`${String(item.ifc_class || 'entity')}_${index}`} className="rounded-lg border border-slate-200 bg-white p-3 text-slate-700">
                           <div className="font-medium text-slate-900">
-                            {String(item.ifc_class || 'IFC')} {'->'} {String(item.aurion_category || item.editable_as || 'objeto')}
+                            {String(item.ifc_class || t('aurion.ifc'))} {'->'} {String(item.aurion_category || item.editable_as || 'objeto')}
                           </div>
                           <div className="mt-1 text-slate-600">
                             {String(item.count || 0)} itens | disciplina {String(item.discipline || 'vesta')} | modo {String(item.editable_as || 'editable')}
@@ -707,35 +693,35 @@ export const MercurioModule: React.FC = () => {
                 {drawingBaseEntities.length || readonlyEntities.length ? (
                   <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
                     <div className="rounded-lg border border-slate-200 p-3">
-                      <div className="text-xs uppercase tracking-wide text-slate-500">Base de desenho</div>
+                      <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_drawing_base')}</div>
                       <div className="mt-2 space-y-1 text-slate-700">
                         {drawingBaseEntities.length ? (
                           drawingBaseEntities.map((item, index) => (
                             <div key={`drawing_${index}`}>{String(item.kind || 'contexto')} | {String(item.handling || 'drawing_base')}</div>
                           ))
                         ) : (
-                          <div>Sem base adicional mapeada.</div>
+                          <div>{t('aurion.merc_no_additional_base_mapped')}</div>
                         )}
                       </div>
                     </div>
                     <div className="rounded-lg border border-slate-200 p-3">
-                      <div className="text-xs uppercase tracking-wide text-slate-500">Contexto readonly</div>
+                      <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_readonly_context')}</div>
                       <div className="mt-2 space-y-1 text-slate-700">
                         {readonlyEntities.length ? (
                           readonlyEntities.map((item, index) => (
                             <div key={`readonly_${index}`}>{String(item.kind || 'readonly')} | {String(item.count || 0)} itens</div>
                           ))
                         ) : (
-                          <div>Sem entidades readonly relevantes.</div>
+                          <div>{t('aurion.merc_no_relevant_readonly_entities')}</div>
                         )}
                       </div>
                     </div>
                   </div>
                 ) : null}
                 <div>
-                  <div className="text-xs uppercase tracking-wide text-slate-500">Notas</div>
+                  <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.merc_notes')}</div>
                   <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50 p-3">
-                    {(manifest?.conversion_notes?.length ? manifest.conversion_notes : manifest?.notes ?? ['Sem notas disponiveis.']).map((note) => (
+                    {(manifest?.conversion_notes?.length ? manifest.conversion_notes : manifest?.notes ?? [t('aurion.merc_no_notes_available')]).map((note) => (
                       <div key={note} className="text-slate-700">
                         {note}
                       </div>
@@ -743,8 +729,7 @@ export const MercurioModule: React.FC = () => {
                   </div>
                 </div>
                 {importResponse?.next ? (
-                  <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
-                    Proximo passo canonico: {String(importResponse.next.open_model_endpoint)} via Vesta e {String(importResponse.next.convert_endpoint)} para GLB.
+                  <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">{t('aurion.merc_canonical_next_step')} {String(importResponse.next.open_model_endpoint)} {t('aurion.merc_via_vesta_and')} {String(importResponse.next.convert_endpoint)} {t('aurion.merc_for_glb')}
                   </div>
                 ) : null}
               </CardContent>
@@ -752,7 +737,7 @@ export const MercurioModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Revisao, federacao e export</CardTitle>
+                <CardTitle>{t('aurion.merc_revision_federation_and_export')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex flex-wrap gap-2">
@@ -765,7 +750,7 @@ export const MercurioModule: React.FC = () => {
                     }}
                     disabled={!projectId}
                   >
-                    {viewerMode === 'federation' ? 'Ver preview' : 'Ver federacao'}
+                    {viewerMode === 'federation' ? t('aurion.merc_view_preview') : t('aurion.merc_view_federation')}
                   </Button>
                   <Button
                     type="button"
@@ -775,11 +760,11 @@ export const MercurioModule: React.FC = () => {
                       void runProjectAction(
                         'revision',
                         () => mercurioAPI.createRevision(projectId, 'Mercurio viewer flow'),
-                        'Revisao criada para o projeto.'
+                        t('aurion.merc_revision_created_for_the_project')
                       )
                     }
                   >
-                    {busyAction === 'revision' ? 'Criando revisao...' : 'Criar revisao'}
+                    {busyAction === 'revision' ? t('aurion.lares_creating_revision') : t('aurion.lares_create_revision')}
                   </Button>
                   <Button
                     type="button"
@@ -789,11 +774,11 @@ export const MercurioModule: React.FC = () => {
                       void runProjectAction(
                         'publish',
                         () => mercurioAPI.publishProject(projectId),
-                        'Publish Mercurio concluido. A federacao segue baseada em revisoes publicadas, nao em sync live.'
+                        t('aurion.merc_mercurio_publish_completed_federation_remains_based_on')
                       )
                     }
                   >
-                    {busyAction === 'publish' ? 'Publicando...' : 'Publish'}
+                    {busyAction === 'publish' ? t('aurion.merc_publishing') : t('aurion.publish')}
                   </Button>
                   <Button
                     type="button"
@@ -803,11 +788,11 @@ export const MercurioModule: React.FC = () => {
                       void runProjectAction(
                         'load',
                         () => mercurioAPI.loadProject(projectId),
-                        'Carga Mercurio realizada a partir do modelo central.'
+                        t('aurion.merc_mercurio_load_completed_from_the_central_model')
                       )
                     }
                   >
-                    {busyAction === 'load' ? 'Carregando...' : 'Load'}
+                    {busyAction === 'load' ? t('aurion.merc_loading') : t('aurion.lares_load')}
                   </Button>
                   <Button
                     type="button"
@@ -818,31 +803,29 @@ export const MercurioModule: React.FC = () => {
                       void runProjectAction(
                         'export',
                         () => mercurioAPI.exportProjectIFC(projectId),
-                        'Export IFC solicitado com sucesso para o workflow manual de federacao/handoff.'
+                        t('aurion.merc_ifc_export_successfully_requested_for_the_manual')
                       )
                     }
                   >
-                    {busyAction === 'export' ? 'Exportando...' : 'Export IFC'}
+                    {busyAction === 'export' ? t('aurion.merc_exporting') : t('aurion.merc_export_ifc')}
                   </Button>
                 </div>
-                <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
-                  IFC esta operacional no fluxo SAFE. RVT segue via ponte IFC4; DWG/DWF entram como overlay nao destrutivo. Federacao continua manual, sempre a partir de publish/load/export reais.
-                </div>
+                <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">{t('aurion.merc_ifc_is_operational_in_the_safe_flow')}</div>
                 <FederationVisibilityPanel
                   federation={federation}
                   disciplineFilter={disciplineFilter}
                   onDisciplineChange={setDisciplineFilter}
                 />
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                  <div>Projeto atual: {projectId || 'nao informado'}</div>
-                  <div>Ultima revisao: {federation?.revision_id ?? projectFeedback.publish?.revision_id ?? projectFeedback.revision?.revision_id ?? 'n/a'}</div>
-                  <div>Revisoes conhecidas: {revisionHistory.length}</div>
-                  <div>Shared coordinates: {String(federation?.shared_coordinates?.status || 'pending')}</div>
-                  <div>Clashes totais: {Number(federation?.clash_detection?.total_clashes ?? 0)}</div>
-                  <div>Compliance Mercurio: {String(federation?.compliance_by_module?.mercurio?.compliance_status || 'pending')}</div>
-                  <div>Mercurio publica metadata de import/GLB e continua sem delta geometrico semantico.</div>
-                  <div>Regra do produto: a federacao nasce de revisoes/exports disparados pelo usuario ou por recomendacao Minerva.</div>
-                  {exportFeedback?.ifc_path ? <div>IFC exportado: {exportFeedback.ifc_path}</div> : null}
+                  <div>{t('aurion.merc_current_project')} {projectId || t('aurion.urb_not_informed_plain')}</div>
+                  <div>{t('aurion.merc_last_revision')} {federation?.revision_id ?? projectFeedback.publish?.revision_id ?? projectFeedback.revision?.revision_id ?? t('aurion.pipeline_na')}</div>
+                  <div>{t('aurion.merc_known_revisions')} {revisionHistory.length}</div>
+                  <div>{t('aurion.merc_shared_coordinates')} {String(federation?.shared_coordinates?.status || 'pending')}</div>
+                  <div>{t('aurion.merc_total_clashes')} {Number(federation?.clash_detection?.total_clashes ?? 0)}</div>
+                  <div>{t('aurion.merc_mercurio_compliance')} {String(federation?.compliance_by_module?.mercurio?.compliance_status || 'pending')}</div>
+                  <div>{t('aurion.merc_mercurio_publishes_import_glb_metadata_and_still')}</div>
+                  <div>{t('aurion.merc_product_rule_federation_comes_from_revisions_exports')}</div>
+                  {exportFeedback?.ifc_path ? <div>{t('aurion.merc_exported_ifc')} {exportFeedback.ifc_path}</div> : null}
                 </div>
                 {revisionHistory.length ? (
                   <div className="grid gap-2">
@@ -860,19 +843,16 @@ export const MercurioModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Status do conversor</CardTitle>
+                <CardTitle>{t('aurion.merc_converter_status')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm">
                 <div className="flex items-center justify-between">
-                  <div className="text-slate-600">
-                    Disponivel: {converterStatus?.converter_available ? 'sim' : 'nao'} | imports rastreados: {converterStatus?.count ?? 0}
+                  <div className="text-slate-600">{t('aurion.merc_available')} {converterStatus?.converter_available ? t('aurion.merc_yes') : t('aurion.lares_no')} | {t('aurion.merc_tracked_imports')} {converterStatus?.count ?? 0}
                   </div>
-                  <Button type="button" variant="outline" size="sm" onClick={() => void loadConverterStatus()}>
-                    Atualizar
-                  </Button>
+                  <Button type="button" variant="outline" size="sm" onClick={() => void loadConverterStatus()}>{t('aurion.update')}</Button>
                 </div>
                 {latestImports.length === 0 ? (
-                  <p className="text-slate-500">Nenhum import recente encontrado.</p>
+                  <p className="text-slate-500">{t('aurion.merc_no_recent_import_found')}</p>
                 ) : (
                   <div className="space-y-2">
                     {latestImports.map((item: any) => (

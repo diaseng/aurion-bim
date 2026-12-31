@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import type { ModuleType } from '@/types'
 import { getModulePresentation } from '@/app/modulePresentation'
 import {
@@ -46,7 +47,7 @@ function statusTone(status: string | null | undefined): string {
 
 function formatTimestamp(value: string | null | undefined): string {
   const raw = String(value || '').trim()
-  if (!raw) return 'sem timestamp'
+  if (!raw) return t('aurion.plat_no_timestamp')
   const parsed = new Date(raw)
   return Number.isNaN(parsed.getTime()) ? raw : parsed.toLocaleString('pt-BR')
 }
@@ -87,7 +88,7 @@ function normalizeSubmitPayload(moduleId: ExecutionModuleId, payloadText: string
 
 function jobPreview(job: ExecutionJobRecord | null): string {
   if (!job) {
-    return 'Selecione um job para inspecionar o payload real retornado pelo endpoint canonico.'
+    return t('aurion.plat_select_a_job_to_inspect_the_real')
   }
   return prettyJson({
     job_id: job.jobId,
@@ -120,7 +121,7 @@ function buildChronosRows(runtime: ExecutionEngineRuntime | null) {
       label: job.kind || `task_${index + 1}`,
       status: job.status,
       dependency: apiPaths.find((path) => path.includes('/jobs/queue')) || apiPaths[0] || 'queue',
-      meta: `${formatTimestamp(job.createdAt)} | consumidores ${consumers.length || 0}`,
+      meta: t('aurion.plat_when_consumers_count_template', undefined, { when: formatTimestamp(job.createdAt), count: consumers.length || 0 }),
     }))
   }
   return apiPaths.slice(0, 3).map((path, index) => ({
@@ -150,7 +151,7 @@ function buildGaiaSources(runtime: ExecutionEngineRuntime | null) {
   const consumers = contract.consumerModules.map((name) => ({
     id: `consumer_${name}`,
     label: name,
-    provenance: 'consumer module',
+    provenance: t('aurion.plat_consumer_module'),
     status: 'linked',
   }))
   return [...jobSources, ...apiSources, ...consumers].slice(0, 8)
@@ -169,8 +170,8 @@ function buildHermesEvents(
   if (previousHealth && previousHealth !== nextHealth) {
     events.push({
       id: `health_${now}`,
-      title: 'Health update',
-      message: `Engine mudou de ${previousHealth} para ${nextHealth}.`,
+      title: t('aurion.plat_health_update'),
+      message: t('aurion.plat_engine_changed_from_from_to_to_template', undefined, { from: previousHealth, to: nextHealth }),
       tone: nextHealth === 'ok' ? 'success' : 'warning',
       timestamp: now,
     })
@@ -180,16 +181,16 @@ function buildHermesEvents(
     if (!previousStatus) {
       events.push({
         id: `new_${job.jobId}_${now}`,
-        title: 'Novo evento',
-        message: `${job.kind || 'job'} entrou em fila com status ${job.status}.`,
+        title: t('aurion.plat_new_event'),
+        message: t('aurion.plat_kind_queued_with_status_status_template', undefined, { kind: job.kind || 'job', status: job.status }),
         tone: 'info',
         timestamp: job.createdAt || now,
       })
     } else if (previousStatus !== job.status) {
       events.push({
         id: `transition_${job.jobId}_${now}`,
-        title: 'Transicao',
-        message: `${job.jobId} mudou de ${previousStatus} para ${job.status}.`,
+        title: t('aurion.plat_transition'),
+        message: t('aurion.plat_job_changed_from_from_to_to_template', undefined, { job: job.jobId, from: previousStatus, to: job.status }),
         tone: job.status === 'failed' ? 'warning' : job.status === 'done' ? 'success' : 'info',
         timestamp: job.createdAt || now,
       })
@@ -198,8 +199,8 @@ function buildHermesEvents(
   if (!previous && next.contract.apiPaths.length) {
     events.push({
       id: `bootstrap_${next.contract.moduleId}`,
-      title: 'Feed conectado',
-      message: `Hermes leu ${next.contract.apiPaths.length} rotas canonicas via module_registry.`,
+      title: t('aurion.plat_feed_connected'),
+      message: t('aurion.plat_hermes_read_count_canonical_routes_via_module_template', undefined, { count: next.contract.apiPaths.length }),
       tone: 'success',
       timestamp: now,
     })
@@ -228,9 +229,7 @@ function JobList({
 }) {
   if (!jobs.length) {
     return (
-      <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">
-        Nenhum job materializado. A superficie continua ligada aos endpoints reais e exibe vazio explicito.
-      </div>
+      <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">{t('aurion.plat_no_job_materialized_the_surface_stays_connected')}</div>
     )
   }
 
@@ -279,6 +278,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
   upstream,
   downstream,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const pushLog = useRuntimeFeedbackStore((state) => state.pushLog)
   const pushToast = useRuntimeFeedbackStore((state) => state.pushToast)
@@ -287,7 +287,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
   const [runtime, setRuntime] = React.useState<ExecutionEngineRuntime | null>(null)
   const [selectedJobId, setSelectedJobId] = React.useState<string | null>(null)
   const [selectedJob, setSelectedJob] = React.useState<ExecutionJobRecord | null>(null)
-  const [statusMessage, setStatusMessage] = React.useState('Superficie ligada ao module_registry, health, queue e compliance reais.')
+  const [statusMessage, setStatusMessage] = React.useState(t('aurion.plat_surface_connected_to_real_module_registry_health'))
   const [errorMessage, setErrorMessage] = React.useState('')
   const [loading, setLoading] = React.useState(false)
   const [submitBusy, setSubmitBusy] = React.useState(false)
@@ -363,7 +363,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
     }
     const nextRuntime = response.data ?? null
     if (!nextRuntime) {
-      setErrorMessage('runtime nao retornou payload')
+      setErrorMessage(t('aurion.plat_runtime_returned_no_payload'))
       return
     }
     if (moduleId === 'hermes') {
@@ -380,7 +380,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
     pushLog({
       level: 'info',
       source: presentation.publicName,
-      message: `Runtime sincronizado com ${nextRuntime.queueJobs.length} job(s) visiveis.`,
+      message: t('aurion.plat_runtime_synced_with_count_visible_job_s_template', undefined, { count: nextRuntime.queueJobs.length }),
     })
   }, [moduleId, presentation.publicName, pushLog, selectedJobId])
 
@@ -406,7 +406,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
 
   const handleSubmit = React.useCallback(async () => {
     if (!runtime) {
-      setErrorMessage('runtime ainda nao carregado')
+      setErrorMessage(t('aurion.plat_runtime_not_loaded_yet'))
       return
     }
 
@@ -430,7 +430,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
         }
       }
     } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : 'payload invalido')
+      setErrorMessage(error instanceof Error ? error.message : t('aurion.plat_invalid_payload'))
       return
     }
 
@@ -438,23 +438,23 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
     const response = await executionAPI.submitJob(runtime.contract, payload)
     setSubmitBusy(false)
     if (response.error || !response.data) {
-      setErrorMessage(response.error || 'falha ao submeter job')
+      setErrorMessage(response.error || t('aurion.plat_failed_to_submit_job'))
       pushToast({
         level: 'error',
         source: presentation.publicName,
-        message: response.error || 'Falha na execucao real.',
+        message: response.error || t('aurion.plat_real_execution_failed'),
       })
       return
     }
 
     const nextJobId = String(response.data.job_id || '')
     setErrorMessage('')
-    setStatusMessage(`${presentation.publicName} submeteu job real ${nextJobId || 'sem id'} via module_registry.`)
+    setStatusMessage(t('aurion.plat_name_submitted_real_job_job_via_module_registry_template', undefined, { name: presentation.publicName, job: nextJobId || t('aurion.plat_no_id') }))
     if (nextJobId) setSelectedJobId(nextJobId)
     pushLog({
       level: 'success',
       source: presentation.publicName,
-      message: `Job real submetido: ${nextJobId || 'sem id'}.`,
+      message: t('aurion.plat_real_job_submitted_job_template', undefined, { job: nextJobId || t('aurion.plat_no_id') }),
     })
     pushToast({
       level: 'success',
@@ -471,7 +471,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
   const chronosRows = buildChronosRows(runtime)
   const gaiaSources = buildGaiaSources(runtime)
   const activeComputations = queueJobs.filter((job) => ['queued', 'running'].includes(String(job.status).toLowerCase()))
-  const healthStatus = String(runtime?.health?.status || contract?.compliance?.module?.status || 'n/a')
+  const healthStatus = String(runtime?.health?.status || contract?.compliance?.module?.status || t('aurion.pipeline_na'))
   const healthIdentity = String(
     ((runtime?.health as Record<string, unknown> | null)?.service ||
       (runtime?.health as Record<string, unknown> | null)?.engine ||
@@ -483,15 +483,15 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
       return (
         <Card>
           <CardHeader>
-            <CardTitle>Jobs Panel</CardTitle>
+            <CardTitle>{t('aurion.plat_jobs_panel')}</CardTitle>
           </CardHeader>
           <CardContent className="grid gap-4 xl:grid-cols-[minmax(0,0.95fr)_minmax(280px,0.85fr)]">
             <div>
-              <div className="mb-3 text-xs uppercase tracking-wide text-slate-500">Fila Atlas</div>
+              <div className="mb-3 text-xs uppercase tracking-wide text-slate-500">{t('aurion.plat_atlas_queue')}</div>
               <JobList jobs={queueJobs} selectedJobId={selectedJobId} onSelect={setSelectedJobId} />
             </div>
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Logs preview</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.plat_logs_preview')}</div>
               <pre className="mt-2 max-h-[360px] overflow-auto whitespace-pre-wrap text-xs text-slate-700">
                 {jobPreview(selectedPreview)}
               </pre>
@@ -505,7 +505,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
       return (
         <Card>
           <CardHeader>
-            <CardTitle>Timeline Panel</CardTitle>
+            <CardTitle>{t('aurion.plat_timeline_panel')}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
             {chronosRows.length ? (
@@ -513,9 +513,9 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                 <div key={row.id} className="rounded-xl border border-slate-200 bg-white p-3">
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
-                      <div className="text-[11px] uppercase tracking-wide text-slate-500">Tarefa {index + 1}</div>
+                      <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.plat_task')} {index + 1}</div>
                       <div className="mt-1 text-sm font-semibold text-slate-900">{row.label}</div>
-                      <div className="mt-1 text-xs text-slate-500">Dependencia: {row.dependency}</div>
+                      <div className="mt-1 text-xs text-slate-500">{t('aurion.plat_dependency')} {row.dependency}</div>
                       <div className="mt-1 text-xs text-slate-500">{row.meta}</div>
                     </div>
                     <span className={`rounded-full border px-2 py-1 text-[11px] font-medium ${statusTone(row.status)}`}>
@@ -525,9 +525,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                 </div>
               ))
             ) : (
-              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">
-                Chronos nao recebeu tasks ativas. O painel permanece preso aos jobs reais e mostra vazio honesto.
-              </div>
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">{t('aurion.plat_chronos_received_no_active_tasks_the_panel')}</div>
             )}
           </CardContent>
         </Card>
@@ -538,7 +536,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
       return (
         <Card>
           <CardHeader>
-            <CardTitle>Event Feed</CardTitle>
+            <CardTitle>{t('aurion.plat_event_feed')}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
             {hermesFeed.length ? (
@@ -562,9 +560,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                 </div>
               ))
             ) : (
-              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">
-                O feed ainda nao detectou transicoes. Hermes permanece ligado ao polling real e espera eventos autenticos.
-              </div>
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">{t('aurion.plat_the_feed_has_not_detected_transitions_yet')}</div>
             )}
           </CardContent>
         </Card>
@@ -575,7 +571,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
       return (
         <Card>
           <CardHeader>
-            <CardTitle>Data Sources Panel</CardTitle>
+            <CardTitle>{t('aurion.plat_data_sources_panel')}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
             {gaiaSources.length ? (
@@ -584,7 +580,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
                       <div className="text-sm font-semibold text-slate-900">{source.label}</div>
-                      <div className="mt-1 text-xs text-slate-500">Proveniencia: {source.provenance}</div>
+                      <div className="mt-1 text-xs text-slate-500">{t('aurion.plat_provenance')} {source.provenance}</div>
                     </div>
                     <span className={`rounded-full border px-2 py-1 text-[11px] font-medium ${statusTone(source.status)}`}>
                       {source.status}
@@ -593,9 +589,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                 </div>
               ))
             ) : (
-              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">
-                Gaia nao retornou datasets ativos. O painel mostra apenas o que foi encontrado em registry, queue e contratos.
-              </div>
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">{t('aurion.plat_gaia_returned_no_active_datasets_the_panel')}</div>
             )}
           </CardContent>
         </Card>
@@ -605,11 +599,11 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
     return (
       <Card>
         <CardHeader>
-          <CardTitle>Processing Monitor</CardTitle>
+          <CardTitle>{t('aurion.plat_processing_monitor')}</CardTitle>
         </CardHeader>
         <CardContent className="grid gap-4 xl:grid-cols-[minmax(0,0.9fr)_minmax(280px,0.9fr)]">
           <div>
-            <div className="mb-3 text-xs uppercase tracking-wide text-slate-500">Computacoes ativas</div>
+            <div className="mb-3 text-xs uppercase tracking-wide text-slate-500">{t('aurion.plat_active_computations')}</div>
             <JobList
               jobs={activeComputations.length ? activeComputations : queueJobs}
               selectedJobId={selectedJobId}
@@ -618,18 +612,18 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
           </div>
           <div className="space-y-3">
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Progress</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.plat_progress')}</div>
               <div className="mt-1 text-lg font-semibold text-slate-900">
                 {selectedPreview?.progress !== null && selectedPreview?.progress !== undefined
                   ? `${Number(selectedPreview.progress).toFixed(0)}%`
-                  : 'n/a'}
+                  : t('aurion.pipeline_na')}
               </div>
               <div className="mt-2 text-xs text-slate-500">
                 artifacts {selectedPreview?.artifacts.length ?? 0} | results {selectedPreview?.results ? Object.keys(selectedPreview.results).length : 0}
               </div>
             </div>
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Job detail</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.plat_job_detail')}</div>
               <pre className="mt-2 max-h-[320px] overflow-auto whitespace-pre-wrap text-xs text-slate-700">
                 {jobPreview(selectedPreview)}
               </pre>
@@ -646,16 +640,16 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
         <header className="rounded-2xl border border-slate-200 bg-white p-5">
           <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
             <div>
-              <div className="text-xs font-medium uppercase tracking-[0.18em] text-slate-500">Execution Layer</div>
+              <div className="text-xs font-medium uppercase tracking-[0.18em] text-slate-500">{t('aurion.plat_execution_layer')}</div>
               <h2 className="mt-2 text-2xl font-semibold text-slate-950">{presentation.publicName}</h2>
               <p className="mt-2 max-w-3xl text-sm text-slate-600">{summary}</p>
               <p className="mt-2 max-w-3xl text-sm text-slate-500">{productGoal}</p>
             </div>
             <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
-              <MetricCard label="Health" value={healthStatus} detail={healthIdentity || undefined} />
-              <MetricCard label="Jobs" value={runtime?.queue?.total_count ?? queueJobs.length} detail={`${counts.running ?? 0} running | ${counts.queued ?? 0} queued`} />
-              <MetricCard label="Project" value={projectId || 'n/a'} detail={contract?.moduleDefinition?.name || 'sem contexto'} />
-              <MetricCard label="Registry" value={contract?.registryHealth?.ok ? 'reachable' : 'pending'} detail={contract?.baseUrl || 'base_url nao informada'} />
+              <MetricCard label={t('aurion.plat_health')} value={healthStatus} detail={healthIdentity || undefined} />
+              <MetricCard label={t('aurion.plat_jobs')} value={runtime?.queue?.total_count ?? queueJobs.length} detail={t('aurion.plat_running_running_queued_queued_template', undefined, { running: counts.running ?? 0, queued: counts.queued ?? 0 })} />
+              <MetricCard label={t('aurion.lares_project')} value={projectId || t('aurion.pipeline_na')} detail={contract?.moduleDefinition?.name || t('aurion.plat_no_context')} />
+              <MetricCard label={t('aurion.plat_registry')} value={contract?.registryHealth?.ok ? 'reachable' : 'pending'} detail={contract?.baseUrl || t('aurion.plat_base_url_not_informed')} />
             </div>
           </div>
         </header>
@@ -664,12 +658,12 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
           <div className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle>Controle Real</CardTitle>
+                <CardTitle>{t('aurion.plat_real_control')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex flex-wrap gap-2">
                   <Button type="button" data-testid={`${moduleId}-refresh-runtime`} onClick={() => void refresh()} disabled={loading}>
-                    {loading ? 'Atualizando...' : 'Atualizar sinais'}
+                    {loading ? t('aurion.cat_updating') : t('aurion.kern_update_signals')}
                   </Button>
                   {(moduleId === 'atlas' || moduleId === 'hephaestus') ? (
                     <Button
@@ -679,17 +673,17 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                       onClick={() => void handleSubmit()}
                       disabled={submitBusy || !runtime}
                     >
-                      {submitBusy ? 'Enviando...' : moduleId === 'atlas' ? 'Submit real Atlas' : 'Submit real Hephaestus'}
+                      {submitBusy ? t('aurion.plat_sending') : moduleId === 'atlas' ? t('aurion.plat_real_atlas_submit') : t('aurion.plat_real_hephaestus_submit')}
                     </Button>
                   ) : null}
                 </div>
                 <label className="block space-y-1">
-                  <span className="text-xs font-medium uppercase tracking-wide text-slate-500">Contexto de projeto</span>
+                  <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.project_context')}</span>
                   <Input value={projectId} placeholder="prj_..." onChange={(event) => setProjectId(event.target.value)} />
                 </label>
                 {(moduleId === 'atlas' || moduleId === 'hephaestus') ? (
                   <label className="block space-y-1">
-                    <span className="text-xs font-medium uppercase tracking-wide text-slate-500">Payload real</span>
+                    <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.plat_real_payload')}</span>
                     <textarea
                       data-testid={`${moduleId}-submit-payload`}
                       value={submitPayload}
@@ -709,19 +703,19 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
           <div className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle>Contrato Canonico</CardTitle>
+                <CardTitle>{t('aurion.plat_canonical_contract')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm text-slate-700">
-                <div><span className="font-semibold text-slate-900">Modulo:</span> {contract?.moduleDefinition?.module_id || moduleId}</div>
-                <div><span className="font-semibold text-slate-900">Descricao:</span> {contract?.moduleDefinition?.description || summary}</div>
-                <div><span className="font-semibold text-slate-900">Registry base_url:</span> {contract?.baseUrl || 'n/a'}</div>
+                <div><span className="font-semibold text-slate-900">{t('aurion.plat_module')}</span> {contract?.moduleDefinition?.module_id || moduleId}</div>
+                <div><span className="font-semibold text-slate-900">{t('aurion.plat_description')}</span> {contract?.moduleDefinition?.description || summary}</div>
+                <div><span className="font-semibold text-slate-900">{t('aurion.plat_registry_base_url')}</span> {contract?.baseUrl || t('aurion.pipeline_na')}</div>
                 <div>
-                  <span className="font-semibold text-slate-900">Compliance:</span>{' '}
-                  {String(contract?.compliance?.module?.compliance_status || contract?.moduleDefinition?.compliance_status || 'n/a')}
+                  <span className="font-semibold text-slate-900">{t('aurion.plat_compliance')}</span>{' '}
+                  {String(contract?.compliance?.module?.compliance_status || contract?.moduleDefinition?.compliance_status || t('aurion.pipeline_na'))}
                 </div>
-                <div><span className="font-semibold text-slate-900">Consumers:</span> {contract?.consumerModules.join(', ') || 'nenhum consumidor declarado'}</div>
+                <div><span className="font-semibold text-slate-900">{t('aurion.plat_consumers')}</span> {contract?.consumerModules.join(', ') || t('aurion.plat_no_consumer_declared')}</div>
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  <div className="text-[11px] uppercase tracking-wide text-slate-500">APIs do module_registry</div>
+                  <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.plat_module_registry_apis')}</div>
                   <div className="mt-2 flex flex-wrap gap-2">
                     {(contract?.apiPaths ?? []).length ? (
                       contract?.apiPaths.map((path) => (
@@ -730,7 +724,7 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
                         </span>
                       ))
                     ) : (
-                      <span className="text-xs text-slate-500">Nenhuma API declarada no registry.</span>
+                      <span className="text-xs text-slate-500">{t('aurion.plat_no_api_declared_in_the_registry')}</span>
                     )}
                   </div>
                 </div>
@@ -739,51 +733,45 @@ export const PlatformEngineModule: React.FC<PlatformEngineModuleProps> = ({
 
             <Card>
               <CardHeader>
-                <CardTitle>Handoff Canonico</CardTitle>
+                <CardTitle>{t('aurion.plat_canonical_handoff')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm text-slate-600">
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  <span className="font-semibold text-slate-900">Papel:</span> {pipelineRole}
+                  <span className="font-semibold text-slate-900">{t('aurion.plat_role')}</span> {pipelineRole}
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  <span className="font-semibold text-slate-900">Entrada:</span> {upstream.join(' -> ') || 'n/a'}
+                  <span className="font-semibold text-slate-900">{t('aurion.plat_input')}</span> {upstream.join(' -> ') || t('aurion.pipeline_na')}
                 </div>
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  <span className="font-semibold text-slate-900">Saida:</span> {downstream.join(' -> ') || 'n/a'}
+                  <span className="font-semibold text-slate-900">{t('aurion.plat_output')}</span> {downstream.join(' -> ') || t('aurion.pipeline_na')}
                 </div>
               </CardContent>
             </Card>
 
             <Card>
               <CardHeader>
-                <CardTitle>Confianca Operacional</CardTitle>
+                <CardTitle>{t('aurion.plat_operational_trust')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm text-slate-600">
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  UI sem mock: a leitura depende apenas de `module_registry`, `registry/health`, `capabilities`, `queue` e `jobs/{'{id}'}`.
+                  {t('aurion.plat_ui_without_mock_reading_depends_only_on')}
                 </div>
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  Quando uma rota nao responde, a indisponibilidade permanece explicita no painel em vez de ser preenchida por fallback visual falso.
-                </div>
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  Runtime health: {healthStatus} | queue total {runtime?.queue?.total_count ?? 0} | registry {contract?.registryHealth?.ok ? 'ok' : 'pendente'}
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">{t('aurion.plat_when_a_route_does_not_respond_unavailability')}</div>
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">{t('aurion.plat_runtime_health')} {healthStatus} | {t('aurion.plat_queue_total')} {runtime?.queue?.total_count ?? 0} | {t('aurion.plat_registry')} {contract?.registryHealth?.ok ? 'ok' : t('aurion.plat_pending')}
                 </div>
               </CardContent>
             </Card>
 
             <Card>
               <CardHeader>
-                <CardTitle>Leituras Rapidas</CardTitle>
+                <CardTitle>{t('aurion.plat_quick_readings')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-2 text-sm text-slate-600">
-                <div className="rounded-xl border border-slate-200 bg-white p-3">
-                  queued {counts.queued ?? 0} | running {counts.running ?? 0} | done {counts.done ?? counts.completed ?? 0} | failed {counts.failed ?? 0}
+                <div className="rounded-xl border border-slate-200 bg-white p-3">{t('aurion.plat_queued')} {counts.queued ?? 0} | {t('aurion.pipeline_status_running')} {counts.running ?? 0} | {t('aurion.plat_done')} {counts.done ?? counts.completed ?? 0} | {t('aurion.plat_failed')} {counts.failed ?? 0}
                 </div>
-                <div className="rounded-xl border border-slate-200 bg-white p-3">
-                  rotas expostas: {contract?.apiPaths.length ?? 0} | capabilities: {Array.isArray(runtime?.capabilities?.routes) ? runtime?.capabilities?.routes.length : 0}
+                <div className="rounded-xl border border-slate-200 bg-white p-3">{t('aurion.plat_exposed_routes')} {contract?.apiPaths.length ?? 0} | {t('aurion.plat_capabilities')} {Array.isArray(runtime?.capabilities?.routes) ? runtime?.capabilities?.routes.length : 0}
                 </div>
-                <div className="rounded-xl border border-slate-200 bg-white p-3">
-                  ultimo foco: {selectedPreview?.jobId || 'nenhum'} | mensagem: {selectedPreview?.message || 'sem detalhe'}
+                <div className="rounded-xl border border-slate-200 bg-white p-3">{t('aurion.plat_last_focus')} {selectedPreview?.jobId || t('aurion.lares_none')} | {t('aurion.plat_message')} {selectedPreview?.message || t('aurion.plat_no_detail')}
                 </div>
               </CardContent>
             </Card>
