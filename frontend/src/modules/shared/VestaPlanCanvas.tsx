@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import {
   Copy,
   Crosshair,
@@ -477,14 +478,14 @@ function historyEndpoint(resource: CanvasHistoryResource): string {
 }
 
 function historyResourceLabel(resource: CanvasHistoryResource): string {
-  if (resource === 'walls') return 'parede'
-  if (resource === 'doors') return 'porta'
-  if (resource === 'windows') return 'janela'
-  if (resource === 'floors') return 'piso'
-  if (resource === 'slabs') return 'laje'
-  if (resource === 'ceilings') return 'forro'
-  if (resource === 'roofs') return 'telhado'
-  return 'escada'
+  if (resource === 'walls') return t('aurion.vplan_parede')
+  if (resource === 'doors') return t('aurion.vplan_porta')
+  if (resource === 'windows') return t('aurion.vplan_janela')
+  if (resource === 'floors') return t('aurion.vplan_piso')
+  if (resource === 'slabs') return t('aurion.vplan_laje')
+  if (resource === 'ceilings') return t('aurion.vplan_forro')
+  if (resource === 'roofs') return t('aurion.vplan_telhado')
+  return t('aurion.vplan_escada')
 }
 
 function isWallCatalogSelection(selection: CatalogAuthoringSelection | null): boolean {
@@ -786,13 +787,13 @@ function selectionBoxDistance(box: SelectionBoxState): number {
 }
 
 function snapLabel(label: string): string {
-  if (label === 'endpoint') return 'ponto'
-  if (label === 'midpoint') return 'meio'
-  if (label === 'intersection') return 'cruz.'
-  if (label === 'perpendicular') return 'perp.'
-  if (label === 'orthogonal') return 'orto'
-  if (label === 'alignment') return 'alin.'
-  return 'grid'
+  if (label === 'endpoint') return t('aurion.vplan_ponto')
+  if (label === 'midpoint') return t('aurion.vplan_meio')
+  if (label === 'intersection') return t('aurion.vplan_cruz')
+  if (label === 'perpendicular') return t('aurion.vplan_perp')
+  if (label === 'orthogonal') return t('aurion.vplan_orto')
+  if (label === 'alignment') return t('aurion.vplan_alin')
+  return t('aurion.grid_lower')
 }
 
 function snapFullLabel(label: string): string {
@@ -1038,7 +1039,7 @@ function buildConstraintPreview(
   if (relationship === 'horizontal' || relationship === 'vertical' || relationship === 'lock') {
     return {
       relationship,
-      label: `${relationship} preview`,
+      label: t('aurion.vplan_relationship_preview', undefined, { relationship }),
       lines: [
         {
           constraint_id: `preview_${relationship}`,
@@ -1081,7 +1082,7 @@ function buildConstraintPreview(
   const endAnchor = anchors[1]
   return {
     relationship,
-    label: `${relationship} preview`,
+    label: t('aurion.vplan_relationship_preview', undefined, { relationship }),
     lines: [
       {
         constraint_id: `preview_${relationship}`,
@@ -1143,6 +1144,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   onError,
   onDebugLog,
 }) => {
+  useI18nTick() // re-render ao trocar idioma/país
   const publicDemo = isPublicDemoMode()
   const canvasInputLocked = clarityLockInitial && !publicDemo
   const viewMode = useAppStore((state) => state.viewMode)
@@ -1861,7 +1863,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           : change.item
       const id = itemId(item)
       if (!id) {
-        return { error: `Item sem id para ${historyResourceLabel(change.resource)}.` }
+        return { error: t('aurion.vplan_item_sem_id_para_resource', undefined, { resource: historyResourceLabel(change.resource) }) }
       }
 
       if (desiredAction === 'delete') {
@@ -1915,7 +1917,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         if (response.error) {
           historyBusyRef.current = false
           setHistoryBusy(false)
-          onError(direction === 'undo' ? 'Nao foi possivel desfazer esta acao.' : 'Nao foi possivel refazer esta acao.')
+          onError(direction === 'undo' ? t('aurion.vplan_nao_foi_possivel_desfazer_esta_acao') : t('aurion.vplan_nao_foi_possivel_refazer_esta_acao'))
           onDebugLog?.(`history ${direction} failed: ${response.error}`, 'error')
           return false
         }
@@ -1925,7 +1927,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       await reloadSceneAndSolver()
       historyBusyRef.current = false
       setHistoryBusy(false)
-      onStatus(direction === 'undo' ? `Desfeito: ${entry.label}.` : `Refeito: ${entry.label}.`)
+      onStatus(direction === 'undo' ? t('aurion.vplan_desfeito_label', undefined, { label: entry.label }) : t('aurion.vplan_refeito_label', undefined, { label: entry.label }))
       onDebugLog?.(`history ${direction}: ${entry.label}`, 'success')
       return true
     },
@@ -1935,7 +1937,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   const undoCanvasHistory = React.useCallback(async () => {
     const entry = undoStack[undoStack.length - 1]
     if (!entry || historyBusy) {
-      onStatus('Nada para desfazer.')
+      onStatus(t('aurion.vplan_nada_para_desfazer'))
       return
     }
     const ok = await applyHistoryEntry(entry, 'undo')
@@ -1947,7 +1949,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   const redoCanvasHistory = React.useCallback(async () => {
     const entry = redoStack[redoStack.length - 1]
     if (!entry || historyBusy) {
-      onStatus('Nada para refazer.')
+      onStatus(t('aurion.vplan_nada_para_refazer'))
       return
     }
     const ok = await applyHistoryEntry(entry, 'redo')
@@ -2112,7 +2114,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         ? selectedElementIds.filter((id) => id !== elementId)
         : [...selectedElementIds, elementId]
       commitCanvasSelection(selected, selected.includes(elementId) ? elementId : selected[selected.length - 1] ?? null)
-      onStatus(selected.length ? `${selected.length} elemento(s) selecionado(s).` : 'Selecao limpa.')
+      onStatus(selected.length ? t('aurion.vplan_count_elemento_s_selecionado_s', undefined, { count: selected.length }) : t('aurion.vplan_selecao_limpa'))
     },
     [commitCanvasSelection, onStatus, selectedElementIds]
   )
@@ -2259,7 +2261,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       const connectedStart = canonicalizeWallPoint(start, visibleWalls, strongSnapToleranceM)
       const connectedEnd = canonicalizeWallPoint(end, visibleWalls, strongSnapToleranceM)
       if (Math.hypot(connectedEnd.x - connectedStart.x, connectedEnd.y - connectedStart.y) < MIN_WALL_SEGMENT_M) {
-        onError('A parede precisa de dois pontos distintos.')
+        onError(t('aurion.vplan_a_parede_precisa_de_dois_pontos_distintos'))
         return null
       }
 
@@ -2295,13 +2297,13 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertLocalFallbackItem('walls', storedWall)
       pushHistoryEntry({
         id: `hist_wall_create_${draftWallId}_${Date.now().toString(36)}`,
-        label: `criar parede ${draftWallId}`,
+        label: t('aurion.vplan_criar_parede_id', undefined, { id: draftWallId }),
         changes: [{ kind: 'create', resource: 'walls', item: cloneHistoryItem(storedWall) }],
       })
       onStatus(
         usingDefaultWall
-          ? 'Parede criada. Clique novamente no canvas para iniciar a proxima parede.'
-          : `Parede criada com tipo ${authoringDefaults.familyType || authoringDefaults.displayName || 'catalogado'}. Clique novamente para iniciar a proxima parede.`
+          ? t('aurion.vplan_parede_criada_clique_novamente_no_canvas_para_iniciar_a_proxima')
+          : t('aurion.vplan_parede_criada_com_tipo_type_clique_novamente_para_iniciar_a_prox', undefined, { type: authoringDefaults.familyType || authoringDefaults.displayName || t('aurion.vplan_catalogado') })
       )
       onDebugLog?.(`wall created: ${draftWallId}`, 'success')
       selectWall(draftWallId)
@@ -2339,7 +2341,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   )
 
   const finishWallPolyline = React.useCallback(
-    (message = 'Desenho de parede finalizado.') => {
+    (message = t('aurion.vplan_desenho_de_parede_finalizado')) => {
       resetWallPath()
       setDraftStart(null)
       draftStartRef.current = null
@@ -2362,7 +2364,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       draftStartRef.current = startPoint
       setDraftCursorWorld(startPoint)
       setDraftLengthInput('')
-      deferCanvasStatus('Desenho iniciado. Clique os proximos cantos; aproxime do primeiro ponto para fechar.', 'wall polyline started')
+      deferCanvasStatus(t('aurion.vplan_desenho_iniciado_clique_os_proximos_cantos_aproxime_do_primeiro'), 'wall polyline started')
     },
     [deferCanvasStatus, setWallPath]
   )
@@ -2380,7 +2382,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       const closesShape = shouldCloseWallPath(path, point, closeSnapToleranceM)
       const targetPoint = closesShape ? firstPoint : { x: Number(point.x.toFixed(3)), y: Number(point.y.toFixed(3)) }
       if (Math.hypot(targetPoint.x - lastPoint.x, targetPoint.y - lastPoint.y) < MIN_WALL_SEGMENT_M) {
-        onError('A parede precisa de dois pontos distintos.')
+        onError(t('aurion.vplan_a_parede_precisa_de_dois_pontos_distintos'))
         return
       }
 
@@ -2394,7 +2396,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
 
       if (closesShape) {
-        finishWallPolyline(`Planta fechada com ${path.length} parede(s) conectadas.`)
+        finishWallPolyline(t('aurion.vplan_planta_fechada_com_count_parede_s_conectadas', undefined, { count: path.length }))
         setSnapPreview({
           world: targetPoint,
           screen: toScreen(targetPoint.x, targetPoint.y),
@@ -2409,7 +2411,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       draftStartRef.current = targetPoint
       setDraftCursorWorld(targetPoint)
       setDraftLengthInput('')
-      onStatus('Parede criada. Proximo segmento iniciado no endpoint.')
+      onStatus(t('aurion.vplan_parede_criada_proximo_segmento_iniciado_no_endpoint'))
     },
     [beginWallPolyline, closeSnapToleranceM, createWall, finishWallPolyline, onError, onStatus, setWallPath, toScreen]
   )
@@ -2424,7 +2426,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         (rawPoint ? findNearestWall(rawPoint, visibleWalls, 0.9) : null) ??
         findNearestWall(point, visibleWalls, 0.9)
       if (!hostWall) {
-        onError(openingType === 'door' ? 'Clique sobre uma parede para inserir a porta.' : 'Clique sobre uma parede para inserir a janela.')
+        onError(openingType === 'door' ? t('aurion.vplan_clique_sobre_uma_parede_para_inserir_a_porta') : t('aurion.vplan_clique_sobre_uma_parede_para_inserir_a_janela'))
         onDebugLog?.(`opening ${openingType} failed: no host wall`, 'warning')
         return
       }
@@ -2464,7 +2466,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertLocalFallbackItem(openingType === 'door' ? 'doors' : 'windows', createdOpening)
       pushHistoryEntry({
         id: `hist_${openingType}_create_${openingId}_${Date.now().toString(36)}`,
-        label: `criar ${openingType === 'door' ? 'porta' : 'janela'} ${String(createdOpening.id || openingId)}`,
+        label: t('aurion.vplan_criar_kind_id', undefined, { kind: openingType === 'door' ? t('aurion.vplan_porta') : t('aurion.vplan_janela'), id: String(createdOpening.id || openingId) }),
         changes: [
           {
             kind: 'create',
@@ -2503,7 +2505,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         name: openingType === 'door' ? 'Porta' : 'Janela',
         properties: createdOpening,
       })
-      onStatus(openingType === 'door' ? `Porta inserida na parede ${hostWall.id}.` : `Janela inserida na parede ${hostWall.id}.`)
+      onStatus(openingType === 'door' ? t('aurion.vplan_porta_inserida_na_parede_wall', undefined, { wall: hostWall.id }) : t('aurion.vplan_janela_inserida_na_parede_wall', undefined, { wall: hostWall.id }))
       onDebugLog?.(`opening ${openingType} created on ${hostWall.id}`, 'success')
     },
     [activeLevelId, onDebugLog, onError, onSelectElement, onStatus, pushHistoryEntry, reloadSceneAndSolver, upsertLocalFallbackItem, visibleWalls]
@@ -2615,7 +2617,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertLocalFallbackItem(resourceKey, created)
       pushHistoryEntry({
         id: `hist_${kind}_create_${elementId}_${Date.now().toString(36)}`,
-        label: `criar ${kind === 'floor' ? 'piso' : kind === 'slab' ? 'laje' : kind === 'roof' ? 'telhado' : 'forro'} ${String(created.id || elementId)}`,
+        label: t('aurion.vplan_criar_kind_id', undefined, { kind: kind === 'floor' ? t('aurion.vplan_piso') : kind === 'slab' ? t('aurion.vplan_laje') : kind === 'roof' ? t('aurion.vplan_telhado') : t('aurion.vplan_forro'), id: String(created.id || elementId) }),
         changes: [{ kind: 'create', resource: resourceKey, item: cloneHistoryItem(created) }],
       })
       if (!response.error) {
@@ -2630,12 +2632,12 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       onStatus(
         kind === 'floor'
-          ? 'Piso criado pelo contorno ativo.'
+          ? t('aurion.vplan_piso_criado_pelo_contorno_ativo')
           : kind === 'slab'
-            ? 'Laje criada pelo contorno ativo.'
+            ? t('aurion.vplan_laje_criada_pelo_contorno_ativo')
             : kind === 'roof'
-              ? 'Telhado criado e vinculado ao topo.'
-              : 'Forro criado e vinculado ao nivel superior.'
+              ? t('aurion.vplan_telhado_criado_e_vinculado_ao_topo')
+              : t('aurion.vplan_forro_criado_e_vinculado_ao_nivel_superior')
       )
       onDebugLog?.(`${kind} created: ${created.id || elementId}`, 'success')
     },
@@ -2671,7 +2673,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertLocalFallbackItem('stairs', created)
       pushHistoryEntry({
         id: `hist_stair_create_${stairId}_${Date.now().toString(36)}`,
-        label: `criar escada ${String(created.id || stairId)}`,
+        label: t('aurion.vplan_criar_escada_id', undefined, { id: String(created.id || stairId) }),
         changes: [{ kind: 'create', resource: 'stairs', item: cloneHistoryItem(created) }],
       })
       await reloadSceneAndSolver()
@@ -2682,7 +2684,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         name: 'Escada',
         properties: created,
       })
-      onStatus(`Escada criada de ${activeLevelId} para ${topLevelId}.`)
+      onStatus(t('aurion.vplan_escada_criada_de_from_para_to', undefined, { from: activeLevelId, to: topLevelId }))
       onDebugLog?.(`stair created: ${created.id || stairId}`, 'success')
     },
     [activeLevelDeltaM, activeLevelId, onDebugLog, onError, onSelectElement, onStatus, pushHistoryEntry, reloadSceneAndSolver, topLevelId, upsertLocalFallbackItem]
@@ -2710,7 +2712,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       setBusy(false)
       if (response.error) {
-        onError('Erro ao mover parede.')
+        onError(t('aurion.vplan_erro_ao_mover_parede'))
         onDebugLog?.(`wall move failed: ${response.error}`, 'error')
         return
       }
@@ -2722,7 +2724,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         useProjectStore.getState().upsertItem('walls', updatedWall)
         pushHistoryEntry({
           id: `hist_wall_move_${wallId}_${Date.now().toString(36)}`,
-          label: `mover parede ${wallId}`,
+          label: t('aurion.vplan_mover_parede_id', undefined, { id: wallId }),
           changes: [
             {
               kind: 'update',
@@ -2735,9 +2737,9 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       }
       await reloadSceneAndSolver()
       if (String(response.data?.stability || 'stable') === 'unstable') {
-        onDebugLog?.('Solver instavel apos mover a parede. Revise constraints e dependencias.', 'warning')
+        onDebugLog?.(t('aurion.vplan_solver_instavel_apos_mover_a_parede_revise_constraints_e_depende'), 'warning')
       }
-      onStatus(`Elemento ${wallId} movido com grips + solver.`)
+      onStatus(t('aurion.vplan_elemento_id_movido_com_grips_solver', undefined, { id: wallId }))
       onDebugLog?.(`wall created/edit event persisted: ${wallId}`, 'info')
       selectWall(wallId)
     },
@@ -2751,7 +2753,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           ? { ...wall, x1: Number(position.x.toFixed(3)), y1: Number(position.y.toFixed(3)) }
           : { ...wall, x2: Number(position.x.toFixed(3)), y2: Number(position.y.toFixed(3)) }
       if (wallLength(nextWall) < 0.05) {
-        onError('A parede ficaria curta demais para manter aberturas e IFC.')
+        onError(t('aurion.vplan_a_parede_ficaria_curta_demais_para_manter_aberturas_e_ifc'))
         return
       }
       setBusy(true)
@@ -2764,7 +2766,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       setBusy(false)
       if (response.error) {
-        onError('Erro ao editar grip da parede.')
+        onError(t('aurion.vplan_erro_ao_editar_grip_da_parede'))
         onDebugLog?.(`wall vertex drag failed: ${response.error}`, 'error')
         return
       }
@@ -2772,7 +2774,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertWallResults([updated])
       pushHistoryEntry({
         id: `hist_wall_vertex_${wall.id}_${Date.now().toString(36)}`,
-        label: `editar grip ${wall.id}`,
+        label: t('aurion.vplan_editar_grip_id', undefined, { id: wall.id }),
         changes: [
           {
             kind: 'update',
@@ -2784,7 +2786,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       await reloadSceneAndSolver()
       selectWall(wall.id)
-      onStatus(`Grip da parede ${wall.id} ajustado para ${wallLength(updated).toFixed(2)} m.`)
+      onStatus(t('aurion.vplan_grip_da_parede_id_ajustado_para_length_m', undefined, { id: wall.id, length: wallLength(updated).toFixed(2) }))
       onDebugLog?.(`wall vertex drag: ${wall.id}`, 'success')
     },
     [onDebugLog, onError, onStatus, pushHistoryEntry, reloadSceneAndSolver, selectWall, upsertWallResults]
@@ -2813,7 +2815,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       const response = await apiClient.put<any>(`/vesta/${resourceKey}/${encodeURIComponent(opening.id)}`, payload)
       setBusy(false)
       if (response.error) {
-        onError(opening.type === 'door' ? 'Erro ao mover porta.' : 'Erro ao mover janela.')
+        onError(opening.type === 'door' ? t('aurion.vplan_erro_ao_mover_porta') : t('aurion.vplan_erro_ao_mover_janela'))
         onDebugLog?.(`opening drag failed: ${response.error}`, 'error')
         return
       }
@@ -2822,7 +2824,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       projectStore.upsertItem(resourceKey, updated)
       pushHistoryEntry({
         id: `hist_opening_move_${opening.id}_${Date.now().toString(36)}`,
-        label: `mover ${opening.type === 'door' ? 'porta' : 'janela'} ${opening.id}`,
+        label: t('aurion.vplan_mover_kind_id', undefined, { kind: opening.type === 'door' ? t('aurion.vplan_porta') : t('aurion.vplan_janela'), id: opening.id }),
         changes: [
           {
             kind: 'update',
@@ -2834,7 +2836,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       await reloadSceneAndSolver()
       commitCanvasSelection([opening.id], opening.id)
-      onStatus(`${opening.type === 'door' ? 'Porta' : 'Janela'} ${opening.id} reposicionada na parede ${opening.wall.id}.`)
+      onStatus(t('aurion.vplan_kind_id_reposicionada_na_parede_wall', undefined, { kind: opening.type === 'door' ? t('aurion.door') : t('aurion.window'), id: opening.id, wall: opening.wall.id }))
       onDebugLog?.(`opening drag: ${opening.id}`, 'success')
     },
     [activeLevelId, commitCanvasSelection, onDebugLog, onError, onStatus, pushHistoryEntry, reloadSceneAndSolver]
@@ -2842,7 +2844,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
   const deleteSelectedWall = React.useCallback(async () => {
     if (!selectedWall?.id) {
-      onStatus('Nenhum elemento selecionado.')
+      onStatus(t('aurion.vplan_nenhum_elemento_selecionado'))
       onDebugLog?.('Nenhum elemento selecionado', 'warning')
       return
     }
@@ -2858,14 +2860,14 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     const response = await apiClient.delete<any>(`/vesta/walls/${encodeURIComponent(selectedWall.id)}`)
     setBusy(false)
     if (response.error) {
-      onError('Nao foi possivel remover a parede agora.')
+      onError(t('aurion.vplan_nao_foi_possivel_remover_a_parede_agora'))
       onDebugLog?.(`wall delete failed: ${response.error}`, 'error')
       return
     }
     useProjectStore.getState().removeItem('walls', selectedWall.id)
     pushHistoryEntry({
       id: `hist_wall_delete_${selectedWall.id}_${Date.now().toString(36)}`,
-      label: `remover parede ${selectedWall.id}`,
+      label: t('aurion.vplan_remover_parede_id', undefined, { id: selectedWall.id }),
       changes: [
         { kind: 'delete', resource: 'walls', item: cloneHistoryItem(selectedWall) },
         ...hostedOpeningChanges,
@@ -2875,7 +2877,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     if (!response.error) {
       await reloadSceneAndSolver()
     }
-    onStatus(`Parede ${selectedWall.id} removida. Canvas pronto para continuar.`)
+    onStatus(t('aurion.vplan_parede_id_removida_canvas_pronto_para_continuar', undefined, { id: selectedWall.id }))
     onDebugLog?.(`wall deleted: ${selectedWall.id}`, 'success')
   }, [onDebugLog, onError, onSelectElement, onStatus, pushHistoryEntry, reloadSceneAndSolver, selectedWall, visibleOpenings])
 
@@ -2900,13 +2902,13 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   const updateSelectedWallEnd = React.useCallback(
     async (mode: 'trim' | 'extend') => {
       if (!selectedWall) {
-        onError('Selecione uma parede para editar.')
+        onError(t('aurion.vplan_selecione_uma_parede_para_editar'))
         return
       }
       const direction = wallDirection(selectedWall)
       const delta = mode === 'extend' ? 0.5 : -0.5
       if (mode === 'trim' && direction.length <= 0.55) {
-        onError('A parede ficaria curta demais para manter aberturas e IFC.')
+        onError(t('aurion.vplan_a_parede_ficaria_curta_demais_para_manter_aberturas_e_ifc'))
         return
       }
       const position = [
@@ -2923,7 +2925,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       setBusy(false)
       if (response.error) {
-        onError(mode === 'extend' ? 'Erro ao estender parede.' : 'Erro ao aparar parede.')
+        onError(mode === 'extend' ? t('aurion.vplan_erro_ao_estender_parede') : t('aurion.vplan_erro_ao_aparar_parede'))
         onDebugLog?.(`wall ${mode} failed: ${response.error}`, 'error')
         return
       }
@@ -2933,7 +2935,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertWallResults([updated])
       pushHistoryEntry({
         id: `hist_wall_${mode}_${selectedWall.id}_${Date.now().toString(36)}`,
-        label: `${mode === 'extend' ? 'estender' : 'aparar'} parede ${selectedWall.id}`,
+        label: t('aurion.vplan_action_parede_id', undefined, { action: mode === 'extend' ? t('aurion.vplan_estender') : t('aurion.vplan_aparar'), id: selectedWall.id }),
         changes: [
           {
             kind: 'update',
@@ -2945,7 +2947,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       await reloadSceneAndSolver()
       selectWall(selectedWall.id)
-      onStatus(mode === 'extend' ? `Parede ${selectedWall.id} estendida mantendo relacoes.` : `Parede ${selectedWall.id} aparada mantendo relacoes.`)
+      onStatus(mode === 'extend' ? t('aurion.vplan_parede_id_estendida_mantendo_relacoes', undefined, { id: selectedWall.id }) : t('aurion.vplan_parede_id_aparada_mantendo_relacoes', undefined, { id: selectedWall.id }))
       onDebugLog?.(`wall ${mode}: ${selectedWall.id}`, 'success')
     },
     [onDebugLog, onError, onStatus, pushHistoryEntry, reloadSceneAndSolver, selectWall, selectedWall, upsertWallResults]
@@ -2953,7 +2955,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
   const copySelectedWall = React.useCallback(async () => {
     if (!selectedWall) {
-      onError('Selecione uma parede para copiar.')
+      onError(t('aurion.vplan_selecione_uma_parede_para_copiar'))
       return
     }
     const direction = wallDirection(selectedWall)
@@ -2969,7 +2971,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     setBusy(false)
     if (response.error) {
-      onError('Erro ao copiar parede.')
+      onError(t('aurion.vplan_erro_ao_copiar_parede'))
       onDebugLog?.(`wall copy failed: ${response.error}`, 'error')
       return
     }
@@ -2980,18 +2982,18 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     upsertWallResults(items)
     pushHistoryEntry({
       id: `hist_wall_copy_${selectedWall.id}_${Date.now().toString(36)}`,
-      label: `copiar parede ${selectedWall.id}`,
+      label: t('aurion.vplan_copiar_parede_id', undefined, { id: selectedWall.id }),
       changes: items.map((item) => ({ kind: 'create', resource: 'walls', item: cloneHistoryItem(item) })),
     })
     await reloadSceneAndSolver()
     selectWall(String(items[0]?.id || fallbackId))
-    onStatus(`Parede ${selectedWall.id} copiada sem perder tipo, parametros e IFC.`)
+    onStatus(t('aurion.vplan_parede_id_copiada_sem_perder_tipo_parametros_e_ifc', undefined, { id: selectedWall.id }))
     onDebugLog?.(`wall copy: ${selectedWall.id}`, 'success')
   }, [onDebugLog, onError, onStatus, planGridStep, pushHistoryEntry, reloadSceneAndSolver, selectWall, selectedWall, upsertWallResults])
 
   const rotateSelectedWall = React.useCallback(async () => {
     if (!selectedWall) {
-      onError('Selecione uma parede para rotacionar.')
+      onError(t('aurion.vplan_selecione_uma_parede_para_rotacionar'))
       return
     }
     const pivot = [Number(((selectedWall.x1 + selectedWall.x2) * 0.5).toFixed(3)), Number(((selectedWall.y1 + selectedWall.y2) * 0.5).toFixed(3))]
@@ -3004,7 +3006,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     setBusy(false)
     if (response.error) {
-      onError('Erro ao rotacionar parede.')
+      onError(t('aurion.vplan_erro_ao_rotacionar_parede'))
       onDebugLog?.(`wall rotate failed: ${response.error}`, 'error')
       return
     }
@@ -3014,7 +3016,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     upsertWallResults([updated])
     pushHistoryEntry({
       id: `hist_wall_rotate_${selectedWall.id}_${Date.now().toString(36)}`,
-      label: `rotacionar parede ${selectedWall.id}`,
+      label: t('aurion.vplan_rotacionar_parede_id', undefined, { id: selectedWall.id }),
       changes: [
         {
           kind: 'update',
@@ -3026,13 +3028,13 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     await reloadSceneAndSolver()
     selectWall(selectedWall.id)
-    onStatus(`Parede ${selectedWall.id} rotacionada com abertura e constraints recalculadas.`)
+    onStatus(t('aurion.vplan_parede_id_rotacionada_com_abertura_e_constraints_recalculadas', undefined, { id: selectedWall.id }))
     onDebugLog?.(`wall rotate: ${selectedWall.id}`, 'success')
   }, [onDebugLog, onError, onStatus, pushHistoryEntry, reloadSceneAndSolver, rotateWallAroundMidpoint, selectWall, selectedWall, upsertWallResults])
 
   const splitSelectedWall = React.useCallback(async () => {
     if (!selectedWall) {
-      onError('Selecione uma parede para dividir.')
+      onError(t('aurion.vplan_selecione_uma_parede_para_dividir'))
       return
     }
     setBusy(true)
@@ -3043,7 +3045,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     setBusy(false)
     if (response.error) {
-      onError('Erro ao dividir parede.')
+      onError(t('aurion.vplan_erro_ao_dividir_parede'))
       onDebugLog?.(`wall split failed: ${response.error}`, 'error')
       return
     }
@@ -3057,7 +3059,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     upsertWallResults(items, response.data?.deleted_original === false ? [] : [selectedWall.id])
     pushHistoryEntry({
       id: `hist_wall_split_${selectedWall.id}_${Date.now().toString(36)}`,
-      label: `dividir parede ${selectedWall.id}`,
+      label: t('aurion.vplan_dividir_parede_id', undefined, { id: selectedWall.id }),
       changes: [
         ...(response.data?.deleted_original === false
           ? []
@@ -3067,7 +3069,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     await reloadSceneAndSolver()
     selectWall(String(items[0]?.id || ''))
-    onStatus(`Parede ${selectedWall.id} dividida em segmentos vinculados.`)
+    onStatus(t('aurion.vplan_parede_id_dividida_em_segmentos_vinculados', undefined, { id: selectedWall.id }))
     onDebugLog?.(`wall split: ${selectedWall.id}`, 'success')
   }, [onDebugLog, onError, onStatus, pushHistoryEntry, reloadSceneAndSolver, selectWall, selectedWall, upsertWallResults])
 
@@ -3085,7 +3087,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
   const applyInlineProperties = React.useCallback(async () => {
     if (!selectedInlineElement) {
-      onStatus('Selecione um elemento para editar propriedades.')
+      onStatus(t('aurion.vplan_selecione_um_elemento_para_editar_propriedades'))
       return
     }
     const width = parseMetersInput(inlineDraft.width)
@@ -3094,7 +3096,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     const level = normalizeBimLevelId(inlineDraft.level || activeLevelId)
     const material = inlineDraft.material.trim() || selectedInlineElement.material
     if (!Number.isFinite(width) || width <= 0 || !Number.isFinite(height) || height <= 0 || !Number.isFinite(offset) || offset < 0) {
-      onError('Largura, altura e offset precisam ser valores validos.')
+      onError(t('aurion.vplan_largura_altura_e_offset_precisam_ser_valores_validos'))
       return
     }
 
@@ -3120,7 +3122,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       const response = await apiClient.put<any>(`/vesta/walls/${encodeURIComponent(selectedWall.id)}`, payload)
       setBusy(false)
       if (response.error) {
-        onError('Erro ao atualizar propriedades da parede.')
+        onError(t('aurion.vplan_erro_ao_atualizar_propriedades_da_parede'))
         onDebugLog?.(`inline wall properties failed: ${response.error}`, 'error')
         return
       }
@@ -3128,7 +3130,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       upsertWallResults([updated])
       pushHistoryEntry({
         id: `hist_wall_props_${selectedWall.id}_${Date.now().toString(36)}`,
-        label: `editar propriedades ${selectedWall.id}`,
+        label: t('aurion.vplan_editar_propriedades_id', undefined, { id: selectedWall.id }),
         changes: [
           {
             kind: 'update',
@@ -3140,7 +3142,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       await reloadSceneAndSolver()
       commitCanvasSelection([selectedWall.id], selectedWall.id)
-      onStatus(`Propriedades da parede ${selectedWall.id} atualizadas inline.`)
+      onStatus(t('aurion.vplan_propriedades_da_parede_id_atualizadas_inline', undefined, { id: selectedWall.id }))
       onDebugLog?.(`inline wall properties: ${selectedWall.id}`, 'success')
       return
     }
@@ -3166,7 +3168,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       const response = await apiClient.put<any>(`/vesta/${resourceKey}/${encodeURIComponent(selectedOpening.id)}`, payload)
       setBusy(false)
       if (response.error) {
-        onError(selectedOpening.type === 'door' ? 'Erro ao atualizar porta.' : 'Erro ao atualizar janela.')
+        onError(selectedOpening.type === 'door' ? t('aurion.vplan_erro_ao_atualizar_porta') : t('aurion.vplan_erro_ao_atualizar_janela'))
         onDebugLog?.(`inline opening properties failed: ${response.error}`, 'error')
         return
       }
@@ -3174,7 +3176,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       useProjectStore.getState().upsertItem(resourceKey, updated)
       pushHistoryEntry({
         id: `hist_opening_props_${selectedOpening.id}_${Date.now().toString(36)}`,
-        label: `editar ${selectedOpening.type === 'door' ? 'porta' : 'janela'} ${selectedOpening.id}`,
+        label: t('aurion.vplan_editar_kind_id', undefined, { kind: selectedOpening.type === 'door' ? t('aurion.vplan_porta') : t('aurion.vplan_janela'), id: selectedOpening.id }),
         changes: [
           {
             kind: 'update',
@@ -3186,7 +3188,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       await reloadSceneAndSolver()
       commitCanvasSelection([selectedOpening.id], selectedOpening.id)
-      onStatus(`${selectedOpening.type === 'door' ? 'Porta' : 'Janela'} ${selectedOpening.id} atualizada inline.`)
+      onStatus(t('aurion.vplan_kind_id_atualizada_inline', undefined, { kind: selectedOpening.type === 'door' ? t('aurion.door') : t('aurion.window'), id: selectedOpening.id }))
       onDebugLog?.(`inline opening properties: ${selectedOpening.id}`, 'success')
       return
     }
@@ -3207,7 +3209,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       const response = await apiClient.put<any>(`/vesta/roofs/${encodeURIComponent(selectedRoof.id)}`, payload)
       setBusy(false)
       if (response.error) {
-        onError('Erro ao atualizar telhado.')
+        onError(t('aurion.vplan_erro_ao_atualizar_telhado'))
         onDebugLog?.(`inline roof properties failed: ${response.error}`, 'error')
         return
       }
@@ -3215,7 +3217,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       useProjectStore.getState().upsertItem('roofs', updated)
       pushHistoryEntry({
         id: `hist_roof_props_${selectedRoof.id}_${Date.now().toString(36)}`,
-        label: `editar telhado ${selectedRoof.id}`,
+        label: t('aurion.vplan_editar_telhado_id', undefined, { id: selectedRoof.id }),
         changes: [
           {
             kind: 'update',
@@ -3227,7 +3229,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       await reloadSceneAndSolver()
       commitCanvasSelection([selectedRoof.id], selectedRoof.id)
-      onStatus(`Telhado ${selectedRoof.id} atualizado.`)
+      onStatus(t('aurion.vplan_telhado_id_atualizado', undefined, { id: selectedRoof.id }))
       onDebugLog?.(`inline roof properties: ${selectedRoof.id}`, 'success')
     }
   }, [
@@ -3252,12 +3254,12 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
   const applyFixedLength = React.useCallback(async () => {
     if (!selectedWall) {
-      onError('Selecione uma parede para editar a cota.')
+      onError(t('aurion.vplan_selecione_uma_parede_para_editar_a_cota'))
       return
     }
     const length = parseMetersInput(lengthDraft)
     if (!Number.isFinite(length) || length <= 0.05) {
-      onError('Informe um comprimento valido em metros.')
+      onError(t('aurion.vplan_informe_um_comprimento_valido_em_metros'))
       return
     }
     setBusy(true)
@@ -3269,7 +3271,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     setBusy(false)
     if (response.error) {
-      onError('Erro ao aplicar cota.')
+      onError(t('aurion.vplan_erro_ao_aplicar_cota'))
       onDebugLog?.(`solver fixed failed: ${response.error}`, 'error')
       return
     }
@@ -3279,7 +3281,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       : resizedWallFromStart(selectedWall, length)
     pushHistoryEntry({
       id: `hist_wall_length_${selectedWall.id}_${Date.now().toString(36)}`,
-      label: `ajustar comprimento ${selectedWall.id}`,
+      label: t('aurion.vplan_ajustar_comprimento_id', undefined, { id: selectedWall.id }),
       changes: [
         {
           kind: 'update',
@@ -3291,20 +3293,20 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     })
     setConstraintPreview(null)
     if (String(response.data?.stability || 'stable') === 'unstable') {
-      onDebugLog?.('Solver instavel apos aplicar a cota. Revise as constraints antes de seguir.', 'warning')
+      onDebugLog?.(t('aurion.vplan_solver_instavel_apos_aplicar_a_cota_revise_as_constraints_antes'), 'warning')
     }
-    onStatus(`Comprimento da parede ${selectedWall.id} ajustado para ${length.toFixed(2)} m.`)
+    onStatus(t('aurion.vplan_comprimento_da_parede_id_ajustado_para_length_m', undefined, { id: selectedWall.id, length: length.toFixed(2) }))
     onDebugLog?.(`solver apply fixed: ${selectedWall.id}`, 'success')
   }, [lengthDraft, onDebugLog, onError, onStatus, projectId, pushHistoryEntry, reloadSceneAndSolver, selectedWall])
 
   const applyWallConstraint = React.useCallback(
     async (relationship: ConstraintAction) => {
       if (!selectedWall) {
-        onError('Selecione uma parede para aplicar constraint.')
+        onError(t('aurion.vplan_selecione_uma_parede_para_aplicar_constraint'))
         return
       }
       if (relationship !== 'horizontal' && relationship !== 'vertical' && relationship !== 'lock' && !referenceWall?.id) {
-        onError('Nao ha parede de referencia suficiente para esta constraint.')
+        onError(t('aurion.vplan_nao_ha_parede_de_referencia_suficiente_para_esta_constraint'))
         return
       }
       const referenceDistance =
@@ -3341,16 +3343,16 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       setBusy(false)
       if (response.error) {
-        onError('Erro ao aplicar constraint.')
+        onError(t('aurion.vplan_erro_ao_aplicar_constraint'))
         onDebugLog?.(`solver apply ${relationship} failed: ${response.error}`, 'error')
         return
       }
       await reloadSceneAndSolver()
       setConstraintPreview(null)
       if (String(response.data?.stability || 'stable') === 'unstable') {
-        onDebugLog?.('Constraint aplicada com aviso de estabilidade. Verifique o solver antes de continuar.', 'warning')
+        onDebugLog?.(t('aurion.vplan_constraint_aplicada_com_aviso_de_estabilidade_verifique_o_solver'), 'warning')
       }
-      onStatus(`Constraint ${relationship} aplicada no authoring do Vesta.`)
+      onStatus(t('aurion.vplan_constraint_relationship_aplicada_no_authoring_do_vesta', undefined, { relationship }))
       onDebugLog?.(`solver apply ${relationship}: ${selectedWall.id}`, 'success')
     },
     [onDebugLog, onError, onStatus, projectId, referenceWall, reloadSceneAndSolver, selectedWall]
@@ -3376,7 +3378,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       })
       setBusy(false)
       if (response.error) {
-        onError('Erro ao carregar cena.')
+        onError(t('aurion.vesta_erro_ao_carregar_cena'))
         onDebugLog?.(`view create failed: ${response.error}`, 'error')
         return
       }
@@ -3386,7 +3388,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       setViewportViewType(viewType === '3d' ? '3d' : 'plan')
       setViewportLevelId(activeLevelId)
       setViewMode(viewType === '3d' ? '3d' : '2d')
-      onStatus(`Vista ${viewType === 'floor_plan' ? 'Planta baixa' : viewType === 'section' ? 'Corte' : viewType === 'elevation' ? 'Elevação' : '3D'} criada no Project Browser.`)
+      onStatus(t('aurion.vplan_vista_kind_criada_no_project_browser', undefined, { kind: viewType === 'floor_plan' ? t('aurion.floor_plan') : viewType === 'section' ? t('aurion.section') : viewType === 'elevation' ? t('aurion.elevation') : '3D' }))
       onDebugLog?.(`view created: ${viewType}`, 'success')
     },
     [activeLevelId, onDebugLog, onError, onStatus, projectId, selectedWall, setViewMode, setViewportLevelId, setViewportViewType, views]
@@ -3400,7 +3402,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         setViewportLevelId(view.level_id)
       }
       setViewMode(view.view_type === '3d' ? '3d' : '2d')
-      onStatus(`Vista ${view.name} ativa.`)
+      onStatus(t('aurion.vplan_vista_name_ativa', undefined, { name: view.name }))
       onDebugLog?.(`view switched: ${view.name}`, 'info')
     },
     [onDebugLog, onStatus, setViewMode, setViewportLevelId, setViewportViewType]
@@ -3413,7 +3415,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         .map((view) => ({
           id: view.id,
           label: view.name,
-          meta: `${view.level_id ? normalizeBimLevelId(view.level_id) : activeScaleLabel}${view.section_box ? ' | caixa de corte' : ''}`,
+          meta: t('aurion.vplan_levelbox', undefined, { level: view.level_id ? normalizeBimLevelId(view.level_id) : activeScaleLabel, box: view.section_box ? t('aurion.vplan_caixa_de_corte') : '' }),
           active: activeViewId === view.id,
           onClick: () => handleViewSwitch(view),
         }))
@@ -3424,46 +3426,46 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     const revitSections: ProjectBrowserSection[] = [
       {
         id: 'project',
-        title: 'Projeto',
+        title: t('app.project'),
         items: [
           {
             id: 'project-root',
             label: 'Aurion BIM',
-            meta: `${normalizedWalls.length} parede(s) | ${visibleOpenings.length} abertura(s)`,
+            meta: t('aurion.vplan_walls_parede_s_openings_abertura_s', undefined, { walls: normalizedWalls.length, openings: visibleOpenings.length }),
           },
         ],
       },
-      { id: 'floor_plans', title: 'Plantas', items: viewItemsFor('floor_plan'), emptyLabel: 'Sem plantas.' },
+      { id: 'floor_plans', title: t('aurion.vplan_plantas'), items: viewItemsFor('floor_plan'), emptyLabel: t('aurion.vplan_sem_plantas') },
       {
         id: 'sections',
-        title: 'Cortes',
+        title: t('aurion.vesta_cortes'),
         items: viewItemsFor('section'),
-        emptyLabel: 'Sem cortes.',
+        emptyLabel: t('aurion.vplan_sem_cortes'),
         actions: [{ id: 'section', label: 'CS', onClick: () => void createView('section') }],
       },
-      { id: 'elevations', title: 'Fachadas', items: viewItemsFor('elevation'), emptyLabel: 'Sem fachadas.' },
-      { id: 'view3d', title: '3D', items: viewItemsFor('3d'), emptyLabel: 'Sem vista 3D.' },
+      { id: 'elevations', title: t('aurion.vplan_fachadas'), items: viewItemsFor('elevation'), emptyLabel: t('aurion.vplan_sem_fachadas') },
+      { id: 'view3d', title: '3D', items: viewItemsFor('3d'), emptyLabel: t('aurion.vplan_sem_vista_3d') },
       {
         id: 'quantities',
-        title: 'Quantitativos',
+        title: t('aurion.vplan_quantitativos'),
         items: [
-          { id: 'q-walls', label: 'Paredes', meta: `${normalizedWalls.length}` },
-          { id: 'q-openings', label: 'Portas e janelas', meta: `${visibleOpenings.length}` },
-          { id: 'q-stairs', label: 'Escadas', meta: `${normalizedStairs.length}` },
-          { id: 'q-roofs', label: 'Telhados', meta: `${normalizedRoofs.length}` },
+          { id: 'q-walls', label: t('aurion.walls'), meta: `${normalizedWalls.length}` },
+          { id: 'q-openings', label: t('aurion.vplan_portas_e_janelas'), meta: `${visibleOpenings.length}` },
+          { id: 'q-stairs', label: t('aurion.bimv_escadas'), meta: `${normalizedStairs.length}` },
+          { id: 'q-roofs', label: t('aurion.vesta_telhados'), meta: `${normalizedRoofs.length}` },
         ],
       },
       {
         id: 'levels',
-        title: 'Niveis',
+        title: t('aurion.vplan_niveis'),
         items: normalizedLevels.map((level) => ({
           id: level.id,
-          label: level.id === 'level_-1' ? 'Fundacao' : level.id === 'level_0' ? 'Terreo' : level.id === 'level_1' ? 'Pav 1' : level.id,
-          meta: `${level.elevation_m.toFixed(2)} m | ${normalizedWalls.filter((wall) => normalizeBimLevelId(wall.level_id) === level.id).length} parede(s)`,
+          label: level.id === 'level_-1' ? t('aurion.vulcano_tool_foundation') : level.id === 'level_0' ? t('aurion.vplan_terreo') : level.id === 'level_1' ? t('aurion.vplan_pav_1') : level.id,
+          meta: t('aurion.vplan_elevation_m_count_parede_s', undefined, { elevation: level.elevation_m.toFixed(2), count: normalizedWalls.filter((wall) => normalizeBimLevelId(wall.level_id) === level.id).length }),
           active: activeLevelId === level.id,
           onClick: () => {
             setViewportLevelId(level.id)
-            onStatus(`Nivel ${level.id === 'level_-1' ? 'Fundacao' : level.id === 'level_0' ? 'Terreo' : level.id === 'level_1' ? 'Pav 1' : level.id} ativo.`)
+            onStatus(t('aurion.vplan_nivel_label_ativo', undefined, { label: level.id === 'level_-1' ? t('aurion.vulcano_tool_foundation') : level.id === 'level_0' ? t('aurion.vplan_terreo') : level.id === 'level_1' ? t('aurion.vplan_pav_1') : level.id }))
           },
         })),
       },
@@ -3473,57 +3475,57 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     return [
       {
         id: 'views',
-        title: 'Vistas',
+        title: t('aurion.views'),
         items: views.map((view) => ({
           id: view.id,
           label: view.name,
-          meta: `${view.view_type}${view.section_box ? ' | caixa de corte' : ''} | ${activeScaleLabel}`,
+          meta: t('aurion.vplan_typebox_scale', undefined, { type: view.view_type, box: view.section_box ? t('aurion.vplan_caixa_de_corte') : '', scale: activeScaleLabel }),
           active: activeViewId === view.id,
           onClick: () => handleViewSwitch(view),
         })),
-        emptyLabel: 'Crie uma vista para iniciar o browser.',
+        emptyLabel: t('aurion.vplan_crie_uma_vista_para_iniciar_o_browser'),
         actions: [
-          { id: 'plan', label: 'Planta', onClick: () => void createView('floor_plan') },
+          { id: 'plan', label: t('aurion.plan_view'), onClick: () => void createView('floor_plan') },
           { id: '3d', label: '3D', onClick: () => void createView('3d') },
-          { id: 'section', label: 'Corte', onClick: () => void createView('section') },
-          { id: 'elevation', label: 'Elevação', onClick: () => void createView('elevation') },
+          { id: 'section', label: t('aurion.section'), onClick: () => void createView('section') },
+          { id: 'elevation', label: t('aurion.elevation'), onClick: () => void createView('elevation') },
         ],
       },
       {
         id: 'levels',
-        title: 'Níveis',
+        title: t('aurion.levels'),
         items: levels.map((levelId) => ({
           id: levelId,
-          label: levelId === 'level_0' ? 'Térreo' : levelId === 'level_1' ? 'Superior' : levelId,
-          meta: `${normalizedWalls.filter((wall) => normalizeBimLevelId(wall.level_id) === levelId).length} parede(s) | grid ${planGridStep}m`,
+          label: levelId === 'level_0' ? t('aurion.vplan_terreo_2') : levelId === 'level_1' ? t('aurion.vplan_superior') : levelId,
+          meta: t('aurion.vplan_count_parede_s_grid_stepm', undefined, { count: normalizedWalls.filter((wall) => normalizeBimLevelId(wall.level_id) === levelId).length, step: planGridStep }),
           active: activeLevelId === levelId,
           onClick: () => {
             setViewportLevelId(levelId)
-            onStatus(`Nível ${levelId === 'level_0' ? 'Térreo' : levelId === 'level_1' ? 'Superior' : levelId} ativo.`)
+            onStatus(t('aurion.vplan_nivel_label_ativo_2', undefined, { label: levelId === 'level_0' ? t('aurion.vplan_terreo_2') : levelId === 'level_1' ? t('aurion.vplan_superior') : levelId }))
           },
         })),
-        emptyLabel: 'Sem niveis carregados.',
+        emptyLabel: t('aurion.vplan_sem_niveis_carregados'),
       },
       {
         id: 'categories',
-        title: 'Categorias',
+        title: t('aurion.vplan_categorias'),
         items: Object.entries(typeCounts)
           .sort((left, right) => right[1] - left[1])
           .slice(0, 4)
           .map(([type, count]) => ({
             id: type,
             label: type,
-            meta: `${count} item(ns)`,
+            meta: t('aurion.console_selected_items_template', undefined, { count }),
           })),
-        emptyLabel: 'Canvas vazio e pronto para modelagem.',
+        emptyLabel: t('aurion.vplan_canvas_vazio_e_pronto_para_modelagem'),
       },
       {
         id: 'disciplines',
-        title: 'Disciplinas',
+        title: t('aurion.disciplines'),
         items: (disciplines.length ? disciplines : ['architecture']).map((discipline) => ({
           id: discipline,
-          label: discipline === 'architecture' ? 'arquitetura' : discipline,
-          meta: discipline === 'architecture' ? 'authoring ativo' : 'federacao visivel',
+          label: discipline === 'architecture' ? t('aurion.workspace_architecture_label') : discipline,
+          meta: discipline === 'architecture' ? t('aurion.vplan_authoring_ativo') : t('aurion.vplan_federacao_visivel'),
         })),
       },
     ]
@@ -3532,7 +3534,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   const sprint121Documentation = React.useMemo(() => getProjectDocumentationPackage(), [projectRevision])
   const sprint121PlanView = sprint121Documentation.views.find((view) => view.type === 'plan')
   const sprint121Sheet = sprint121Documentation.sheets[0]
-  const sprint121StatusLabel = sprint121Documentation.sheetConsistency.valid ? 'Consistente' : 'Revisar'
+  const sprint121StatusLabel = sprint121Documentation.sheetConsistency.valid ? t('aurion.sheet_consistent') : t('aurion.main_step_review')
 
   const draftPreviewWall = React.useMemo(() => {
     const start = dragStart ?? draftStart
@@ -3585,44 +3587,44 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
   React.useEffect(() => {
     const toolLabel =
       tool === 'wall'
-        ? 'Parede'
+        ? t('aurion.wall')
         : tool === 'floor'
-          ? 'Piso'
+          ? t('aurion.editor_floor')
           : tool === 'slab'
-            ? 'Laje'
+            ? t('aurion.slab')
             : tool === 'ceiling'
-              ? 'Forro'
+              ? t('aurion.ceiling')
               : tool === 'stair'
-                ? 'Escada'
+                ? t('aurion.stairs')
                 : tool === 'door'
-                  ? 'Porta'
+                  ? t('aurion.door')
                   : tool === 'window'
-                    ? 'Janela'
+                    ? t('aurion.window')
                     : tool === 'move'
-                      ? 'Mover'
-                      : 'Selecionar'
+                      ? t('aurion.cmd_mod_mover')
+                      : t('aurion.select')
     setShellHud({
       toolLabel,
       modeLabel:
         tool === 'wall'
-          ? 'Modo: Parede'
+          ? t('aurion.vplan_modo_parede')
           : tool === 'floor'
-            ? 'Modo: Piso'
+            ? t('aurion.vplan_modo_piso')
           : tool === 'slab'
-            ? 'Modo: Laje'
+            ? t('aurion.vplan_modo_laje')
           : tool === 'ceiling'
-            ? 'Modo: Forro'
+            ? t('aurion.vplan_modo_forro')
           : tool === 'stair'
-            ? 'Modo: Escada'
+            ? t('aurion.vplan_modo_escada')
           : tool === 'roof'
-            ? 'Modo: Telhado'
+            ? t('aurion.vplan_modo_telhado')
           : tool === 'door'
-            ? 'Modo: Porta'
+            ? t('aurion.vplan_modo_porta')
           : tool === 'window'
-            ? 'Modo: Janela'
+            ? t('aurion.vplan_modo_janela')
           : tool === 'move'
-            ? 'Modo: Arrastar'
-            : 'Modo: Selecao',
+            ? t('aurion.vplan_modo_arrastar')
+            : t('aurion.vplan_modo_selecao'),
       measurement:
         draftLengthInput && Number.isFinite(Number(draftLengthInput))
           ? `${Number(draftLengthInput).toFixed(2)} m`
@@ -3631,42 +3633,42 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             : null,
       constraint:
         constraintPreview?.relationship ||
-        (selectedWall && solverState.relationship_count > 0 ? `${solverState.relationship_count} relacoes` : null),
-      snap: snapPreview?.label || (viewMode === '2d' ? 'ativo' : '3d'),
+        (selectedWall && solverState.relationship_count > 0 ? t('aurion.vplan_count_relacoes', undefined, { count: solverState.relationship_count }) : null),
+      snap: snapPreview?.label || (viewMode === '2d' ? t('aurion.badge_active') : '3d'),
       hint:
         selectionBox
-          ? 'Arraste a janela para selecionar multiplos elementos.'
+          ? t('aurion.vplan_arraste_a_janela_para_selecionar_multiplos_elementos')
           : directDrag
             ? directDrag.kind === 'opening'
-              ? `Reposicionando ${directDrag.openingType === 'door' ? 'porta' : 'janela'} com snap ${snapPreview?.label || 'grid'}.`
+              ? t('aurion.vplan_reposicionando_kind_com_snap_snap', undefined, { kind: directDrag.openingType === 'door' ? t('aurion.vplan_porta') : t('aurion.vplan_janela'), snap: snapPreview?.label || t('aurion.grid_lower') })
               : directDrag.kind === 'wall-move'
-                ? `Movendo parede com preview. Solte para confirmar.`
-                : `Editando extremidade da parede. Solte para recalcular.`
+                ? t('aurion.vplan_movendo_parede_com_preview_solte_para_confirmar')
+                : t('aurion.vplan_editando_extremidade_da_parede_solte_para_recalcular')
         : dragStart || draftStart
           ? moveStart
-            ? 'Libere para confirmar a movimentacao.'
+            ? t('aurion.vplan_libere_para_confirmar_a_movimentacao')
             : currentPath.length >= 3
-              ? `Polilinha ativa: clique no primeiro ponto para fechar ou Enter para finalizar. Snap: ${snapPreview?.label || 'grid'}`
-              : `Polilinha ativa: clique o proximo ponto, digite uma medida ou Enter para finalizar. Snap: ${snapPreview?.label || 'grid'}`
+              ? t('aurion.vplan_polilinha_ativa_clique_no_primeiro_ponto_para_fechar_ou_enter_pa', undefined, { snap: snapPreview?.label || t('aurion.grid_lower') })
+              : t('aurion.vplan_polilinha_ativa_clique_o_proximo_ponto_digite_uma_medida_ou_ente', undefined, { snap: snapPreview?.label || t('aurion.grid_lower') })
           : tool === 'wall'
-            ? 'Clique no canvas para iniciar a parede.'
+            ? t('aurion.vplan_clique_no_canvas_para_iniciar_a_parede')
             : tool === 'floor'
-              ? 'Clique para criar um piso pelo contorno ativo.'
+              ? t('aurion.vplan_clique_para_criar_um_piso_pelo_contorno_ativo')
             : tool === 'slab'
-              ? 'Clique para criar uma laje pelo contorno ativo.'
+              ? t('aurion.vplan_clique_para_criar_uma_laje_pelo_contorno_ativo')
             : tool === 'ceiling'
-              ? 'Clique para criar um forro vinculado ao nivel superior.'
+              ? t('aurion.vplan_clique_para_criar_um_forro_vinculado_ao_nivel_superior')
             : tool === 'stair'
-              ? 'Clique para inserir uma escada entre niveis.'
+              ? t('aurion.vplan_clique_para_inserir_uma_escada_entre_niveis')
             : tool === 'roof'
-              ? 'Clique para criar um telhado pelo contorno.'
+              ? t('aurion.vplan_clique_para_criar_um_telhado_pelo_contorno')
             : tool === 'door'
-              ? 'Clique sobre uma parede para inserir porta.'
+              ? t('aurion.vplan_clique_sobre_uma_parede_para_inserir_porta')
             : tool === 'window'
-              ? 'Clique sobre uma parede para inserir janela.'
+              ? t('aurion.vplan_clique_sobre_uma_parede_para_inserir_janela')
             : tool === 'move'
-              ? 'Arraste uma parede com preview em tempo real.'
-              : 'Clique em uma parede para selecionar e editar.',
+              ? t('aurion.vplan_arraste_uma_parede_com_preview_em_tempo_real')
+              : t('aurion.vplan_clique_em_uma_parede_para_selecionar_e_editar'),
     })
   }, [
     constraintPreview?.relationship,
@@ -3695,19 +3697,19 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     }
 
     setShellSelectionSummary({
-      title: `Parede ${selectedWall.id}`,
-      subtitle: `${activeView?.name || 'Planta baixa'} | ${activeScaleLabel} | Vesta`,
+      title: t('aurion.sbd_wall_id_template', undefined, { id: selectedWall.id }),
+      subtitle: t('aurion.vplan_view_scale_vesta', undefined, { view: activeView?.name || t('aurion.floor_plan'), scale: activeScaleLabel }),
       badges: [
-        normalizeBimLevelId(selectedWall.level_id) === 'level_0' ? 'Térreo' : normalizeBimLevelId(selectedWall.level_id),
+        normalizeBimLevelId(selectedWall.level_id) === 'level_0' ? t('aurion.vplan_terreo_2') : normalizeBimLevelId(selectedWall.level_id),
         solverState.stability,
-        solverState.all_satisfied ? 'constraints ok' : 'revisar constraints',
+        solverState.all_satisfied ? t('aurion.vplan_constraints_ok') : t('aurion.vplan_revisar_constraints'),
       ],
       fields: [
-        { label: 'Comprimento', value: `${wallLength(selectedWall).toFixed(2)} m`, tone: 'info' },
-        { label: 'Espessura', value: `${Number(selectedWall.thickness_m ?? 0.15).toFixed(2)} m` },
-        { label: 'Altura', value: `${Number(selectedWall.height_m ?? 2.8).toFixed(2)} m` },
+        { label: t('aurion.field_length'), value: `${wallLength(selectedWall).toFixed(2)} m`, tone: 'info' },
+        { label: t('aurion.insp_thickness'), value: `${Number(selectedWall.thickness_m ?? 0.15).toFixed(2)} m` },
+        { label: t('aurion.field_height'), value: `${Number(selectedWall.height_m ?? 2.8).toFixed(2)} m` },
         {
-          label: 'Material',
+          label: t('aurion.material'),
           value:
             firstTextValue(
               selectedWall.material,
@@ -3717,7 +3719,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             ) || 'Concrete Block',
         },
         {
-          label: 'Familia',
+          label: t('aurion.family'),
           value:
             firstTextValue(
               selectedWall.family_id,
@@ -3754,7 +3756,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
               : 'neutral',
         },
         {
-          label: 'Custo',
+          label: t('aurion.cost'),
           value:
             firstTextValue(
               selectedWall.catalog?.cost_composition && toRecord(selectedWall.catalog.cost_composition)?.code,
@@ -3775,12 +3777,12 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
               : 'neutral',
         },
         {
-          label: 'Constraint',
-          value: constraintPreview?.relationship || (solverState.relationship_count ? `${solverState.relationship_count} ativas` : 'livre'),
+          label: t('aurion.console_constraint'),
+          value: constraintPreview?.relationship || (solverState.relationship_count ? t('aurion.vplan_count_ativas', undefined, { count: solverState.relationship_count }) : t('aurion.console_free')),
           tone: solverState.all_satisfied ? 'ready' : 'attention',
         },
         {
-          label: 'Compliance',
+          label: t('aurion.props_compliance'),
           value: solverState.stability,
           tone: solverState.stability === 'stable' ? 'ready' : 'attention',
         },
@@ -3844,7 +3846,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           : 'select'
       )
       setRibbonState({ activeRibbonAction: actionLabel, activeRibbonSection: 'architecture' })
-      onStatus(`${actionLabel} ativo.`)
+      onStatus(t('aurion.vplan_label_ativo', undefined, { label: actionLabel }))
     },
     [onStatus, setEditMode, setRibbonState]
   )
@@ -3862,14 +3864,14 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       if (matchingPlan) {
         handleViewSwitch(matchingPlan)
       }
-      onStatus(`Nivel ${nextLevel.id === 'level_-1' ? 'Fundacao' : nextLevel.id === 'level_0' ? 'Terreo' : nextLevel.id === 'level_1' ? 'Pav 1' : nextLevel.id} ativo.`)
+      onStatus(t('aurion.vplan_nivel_label_ativo', undefined, { label: nextLevel.id === 'level_-1' ? t('aurion.vulcano_tool_foundation') : nextLevel.id === 'level_0' ? t('aurion.vplan_terreo') : nextLevel.id === 'level_1' ? t('aurion.vplan_pav_1') : nextLevel.id }))
     },
     [activeLevelId, handleViewSwitch, normalizedLevels, onStatus, setViewportLevelId, views]
   )
 
   const flipSelectedDoorSide = React.useCallback(async () => {
     if (!selectedOpening || selectedOpening.type !== 'door') {
-      onStatus('Selecione uma porta para inverter o lado.')
+      onStatus(t('aurion.vplan_selecione_uma_porta_para_inverter_o_lado'))
       return
     }
     const currentSide = String(selectedOpening.properties.swing_side ?? selectedOpening.properties.side ?? 'left')
@@ -3893,7 +3895,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
     upsertLocalFallbackItem('doors', updated)
     pushHistoryEntry({
       id: `hist_door_flip_${selectedOpening.id}_${Date.now().toString(36)}`,
-      label: `inverter porta ${selectedOpening.id}`,
+      label: t('aurion.vplan_inverter_porta_id', undefined, { id: selectedOpening.id }),
       changes: [
         {
           kind: 'update',
@@ -3907,7 +3909,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       await reloadSceneAndSolver()
     }
     commitCanvasSelection([selectedOpening.id], selectedOpening.id)
-    onStatus(`Porta ${selectedOpening.id} invertida.`)
+    onStatus(t('aurion.vplan_porta_id_invertida', undefined, { id: selectedOpening.id }))
   }, [commitCanvasSelection, onDebugLog, onError, onStatus, pushHistoryEntry, reloadSceneAndSolver, selectedOpening, upsertLocalFallbackItem])
 
   React.useEffect(() => {
@@ -3941,7 +3943,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
       if (event.key === 'Escape') {
         event.preventDefault()
-        finishWallPolyline('Comando cancelado. Canvas pronto para a proxima acao.')
+        finishWallPolyline(t('aurion.vplan_comando_cancelado_canvas_pronto_para_a_proxima_acao'))
         pendingDragStartRef.current = null
         setConstraintPreview(null)
         setSnapPreview(null)
@@ -3964,27 +3966,27 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           activateCanvasTool(nextTool, label)
         }
         if (shortcut === 'WA') {
-          activate('wall', 'Parede')
+          activate('wall', t('aurion.wall'))
           return
         }
         if (shortcut === 'DR') {
-          activate('door', 'Porta')
+          activate('door', t('aurion.door'))
           return
         }
         if (shortcut === 'WN') {
-          activate('window', 'Janela')
+          activate('window', t('aurion.window'))
           return
         }
         if (shortcut === 'ST') {
-          activate('stair', 'Escada')
+          activate('stair', t('aurion.stairs'))
           return
         }
         if (shortcut === 'RF') {
-          activate('roof', 'Telhado')
+          activate('roof', t('aurion.editor_roof'))
           return
         }
         if (shortcut === 'FL') {
-          activate('floor', 'Piso')
+          activate('floor', t('aurion.editor_floor'))
           return
         }
         if (shortcut === 'CS') {
@@ -4004,7 +4006,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           event.preventDefault()
           shortcutBufferRef.current = ''
           viewportManager.fitToViewport(planContentBounds)
-          onStatus('Zoom extents aplicado.')
+          onStatus(t('aurion.vplan_zoom_extents_aplicado'))
           return
         }
       }
@@ -4039,8 +4041,8 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       if (!draftLengthInput.trim()) {
         finishWallPolyline(
           currentPathRef.current.length > 1
-            ? `Desenho finalizado com ${currentPathRef.current.length - 1} parede(s) conectadas.`
-            : 'Desenho de parede finalizado.'
+            ? t('aurion.vplan_desenho_finalizado_com_count_parede_s_conectadas', undefined, { count: currentPathRef.current.length - 1 })
+            : t('aurion.vplan_desenho_de_parede_finalizado')
         )
         return
       }
@@ -4076,7 +4078,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       setDragStart(null)
       setDraftCursorWorld(end)
       setDraftLengthInput('')
-      onStatus('Parede criada. Proximo segmento iniciado no endpoint.')
+      onStatus(t('aurion.vplan_parede_criada_proximo_segmento_iniciado_no_endpoint'))
     }
 
     window.addEventListener('keydown', handleKeyDown)
@@ -4129,36 +4131,36 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         const openingHit = findNearestOpening(snapped.world, visibleOpenings)
         if (openingHit) {
           selectElementFromCanvas(openingHit.id, event.shiftKey)
-          onStatus(`${openingHit.type === 'door' ? 'Porta' : 'Janela'} ${openingHit.id} selecionada${event.shiftKey ? ' na selecao multipla' : ''}.`)
+          onStatus(t('aurion.vplan_kind_id_selecionadamulti', undefined, { kind: openingHit.type === 'door' ? t('aurion.door') : t('aurion.window'), id: openingHit.id, multi: event.shiftKey ? t('aurion.vplan_na_selecao_multipla') : '' }))
           return
         }
         const hit = findNearestWall(snapped.world, visibleWalls)
         if (hit) {
           selectElementFromCanvas(hit.id, event.shiftKey)
-          onStatus(`Elemento ${hit.id} selecionado${event.shiftKey ? ' na selecao multipla' : ''}.`)
+          onStatus(t('aurion.vplan_elemento_id_selecionadomulti', undefined, { id: hit.id, multi: event.shiftKey ? t('aurion.vplan_na_selecao_multipla') : '' }))
           return
         }
         const stairHit = [...visibleStairs].reverse().find((stair) => pointInPolygon(snapped.world, stairPlanPolygon(stair)))
         if (stairHit) {
           selectElementFromCanvas(stairHit.id, event.shiftKey)
-          onStatus(`Escada ${stairHit.id} selecionada.`)
+          onStatus(t('aurion.vplan_escada_id_selecionada', undefined, { id: stairHit.id }))
           return
         }
         const roofHit = [...visibleRoofs].reverse().find((roof) => pointInPolygon(snapped.world, roof.footprint))
         if (roofHit) {
           selectElementFromCanvas(roofHit.id, event.shiftKey)
-          onStatus(`Telhado ${roofHit.id} selecionado.`)
+          onStatus(t('aurion.vplan_telhado_id_selecionado', undefined, { id: roofHit.id }))
           return
         }
         const surfaceHit = [...visibleSurfaces].reverse().find((surface) => pointInPolygon(snapped.world, surface.polygon))
         if (surfaceHit) {
           selectElementFromCanvas(surfaceHit.id, event.shiftKey)
-          onStatus(`${surfaceHit.type === 'floor' ? 'Piso' : surfaceHit.type === 'slab' ? 'Laje' : 'Forro'} ${surfaceHit.id} selecionado.`)
+          onStatus(t('aurion.vplan_kind_id_selecionado', undefined, { kind: surfaceHit.type === 'floor' ? t('aurion.editor_floor') : surfaceHit.type === 'slab' ? t('aurion.slab') : t('aurion.ceiling'), id: surfaceHit.id }))
           return
         }
         if (!event.shiftKey) {
           selectElementFromCanvas(null)
-          onStatus('Nenhum elemento no ponto clicado.')
+          onStatus(t('aurion.vplan_nenhum_elemento_no_ponto_clicado'))
         }
         return
       }
@@ -4167,7 +4169,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         const hit = findNearestWall(snapped.world, visibleWalls)
         if (hit) {
           selectWall(hit.id)
-          onStatus(`Mover ativo em ${hit.id}. Arraste para reposicionar.`)
+          onStatus(t('aurion.vplan_mover_ativo_em_id_arraste_para_reposicionar', undefined, { id: hit.id }))
         }
         return
       }
@@ -4398,7 +4400,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         const ids = [...wallIds, ...openingIds, ...surfaceIds, ...stairIds, ...roofIds]
         const nextIds = selectionBox.additive ? [...selectedElementIds, ...ids] : ids
         commitCanvasSelection(nextIds, ids[ids.length - 1] ?? nextIds[nextIds.length - 1] ?? null)
-        onStatus(nextIds.length ? `${Array.from(new Set(nextIds)).length} elemento(s) selecionado(s) por area.` : 'Nenhum elemento dentro da janela de selecao.')
+        onStatus(nextIds.length ? t('aurion.vplan_count_elemento_s_selecionado_s_por_area', undefined, { count: Array.from(new Set(nextIds)).length }) : t('aurion.vplan_nenhum_elemento_dentro_da_janela_de_selecao'))
       }
       return
     }
@@ -4455,7 +4457,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         draftStartRef.current = end
         setDraftCursorWorld(end)
         setDraftLengthInput('')
-        onStatus('Parede criada. Proximo segmento iniciado no endpoint.')
+        onStatus(t('aurion.vplan_parede_criada_proximo_segmento_iniciado_no_endpoint'))
       }
       dragCreateRef.current = false
     } else {
@@ -4575,37 +4577,37 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           : 'cursor-pointer'
   const activeToolLabel =
     tool === 'wall'
-      ? 'Parede'
+      ? t('aurion.wall')
       : tool === 'floor'
-        ? 'Piso'
+        ? t('aurion.editor_floor')
         : tool === 'slab'
-          ? 'Laje'
+          ? t('aurion.slab')
           : tool === 'ceiling'
-            ? 'Forro'
+            ? t('aurion.ceiling')
             : tool === 'stair'
-              ? 'Escada'
+              ? t('aurion.stairs')
               : tool === 'roof'
-                ? 'Telhado'
+                ? t('aurion.editor_roof')
                 : tool === 'door'
-                  ? 'Porta'
+                  ? t('aurion.door')
                   : tool === 'window'
-                    ? 'Janela'
+                    ? t('aurion.window')
                     : tool === 'move'
-                      ? 'Mover'
-                      : 'Selecionar'
+                      ? t('aurion.cmd_mod_mover')
+                      : t('aurion.select')
   const selectedContextLabel = selectedInlineElement
-    ? `${selectedInlineElement.kind === 'wall' ? 'Parede' : selectedInlineElement.kind === 'door' ? 'Porta' : selectedInlineElement.kind === 'roof' ? 'Telhado' : 'Janela'} ${selectedInlineElement.id}`
+    ? t('aurion.vplan_kind_id', undefined, { kind: selectedInlineElement.kind === 'wall' ? t('aurion.wall') : selectedInlineElement.kind === 'door' ? t('aurion.door') : selectedInlineElement.kind === 'roof' ? t('aurion.editor_roof') : t('aurion.window'), id: selectedInlineElement.id })
     : selectedElementIds.length > 1
-      ? `${selectedElementIds.length} selecionados`
-      : 'nenhum'
+      ? t('aurion.vplan_count_selecionados', undefined, { count: selectedElementIds.length })
+      : t('aurion.lares_none')
   const currentModeLabel =
     directDrag || moveStart
-      ? 'editando'
+      ? t('aurion.vplan_editando')
       : dragStart || draftStart
-        ? 'desenhando'
+        ? t('aurion.vplan_desenhando')
         : tool === 'select'
-          ? 'inspecao'
-          : 'authoring'
+          ? t('aurion.vplan_inspecao')
+          : t('aurion.vplan_authoring')
   const canUndo = undoStack.length > 0 && !historyBusy
   const canRedo = redoStack.length > 0 && !historyBusy
   const activeDraftStart = dragStart ?? draftStart
@@ -4653,163 +4655,163 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
       {clarityLockInitial ? null : (
         <div className="pointer-events-auto relative z-40 flex items-center justify-between gap-2 border-b border-slate-200/70 bg-white/76 px-3 py-1 backdrop-blur">
           <div className="min-w-0">
-            <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-slate-500">Canvas</div>
+            <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-slate-500">{t('aurion.main_canvas')}</div>
             <div className="truncate text-xs font-semibold text-slate-900">
-              {projectId ? `Projeto ${projectId}` : 'Canvas editavel do Vesta'}
+              {projectId ? t('aurion.merc_project_id_template', undefined, { id: projectId }) : t('aurion.vplan_canvas_editavel_do_vesta')}
             </div>
           </div>
           <div className="flex flex-wrap items-center justify-end gap-1.5">
             <ToolButton
-              label="Selecionar"
+              label={t('aurion.select')}
               active={tool === 'select'}
               onClick={() => {
                 setTool('select')
                 setEditMode('select')
                 setRibbonState({ activeRibbonAction: 'Selecionar', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta selecao ativa.')
+                onStatus(t('aurion.vplan_ferramenta_selecao_ativa'))
               }}
               icon={<MousePointer2 className="h-3.5 w-3.5" />}
               testId="vesta-tool-select"
             />
             <ToolButton
-              label="Parede"
+              label={t('aurion.wall')}
               active={tool === 'wall'}
               onClick={() => {
                 setTool('wall')
                 setEditMode('wall')
                 setRibbonState({ activeRibbonAction: 'Parede', activeRibbonSection: 'architecture' })
-                onStatus('Clique no canvas para iniciar a parede.')
+                onStatus(t('aurion.vplan_clique_no_canvas_para_iniciar_a_parede'))
               }}
               icon={<Square className="h-3.5 w-3.5" />}
               testId="vesta-tool-wall"
             />
             <ToolButton
-              label="Piso"
+              label={t('aurion.editor_floor')}
               active={tool === 'floor'}
               onClick={() => {
                 setTool('floor')
                 setEditMode('floor')
                 setRibbonState({ activeRibbonAction: 'Piso', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta piso ativa. Clique para criar pelo contorno.')
+                onStatus(t('aurion.vplan_ferramenta_piso_ativa_clique_para_criar_pelo_contorno'))
               }}
               icon={<Layers className="h-3.5 w-3.5" />}
               testId="vesta-tool-floor"
             />
             <ToolButton
-              label="Laje"
+              label={t('aurion.slab')}
               active={tool === 'slab'}
               onClick={() => {
                 setTool('slab')
                 setEditMode('slab')
                 setRibbonState({ activeRibbonAction: 'Laje', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta laje ativa. Clique para criar pelo contorno.')
+                onStatus(t('aurion.vplan_ferramenta_laje_ativa_clique_para_criar_pelo_contorno'))
               }}
               icon={<Square className="h-3.5 w-3.5" />}
               testId="vesta-tool-slab"
             />
             <ToolButton
-              label="Forro"
+              label={t('aurion.ceiling')}
               active={tool === 'ceiling'}
               onClick={() => {
                 setTool('ceiling')
                 setEditMode('ceiling')
                 setRibbonState({ activeRibbonAction: 'Forro', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta forro ativa. Clique para criar no nivel superior.')
+                onStatus(t('aurion.vplan_ferramenta_forro_ativa_clique_para_criar_no_nivel_superior'))
               }}
               icon={<PanelTop className="h-3.5 w-3.5" />}
               testId="vesta-tool-ceiling"
             />
             <ToolButton
-              label="Escada"
+              label={t('aurion.stairs')}
               active={tool === 'stair'}
               onClick={() => {
                 setTool('stair')
                 setEditMode('stair')
                 setRibbonState({ activeRibbonAction: 'Escada', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta escada ativa. Clique para conectar os niveis.')
+                onStatus(t('aurion.vplan_ferramenta_escada_ativa_clique_para_conectar_os_niveis'))
               }}
               icon={<Ruler className="h-3.5 w-3.5" />}
               testId="vesta-tool-stair"
             />
             <ToolButton
-              label="Telhado"
+              label={t('aurion.editor_roof')}
               active={tool === 'roof'}
               onClick={() => {
                 setTool('roof')
                 setEditMode('select')
                 setRibbonState({ activeRibbonAction: 'Telhado', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta telhado ativa. Clique para criar pelo contorno.')
+                onStatus(t('aurion.vplan_ferramenta_telhado_ativa_clique_para_criar_pelo_contorno'))
               }}
               icon={<House className="h-3.5 w-3.5" />}
               testId="vesta-tool-roof"
             />
             <ToolButton
-              label="Porta"
+              label={t('aurion.door')}
               active={tool === 'door'}
               onClick={() => {
                 setTool('door')
                 setEditMode('select')
                 setRibbonState({ activeRibbonAction: 'Porta', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta porta ativa. Clique sobre uma parede.')
+                onStatus(t('aurion.vplan_ferramenta_porta_ativa_clique_sobre_uma_parede'))
               }}
               icon={<DoorOpen className="h-3.5 w-3.5" />}
               testId="vesta-tool-door"
             />
             <ToolButton
-              label="Janela"
+              label={t('aurion.window')}
               active={tool === 'window'}
               onClick={() => {
                 setTool('window')
                 setEditMode('select')
                 setRibbonState({ activeRibbonAction: 'Janela', activeRibbonSection: 'architecture' })
-                onStatus('Ferramenta janela ativa. Clique sobre uma parede.')
+                onStatus(t('aurion.vplan_ferramenta_janela_ativa_clique_sobre_uma_parede'))
               }}
               icon={<PanelTop className="h-3.5 w-3.5" />}
               testId="vesta-tool-window"
             />
             <ToolButton
-              label="Mover"
+              label={t('aurion.cmd_mod_mover')}
               active={tool === 'move'}
               onClick={() => {
                 setTool('move')
                 setEditMode('move')
                 setRibbonState({ activeRibbonAction: 'Mover', activeRibbonSection: 'modify' })
-                onStatus('Ferramenta grips ativa para arrastar paredes.')
+                onStatus(t('aurion.vplan_ferramenta_grips_ativa_para_arrastar_paredes'))
               }}
               icon={<Move className="h-3.5 w-3.5" />}
             />
             <MiniButton
               icon={<Undo2 className="h-3.5 w-3.5" />}
-              label={undoStack.length ? `Desfazer ${undoStack[undoStack.length - 1].label}` : 'Desfazer'}
+              label={undoStack.length ? t('aurion.vplan_desfazer_label', undefined, { label: undoStack[undoStack.length - 1].label }) : t('aurion.cmd_ger_desfazer')}
               compact
               disabled={!canUndo}
               onClick={() => void undoCanvasHistory()}
             />
             <MiniButton
               icon={<Redo2 className="h-3.5 w-3.5" />}
-              label={redoStack.length ? `Refazer ${redoStack[redoStack.length - 1].label}` : 'Refazer'}
+              label={redoStack.length ? t('aurion.vplan_refazer_label', undefined, { label: redoStack[redoStack.length - 1].label }) : t('aurion.redo')}
               compact
               disabled={!canRedo}
               onClick={() => void redoCanvasHistory()}
             />
             <MiniButton
               icon={<Grid3X3 className="h-3.5 w-3.5" />}
-              label={showGrid ? 'Grid visivel' : 'Grid oculto'}
+              label={showGrid ? t('aurion.vplan_grid_visivel') : t('aurion.vplan_grid_oculto')}
               compact
               active={showGrid}
               onClick={() => {
                 setShowGrid((current) => !current)
-                onStatus(showGrid ? 'Grid oculto. Snap refinado permanece ativo.' : 'Grid visivel com snap refinado ativo.')
+                onStatus(showGrid ? t('aurion.vplan_grid_oculto_snap_refinado_permanece_ativo') : t('aurion.vplan_grid_visivel_com_snap_refinado_ativo'))
               }}
             />
             <MiniButton
               icon={<Ruler className="h-3.5 w-3.5" />}
-              label={showDimensions ? 'Cotas visiveis' : 'Cotas ocultas'}
+              label={showDimensions ? t('aurion.vplan_cotas_visiveis') : t('aurion.vplan_cotas_ocultas')}
               compact
               active={showDimensions}
               onClick={() => {
                 setShowDimensions((current) => !current)
-                onStatus(showDimensions ? 'Cotas automáticas ocultas.' : 'Cotas automáticas visiveis.')
+                onStatus(showDimensions ? t('aurion.vplan_cotas_automaticas_ocultas') : t('aurion.vplan_cotas_automaticas_visiveis'))
               }}
             />
             <button
@@ -4825,46 +4827,46 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             </button>
             <MiniButton
               icon={<LocateFixed className="h-3.5 w-3.5" />}
-              label="Centralizar"
+              label={t('aurion.vplan_centralizar')}
               compact
               onClick={() => {
                 viewportManager.centerCanvas(planContentBounds)
-                onStatus('Canvas centralizado sem perder a area util.')
+                onStatus(t('aurion.vplan_canvas_centralizado_sem_perder_a_area_util'))
               }}
             />
             {visibleWalls.length ? (
               <MiniButton
                 icon={<ScanSearch className="h-3.5 w-3.5" />}
-                label="Enquadrar tudo"
+                label={t('aurion.vplan_enquadrar_tudo')}
                 compact
                 onClick={() => {
                   viewportManager.fitToViewport(planContentBounds)
-                  onStatus('Canvas enquadrado novamente na viewport.')
+                  onStatus(t('aurion.vplan_canvas_enquadrado_novamente_na_viewport'))
                 }}
               />
             ) : null}
             {selectedWall ? (
               <MiniButton
                 icon={<Crosshair className="h-3.5 w-3.5" />}
-                label="Ir para selecao"
+                label={t('aurion.vplan_ir_para_selecao')}
                 compact
                 onClick={() => {
                   if (!selectedWall.id) {
-                    onStatus('Nenhum elemento selecionado.')
+                    onStatus(t('aurion.vplan_nenhum_elemento_selecionado'))
                     return
                   }
                   viewportManager.focusSelection(selectedWall.id, (id) => {
                     const targetWall = visibleWalls.find((wall) => wall.id === id) ?? null
                     return wallBounds(targetWall)
                   })
-                  onStatus(`Canvas focado em ${selectedWall.id}.`)
+                  onStatus(t('aurion.vplan_canvas_focado_em_id', undefined, { id: selectedWall.id }))
                 }}
               />
             ) : null}
             {selectedWall ? (
               <MiniButton
                 icon={<Trash2 className="h-3.5 w-3.5" />}
-                label="Remover"
+                label={t('aurion.vesta_remover')}
                 compact
                 testId="delete-button"
                 onClick={() => void deleteSelectedWall()}
@@ -4911,7 +4913,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           }}
         >
           {normalizedLevels.map((level) => {
-            const label = level.id === 'level_-1' ? 'level_-1' : level.id === 'level_0' ? 'terreo' : level.id === 'level_1' ? 'pav 1' : level.id
+            const label = level.id === 'level_-1' ? 'level_-1' : level.id === 'level_0' ? t('aurion.vplan_terreo') : level.id === 'level_1' ? t('aurion.vplan_pav_1') : level.id
             return (
               <button
                 key={level.id}
@@ -4925,7 +4927,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                   if (matchingPlan) {
                     handleViewSwitch(matchingPlan)
                   } else {
-                    onStatus(`Nivel ${label} ativo.`)
+                    onStatus(t('aurion.vplan_nivel_label_ativo', undefined, { label }))
                   }
                 }}
               >
@@ -5238,7 +5240,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             const wallLabel = active
               ? `${wall.id} ${wallLength(wall).toFixed(2)} m`
               : hostActive
-                ? `${wall.id} host ativo`
+                ? t('aurion.vplan_id_host_ativo', undefined, { id: wall.id })
               : hovered
                 ? `${wall.id}`
                 : `${wallLength(wall).toFixed(2)} m`
@@ -5777,7 +5779,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                         <g key={`section_level_${level.id}`}>
                           <line x1={70} y1={y} x2={canvasWidth - 70} y2={y} stroke="#64748b" strokeWidth={1} strokeDasharray="8 6" />
                           <text x={78} y={y - 7} fontSize="11" fill="#334155" fontWeight={700}>
-                            {level.id === 'level_-1' ? 'Fundacao' : level.id === 'level_0' ? 'Terreo' : level.id === 'level_1' ? 'Pav 1' : level.id}
+                            {level.id === 'level_-1' ? t('aurion.vulcano_tool_foundation') : level.id === 'level_0' ? t('aurion.vplan_terreo') : level.id === 'level_1' ? t('aurion.vplan_pav_1') : level.id}
                           </text>
                         </g>
                       )
@@ -5799,7 +5801,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                       )
                     })}
                     <text x={canvasWidth * 0.5} y={30} textAnchor="middle" fontSize="13" fill="#0f172a" fontWeight={800}>
-                      {activeView?.name || 'Corte'}
+                      {activeView?.name || t('aurion.section')}
                     </text>
                   </g>
                 )
@@ -5824,21 +5826,21 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         {!clarityLockInitial ? (
           <div className="pointer-events-none absolute bottom-4 right-4 z-10 max-w-[min(720px,calc(100%-2rem))] rounded-full border border-slate-200/90 bg-white/90 px-3 py-2 shadow-sm backdrop-blur">
             <div className="flex flex-wrap items-center gap-2 text-[11px] font-medium text-slate-700">
-              <span className="rounded-full bg-slate-900 px-2 py-1 text-white">ferramenta {activeToolLabel}</span>
-              <span>selecao {selectedContextLabel}</span>
-              <span>nivel {activeLevelId}</span>
-              <span>modo {currentModeLabel}</span>
-              <span>snap {snapPreview ? `${snapFullLabel(snapPreview.label)} ${snapPriority(snapPreview.label)}` : 'grid'}</span>
-              <span>grid {showGrid ? `${planGridStep} m` : 'off'}</span>
-              <span>cotas {showDimensions ? 'on' : 'off'}</span>
+              <span className="rounded-full bg-slate-900 px-2 py-1 text-white">{t('aurion.vplan_ferramenta')} {activeToolLabel}</span>
+              <span>{t('aurion.ws_selection')} {selectedContextLabel}</span>
+              <span>{t('aurion.vplan_nivel')} {activeLevelId}</span>
+              <span>{t('aurion.vplan_modo')} {currentModeLabel}</span>
+              <span>{t('aurion.snap_lower')} {snapPreview ? `${snapFullLabel(snapPreview.label)} ${snapPriority(snapPreview.label)}` : t('aurion.grid_lower')}</span>
+              <span>{t('aurion.grid_lower')} {showGrid ? `${planGridStep} m` : t('aurion.off')}</span>
+              <span>{t('aurion.vplan_cotas')} {showDimensions ? t('aurion.on') : t('aurion.off')}</span>
             </div>
           </div>
         ) : null}
 
         {showViewBrowser && !clarityLockInitial ? (
           <ProjectBrowser
-            title={activeView?.name || 'Planta baixa'}
-            subtitle={projectId ? `Projeto ${projectId}` : 'Browser do authoring ativo'}
+            title={activeView?.name || t('aurion.floor_plan')}
+            subtitle={projectId ? t('aurion.merc_project_id_template', undefined, { id: projectId }) : t('aurion.vplan_browser_do_authoring_ativo')}
             sections={projectBrowserSections}
             className="pointer-events-auto absolute left-4 top-16 w-[280px]"
           />
@@ -5851,8 +5853,8 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
           >
             <div className="flex items-start justify-between gap-2">
               <div>
-                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">Documentacao</div>
-                <div className="mt-1 font-semibold text-slate-900">Pranchas e views</div>
+                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.platform_documentation')}</div>
+                <div className="mt-1 font-semibold text-slate-900">{t('aurion.vplan_pranchas_e_views')}</div>
               </div>
               <span
                 className={`rounded-full border px-2 py-1 text-[10px] ${
@@ -5867,7 +5869,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             </div>
             <div className="mt-3 grid gap-2">
               <div className="rounded-lg border border-slate-200 bg-slate-50 p-2">
-                <div className="font-medium text-slate-900">{sprint121PlanView?.name || 'Planta baixa'}</div>
+                <div className="font-medium text-slate-900">{sprint121PlanView?.name || t('aurion.floor_plan')}</div>
                 <div className="mt-1 text-slate-500">
                   {sprint121Documentation.views.length} view(s) | rev {projectRevision}
                 </div>
@@ -5889,7 +5891,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                     }}
                     data-testid="sprint121-sheet-viewport"
                   >
-                    {index === 0 ? sprint121Sheet?.viewports[0]?.title || 'Planta' : 'View referenciada'}
+                    {index === 0 ? sprint121Sheet?.viewports[0]?.title || t('aurion.plan_view') : t('aurion.vplan_view_referenciada')}
                   </div>
                 ))}
                 <div className="absolute bottom-[7%] right-[7%] h-[24%] w-[36%] border border-slate-500 bg-white px-1 py-1 text-[8px] text-slate-700">
@@ -5905,7 +5907,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                 onClick={() => {
                   setSprint121SheetCount((current) => current + 1)
                   setSprint121ViewportCount(1)
-                  onStatus(`Nova prancha ${sprint121SheetCount + 1} criada sem copiar geometria.`)
+                  onStatus(t('aurion.vplan_nova_prancha_count_criada_sem_copiar_geometria', undefined, { count: sprint121SheetCount + 1 }))
                 }}
               >
                 Nova prancha
@@ -5916,7 +5918,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                 data-testid="sprint121-add-view"
                 onClick={() => {
                   setSprint121ViewportCount((current) => current + 1)
-                  onStatus('View adicionada a prancha por referencia.')
+                  onStatus(t('aurion.vplan_view_adicionada_a_prancha_por_referencia'))
                 }}
               >
                 Adicionar view a prancha
@@ -5928,16 +5930,16 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
         {showPassiveCanvasPrompt ? (
           <div className="pointer-events-none absolute bottom-4 left-1/2 z-10 w-[min(520px,calc(100%-2rem))] -translate-x-1/2">
             <div className="rounded-2xl border border-slate-200/90 bg-white/88 px-4 py-3 text-center shadow-[0_18px_42px_rgba(15,23,42,0.12)] backdrop-blur">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">Canvas pronto</div>
-              <div className="mt-1 text-sm font-semibold text-slate-900">Clique no canvas para desenhar a primeira parede.</div>
-              <div className="mt-1 text-xs text-slate-600">Ferramenta parede ativa por padrao.</div>
+              <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.vplan_canvas_pronto')}</div>
+              <div className="mt-1 text-sm font-semibold text-slate-900">{t('aurion.vplan_clique_no_canvas_para_desenhar_a_primeira_parede')}</div>
+              <div className="mt-1 text-xs text-slate-600">{t('aurion.vplan_ferramenta_parede_ativa_por_padrao')}</div>
             </div>
           </div>
         ) : null}
 
         {activeCatalogWallSelection && !clarityLockInitial ? (
           <div className="pointer-events-none absolute left-4 bottom-28 z-10 w-[min(320px,calc(100%-2rem))] rounded-lg border border-sky-200 bg-white/96 p-4 shadow-[0_22px_48px_rgba(15,23,42,0.16)]">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-sky-700">Preview do catalogo</div>
+            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-sky-700">{t('aurion.vplan_preview_do_catalogo')}</div>
             <div className="mt-1 text-sm font-semibold text-slate-900">
               {activeCatalogWallSelection.itemLabel}
             </div>
@@ -5979,18 +5981,18 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
         {!clarityLockInitial && (selectedInlineElement || solverState.stability === 'unstable' || solverState.conflicts.length) ? (
           <div className="pointer-events-auto absolute right-4 top-16 w-[272px] rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-sm">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">Modeling feedback</div>
+            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.vplan_modeling_feedback')}</div>
             <div className="mt-1 text-sm font-semibold text-slate-900">
               {selectedInlineElement
-                ? `${selectedInlineElement.kind === 'wall' ? 'Parede' : selectedInlineElement.kind === 'door' ? 'Porta' : selectedInlineElement.kind === 'roof' ? 'Telhado' : 'Janela'} ${selectedInlineElement.id}`
-                : 'Solver em atencao'}
+                ? t('aurion.vplan_kind_id', undefined, { kind: selectedInlineElement.kind === 'wall' ? t('aurion.wall') : selectedInlineElement.kind === 'door' ? t('aurion.door') : selectedInlineElement.kind === 'roof' ? t('aurion.editor_roof') : t('aurion.window'), id: selectedInlineElement.id })
+                : t('aurion.vplan_solver_em_atencao')}
             </div>
             <div className="mt-2 flex flex-wrap gap-2 text-[11px]">
               <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-emerald-700">
-                {solverState.stability === 'stable' ? 'estavel' : 'revisar'}
+                {solverState.stability === 'stable' ? t('aurion.vplan_estavel') : t('aurion.ws_review')}
               </span>
               <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-slate-600">
-                snap {snapPreview?.label || 'grid'}
+                {t('aurion.snap_lower')} {snapPreview?.label || t('aurion.grid_lower')}
               </span>
               <span className="rounded-full border border-slate-200 bg-slate-50 px-2 py-1 text-slate-600">
                 view {activeView?.view_type || 'floor_plan'}
@@ -6015,7 +6017,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                     }
                   }}
                   className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-900 outline-none"
-                  placeholder="Comprimento (m)"
+                  placeholder={t('aurion.vplan_comprimento_m')}
                 />
                 <button
                   type="button"
@@ -6030,7 +6032,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             ) : null}
             {selectedInlineElement ? (
               <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3">
-                <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">Propriedades inline</div>
+                <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">{t('aurion.vplan_propriedades_inline')}</div>
                 <div className="mt-2 grid grid-cols-2 gap-2">
                   <label className="text-[10px] font-medium uppercase tracking-[0.12em] text-slate-500">
                     largura
@@ -6084,7 +6086,7 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                     />
                   </label>
                   <label className="text-[10px] font-medium uppercase tracking-[0.12em] text-slate-500">
-                    nivel
+                    {t('aurion.vplan_nivel')}
                     <select
                       data-testid="vesta-inline-level"
                       value={inlineDraft.level}
@@ -6093,13 +6095,13 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
                     >
                       {normalizedLevels.map((level) => (
                         <option key={level.id} value={level.id}>
-                          {level.id === 'level_0' ? 'Terreo' : level.id === 'level_1' ? 'Superior' : level.id}
+                          {level.id === 'level_0' ? t('aurion.vplan_terreo') : level.id === 'level_1' ? t('aurion.vplan_superior') : level.id}
                         </option>
                       ))}
                     </select>
                   </label>
                   <label className="text-[10px] font-medium uppercase tracking-[0.12em] text-slate-500">
-                    material
+                    {t('aurion.material')}
                     <input
                       type="text"
                       data-testid="vesta-inline-material"
@@ -6128,30 +6130,30 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
             ) : null}
             {selectedWall ? (
               <div className="mt-3 grid grid-cols-3 gap-2">
-                <MiniButton icon={<Scissors className="h-3.5 w-3.5" />} label="Trim" onClick={() => void updateSelectedWallEnd('trim')} />
-                <MiniButton icon={<Move className="h-3.5 w-3.5" />} label="Extend" onClick={() => void updateSelectedWallEnd('extend')} />
-                <MiniButton icon={<Square className="h-3.5 w-3.5" />} label="Split" onClick={() => void splitSelectedWall()} />
-                <MiniButton icon={<Copy className="h-3.5 w-3.5" />} label="Copy" onClick={() => void copySelectedWall()} />
-                <MiniButton icon={<RotateCw className="h-3.5 w-3.5" />} label="Rotate" onClick={() => void rotateSelectedWall()} />
-                <MiniButton icon={<Crosshair className="h-3.5 w-3.5" />} label="Align" onClick={() => void applyWallConstraint('aligned')} onHoverChange={(hovered) => previewConstraint(hovered ? 'aligned' : null)} />
+                <MiniButton icon={<Scissors className="h-3.5 w-3.5" />} label={t('aurion.vplan_trim')} onClick={() => void updateSelectedWallEnd('trim')} />
+                <MiniButton icon={<Move className="h-3.5 w-3.5" />} label={t('aurion.vplan_extend')} onClick={() => void updateSelectedWallEnd('extend')} />
+                <MiniButton icon={<Square className="h-3.5 w-3.5" />} label={t('aurion.vplan_split')} onClick={() => void splitSelectedWall()} />
+                <MiniButton icon={<Copy className="h-3.5 w-3.5" />} label={t('aurion.vplan_copy')} onClick={() => void copySelectedWall()} />
+                <MiniButton icon={<RotateCw className="h-3.5 w-3.5" />} label={t('aurion.lares_tool_rotate')} onClick={() => void rotateSelectedWall()} />
+                <MiniButton icon={<Crosshair className="h-3.5 w-3.5" />} label={t('aurion.vdm_align')} onClick={() => void applyWallConstraint('aligned')} onHoverChange={(hovered) => previewConstraint(hovered ? 'aligned' : null)} />
               </div>
             ) : null}
             {selectedWall ? (
               <div className="mt-3 grid grid-cols-2 gap-2">
-                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label="Horizontal" onClick={() => void applyWallConstraint('horizontal')} onHoverChange={(hovered) => previewConstraint(hovered ? 'horizontal' : null)} />
-                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label="Vertical" onClick={() => void applyWallConstraint('vertical')} onHoverChange={(hovered) => previewConstraint(hovered ? 'vertical' : null)} />
-                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label="Paralela" onClick={() => void applyWallConstraint('parallel')} onHoverChange={(hovered) => previewConstraint(hovered ? 'parallel' : null)} />
-                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label="Perpendicular" onClick={() => void applyWallConstraint('perpendicular')} onHoverChange={(hovered) => previewConstraint(hovered ? 'perpendicular' : null)} />
-                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label="Offset" onClick={() => void applyWallConstraint('offset')} onHoverChange={(hovered) => previewConstraint(hovered ? 'offset' : null)} />
-                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label="Lock" onClick={() => void applyWallConstraint('lock')} onHoverChange={(hovered) => previewConstraint(hovered ? 'lock' : null)} />
+                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label={t('aurion.vplan_horizontal')} onClick={() => void applyWallConstraint('horizontal')} onHoverChange={(hovered) => previewConstraint(hovered ? 'horizontal' : null)} />
+                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label={t('aurion.vplan_vertical')} onClick={() => void applyWallConstraint('vertical')} onHoverChange={(hovered) => previewConstraint(hovered ? 'vertical' : null)} />
+                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label={t('aurion.vplan_paralela')} onClick={() => void applyWallConstraint('parallel')} onHoverChange={(hovered) => previewConstraint(hovered ? 'parallel' : null)} />
+                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label={t('aurion.vdm_perpendicular')} onClick={() => void applyWallConstraint('perpendicular')} onHoverChange={(hovered) => previewConstraint(hovered ? 'perpendicular' : null)} />
+                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label={t('aurion.cmd_mod_offset')} onClick={() => void applyWallConstraint('offset')} onHoverChange={(hovered) => previewConstraint(hovered ? 'offset' : null)} />
+                <MiniButton icon={<Lock className="h-3.5 w-3.5" />} label={t('aurion.vplan_lock')} onClick={() => void applyWallConstraint('lock')} onHoverChange={(hovered) => previewConstraint(hovered ? 'lock' : null)} />
               </div>
             ) : null}
             <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
               {constraintPreview
-                ? `Preview ativo: ${constraintPreview.label}.`
+                ? t('aurion.vplan_preview_ativo_label', undefined, { label: constraintPreview.label })
                 : temporaryDimension && showDimensionGeometry
-                  ? `Preview ${temporaryDimension.value.toFixed(2)} m com snap ${snapPreview?.label || 'grid'} em ${activeScaleLabel}.`
-                  : `Passe o cursor no canvas para ver hover, snap e preview de modelagem. Grid ${planGridStep} m em ${activeScaleLabel}.`}
+                  ? t('aurion.vplan_preview_value_m_com_snap_snap_em_scale', undefined, { value: temporaryDimension.value.toFixed(2), snap: snapPreview?.label || t('aurion.grid_lower'), scale: activeScaleLabel })
+                  : t('aurion.vplan_passe_o_cursor_no_canvas_para_ver_hover_snap_e_preview_de_modela', undefined, { step: planGridStep, scale: activeScaleLabel })}
             </div>
             {solverState.conflicts.length ? (
               <div className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-900">
@@ -6163,19 +6165,19 @@ export const VestaPlanCanvas: React.FC<VestaPlanCanvasProps> = ({
 
         {showWorkspaceHud ? (
           <div className="pointer-events-none absolute bottom-4 left-4 rounded-2xl border border-slate-200 bg-white/88 px-4 py-3 shadow-sm">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">Workspace HUD</div>
+            <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">{t('aurion.vplan_workspace_hud')}</div>
             <div className="mt-1 text-sm font-semibold text-slate-900">
-              {visibleWalls.length ? `${visibleWalls.length} parede(s)` : 'Canvas pronto para modelagem'}
+              {visibleWalls.length ? t('aurion.saturno_count_wall_s_template', undefined, { count: visibleWalls.length }) : t('aurion.vplan_canvas_pronto_para_modelagem')}
             </div>
             <div className="mt-2 flex flex-wrap gap-2 text-[11px] text-slate-600">
-              <span className="rounded-full border border-slate-200 bg-white px-2 py-1">origem 0,0</span>
-              <span className="rounded-full border border-slate-200 bg-white px-2 py-1">snap {snapPreview?.label || 'grid'}</span>
+              <span className="rounded-full border border-slate-200 bg-white px-2 py-1">{t('aurion.vplan_origem_0_0')}</span>
+              <span className="rounded-full border border-slate-200 bg-white px-2 py-1">{t('aurion.snap_lower')} {snapPreview?.label || t('aurion.grid_lower')}</span>
               {visibleWalls.length ? (
                 <>
-                  <span className="rounded-full border border-slate-200 bg-white px-2 py-1">hover {hoveredWallId || 'livre'}</span>
-                  <span className="rounded-full border border-slate-200 bg-white px-2 py-1">selecao {selectedElementIds.length || 0}</span>
-                  <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-1 text-amber-700">host {activeHostWall?.id || 'nenhum'}</span>
-                  <span className="rounded-full border border-slate-200 bg-white px-2 py-1">escala {activeScaleLabel}</span>
+                  <span className="rounded-full border border-slate-200 bg-white px-2 py-1">{t('aurion.vplan_hover')} {hoveredWallId || t('aurion.console_free')}</span>
+                  <span className="rounded-full border border-slate-200 bg-white px-2 py-1">{t('aurion.ws_selection')} {selectedElementIds.length || 0}</span>
+                  <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-1 text-amber-700">{t('aurion.vplan_host')} {activeHostWall?.id || t('aurion.lares_none')}</span>
+                  <span className="rounded-full border border-slate-200 bg-white px-2 py-1">{t('aurion.scale_lower')} {activeScaleLabel}</span>
                 </>
               ) : null}
             </div>
