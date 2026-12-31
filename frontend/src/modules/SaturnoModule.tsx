@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { BIMViewer } from '@/components/viewer'
 import { projectsAPI } from '@/api/projects'
 import { Button, Card, CardContent, CardHeader, CardTitle, Input } from '@/components/ui'
@@ -159,6 +160,7 @@ function toRecord(value: unknown): Record<string, unknown> | null {
 }
 
 export const SaturnoModule: React.FC = () => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const currentProject = useAppStore((state) => state.currentProject)
   const [projectId, setProjectId] = React.useState(currentProject?.id || '')
   const [month, setMonth] = React.useState(currentMonth())
@@ -178,7 +180,7 @@ export const SaturnoModule: React.FC = () => {
   const [revisionHistory, setRevisionHistory] = React.useState<RevisionSummary[]>([])
   const [projectFeedback, setProjectFeedback] = React.useState<Record<string, unknown>>({})
   const [busyAction, setBusyAction] = React.useState<BusyAction>('')
-  const [statusMessage, setStatusMessage] = React.useState('Carregue a cena Vesta para gerar quantitativos e orcamento.')
+  const [statusMessage, setStatusMessage] = React.useState(t('aurion.saturno_load_the_vesta_scene_to_generate_quantities_and'))
   const [errorMessage, setErrorMessage] = React.useState('')
   const [, startTransition] = React.useTransition()
   const pushLog = useRuntimeFeedbackStore((state) => state.pushLog)
@@ -197,9 +199,9 @@ export const SaturnoModule: React.FC = () => {
     try {
       const snapshot = await fetchVestaSceneSnapshot()
       startTransition(() => setSceneSnapshot(snapshot))
-      setStatusMessage('Cena Vesta carregada para quantificacao e orcamento.')
+      setStatusMessage(t('aurion.saturno_vesta_scene_loaded_for_quantification_and_budgeting'))
     } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : 'Falha ao carregar cena Vesta.')
+      setErrorMessage(error instanceof Error ? error.message : t('aurion.merc_failed_to_load_vesta_scene'))
     } finally {
       setBusyAction('')
     }
@@ -240,7 +242,7 @@ export const SaturnoModule: React.FC = () => {
     }
     startTransition(() => setSceneSnapshot(nextScene))
     setBudget((currentBudget) => (currentBudget ? ensureNonZeroBudget(fallbackBudgetFromScene(nextScene, month, uf), nextScene) : currentBudget))
-    setStatusMessage('Saturno recalculado a partir do ProjectStore.')
+    setStatusMessage(t('aurion.saturno_saturno_recalculated_from_the_projectstore'))
   }, [month, projectRevision, uf])
 
   const refreshRevisionHistory = React.useCallback(async () => {
@@ -262,9 +264,9 @@ export const SaturnoModule: React.FC = () => {
     if (!projectId) {
       return {
         kind: 'needs_publish_revision' as const,
-        title: 'Saturno precisa de um projeto conectado',
-        detail: 'Informe ou abra um project_id real antes de publicar custos, historico e handoff manual.',
-        actions: [{ label: 'Atualizar contexto', onClick: () => void refreshRevisionHistory(), variant: 'outline' as const }],
+        title: t('aurion.saturno_saturno_needs_a_connected_project'),
+        detail: t('aurion.saturno_enter_or_open_a_real_project_id_before'),
+        actions: [{ label: t('aurion.vdm_refresh_context'), onClick: () => void refreshRevisionHistory(), variant: 'outline' as const }],
       }
     }
 
@@ -275,14 +277,14 @@ export const SaturnoModule: React.FC = () => {
     if (!revisionHistory.length) {
       return {
         kind: 'needs_publish_revision' as const,
-        title: 'Saturno ainda nao encontrou revisoes publicadas',
-        detail: 'Carregue a cena Vesta, gere o orcamento e faca publish manual para liberar o historico revision-aware.',
-        actions: [{ label: 'Atualizar revisoes', onClick: () => void refreshRevisionHistory(), variant: 'outline' as const }],
+        title: t('aurion.saturno_saturno_has_not_found_published_revisions_yet'),
+        detail: t('aurion.saturno_load_the_vesta_scene_generate_the_budget_and'),
+        actions: [{ label: t('aurion.merc_refresh_revisions'), onClick: () => void refreshRevisionHistory(), variant: 'outline' as const }],
       }
     }
 
     return null
-  }, [errorMessage, projectId, refreshRevisionHistory, revisionHistory.length])
+  }, [errorMessage, projectId, refreshRevisionHistory, revisionHistory.length, i18nTick])
   const hiddenTechnicalIssue = isProductSurfaceTechnicalErrorMessage(errorMessage)
   const visibleWorkspaceState = hiddenTechnicalIssue ? null : workspaceState
 
@@ -297,14 +299,14 @@ export const SaturnoModule: React.FC = () => {
     hiddenTechnicalIssueRef.current = errorMessage
     pushLog({
       source: 'Saturno debug',
-      level: 'warning',
+      level: t('aurion.saturno_warning'),
       message: errorMessage,
     })
   }, [errorMessage, hiddenTechnicalIssue, pushLog])
 
   const generateBudget = async () => {
     if (!sceneSnapshot) {
-      setErrorMessage('Carregue a cena Vesta antes de gerar o orcamento.')
+      setErrorMessage(t('aurion.saturno_load_the_vesta_scene_before_generating_the_budget'))
       return
     }
 
@@ -325,18 +327,18 @@ export const SaturnoModule: React.FC = () => {
 
     if (response.error || !response.data) {
       setBudget(fallbackBudgetFromScene(sceneSnapshot, month, uf))
-      setStatusMessage('Orcamento realista gerado localmente a partir da cena atual do Vesta.')
-      setErrorMessage(response.error || 'Saturno backend indisponivel; fallback local aplicado.')
+      setStatusMessage(t('aurion.saturno_realistic_budget_generated_locally_from_the_current_vesta'))
+      setErrorMessage(response.error || t('aurion.saturno_saturno_backend_unavailable_local_fallback_applied'))
       return
     }
 
     setBudget(ensureNonZeroBudget(response.data, sceneSnapshot))
-    setStatusMessage('Orcamento gerado a partir da cena atual do Vesta.')
+    setStatusMessage(t('aurion.saturno_budget_generated_from_the_current_vesta_scene'))
   }
 
   const searchSINAPI = async () => {
     if (!sinapiQuery.trim()) {
-      setErrorMessage('Informe um termo para buscar itens SINAPI.')
+      setErrorMessage(t('aurion.saturno_enter_a_term_to_search_sinapi_items'))
       return
     }
 
@@ -367,12 +369,12 @@ export const SaturnoModule: React.FC = () => {
     setSinapiResults(searchResponse.data?.items ?? [])
     setSelectedItem(itemPayload)
     setSelectedPrice(pricePayload)
-    setStatusMessage(`Busca SINAPI executada com ${searchResponse.data?.count ?? 0} resultados.`)
+    setStatusMessage(t('aurion.saturno_sinapi_search_run_with_count_results_template', undefined, { count: searchResponse.data?.count ?? 0 }))
   }
 
   const searchCompositions = async () => {
     if (!compositionQuery.trim()) {
-      setErrorMessage('Informe um termo para buscar composicoes.')
+      setErrorMessage(t('aurion.saturno_enter_a_term_to_search_compositions'))
       return
     }
 
@@ -401,12 +403,12 @@ export const SaturnoModule: React.FC = () => {
 
     setBusyAction('')
     setCompositionResults(response.data?.items ?? [])
-    setStatusMessage(`Busca de composicoes executada com ${response.data?.count ?? 0} resultados.`)
+    setStatusMessage(t('aurion.saturno_composition_search_run_with_count_results_template', undefined, { count: response.data?.count ?? 0 }))
   }
 
   const computeComposition = async () => {
     if (!compositionCode.trim()) {
-      setErrorMessage('Informe um composition_code antes de calcular.')
+      setErrorMessage(t('aurion.saturno_enter_a_composition_code_before_calculating'))
       return
     }
 
@@ -427,7 +429,7 @@ export const SaturnoModule: React.FC = () => {
     }
 
     setCompositionCost(toRecord(response.data))
-    setStatusMessage('Composicao calculada com sucesso.')
+    setStatusMessage(t('aurion.saturno_composition_calculated_successfully'))
   }
 
   const runProjectAction = async (
@@ -436,7 +438,7 @@ export const SaturnoModule: React.FC = () => {
     successMessage: string
   ) => {
     if (!projectId) {
-      setErrorMessage('Informe um project_id para conectar o orcamento ao projeto.')
+      setErrorMessage(t('aurion.saturno_enter_a_project_id_to_connect_the_budget'))
       return
     }
 
@@ -477,41 +479,41 @@ export const SaturnoModule: React.FC = () => {
   )
   const decisionImpact = React.useMemo(() => {
     if (!budget) {
-      return 'Gere o orcamento para ver os principais direcionadores de custo da decisao de projeto.'
+      return t('aurion.saturno_generate_the_budget_to_see_the_main_cost')
     }
     if (!costDrivers.length) {
-      return 'O orçamento ainda não tem drivers suficientes para leitura visual de impacto.'
+      return t('aurion.saturno_the_budget_does_not_yet_have_enough_drivers')
     }
     const lead = costDrivers[0]
     const signals: string[] = []
     if (sceneCounts.walls > 0) {
-      signals.push(`${sceneCounts.walls} parede(s)`)
+      signals.push(t('aurion.saturno_count_wall_s_template', undefined, { count: sceneCounts.walls }))
     }
     if (sceneCounts.slabs > 0) {
-      signals.push(`${sceneCounts.slabs} laje(s)`)
+      signals.push(t('aurion.saturno_count_slab_s_template', undefined, { count: sceneCounts.slabs }))
     }
     if ((budget?.regional_preview as any)?.fallback_mode) {
-      signals.push(`fallback ${String((budget.regional_preview as any).fallback_mode)}`)
+      signals.push(t('aurion.saturno_fallback_mode_template', undefined, { mode: String((budget.regional_preview as any).fallback_mode) }))
     }
-    return `Maior driver atual: ${lead.key} com ${formatCurrency(lead.totalCost)}. Impacto visual derivado de ${signals.join(' | ') || 'decisões geométricas do projeto'}.`
-  }, [budget, costDrivers, sceneCounts.slabs, sceneCounts.walls])
+    return t('aurion.saturno_largest_current_driver_key_with_total_visual_impact_template', undefined, { key: lead.key, total: formatCurrency(lead.totalCost), signals: signals.join(' | ') || t('aurion.saturno_project_geometry_decisions') })
+  }, [budget, costDrivers, sceneCounts.slabs, sceneCounts.walls, i18nTick])
 
   const minervaCostSuggestions = React.useMemo(() => {
     const suggestions: string[] = []
     if (costDrivers[0]) {
-      suggestions.push(`Driver principal: ${costDrivers[0].key} com ${formatCurrency(costDrivers[0].totalCost)}.`)
+      suggestions.push(t('aurion.saturno_main_driver_key_with_total_template', undefined, { key: costDrivers[0].key, total: formatCurrency(costDrivers[0].totalCost) }))
     }
     if (costDrivers[1]) {
-      suggestions.push(`Segundo driver: ${costDrivers[1].key} com ${formatCurrency(costDrivers[1].totalCost)}.`)
+      suggestions.push(t('aurion.saturno_second_driver_key_with_total_template', undefined, { key: costDrivers[1].key, total: formatCurrency(costDrivers[1].totalCost) }))
     }
     if (budget?.regional_preview?.fallback_mode) {
-      suggestions.push(`Fallback atual: ${String(budget.regional_preview.fallback_mode)} em ${String(budget.regional_preview.uf || uf)}.`)
+      suggestions.push(t('aurion.saturno_current_fallback_mode_in_uf_template', undefined, { mode: String(budget.regional_preview.fallback_mode), uf: String(budget.regional_preview.uf || uf) }))
     }
     if (totals?.missing_prices_count) {
-      suggestions.push(`Existem ${totals.missing_prices_count} item(ns) com preco faltante a revisar.`)
+      suggestions.push(t('aurion.saturno_there_are_count_item_s_with_missing_prices_template', undefined, { count: totals.missing_prices_count }))
     }
     return suggestions.slice(0, 4)
-  }, [budget?.regional_preview?.fallback_mode, budget?.regional_preview?.uf, costDrivers, totals?.missing_prices_count, uf])
+  }, [budget?.regional_preview?.fallback_mode, budget?.regional_preview?.uf, costDrivers, totals?.missing_prices_count, uf, i18nTick])
   const minervaCostFindings = React.useMemo(
     () => {
       const findings: Array<{
@@ -526,11 +528,11 @@ export const SaturnoModule: React.FC = () => {
 
       if (!sceneSnapshot) {
         findings.push({
-          title: 'Cena do Vesta indisponivel',
-          detail: 'Saturno ainda nao recebeu um snapshot valido da arquitetura.',
-          impact: 'Sem cena, nao ha quantitativos confiaveis para gerar custo, drivers ou publish comercial.',
+          title: t('aurion.saturno_vesta_scene_unavailable'),
+          detail: t('aurion.saturno_saturno_has_not_received_a_valid_architecture_snapshot'),
+          impact: t('aurion.saturno_without_a_scene_there_are_no_reliable_quantities'),
           severity: 'high',
-          actionLabel: 'Atualizar cena',
+          actionLabel: t('aurion.saturno_refresh_scene'),
           onAction: () => {
             void loadSceneSnapshot()
           },
@@ -540,11 +542,11 @@ export const SaturnoModule: React.FC = () => {
 
       if (sceneSnapshot && !budget) {
         findings.push({
-          title: 'Nenhum custo calculado',
-          detail: 'A cena atual ja esta carregada, mas ainda nao foi transformada em orcamento.',
-          impact: 'Sem custo calculado, a narrativa comercial do projeto fica sem numero, driver e closeout.',
+          title: t('aurion.saturno_no_cost_calculated'),
+          detail: t('aurion.saturno_the_current_scene_is_already_loaded_but_has'),
+          impact: t('aurion.saturno_without_a_calculated_cost_the_project_s_commercial'),
           severity: 'high',
-          actionLabel: 'Gerar orcamento',
+          actionLabel: t('aurion.saturno_generate_budget'),
           onAction: generateBudget,
           actionDisabled: busyAction === 'budget',
         })
@@ -552,11 +554,11 @@ export const SaturnoModule: React.FC = () => {
 
       if (sceneSnapshot && sceneCounts.walls === 0 && sceneCounts.slabs === 0) {
         findings.push({
-          title: 'Modelo sem base quantificavel',
-          detail: 'A cena carregada nao trouxe paredes ou lajes suficientes para o custo principal.',
-          impact: 'O orcamento tende a ficar subdimensionado ou vazio para fechamento comercial.',
+          title: t('aurion.saturno_model_without_a_quantifiable_base'),
+          detail: t('aurion.saturno_the_loaded_scene_did_not_bring_enough_walls'),
+          impact: t('aurion.saturno_the_budget_tends_to_be_undersized_or_empty'),
           severity: 'medium',
-          actionLabel: 'Atualizar cena',
+          actionLabel: t('aurion.saturno_refresh_scene'),
           onAction: () => {
             void loadSceneSnapshot()
           },
@@ -566,11 +568,11 @@ export const SaturnoModule: React.FC = () => {
 
       if (totals?.missing_prices_count) {
         findings.push({
-          title: 'Itens com preco faltante',
-          detail: `${totals.missing_prices_count} item(ns) ainda estao sem preco consolidado.`,
-          impact: 'O subtotal e a leitura de driver podem ficar conservadores demais para proposta comercial.',
+          title: t('aurion.saturno_items_with_missing_prices'),
+          detail: t('aurion.saturno_count_item_s_still_have_no_consolidated_price_template', undefined, { count: totals.missing_prices_count }),
+          impact: t('aurion.saturno_the_subtotal_and_driver_reading_may_be_too'),
           severity: 'medium',
-          actionLabel: 'Buscar composicoes',
+          actionLabel: t('aurion.saturno_search_compositions'),
           onAction: searchCompositions,
           actionDisabled: busyAction === 'composition-search',
         })
@@ -578,11 +580,11 @@ export const SaturnoModule: React.FC = () => {
 
       if (projectId && !revisionHistory.length) {
         findings.push({
-          title: 'Historico de custo ainda nao publicado',
-          detail: 'Saturno ainda nao encontrou revisoes versionadas para este projeto.',
-          impact: 'Sem publish, o custo nao fecha o ciclo de auditoria e handoff do produto.',
+          title: t('aurion.saturno_cost_history_not_published_yet'),
+          detail: t('aurion.saturno_saturno_has_not_found_versioned_revisions_for_this'),
+          impact: t('aurion.saturno_without_publishing_the_cost_does_not_close_the'),
           severity: 'medium',
-          actionLabel: 'Atualizar revisoes',
+          actionLabel: t('aurion.merc_refresh_revisions'),
           onAction: () => {
             void refreshRevisionHistory()
           },
@@ -604,57 +606,58 @@ export const SaturnoModule: React.FC = () => {
       sceneSnapshot,
       searchCompositions,
       totals?.missing_prices_count,
+      i18nTick,
     ]
   )
   const saturnoHero = React.useMemo(() => {
     if (!sceneSnapshot) {
       return {
-        title: 'Carregar cena Vesta',
-        detail: 'Traga o modelo base para abrir Saturno como consequencia visual da arquitetura, nao como console isolado.',
-        label: busyAction === 'scene' ? 'Atualizando cena...' : 'Atualizar cena Vesta',
+        title: t('aurion.saturno_load_vesta_scene'),
+        detail: t('aurion.saturno_bring_the_base_model_to_open_saturno_as'),
+        label: busyAction === 'scene' ? t('aurion.saturno_refreshing_scene') : t('aurion.saturno_refresh_vesta_scene'),
         onClick: () => {
           void loadSceneSnapshot()
         },
         disabled: busyAction === 'scene',
-        outcome: 'Cena e quantitativos visiveis no viewer',
+        outcome: t('aurion.saturno_scene_and_quantities_visible_in_the_viewer'),
       }
     }
 
     if (!budget) {
       return {
-        title: 'Gerar orcamento',
-        detail: 'Transforme a cena atual em custo navegavel antes de entrar em busca detalhada de item ou composicao.',
-        label: busyAction === 'budget' ? 'Gerando...' : 'Gerar orcamento',
+        title: t('aurion.saturno_generate_budget'),
+        detail: t('aurion.saturno_turn_the_current_scene_into_navigable_cost_before'),
+        label: busyAction === 'budget' ? t('aurion.urb_generating') : t('aurion.saturno_generate_budget'),
         onClick: generateBudget,
         disabled: busyAction === 'budget',
-        outcome: 'Resumo de custo e drivers no rail lateral',
+        outcome: t('aurion.saturno_cost_and_driver_summary_in_the_side_rail'),
       }
     }
 
     if (projectId && !revisionHistory.length) {
       return {
-        title: 'Publicar leitura de custo',
-        detail: 'Feche o ciclo commercial-safe publicando o snapshot versionado antes do handoff federado.',
-        label: busyAction === 'publish' ? 'Publicando...' : 'Publish Saturno',
+        title: t('aurion.saturno_publish_cost_reading'),
+        detail: t('aurion.saturno_close_the_commercial_safe_cycle_by_publishing_the'),
+        label: busyAction === 'publish' ? t('aurion.merc_publishing') : t('aurion.saturno_publish_saturno'),
         onClick: () => {
           void runProjectAction(
             'publish',
             () => saturnoAPI.publishProject(projectId),
-            'Estado Saturno publicado para o projeto.'
+            t('aurion.saturno_saturno_state_published_for_the_project')
           )
         },
         disabled: !projectId || busyAction === 'publish',
-        outcome: 'Historico de custo pronto para demo e auditoria',
+        outcome: t('aurion.saturno_cost_history_ready_for_demo_and_audit'),
       }
     }
 
     return {
-      title: 'Ler drivers e fechar proposta',
+      title: t('aurion.saturno_read_drivers_and_close_the_proposal'),
       detail: decisionImpact,
-      label: busyAction === 'sinapi' ? 'Buscando...' : 'Buscar SINAPI',
+      label: busyAction === 'sinapi' ? t('aurion.saturno_searching') : t('aurion.saturno_search_sinapi'),
       onClick: searchSINAPI,
       disabled: busyAction === 'sinapi',
-      outcome: 'Cena, custo e referencia de mercado no mesmo fluxo',
+      outcome: t('aurion.saturno_scene_cost_and_market_reference_in_the_same'),
     }
   }, [
     budget,
@@ -667,25 +670,26 @@ export const SaturnoModule: React.FC = () => {
     runProjectAction,
     sceneSnapshot,
     searchSINAPI,
+    i18nTick,
   ])
   const saturnoCanvasHud = React.useMemo(
     () => ({
-      title: 'Saturno visual',
+      title: t('aurion.saturno_visual_saturno'),
       currentTool: saturnoHero.title,
       interactionState: busyAction || 'idle',
       instructions: [
         saturnoHero.detail,
         budget
-          ? 'Use o rail direito para validar drivers, SINAPI e publish.'
-          : 'Use a acao hero no viewer antes de abrir composicoes detalhadas.',
+          ? t('aurion.saturno_use_the_right_rail_to_validate_drivers_sinapi')
+          : t('aurion.saturno_use_the_hero_action_in_the_viewer_before'),
       ],
-      snapState: sceneSnapshot ? 'snapshot: carregado' : 'snapshot: pendente',
-      gridState: `${sceneCounts.walls} paredes | ${sceneCounts.slabs} lajes | ${month} ${uf}`,
+      snapState: sceneSnapshot ? t('aurion.saturno_snapshot_loaded') : t('aurion.saturno_snapshot_pending'),
+      gridState: t('aurion.saturno_walls_walls_slabs_slabs_month_uf_template', undefined, { walls: sceneCounts.walls, slabs: sceneCounts.slabs, month: month, uf: uf }),
       badges: [
-        projectId ? `Projeto ${projectId}` : 'Projeto local',
-        budget ? `Subtotal ${formatCurrency(subtotalValue)}` : 'Sem orcamento',
-        `Itens ${budget?.items?.length ?? 0}`,
-        revisionHistory.length ? `Revisoes ${revisionHistory.length}` : 'Sem publish',
+        projectId ? t('aurion.saturno_project_projectid_template', undefined, { projectId: projectId }) : t('aurion.local_project'),
+        budget ? t('aurion.saturno_subtotal_total_template', undefined, { total: formatCurrency(subtotalValue) }) : t('aurion.saturno_no_budget'),
+        t('aurion.saturno_items_count_template', undefined, { count: budget?.items?.length ?? 0 }),
+        revisionHistory.length ? t('aurion.saturno_revisions_count_template', undefined, { count: revisionHistory.length }) : t('aurion.saturno_no_publish'),
       ],
     }),
     [
@@ -701,6 +705,7 @@ export const SaturnoModule: React.FC = () => {
       sceneSnapshot,
       subtotalValue,
       uf,
+      i18nTick,
     ]
   )
 
@@ -721,8 +726,8 @@ export const SaturnoModule: React.FC = () => {
           </div>
           <div className="pointer-events-none absolute right-4 top-4 z-20 flex max-w-[320px] flex-wrap justify-end gap-2">
             {[
-              sceneSnapshot ? 'Cena pronta' : 'Cena pendente',
-              budget ? 'Budget pronto' : 'Budget pendente',
+              sceneSnapshot ? t('aurion.saturno_scene_ready') : t('aurion.saturno_scene_pending'),
+              budget ? t('aurion.saturno_budget_ready') : t('aurion.saturno_budget_pending'),
               `${month} | ${uf}`,
             ].map((item) => (
               <div
@@ -735,29 +740,29 @@ export const SaturnoModule: React.FC = () => {
           </div>
           <div className="pointer-events-none absolute left-4 top-4 z-20 flex max-w-[260px] flex-wrap gap-2">
             <span className="rounded-full border border-white/15 bg-slate-950/72 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-slate-100 backdrop-blur">
-              cena -&gt; custo
+              {t('aurion.saturno_scene_cost_2')}
             </span>
             <span className="rounded-full border border-emerald-200/40 bg-emerald-300/12 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-emerald-100">
-              demo comercial
+              {t('aurion.saturno_commercial_demo')}
             </span>
           </div>
           <div className="pointer-events-auto absolute left-1/2 top-20 z-20 w-[min(540px,calc(100%-2rem))] -translate-x-1/2 rounded-[30px] border border-emerald-100 bg-[linear-gradient(135deg,rgba(240,253,250,0.97)_0%,rgba(255,255,255,0.94)_100%)] p-6 shadow-[0_28px_68px_rgba(15,23,42,0.22)] backdrop-blur">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                Primeira acao
+                {t('aurion.merc_first_action')}
               </div>
               <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-[10px] font-medium text-emerald-700">
-                SEM RUIDO TECNICO
+                {t('aurion.merc_no_technical_noise')}
               </span>
             </div>
             <div className="mt-2 text-3xl font-semibold text-slate-900">{saturnoHero.title}</div>
             <div className="mt-2 text-sm leading-6 text-slate-600">{saturnoHero.detail}</div>
             <div className="mt-4 flex flex-wrap gap-2 text-[11px]">
               <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-emerald-700">
-                modelo {'->'} custo
+                {t('aurion.saturno_model')} {'->'} {t('aurion.saturno_cost')}
               </span>
               <span className="rounded-full border border-slate-200 bg-white px-2 py-1 text-slate-600">
-                resultado: {saturnoHero.outcome}
+                {t('aurion.merc_result')} {saturnoHero.outcome}
               </span>
             </div>
             <div className="mt-5 flex flex-wrap gap-2">
@@ -772,7 +777,7 @@ export const SaturnoModule: React.FC = () => {
                 onClick={() => void refreshRevisionHistory()}
                 disabled={!projectId}
               >
-                Atualizar historico
+                {t('aurion.saturno_refresh_history')}
               </Button>
             </div>
           </div>
@@ -782,33 +787,33 @@ export const SaturnoModule: React.FC = () => {
           <div className="space-y-4">
             <div className="rounded-[28px] border border-slate-200 bg-white p-4 shadow-sm">
               <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-                Produto ativo
+                {t('aurion.merc_active_product')}
               </div>
               <div className="mt-2 text-2xl font-semibold text-slate-900">Saturno</div>
               <div className="mt-1 text-sm font-medium text-slate-700">
-                Cena Vesta {'->'} orcamento {'->'} SINAPI {'->'} publish
+                Cena Vesta {'->'} {t('aurion.saturno_budget')} {'->'} SINAPI {'->'} publish
               </div>
               <div className="mt-2 text-sm text-slate-500">{decisionImpact}</div>
               <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
                 <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3">
-                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Snapshot</div>
-                  <div className="mt-1 font-semibold text-slate-900">{sceneSnapshot ? 'carregado' : 'pendente'}</div>
+                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.saturno_snapshot')}</div>
+                  <div className="mt-1 font-semibold text-slate-900">{sceneSnapshot ? t('aurion.saturno_loaded') : t('aurion.plat_pending')}</div>
                 </div>
                 <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3">
-                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Budget</div>
-                  <div className="mt-1 font-semibold text-slate-900">{budget ? 'calculado' : 'pendente'}</div>
+                  <div className="text-[11px] uppercase tracking-[0.18em] text-slate-500">{t('aurion.toolbar_budget')}</div>
+                  <div className="mt-1 font-semibold text-slate-900">{budget ? t('aurion.saturno_calculated') : t('aurion.plat_pending')}</div>
                 </div>
               </div>
             </div>
 
             <Card>
               <CardHeader>
-                <CardTitle>Cena e orcamento</CardTitle>
+                <CardTitle>{t('aurion.saturno_scene_and_budget')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="grid grid-cols-3 gap-3">
                   <label className="block space-y-1">
-                    <span className="text-xs font-medium uppercase tracking-wide text-slate-500">Mes</span>
+                    <span className="text-xs font-medium uppercase tracking-wide text-slate-500">{t('aurion.saturno_month')}</span>
                     <Input value={month} onChange={(event) => setMonth(event.target.value)} />
                   </label>
                   <label className="block space-y-1">
@@ -828,7 +833,7 @@ export const SaturnoModule: React.FC = () => {
                     onClick={() => void loadSceneSnapshot()}
                     disabled={busyAction === 'scene'}
                   >
-                    {busyAction === 'scene' ? 'Atualizando cena...' : 'Atualizar cena Vesta'}
+                    {busyAction === 'scene' ? t('aurion.saturno_refreshing_scene') : t('aurion.saturno_refresh_vesta_scene')}
                   </Button>
                   <Button
                     type="button"
@@ -836,22 +841,22 @@ export const SaturnoModule: React.FC = () => {
                     onClick={generateBudget}
                     disabled={!sceneSnapshot || busyAction === 'budget'}
                   >
-                    {busyAction === 'budget' ? 'Gerando...' : 'Gerar orcamento'}
+                    {busyAction === 'budget' ? t('aurion.urb_generating') : t('aurion.saturno_generate_budget')}
                   </Button>
                 </div>
                 {visibleWorkspaceState ? (
                   <WorkspaceStatePanel state={visibleWorkspaceState} surface="workflow" />
                 ) : null}
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700" data-testid="saturno-scene-status">
-                  <div>Paredes: {sceneCounts.walls}</div>
-                  <div>Lajes: {sceneCounts.slabs}</div>
-                  <div>Portas: {sceneCounts.doors}</div>
-                  <div>Janelas: {sceneCounts.windows}</div>
+                  <div>{t('aurion.saturno_walls_count_template', undefined, { count: sceneCounts.walls })}</div>
+                  <div>{t('aurion.saturno_slabs_count_template', undefined, { count: sceneCounts.slabs })}</div>
+                  <div>{t('aurion.saturno_doors_count_template', undefined, { count: sceneCounts.doors })}</div>
+                  <div>{t('aurion.saturno_windows_count_template', undefined, { count: sceneCounts.windows })}</div>
                 </div>
                 <p className="text-sm text-slate-600" data-testid="saturno-status-message">{statusMessage}</p>
                 {hiddenTechnicalIssue ? (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">
-                    Nenhum erro tecnico aparece na superficie principal. O fluxo continua com cena, custo e publish em sequencia.
+                    {t('aurion.saturno_no_technical_error_appears_on_the_main_surface')}
                   </div>
                 ) : errorMessage ? (
                   <p className="text-sm text-rose-700">{errorMessage}</p>
@@ -861,60 +866,60 @@ export const SaturnoModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Orcamento navegavel</CardTitle>
+                <CardTitle>{t('aurion.saturno_navigable_budget')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 text-sm">
                 <div className="grid grid-cols-2 gap-3" data-testid="saturno-budget-summary">
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Subtotal</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.saturno_subtotal')}</div>
                     <div className="mt-1 font-semibold text-slate-900">
-                      {subtotalValue === null ? 'Aguardando' : formatCurrency(subtotalValue)}
+                      {subtotalValue === null ? t('aurion.saturno_waiting') : formatCurrency(subtotalValue)}
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Precos faltantes</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.saturno_missing_prices')}</div>
                     <div className="mt-1 font-semibold text-slate-900">{totals?.missing_prices_count ?? 0}</div>
                   </div>
                 </div>
                 <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-700">
-                    <div className="uppercase tracking-wide text-slate-500">SINAPI consistency</div>
+                    <div className="uppercase tracking-wide text-slate-500">{t('aurion.saturno_sinapi_consistency')}</div>
                     <div className="mt-1 font-semibold text-slate-900">
-                      {budget?.sinapi_available && Number(totals?.missing_prices_count ?? 0) === 0 ? 'pass' : 'warning'}
+                      {budget?.sinapi_available && Number(totals?.missing_prices_count ?? 0) === 0 ? t('aurion.saturno_pass') : t('aurion.saturno_warning')}
                     </div>
                   </div>
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-700">
-                    <div className="uppercase tracking-wide text-slate-500">Cost aggregation</div>
-                    <div className="mt-1 font-semibold text-slate-900">{budget?.breakdown ? 'pass' : 'pending'}</div>
+                    <div className="uppercase tracking-wide text-slate-500">{t('aurion.saturno_cost_aggregation')}</div>
+                    <div className="mt-1 font-semibold text-slate-900">{budget?.breakdown ? t('aurion.saturno_pass') : t('aurion.badge_pending')}</div>
                   </div>
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-700">
-                    <div className="uppercase tracking-wide text-slate-500">Regional preview</div>
-                    <div className="mt-1 font-semibold text-slate-900">{budget?.regional_preview ? 'ready' : 'pending'}</div>
+                    <div className="uppercase tracking-wide text-slate-500">{t('aurion.saturno_regional_preview')}</div>
+                    <div className="mt-1 font-semibold text-slate-900">{budget?.regional_preview ? t('aurion.badge_ready') : t('aurion.badge_pending')}</div>
                   </div>
                 </div>
                 {budget?.regional_preview ? (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
-                    UF {String(budget.regional_preview.uf || uf)} | mes {String(budget.regional_preview.month || month)} | fallback {String(budget.regional_preview.fallback_mode || 'n/a')} | SINAPI {budget.regional_preview.sinapi_available ? 'ativo' : 'indisponivel'}
+                    {t('aurion.saturno_state_uf_month_month_fallback_mode_sinapi_state_template', undefined, { uf: String(budget.regional_preview.uf || uf), month: String(budget.regional_preview.month || month), mode: String(budget.regional_preview.fallback_mode || 'n/a'), state: budget.regional_preview.sinapi_available ? t('aurion.badge_active') : t('aurion.ws_unavailable') })}
                   </div>
                 ) : null}
                 {budget?.breakdown ? (
                   <div className="grid grid-cols-2 gap-3">
                     <div className="rounded-lg border border-slate-200 p-3">
-                      <div className="text-xs uppercase tracking-wide text-slate-500">Por categoria</div>
+                      <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.saturno_by_category')}</div>
                       <div className="mt-2 space-y-1 text-xs text-slate-700">
                         {Object.entries(budget.breakdown.by_category ?? {}).map(([key, value]) => (
                           <div key={key}>
-                            {key}: {formatCurrency(value.total_cost)} | itens {value.items}
+                            {t('aurion.saturno_key_total_items_count_template', undefined, { key, total: formatCurrency(value.total_cost), count: value.items })}
                           </div>
                         ))}
                       </div>
                     </div>
                     <div className="rounded-lg border border-slate-200 p-3">
-                      <div className="text-xs uppercase tracking-wide text-slate-500">Por disciplina</div>
+                      <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.saturno_by_discipline')}</div>
                       <div className="mt-2 space-y-1 text-xs text-slate-700">
                         {Object.entries(budget.breakdown.by_discipline ?? {}).map(([key, value]) => (
                           <div key={key}>
-                            {key}: {formatCurrency(value.total_cost)} | itens {value.items}
+                            {t('aurion.saturno_key_total_items_count_template', undefined, { key, total: formatCurrency(value.total_cost), count: value.items })}
                           </div>
                         ))}
                       </div>
@@ -922,25 +927,25 @@ export const SaturnoModule: React.FC = () => {
                   </div>
                 ) : null}
                 <AiUserAssistPanel
-                  eyebrow="Minerva | Saturno"
-                  title="Leitura contextual de custo"
+                  eyebrow={t('aurion.saturno_minerva_saturno')}
+                  title={t('aurion.saturno_contextual_cost_reading')}
                   message={decisionImpact}
                   contextItems={[
-                    { label: 'Projeto', value: projectId || 'nao informado', tone: projectId ? 'ready' : 'attention' },
-                    { label: 'Cena', value: sceneSnapshot ? 'carregada' : 'pendente', tone: sceneSnapshot ? 'ready' : 'attention' },
-                    { label: 'Budget', value: budget ? 'calculado' : 'pendente', tone: budget ? 'ready' : 'attention' },
+                    { label: t('app.project'), value: projectId || t('aurion.urb_not_informed_plain'), tone: projectId ? t('aurion.badge_ready') : 'attention' },
+                    { label: t('aurion.saturno_scene'), value: sceneSnapshot ? t('aurion.saturno_loaded_2') : t('aurion.plat_pending'), tone: sceneSnapshot ? t('aurion.badge_ready') : 'attention' },
+                    { label: t('aurion.toolbar_budget'), value: budget ? t('aurion.saturno_calculated') : t('aurion.plat_pending'), tone: budget ? t('aurion.badge_ready') : 'attention' },
                     {
-                      label: 'Revisoes',
+                      label: t('aurion.saturno_revisions'),
                       value: revisionHistory.length ? String(revisionHistory.length) : '0',
                       tone: revisionHistory.length ? 'info' : 'attention',
                     },
                   ]}
                   findings={minervaCostFindings}
                   suggestions={minervaCostSuggestions}
-                  statusLabel={budget ? 'cost ready' : 'aguardando orcamento'}
+                  statusLabel={budget ? t('aurion.saturno_cost_ready') : t('aurion.saturno_waiting_for_budget')}
                   actions={[
                     {
-                      label: busyAction === 'scene' ? 'Atualizando cena...' : 'Atualizar cena',
+                      label: busyAction === 'scene' ? t('aurion.saturno_refreshing_scene') : t('aurion.saturno_refresh_scene'),
                       onClick: () => {
                         void loadSceneSnapshot()
                       },
@@ -948,7 +953,7 @@ export const SaturnoModule: React.FC = () => {
                       variant: 'outline',
                     },
                     {
-                      label: busyAction === 'budget' ? 'Gerando...' : 'Gerar orcamento',
+                      label: busyAction === 'budget' ? t('aurion.urb_generating') : t('aurion.saturno_generate_budget'),
                       onClick: generateBudget,
                       disabled: !sceneSnapshot || busyAction === 'budget',
                       variant: 'default',
@@ -957,11 +962,11 @@ export const SaturnoModule: React.FC = () => {
                 />
                 {costDrivers.length ? (
                   <div className="rounded-lg border border-slate-200 bg-white p-3">
-                    <div className="text-xs uppercase tracking-wide text-slate-500">Top drivers</div>
+                    <div className="text-xs uppercase tracking-wide text-slate-500">{t('aurion.saturno_top_drivers')}</div>
                     <div className="mt-2 space-y-1 text-xs text-slate-700">
                       {costDrivers.map((driver) => (
                         <div key={driver.key}>
-                          {driver.key}: {formatCurrency(driver.totalCost)} | itens {driver.items}
+                          {t('aurion.saturno_key_total_items_count_template', undefined, { key: driver.key, total: formatCurrency(driver.totalCost), count: driver.items })}
                         </div>
                       ))}
                     </div>
@@ -973,13 +978,13 @@ export const SaturnoModule: React.FC = () => {
                       <div key={item.id} className="rounded-lg border border-slate-200 p-3">
                         <div className="font-medium text-slate-900">{item.name || item.description || item.id}</div>
                         <div className="mt-1 text-slate-600">
-                          {(item.qty ?? item.quantity ?? 0)} {item.unit} | {formatCurrency(item.price ?? item.unitPrice)} | total {formatCurrency(item.total ?? item.totalPrice)}
+                          {t('aurion.saturno_qty_unit_price_total_total_template', undefined, { qty: item.qty ?? item.quantity ?? 0, unit: item.unit, price: formatCurrency(item.price ?? item.unitPrice), total: formatCurrency(item.total ?? item.totalPrice) })}
                         </div>
                         <div className="mt-1 text-slate-500">
-                          {item.sinapi_code || 'sem codigo'} | fonte {item.source || item.category || 'n/a'} | disciplina {item.discipline || 'n/a'}
+                          {t('aurion.saturno_code_source_source_discipline_discipline_template', undefined, { code: item.sinapi_code || t('aurion.saturno_no_code'), source: item.source || item.category || 'n/a', discipline: item.discipline || 'n/a' })}
                         </div>
                         {item.composition_code ? (
-                          <div className="mt-1 text-slate-500">Composicao {item.composition_code} | metodo {item.quantity_method || 'n/a'}</div>
+                          <div className="mt-1 text-slate-500">{t('aurion.saturno_composition_code_method_method_template', undefined, { code: item.composition_code, method: item.quantity_method || 'n/a' })}</div>
                         ) : null}
                         {item.abnt_norms_applicable?.length ? (
                           <div className="mt-2 flex flex-wrap gap-2">
@@ -991,13 +996,13 @@ export const SaturnoModule: React.FC = () => {
                           </div>
                         ) : null}
                         {item.fallback_reason ? (
-                          <div className="mt-1 text-amber-700">Fallback: {item.fallback_reason}</div>
+                          <div className="mt-1 text-amber-700">{t('aurion.saturno_fallback_reason_template', undefined, { reason: item.fallback_reason })}</div>
                         ) : null}
                       </div>
                     ))}
                   </div>
                 ) : (
-                  <p className="text-slate-500">Nenhum item orcado ainda.</p>
+                  <p className="text-slate-500">{t('aurion.saturno_no_budgeted_item_yet')}</p>
                 )}
               </CardContent>
             </Card>
@@ -1010,27 +1015,27 @@ export const SaturnoModule: React.FC = () => {
                 <div className="flex gap-2">
                   <Input
                     value={sinapiQuery}
-                    placeholder="Buscar item SINAPI"
+                    placeholder={t('aurion.saturno_search_sinapi_item')}
                     onChange={(event) => setSinapiQuery(event.target.value)}
                   />
                   <Button type="button" variant="outline" onClick={searchSINAPI} disabled={busyAction === 'sinapi'}>
-                    {busyAction === 'sinapi' ? 'Buscando...' : 'Buscar'}
+                    {busyAction === 'sinapi' ? t('aurion.saturno_searching') : t('verilastro.search')}
                   </Button>
                 </div>
                 <div className="space-y-2 text-sm">
                   {sinapiResults.slice(0, 5).map((item) => (
                     <div key={String(item.code || item.description)} className="rounded-lg border border-slate-200 p-3">
                       <div className="font-mono text-xs text-slate-900">{String(item.code || 'n/a')}</div>
-                      <div className="mt-1 text-slate-700">{String(item.description || item.name || 'Sem descricao')}</div>
+                      <div className="mt-1 text-slate-700">{String(item.description || item.name || t('aurion.saturno_no_description'))}</div>
                     </div>
                   ))}
                 </div>
                 {selectedItem ? (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                    <div>Item selecionado: {String(selectedItem.code || 'n/a')}</div>
-                    <div>Descricao: {String(selectedItem.description || 'n/a')}</div>
-                    <div>Preco: {formatCurrency(Number(selectedPrice?.price ?? selectedItem.price ?? 0))}</div>
-                    <div>Fonte: {String(selectedPrice?.source || 'n/a')}</div>
+                    <div>{t('aurion.saturno_selected_item_code_template', undefined, { code: String(selectedItem.code || 'n/a') })}</div>
+                    <div>{t('aurion.saturno_description_description_template', undefined, { description: String(selectedItem.description || 'n/a') })}</div>
+                    <div>{t('aurion.saturno_price_price_template', undefined, { price: formatCurrency(Number(selectedPrice?.price ?? selectedItem.price ?? 0)) })}</div>
+                    <div>{t('aurion.saturno_source_source_template', undefined, { source: String(selectedPrice?.source || 'n/a') })}</div>
                   </div>
                 ) : null}
               </CardContent>
@@ -1038,13 +1043,13 @@ export const SaturnoModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Composicoes e custo</CardTitle>
+                <CardTitle>{t('aurion.saturno_compositions_and_cost')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex gap-2">
                   <Input
                     value={compositionQuery}
-                    placeholder="Buscar composicoes"
+                    placeholder={t('aurion.saturno_search_compositions')}
                     onChange={(event) => setCompositionQuery(event.target.value)}
                   />
                   <Button
@@ -1053,7 +1058,7 @@ export const SaturnoModule: React.FC = () => {
                     onClick={searchCompositions}
                     disabled={busyAction === 'composition-search'}
                   >
-                    {busyAction === 'composition-search' ? 'Buscando...' : 'Buscar'}
+                    {busyAction === 'composition-search' ? t('aurion.saturno_searching') : t('verilastro.search')}
                   </Button>
                 </div>
                 <div className="grid grid-cols-[1fr_96px] gap-2">
@@ -1073,26 +1078,26 @@ export const SaturnoModule: React.FC = () => {
                   onClick={computeComposition}
                   disabled={busyAction === 'composition-cost'}
                 >
-                  {busyAction === 'composition-cost' ? 'Calculando...' : 'Calcular composicao'}
+                  {busyAction === 'composition-cost' ? t('aurion.urb_calculating') : t('aurion.saturno_calculate_composition')}
                 </Button>
                 {compositionResults.slice(0, 4).map((item) => (
                   <div key={String(item.composition_code || item.code)} className="rounded-lg border border-slate-200 p-3 text-sm">
                     <div className="font-mono text-xs text-slate-900">{String(item.composition_code || item.code || 'n/a')}</div>
-                    <div className="mt-1 text-slate-700">{String(item.description || 'Sem descricao')}</div>
+                    <div className="mt-1 text-slate-700">{String(item.description || t('aurion.saturno_no_description'))}</div>
                   </div>
                 ))}
                 {compositionDetail ? (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                    <div>Detalhe: {String(compositionDetail.description || 'n/a')}</div>
-                    <div>Custo unitario: {formatCurrency(Number(compositionDetail.total_cost_per_unit || 0))}</div>
+                    <div>{t('aurion.saturno_detail_description_template', undefined, { description: String(compositionDetail.description || 'n/a') })}</div>
+                    <div>{t('aurion.saturno_unit_cost_total_template', undefined, { total: formatCurrency(Number(compositionDetail.total_cost_per_unit || 0)) })}</div>
                   </div>
                 ) : null}
                 {compositionCost ? (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                    <div>Composicao: {String(compositionCost.composition_code || 'n/a')}</div>
-                    <div>Quantidade: {String(compositionCost.quantity || 1)}</div>
-                    <div>Total calculado: {formatCurrency(Number(compositionCost.total_cost_per_unit || 0))}</div>
-                    <div>Itens faltantes: {Array.isArray(compositionCost.missing_items) ? compositionCost.missing_items.length : 0}</div>
+                    <div>{t('aurion.saturno_composition_code_template', undefined, { code: String(compositionCost.composition_code || 'n/a') })}</div>
+                    <div>{t('aurion.saturno_quantity_quantity_template', undefined, { quantity: String(compositionCost.quantity || 1) })}</div>
+                    <div>{t('aurion.saturno_calculated_total_total_template', undefined, { total: formatCurrency(Number(compositionCost.total_cost_per_unit || 0)) })}</div>
+                    <div>{t('aurion.saturno_missing_items_count_template', undefined, { count: Array.isArray(compositionCost.missing_items) ? compositionCost.missing_items.length : 0 })}</div>
                   </div>
                 ) : null}
               </CardContent>
@@ -1100,7 +1105,7 @@ export const SaturnoModule: React.FC = () => {
 
             <Card>
               <CardHeader>
-                <CardTitle>Projeto e federacao</CardTitle>
+                <CardTitle>{t('aurion.saturno_project_and_federation')}</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="flex flex-wrap gap-2">
@@ -1110,7 +1115,7 @@ export const SaturnoModule: React.FC = () => {
                     onClick={() => void refreshRevisionHistory()}
                     disabled={!projectId}
                   >
-                    Atualizar historico
+                    {t('aurion.saturno_refresh_history')}
                   </Button>
                   <Button
                     type="button"
@@ -1121,11 +1126,11 @@ export const SaturnoModule: React.FC = () => {
                       void runProjectAction(
                         'publish',
                         () => saturnoAPI.publishProject(projectId),
-                        'Estado Saturno publicado para o projeto.'
+                        t('aurion.saturno_saturno_state_published_for_the_project')
                       )
                     }
                   >
-                    {busyAction === 'publish' ? 'Publicando...' : 'Publish'}
+                    {busyAction === 'publish' ? t('aurion.merc_publishing') : t('aurion.publish')}
                   </Button>
                   <Button
                     type="button"
@@ -1136,19 +1141,19 @@ export const SaturnoModule: React.FC = () => {
                       void runProjectAction(
                         'load',
                         () => saturnoAPI.loadProject(projectId),
-                        'Estado Saturno carregado a partir do modelo central.'
+                        t('aurion.saturno_saturno_state_loaded_from_the_central_model')
                       )
                     }
                   >
-                    {busyAction === 'load' ? 'Carregando...' : 'Load'}
+                    {busyAction === 'load' ? t('aurion.merc_loading') : t('aurion.lares_load')}
                   </Button>
                 </div>
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
-                  <div>Projeto: {projectId || 'nao informado'}</div>
-                  <div>Publish revision: {String((projectFeedback.publish as any)?.revision_id || 'n/a')}</div>
-                  <div>Load revision: {String((projectFeedback.load as any)?.revision_id || 'n/a')}</div>
-                  <div>Revisoes Saturno: {revisionHistory.length}</div>
-                  <div>Publish/load Saturno usam o backend canonico com snapshot de orcamento versionado.</div>
+                  <div>{t('aurion.saturno_project_projectid_template_2', undefined, { projectId: projectId || t('aurion.urb_not_informed_plain') })}</div>
+                  <div>{t('aurion.saturno_publish_revision_revision_template', undefined, { revision: String((projectFeedback.publish as any)?.revision_id || 'n/a') })}</div>
+                  <div>{t('aurion.saturno_load_revision_revision_template', undefined, { revision: String((projectFeedback.load as any)?.revision_id || 'n/a') })}</div>
+                  <div>{t('aurion.saturno_saturno_revisions_count_template', undefined, { count: revisionHistory.length })}</div>
+                  <div>{t('aurion.saturno_saturno_publish_load_use_the_canonical_backend_with')}</div>
                 </div>
                 {revisionHistory.length ? (
                   <div className="space-y-2">
@@ -1156,10 +1161,10 @@ export const SaturnoModule: React.FC = () => {
                       <div key={revision.revision_id} className="rounded-lg border border-slate-200 p-3 text-sm">
                         <div className="font-mono text-xs text-slate-900">{revision.revision_id}</div>
                         <div className="mt-1 text-slate-700">
-                          total {formatCurrency(Number(revision.total_cost ?? 0))} | SINAPI {revision.sinapi_refs?.length ?? 0}
+                          {t('aurion.saturno_total_total_sinapi_count_template', undefined, { total: formatCurrency(Number(revision.total_cost ?? 0)), count: revision.sinapi_refs?.length ?? 0 })}
                         </div>
                         <div className="mt-1 text-slate-500">
-                          {String(revision.timestamp || revision.created_at)} | snapshot {revision.budget_snapshot ? 'presente' : 'n/a'}
+                          {t('aurion.saturno_when_snapshot_state_template', undefined, { when: String(revision.timestamp || revision.created_at), state: revision.budget_snapshot ? t('aurion.saturno_present') : 'n/a' })}
                         </div>
                       </div>
                     ))}

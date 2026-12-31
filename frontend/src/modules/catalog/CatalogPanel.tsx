@@ -1,4 +1,5 @@
 import React from 'react'
+import { t, useI18nTick } from '@/i18n/LanguageSelector'
 import { apiClient } from '@/api/client'
 import { Button, Input } from '@/components/ui'
 import type { CatalogItem } from '@/api/catalog'
@@ -198,6 +199,13 @@ function commercialConfidenceClasses(item: CatalogItem): string {
   return 'border-slate-200 bg-slate-100 text-slate-700'
 }
 
+function commercialConfidenceDisplayLabel(item: CatalogItem): string {
+  const label = commercialConfidenceLabel(item)
+  if (label === 'alta') return t('aurion.catalogpanel_high')
+  if (label === 'media') return t('aurion.catalogpanel_medium')
+  return t('aurion.catalogpanel_basic')
+}
+
 function abntModuleKey(item: CatalogItem | null): string {
   const discipline = String(item?.discipline || '').toLowerCase()
   if (discipline === 'structural') return 'structural'
@@ -241,6 +249,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
   onToggleFavorite,
   onClearSelection,
 }) => {
+  const i18nTick = useI18nTick() // re-render ao trocar idioma/país
   const [catalogState, dispatchCatalogState] = React.useReducer(
     catalogStateReducer,
     createCatalogState({
@@ -346,13 +355,13 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
   const quickPresets = React.useMemo(() => {
     const findByCategory = (category: string) => visibleItems.find((item) => item.category === category)
     return [
-      { label: 'Porta padrao', item: findByCategory('door') },
-      { label: 'Janela padrao', item: findByCategory('window') },
-      { label: 'Cadeira basica', item: findByCategory('furniture') },
-      { label: 'Luminaria basica', item: findByCategory('light') },
-      { label: 'Vaso sanitario', item: findByCategory('sanitary') },
+      { label: t('aurion.catalogpanel_standard_door'), item: findByCategory('door') },
+      { label: t('aurion.catalogpanel_standard_window'), item: findByCategory('window') },
+      { label: t('aurion.catalogpanel_basic_chair'), item: findByCategory('furniture') },
+      { label: t('aurion.catalogpanel_basic_light_fixture'), item: findByCategory('light') },
+      { label: t('aurion.catalogpanel_toilet'), item: findByCategory('sanitary') },
     ].filter((entry): entry is { label: string; item: CatalogItem } => Boolean(entry.item))
-  }, [visibleItems])
+  }, [visibleItems, i18nTick])
 
   const selectedItemAbntRules = React.useMemo(
     () => (abntMatrix[abntModuleKey(selectedItem)] ?? []).slice(0, 2),
@@ -434,37 +443,37 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
     <div className="aurion-catalog-interactive space-y-3">
       <div className="flex items-center justify-between gap-3">
         <div>
-          <div className="text-sm font-semibold text-slate-900">Biblioteca de produtos</div>
+          <div className="text-sm font-semibold text-slate-900">{t('aurion.catalogpanel_product_library')}</div>
           <p className="text-xs text-slate-500">
-            Escolha, arraste ou insira no canvas.
+            {t('aurion.catalogpanel_choose_drag_or_insert_into_the_canvas')}
           </p>
         </div>
         <div className="rounded-full border border-slate-200 bg-white px-2 py-1 text-xs text-slate-600">
-          {visibleItems.length} / {items.length} item(ns)
+          {t('aurion.catalogpanel_visible_total_item_s_template', undefined, { visible: visibleItems.length, total: items.length })}
         </div>
       </div>
 
       <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Marketplace real</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_real_marketplace')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">
             {visibleItems.filter((item) => !item.placeholder).length}
           </div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">ABNT visivel</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_visible_abnt')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">
             {visibleItems.filter((item) => (item.abnt_norms_applicable ?? []).length > 0).length}
           </div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Com preview</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_with_preview')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">
             {visibleItems.filter((item) => Boolean(item.preview_asset || item.thumbnail)).length}
           </div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Proveniência clara</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_clear_provenance')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">
             {visibleItems.filter((item) => provenanceScore(item) >= 3).length}
           </div>
@@ -473,8 +482,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       {disciplineFallbackActive ? (
         <div className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-3 text-xs text-amber-800">
-          Nao ha registry dedicado para a disciplina <span className="font-semibold">{catalogState.filters.discipline}</span> no catalogo atual.
-          O browser mostra o registry compartilhado sem ocultar essa lacuna.
+          {t('aurion.catalogpanel_there_is_no_dedicated_registry_for_the_discipline_template', undefined, { discipline: catalogState.filters.discipline })}
         </div>
       ) : null}
 
@@ -486,7 +494,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
               <div className="mt-1 text-sm text-slate-700">{contextSummary.detail}</div>
             </div>
             <div className="rounded-full border border-sky-200 bg-white px-2 py-1 text-[11px] text-sky-700">
-              {priorityItemIds.length} prioridade(s)
+              {t('aurion.catalogpanel_count_priority_item_s_template', undefined, { count: priorityItemIds.length })}
             </div>
           </div>
           {contextSummary.chips?.length ? (
@@ -506,12 +514,12 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           <div>
             <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">CatalogState</div>
             <div className="mt-1 text-xs text-slate-500">
-              Troque categoria ou familia sem perder o fluxo.
+              {t('aurion.catalogpanel_switch_category_or_family_without_losing_the_flow')}
             </div>
           </div>
           <div className="flex flex-wrap gap-2">
             <Button type="button" size="sm" variant="outline" onClick={() => dispatchCatalogState({ type: 'backLevel' })}>
-              Voltar nivel
+              {t('aurion.catalogpanel_back_one_level')}
             </Button>
             <Button
               type="button"
@@ -522,7 +530,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
                 onClearSelection?.()
               }}
             >
-              Limpar
+              {t('aurion.catalogpanel_clear')}
             </Button>
           </div>
         </div>
@@ -573,7 +581,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
               onClearSelection?.()
             }}
           >
-            Todas as categorias
+            {t('aurion.catalogpanel_all_categories')}
           </button>
           {categories.slice(0, 10).map((category) => (
             <button
@@ -608,7 +616,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
                 onClearSelection?.()
               }}
             >
-              Todas as subcategorias
+              {t('aurion.catalogpanel_all_subcategories')}
             </button>
             {catalogDerived.subcategories.slice(0, 10).map((subcategory) => (
               <button
@@ -633,28 +641,28 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Familias BIM</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_bim_families')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">{catalogCoverage.families}</div>
-          <div className="mt-1 text-xs text-slate-500">{catalogCoverage.categories} categorias visiveis</div>
+          <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_count_visible_categories_template', undefined, { count: catalogCoverage.categories })}</div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Classificacao</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_classification')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">
             IFC {catalogCoverage.ifc} | LOD {catalogCoverage.lod}
           </div>
           <div className="mt-1 text-xs text-slate-500">SINAPI {catalogCoverage.sinapi} | ABNT {catalogCoverage.abnt}</div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Registro comercial</div>
-          <div className="mt-1 text-lg font-semibold text-slate-900">{catalogCoverage.real} reais</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_commercial_registry')}</div>
+          <div className="mt-1 text-lg font-semibold text-slate-900">{t('aurion.catalogpanel_count_real_template', undefined, { count: catalogCoverage.real })}</div>
           <div className="mt-1 text-xs text-slate-500">
-            custo {catalogCoverage.cost} | fabricante {catalogCoverage.manufacturers}
+            {t('aurion.catalogpanel_cost_cost_manufacturer_manufacturers_template', undefined, { cost: catalogCoverage.cost, manufacturers: catalogCoverage.manufacturers })}
           </div>
         </div>
         <div className="rounded-xl border border-slate-200 bg-white px-3 py-3">
-          <div className="text-[11px] uppercase tracking-wide text-slate-500">Cobertura por modulo</div>
+          <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_coverage_by_module')}</div>
           <div className="mt-1 text-lg font-semibold text-slate-900">{catalogCoverage.disciplines}</div>
-          <div className="mt-1 text-xs text-slate-500">disciplinas no recorte atual</div>
+          <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_disciplines_in_the_current_cut')}</div>
         </div>
       </div>
 
@@ -662,9 +670,9 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
         <div className="rounded-xl border border-slate-200 bg-white p-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Family Browser</div>
+              <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_family_browser')}</div>
               <div className="mt-1 text-xs text-slate-500">
-                Clique para focar a familia e navegar pelos tipos reais do registry.
+                {t('aurion.catalogpanel_click_to_focus_the_family_and_browse_the')}
               </div>
             </div>
           </div>
@@ -706,7 +714,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       {favoriteItems.length ? (
         <div className="rounded-xl border border-slate-200 bg-white p-3">
-          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Favoritos</div>
+          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_favorites')}</div>
           <div className="mt-2 flex flex-wrap gap-2">
             {favoriteItems.map((item) => (
               <button
@@ -727,7 +735,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       {recentItems.length ? (
         <div className="rounded-xl border border-slate-200 bg-white p-3">
-          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Recentes</div>
+          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_recent')}</div>
           <div className="mt-2 flex flex-wrap gap-2">
             {recentItems.map((item) => (
               <button
@@ -748,7 +756,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       <Input
         value={catalogState.search}
-        placeholder="Buscar item do catalogo"
+        placeholder={t('aurion.catalogpanel_search_catalog_item')}
         data-testid="catalog-search-input"
         onChange={(event) => {
           const nextValue = event.target.value
@@ -759,7 +767,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       <div className="grid gap-2 md:grid-cols-2">
         <label className="space-y-1">
-          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Disciplina</span>
+          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.discipline')}</span>
           <select
             value={catalogState.filters.discipline}
             onChange={(event) =>
@@ -767,7 +775,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="all">Todas</option>
+            <option value="all">{t('aurion.fed_all_fem')}</option>
             {disciplines.map((discipline) => (
               <option key={discipline} value={discipline}>
                 {discipline}
@@ -776,7 +784,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           </select>
         </label>
         <label className="space-y-1">
-          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Categoria</span>
+          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.category')}</span>
           <select
             value={catalogState.category ?? 'all'}
             onChange={(event) => {
@@ -788,7 +796,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }}
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="all">Todas</option>
+            <option value="all">{t('aurion.fed_all_fem')}</option>
             {categories.map((category) => (
               <option key={category.key} value={category.key}>
                 {category.label}
@@ -797,7 +805,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           </select>
         </label>
         <label className="space-y-1">
-          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Origem</span>
+          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.origin')}</span>
           <select
             value={catalogState.filters.sourceType}
             onChange={(event) =>
@@ -805,7 +813,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="all">Todas</option>
+            <option value="all">{t('aurion.fed_all_fem')}</option>
             {sourceTypes.map((sourceType) => (
               <option key={sourceType} value={sourceType}>
                 {sourceType}
@@ -814,7 +822,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           </select>
         </label>
         <label className="space-y-1">
-          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Ordenacao</span>
+          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_sorting')}</span>
           <select
             value={catalogState.filters.sortMode}
             onChange={(event) =>
@@ -822,16 +830,16 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="market">Marketplace</option>
-            <option value="name">Nome</option>
+            <option value="market">{t('aurion.catalogpanel_marketplace')}</option>
+            <option value="name">{t('aurion.stad_name')}</option>
             <option value="abnt">ABNT</option>
-            <option value="cost">Custo / SINAPI</option>
-            <option value="usage">Uso</option>
-            <option value="performance">Performance</option>
+            <option value="cost">{t('aurion.catalogpanel_cost_sinapi')}</option>
+            <option value="usage">{t('aurion.catalogpanel_usage')}</option>
+            <option value="performance">{t('aurion.catalogpanel_performance')}</option>
           </select>
         </label>
         <label className="space-y-1">
-          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Materializacao</span>
+          <span className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_materialization')}</span>
           <select
             value={catalogState.filters.placeholder}
             onChange={(event) =>
@@ -839,9 +847,9 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="all">Todos</option>
-            <option value="real">Somente reais</option>
-            <option value="placeholder">Somente placeholder</option>
+            <option value="all">{t('aurion.catalogpanel_all')}</option>
+            <option value="real">{t('aurion.catalogpanel_real_only')}</option>
+            <option value="placeholder">{t('aurion.catalogpanel_placeholder_only')}</option>
           </select>
         </label>
         <label className="space-y-1">
@@ -853,7 +861,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="all">Todos</option>
+            <option value="all">{t('aurion.catalogpanel_all')}</option>
             {lodValues.map((lod) => (
               <option key={lod} value={lod}>
                 LOD {lod}
@@ -870,16 +878,16 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             }
             className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm outline-none transition focus:border-slate-400"
           >
-            <option value="all">Todos</option>
-            <option value="bound">Com binding</option>
-            <option value="unbound">Sem binding</option>
+            <option value="all">{t('aurion.catalogpanel_all')}</option>
+            <option value="bound">{t('aurion.catalogpanel_with_binding')}</option>
+            <option value="unbound">{t('aurion.catalogpanel_without_binding')}</option>
           </select>
         </label>
       </div>
 
       {tags.length ? (
         <div className="rounded-xl border border-slate-200 bg-white p-3">
-          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Tags rapidas</div>
+          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_quick_tags')}</div>
           <div className="mt-2 flex flex-wrap gap-2">
             <button
               type="button"
@@ -890,7 +898,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
               }`}
               onClick={() => dispatchCatalogState({ type: 'setFilter', key: 'tag', value: 'all' })}
             >
-              todas
+              {t('aurion.all_feminine')}
             </button>
             {tags.map((tag) => (
               <button
@@ -912,7 +920,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
 
       {quickPresets.length ? (
         <div className="rounded-xl border border-slate-200 bg-white p-3">
-          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">Quick Presets</div>
+          <div className="text-[11px] font-medium uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_quick_presets')}</div>
           <div className="mt-2 flex flex-wrap gap-2">
             {quickPresets.map((preset) => (
               <Button
@@ -942,20 +950,20 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
                 {selectedItem.category} | {selectedItem.source_type} | {selectedItem.version}
               </div>
               {selectedItem.technical_name ? (
-                <div className="mt-1 text-xs text-slate-500">Ficha: {selectedItem.technical_name}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_sheet_name_template', undefined, { name: selectedItem.technical_name })}</div>
               ) : null}
               {selectedItem.manufacturer ? (
-                <div className="mt-1 text-xs text-slate-500">Fabricante: {selectedItem.manufacturer}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_manufacturer_manufacturer_template', undefined, { manufacturer: selectedItem.manufacturer })}</div>
               ) : null}
               {selectedItem.product_line ? (
-                <div className="mt-1 text-xs text-slate-500">Linha: {selectedItem.product_line}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_line_line_template', undefined, { line: selectedItem.product_line })}</div>
               ) : null}
               {selectedItem.performance_class ? (
-                <div className="mt-1 text-xs text-slate-500">Classe: {selectedItem.performance_class}</div>
+                <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_class_classname_template', undefined, { className: selectedItem.performance_class })}</div>
               ) : null}
-              <div className="mt-1 text-xs text-slate-500">Fonte do asset: {assetSource(selectedItem)}</div>
+              <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_asset_source_source_template', undefined, { source: assetSource(selectedItem) })}</div>
               <div className="mt-1 text-xs text-slate-500">
-                Confianca comercial: {commercialConfidenceLabel(selectedItem)} | proveniencia {provenanceScore(selectedItem)}/5
+                {t('aurion.catalogpanel_commercial_confidence_label_provenance_score_5_template', undefined, { label: commercialConfidenceDisplayLabel(selectedItem), score: provenanceScore(selectedItem) })}
               </div>
             </div>
             <div className="flex flex-col items-end gap-2">
@@ -966,7 +974,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
                     : 'border-emerald-200 bg-emerald-50 text-emerald-700'
                 }`}
               >
-                {selectedItem.placeholder ? 'placeholder' : 'real'}
+                {selectedItem.placeholder ? t('aurion.catalogpanel_placeholder') : t('aurion.catalogpanel_real')}
               </span>
               {onToggleFavorite ? (
                 <Button
@@ -975,49 +983,49 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
                   variant={favoriteItemIds.includes(selectedItem.id) ? 'default' : 'outline'}
                   onClick={() => onToggleFavorite(selectedItem)}
                 >
-                  {favoriteItemIds.includes(selectedItem.id) ? 'Favorito' : 'Favoritar'}
+                  {favoriteItemIds.includes(selectedItem.id) ? t('aurion.catalogpanel_favorite') : t('aurion.favorite')}
                 </Button>
               ) : null}
             </div>
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
             <span className={`rounded-full border px-2 py-1 text-[11px] ${commercialConfidenceClasses(selectedItem)}`}>
-              confianca {commercialConfidenceLabel(selectedItem)}
+              {t('aurion.catalogpanel_confidence_label_template', undefined, { label: commercialConfidenceDisplayLabel(selectedItem) })}
             </span>
             <span className="rounded-full border border-slate-200 bg-white px-2 py-1 text-[11px] text-slate-700">
-              provenance {provenanceScore(selectedItem)}/5
+              {t('aurion.catalogpanel_provenance_score_5_template', undefined, { score: provenanceScore(selectedItem) })}
             </span>
             {recentItemIds.includes(selectedItem.id) ? (
               <span className="rounded-full border border-sky-200 bg-sky-50 px-2 py-1 text-[11px] text-sky-700">
-                ultimo usado
+                {t('aurion.catalogpanel_last_used')}
               </span>
             ) : null}
           </div>
           <div className="mt-3 grid gap-2 sm:grid-cols-2">
             <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Registro BIM</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_bim_registry')}</div>
               <div className="mt-2 space-y-1">
-                <div>familia {familyLabel(selectedItem)}</div>
-                <div>tipo {selectedItem.family_type || selectedItem.proxy_type || 'n/a'}</div>
-                <div>categoria {selectedItem.category || 'n/a'}</div>
-                <div>disciplina {selectedItem.discipline || 'n/a'}</div>
+                <div>{t('aurion.catalogpanel_family_family_template', undefined, { family: familyLabel(selectedItem) })}</div>
+                <div>{t('aurion.catalogpanel_type_type_template', undefined, { type: selectedItem.family_type || selectedItem.proxy_type || 'n/a' })}</div>
+                <div>{t('aurion.catalogpanel_category_category_template', undefined, { category: selectedItem.category || 'n/a' })}</div>
+                <div>{t('aurion.catalogpanel_discipline_discipline_template', undefined, { discipline: selectedItem.discipline || 'n/a' })}</div>
               </div>
             </div>
             <div className="rounded-lg border border-slate-100 bg-slate-50 px-3 py-3 text-sm text-slate-700">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Classificacao e custo</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_classification_and_cost')}</div>
               <div className="mt-2 space-y-1">
                 <div>IFC {selectedItem.ifc_class || 'n/a'}</div>
                 <div>SINAPI {selectedItem.sinapi_code || 'n/a'}</div>
                 <div>LOD {typeof selectedItem.lod === 'number' ? selectedItem.lod : 'n/a'}</div>
                 <div>
-                  custo {selectedItem.cost_composition?.code || selectedItem.cost_composition?.composition_code || 'n/a'}
+                  {t('aurion.catalogpanel_cost_code_template', undefined, { code: selectedItem.cost_composition?.code || selectedItem.cost_composition?.composition_code || 'n/a' })}
                 </div>
               </div>
             </div>
           </div>
           {selectedFamilyItems.length > 1 ? (
             <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Tipos da mesma familia</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_types_in_the_same_family')}</div>
               <div className="mt-2 flex flex-wrap gap-2">
                 {selectedFamilyItems.map((item) => (
                   <button
@@ -1058,27 +1066,27 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           ) : null}
           {selectedItem.material_profile ? (
             <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-2 text-sm text-slate-600">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Material Profile</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_material_profile')}</div>
               <div className="mt-1">
-                {selectedItem.material_profile.label || selectedItem.material_profile.material_id || 'Material tecnico'}
+                {selectedItem.material_profile.label || selectedItem.material_profile.material_id || t('aurion.catalogpanel_technical_material')}
                 {selectedItem.material_profile.finish ? ` | ${selectedItem.material_profile.finish}` : ''}
               </div>
               {selectedItem.material_profile.texture_set?.preview ? (
                 <div className="mt-1 text-xs text-slate-500">
-                  Preview: {selectedItem.material_profile.texture_set.preview}
+                  {t('aurion.catalogpanel_preview_preview_template', undefined, { preview: selectedItem.material_profile.texture_set.preview })}
                 </div>
               ) : null}
             </div>
           ) : null}
           {selectedItem.maintenance_data && Object.keys(selectedItem.maintenance_data).length ? (
             <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-2 text-sm text-slate-600">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Maintenance</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_maintenance')}</div>
               <div className="mt-1">{technicalEntries(selectedItem.maintenance_data as Record<string, unknown>).map((entry) => entry[1]).join(' | ')}</div>
             </div>
           ) : null}
           {profileAvailability(selectedItem).length ? (
             <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-2 text-sm text-slate-600">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Perfis 3D</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_3d_profiles')}</div>
               <div className="mt-2 flex flex-wrap gap-2">
                 {profileAvailability(selectedItem).map((profile) => (
                   <span key={profile} className="rounded-full border border-slate-200 bg-white px-2 py-1 text-xs text-slate-600">
@@ -1110,7 +1118,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           ) : null}
           {selectedItem.abnt_norms_applicable?.length ? (
             <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-2">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Normas ABNT</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_abnt_standards')}</div>
               <div className="mt-2 flex flex-wrap gap-2">
                 {selectedItem.abnt_norms_applicable.slice(0, 6).map((norm) => (
                   <span key={norm} className="rounded-full border border-slate-200 bg-white px-2 py-1 text-xs text-slate-600">
@@ -1122,7 +1130,7 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           ) : null}
           {selectedItemAbntRules.length ? (
             <div className="mt-3 rounded-lg border border-slate-100 bg-slate-50 px-3 py-2">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">ABNT por modulo</div>
+              <div className="text-[11px] uppercase tracking-wide text-slate-500">{t('aurion.catalogpanel_abnt_by_module')}</div>
               <div className="mt-2 space-y-2">
                 {selectedItemAbntRules.map((rule: any) => (
                   <div key={`${String(rule.norm)}_${String(rule.rule)}`} className="rounded-md border border-slate-200 bg-white px-3 py-2 text-xs text-slate-600">
@@ -1141,11 +1149,11 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
                     <div className="mt-1">{String(rule.rule)}</div>
                     <div className="mt-1 text-slate-500">{String(rule.suggestion_text || rule.suggestion || '')}</div>
                     {Array.isArray(rule.affected_elements) && rule.affected_elements.length ? (
-                      <div className="mt-1 text-slate-500">Elementos: {rule.affected_elements.join(', ')}</div>
+                      <div className="mt-1 text-slate-500">{t('aurion.catalogpanel_elements_elements_template', undefined, { elements: rule.affected_elements.join(', ') })}</div>
                     ) : null}
                     {(rule.impact_on_cost || rule.impact_on_documentation) ? (
                       <div className="mt-1 text-slate-500">
-                        Custo: {String(rule.impact_on_cost || 'n/a')} | Documentacao: {String(rule.impact_on_documentation || 'n/a')}
+                        {t('aurion.catalogpanel_cost_cost_documentation_documentation_template', undefined, { cost: String(rule.impact_on_cost || 'n/a'), documentation: String(rule.impact_on_documentation || 'n/a') })}
                       </div>
                     ) : null}
                   </div>
@@ -1164,32 +1172,32 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
           ) : null}
           {templateChildCount(selectedItem) ? (
             <div className="mt-3 text-xs text-slate-500">
-              Template inteligente com {templateChildCount(selectedItem)} bloco(s) relacionado(s).
+              {t('aurion.catalogpanel_smart_template_with_count_related_block_s_template', undefined, { count: templateChildCount(selectedItem) })}
             </div>
           ) : null}
           {typeof selectedItem.default_parameters?.material_preset === 'string' ? (
             <div className="mt-2 text-xs text-slate-500">
-              Material preset: {String(selectedItem.default_parameters.material_preset)}
+              {t('aurion.catalogpanel_material_preset_preset_template', undefined, { preset: String(selectedItem.default_parameters.material_preset) })}
             </div>
           ) : null}
           {selectedItem.preview_asset ? (
-            <div className="mt-3 text-xs text-slate-500">Preview asset: {selectedItem.preview_asset}</div>
+            <div className="mt-3 text-xs text-slate-500">{t('aurion.catalogpanel_preview_asset_asset_template', undefined, { asset: selectedItem.preview_asset })}</div>
           ) : null}
           {selectedItem.thumbnail ? (
-            <div className="mt-1 text-xs text-slate-500">Thumbnail: {selectedItem.thumbnail}</div>
+            <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_thumbnail_thumbnail_template', undefined, { thumbnail: selectedItem.thumbnail })}</div>
           ) : null}
           {selectedItem.technical_spec_path ? (
-            <div className="mt-1 text-xs text-slate-500">Spec path: {selectedItem.technical_spec_path}</div>
+            <div className="mt-1 text-xs text-slate-500">{t('aurion.catalogpanel_spec_path_path_template', undefined, { path: selectedItem.technical_spec_path })}</div>
           ) : null}
           <div className="mt-3 flex flex-wrap gap-2">
             {selectedItem.marketplace_ready ? (
               <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-[11px] text-emerald-700">
-                marketplace pronto
+                {t('aurion.catalogpanel_marketplace_ready')}
               </span>
             ) : null}
             {selectedItem.family_id ? (
               <span className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-700">
-                family {selectedItem.family_id}
+                {t('aurion.catalogpanel_family_family_template_2', undefined, { family: selectedItem.family_id })}
               </span>
             ) : null}
             {selectedItem.sinapi_code ? (
@@ -1209,16 +1217,16 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
             ) : null}
             {selectedItem.ifc_compatible ? (
               <span className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-700">
-                compativel IFC
+                {t('aurion.catalogpanel_ifc_compatible')}
               </span>
             ) : null}
             {selectedItem.material_profile?.label ? (
               <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-1 text-[11px] text-amber-700">
-                material {selectedItem.material_profile.label}
+                {t('aurion.catalogpanel_material_material_template', undefined, { material: selectedItem.material_profile.label })}
               </span>
             ) : null}
             <span className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-700">
-              source {assetSource(selectedItem)}
+              {t('aurion.catalogpanel_source_source_template', undefined, { source: assetSource(selectedItem) })}
             </span>
             {(selectedItem.abnt_norms_applicable ?? []).slice(0, 4).map((norm) => (
               <span key={norm} className="rounded-full border border-slate-200 bg-slate-100 px-2 py-1 text-[11px] text-slate-700">
@@ -1235,9 +1243,9 @@ export const CatalogPanel: React.FC<CatalogPanelProps> = ({
       ) : null}
 
       {loading ? (
-        <p className="text-sm text-slate-500">Carregando catalogo...</p>
+        <p className="text-sm text-slate-500">{t('aurion.catalogpanel_loading_catalog')}</p>
       ) : !visibleItems.length ? (
-        <p className="text-sm text-slate-500">Nenhum item disponivel para os filtros atuais.</p>
+        <p className="text-sm text-slate-500">{t('aurion.catalogpanel_no_items_available_for_the_current_filters')}</p>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3">
           {sortedVisibleItems.map((item) => (
